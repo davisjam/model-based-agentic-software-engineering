@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-authored SVG (not Mermaid), per the self-communicate drawing escape hatch. The MEANING is
+     the break between (a) and (b), which are MEASUREMENTS, and (c), which is a set of HYPOTHESES.
+     A reader who takes (c) for more measurement has missed the reason the figure exists, so the
+     three candidate explanations are drawn in a deliberately different treatment: dashed outline,
+     accent color, and a caption that says they still require evidence. A flowchart auto-layout
+     renders all three panels in one uniform node style and erases exactly that distinction.
+
+     Panels (a) and (b) reuse the queue-and-service-station vocabulary from the performance and
+     reliability unit on purpose, so a student meets ONE model of the reservation service across
+     both units rather than two drawings of one idea: a pale blue container is a place work WAITS,
+     an outlined white box is a station PERFORMING work. The 1,800 ms sits in a container, not a
+     station, because waiting is where the time went.
+
+     Arithmetic: 50 + 100 + 1,800 + 50 = 2,000 ms, so (b) accounts for all of (a).
+
+     Palette, stroke weights and type follow the course figure vocabulary (sibling
+     ../../04-performance-and-reliability/figures/queues-and-service-stations.svg). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 580" width="880" height="580"
+     role="img" aria-labelledby="meTitle meDesc"
+     font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
+  <title id="meTitle">Measurement and explanation: an end-to-end measurement establishes two seconds,
+    decomposition attributes 1,800 milliseconds to connection wait, and three candidate explanations of
+    that wait still require evidence</title>
+  <desc id="meDesc">Three stacked panels. Panel (a), measuring the property, shows a request entering
+    one box labeled RESERVATION SERVICE and a response leaving it, with a span bar above the whole path
+    marked 2,000 milliseconds. Panel (b), explaining the measurement, opens the same path into four
+    stages drawn in the queue-and-service-station vocabulary of the performance unit: an APP station at
+    50 milliseconds, an AUTH station at 100 milliseconds, a pale blue CONNECTION POOL container holding
+    a wait of 1,800 milliseconds, and a DB station at 50 milliseconds. A span bar below marks the same
+    2,000 milliseconds, so the four parts account for the whole. Panel (c), investigating the
+    explanation, takes the connection-pool wait as its root and fans out to three boxes drawn
+    differently from everything above them: dashed outlines in the accent color, reading long queries,
+    lock waits, and connections retained longer than necessary. A caption beneath reads that these are
+    candidate explanations requiring evidence. A legend distinguishes a service station, where work is
+    performed, from a queue, where work waits, from a hypothesis, which is not yet established. The
+    figure's argument is the break between the panels: (a) and (b) are measurements, and (c) is not.</desc>
+
+  <defs>
+    <marker id="me-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8e6f3e"/>
+    </marker>
+    <marker id="me-ah-hyp" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9a3f12"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="880" height="580" fill="#fdfcf9"/>
+
+  <text x="440" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5169">MEASUREMENT AND EXPLANATION</text>
+
+  <!-- ===== (a) the property, measured end to end ===== -->
+  <text x="36" y="66" font-size="14" font-weight="700" fill="#2f5169">(a) Measuring the property</text>
+
+  <path d="M100,82 L100,94 M100,88 L556,88 M556,82 L556,94" stroke="#8e6f3e" stroke-width="1.5" fill="none"/>
+  <text x="328" y="78" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5c4826">2,000 ms</text>
+
+  <text x="36" y="130" font-size="13" fill="#1c1917">Request</text>
+  <line x1="100" y1="124" x2="174" y2="124" stroke="#8e6f3e" stroke-width="2.5" marker-end="url(#me-ah)"/>
+  <rect x="180" y="102" width="300" height="44" rx="8" fill="#ffffff" stroke="#8e6f3e" stroke-width="2"/>
+  <text x="330" y="129" text-anchor="middle" font-size="13.5" font-weight="700" fill="#8e6f3e">RESERVATION SERVICE</text>
+  <line x1="480" y1="124" x2="554" y2="124" stroke="#8e6f3e" stroke-width="2.5" marker-end="url(#me-ah)"/>
+  <text x="562" y="130" font-size="13" fill="#1c1917">Response</text>
+
+  <!-- ===== (b) the same elapsed time, attributed to its parts ===== -->
+  <text x="36" y="190" font-size="14" font-weight="700" fill="#2f5169">(b) Explaining the measurement</text>
+
+  <text x="36" y="242" font-size="13" fill="#1c1917">Request</text>
+  <line x1="100" y1="236" x2="126" y2="236" stroke="#8e6f3e" stroke-width="2.5" marker-end="url(#me-ah)"/>
+
+  <rect x="132" y="212" width="104" height="48" rx="6" fill="#ffffff" stroke="#8e6f3e" stroke-width="2"/>
+  <text x="184" y="234" text-anchor="middle" font-size="13" font-weight="700" fill="#8e6f3e">APP</text>
+  <text x="184" y="252" text-anchor="middle" font-size="12" fill="#4a443b">50 ms</text>
+
+  <line x1="236" y1="236" x2="258" y2="236" stroke="#8e6f3e" stroke-width="2.5" marker-end="url(#me-ah)"/>
+
+  <rect x="264" y="212" width="104" height="48" rx="6" fill="#ffffff" stroke="#8e6f3e" stroke-width="2"/>
+  <text x="316" y="234" text-anchor="middle" font-size="13" font-weight="700" fill="#8e6f3e">AUTH</text>
+  <text x="316" y="252" text-anchor="middle" font-size="12" fill="#4a443b">100 ms</text>
+
+  <line x1="368" y1="236" x2="390" y2="236" stroke="#8e6f3e" stroke-width="2.5" marker-end="url(#me-ah)"/>
+
+  <!-- the 1,800 ms sits in a CONTAINER: the request is waiting, not being served -->
+  <rect x="396" y="212" width="152" height="48" rx="6" fill="#c9dcec" stroke="#8e6f3e" stroke-width="2"/>
+  <text x="472" y="234" text-anchor="middle" font-size="13" font-weight="700" fill="#1f3d57">CONNECTION POOL</text>
+  <text x="472" y="252" text-anchor="middle" font-size="12" fill="#1f3d57">wait 1,800 ms</text>
+
+  <line x1="548" y1="236" x2="570" y2="236" stroke="#8e6f3e" stroke-width="2.5" marker-end="url(#me-ah)"/>
+
+  <rect x="576" y="212" width="104" height="48" rx="6" fill="#ffffff" stroke="#8e6f3e" stroke-width="2"/>
+  <text x="628" y="234" text-anchor="middle" font-size="13" font-weight="700" fill="#8e6f3e">DB</text>
+  <text x="628" y="252" text-anchor="middle" font-size="12" fill="#4a443b">50 ms</text>
+
+  <line x1="680" y1="236" x2="702" y2="236" stroke="#8e6f3e" stroke-width="2.5" marker-end="url(#me-ah)"/>
+  <text x="710" y="242" font-size="13" fill="#1c1917">Response</text>
+
+  <path d="M100,276 L100,288 M100,282 L702,282 M702,276 L702,288" stroke="#8e6f3e" stroke-width="1.5" fill="none"/>
+  <text x="401" y="306" text-anchor="middle" font-size="12.5" font-weight="700" fill="#5c4826">2,000 ms accounted for</text>
+
+  <!-- the break: everything below this line is unestablished -->
+  <line x1="36" y1="332" x2="844" y2="332" stroke="#e6e1d7" stroke-width="1.5"/>
+
+  <!-- ===== (c) where the measurement stops and the hypotheses begin ===== -->
+  <text x="36" y="362" font-size="14" font-weight="700" fill="#2f5169">(c) Investigating the explanation</text>
+
+  <rect x="360" y="382" width="200" height="42" rx="6" fill="#c9dcec" stroke="#8e6f3e" stroke-width="2"/>
+  <text x="460" y="408" text-anchor="middle" font-size="13" font-weight="700" fill="#1f3d57">CONNECTION-POOL WAIT</text>
+
+  <path d="M460,424 L460,446 M210,446 L710,446 M210,446 L210,462 M460,446 L460,462 M710,446 L710,462"
+        fill="none" stroke="#9a3f12" stroke-width="2"/>
+  <g stroke="#9a3f12" stroke-width="2" marker-end="url(#me-ah-hyp)">
+    <line x1="210" y1="458" x2="210" y2="474"/>
+    <line x1="460" y1="458" x2="460" y2="474"/>
+    <line x1="710" y1="458" x2="710" y2="474"/>
+  </g>
+
+  <g fill="#faf0e8" stroke="#9a3f12" stroke-width="2" stroke-dasharray="5 4">
+    <rect x="120" y="478" width="180" height="48" rx="6"/>
+    <rect x="370" y="478" width="180" height="48" rx="6"/>
+    <rect x="620" y="478" width="180" height="48" rx="6"/>
+  </g>
+  <g text-anchor="middle" font-size="13" fill="#1c1917">
+    <text x="210" y="508">Long queries</text>
+    <text x="460" y="508">Lock waits</text>
+    <text x="710" y="499">Connections retained</text>
+    <text x="710" y="517">longer than necessary</text>
+  </g>
+
+  <text x="460" y="548" text-anchor="middle" font-size="13.5" font-style="italic" fill="#9a3f12">Candidate explanations requiring evidence</text>
+
+  <!-- legend: the three treatments, named. It sits left of the root box, in the band the fan-out
+       leaves empty, so it never crowds a hypothesis box. -->
+  <rect x="36" y="380" width="22" height="16" rx="3" fill="#ffffff" stroke="#8e6f3e" stroke-width="1.5"/>
+  <text x="66" y="393" font-size="12" fill="#2d2d2d">station: work performed</text>
+  <rect x="36" y="404" width="22" height="16" rx="3" fill="#c9dcec" stroke="#8e6f3e" stroke-width="1.5"/>
+  <text x="66" y="417" font-size="12" fill="#2d2d2d">queue: work waiting</text>
+  <rect x="36" y="428" width="22" height="16" rx="3" fill="#faf0e8" stroke="#9a3f12" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="66" y="441" font-size="12" fill="#9a3f12">hypothesis: not established</text>
+</svg>

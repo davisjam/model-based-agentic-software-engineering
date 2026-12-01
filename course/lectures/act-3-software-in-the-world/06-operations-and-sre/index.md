@@ -83,73 +83,215 @@ materials:
     src: 3-6-Operations-and-SRE.pptx
 ---
 
-**Premise.** *A running system produces evidence that no predeployment activity can obtain. Operators must decide what to observe, what to do when the system misbehaves, and what to change once it recovers.*
+**Premise.** *Software engineering is the discipline of exercising informed control over software systems and accepting responsibility for their outcomes. That responsibility extends throughout the operational life of a system.*
 
-The reservation service is deployed, and students are booking rooms with it. Nothing in the previous units establishes whether it is working, because each of them reasoned about the system before it met its users. The tests ran against a workload we chose. The threat model described adversaries we imagined. Operations starts where those stop: behavior is now a fact rather than a prediction, and someone is accountable for it.
+During development, engineers reason about how a system will behave under anticipated operating conditions. During operation, they obtain evidence about its actual behavior under real workloads, environments, and failures. Engineers evaluate that evidence against the system's obligations, explain departures from expected behavior, and intervene when necessary.
+
+Operations encompasses the technical and organizational activities required to maintain acceptable service. Site reliability engineering, an approach developed at Google, applies software engineering methods to operational problems, emphasizing quantitative service objectives, systematic measurement, and automation.
+
+Operations draws on every activity developed in this course. Requirements establish what the system owes its users. Architectural and behavioral models support explanations of observed behavior. Instrumentation supplies evidence. Deployment and control mechanisms allow engineers to intervene. Operational experience then informs the engineering that follows.
+
+We examine operations first in a mature organization responsible for centrally operated software, such as a web application and its supporting infrastructure. We close by considering how the practices vary across deployment environments, organizations, and systems whose failures carry different consequences.
 
 ## Structure of this unit
 
-One lecture, run as an incident-response workshop rather than an exposition. You will receive incomplete information about a running service, decide what to do, then revise that decision as new evidence arrives. Four scenarios progress from stated alternatives to a response you propose yourself.
+One lecture: an introduction to operational engineering, followed by tabletop exercises in which teams make operational decisions about their semester projects. The campus reservation service remains the running example, and the architecture, workload, and failure modes established in the performance and reliability unit carry over.
 
-Analyze the reservation service during each incident, then apply one selected lesson to your own project after each half. Four incidents times two analyses does not fit in seventy-five minutes, and the second pass is the one that gets rushed. Projects differ in architecture, dependencies, data sensitivity and cost, so they do not owe their users the same operational guarantees, and the project exercises are where that transfer happens.
+- **Part I, Acceptable operation.** What constitutes acceptable service? Service level indicators, objectives, error budgets, and their use in engineering decisions.
+- **Part II, Observability.** What can we measure, and how much of the observed behavior can we explain? Instrumentation, monitoring, alerting, and observability gaps.
+- **Part III, Operational control.** How and when should we intervene? Incident response, operational mechanisms, runbooks, and the allocation of authority.
+- **Part IV, Engineering from operational experience.** What should we change? Postmortems, corrective engineering, and improvements to engineering models and controls.
+- **Part V, Operations in context.** Which operational practices suit this system and this organization? Distributed software, fleet management, telemetry privacy, organizational maturity, and consequentiality.
 
-Keep an incident worksheet for each scenario, with six fields.
+Operational engineering closes a control loop over a running system. The evidence it produces feeds two loops of different periods, and the figure separates them: an immediate loop that reaches for an existing control, and a longer engineering loop that changes the system, its models, and its requirements.
 
-- **What do we know?** Observed facts, separated from inference.
-- **What do we suspect?** Hypotheses, named as such.
-- **What evidence do we need?** The next observation.
-- **What action will we take?** The decision, and whose it is.
-- **What would change our mind?** The revision condition.
-- **What should we change permanently?** The durable control, added at the end.
+![Engineering as feedback control: operational evidence drives a decision that either applies an existing control or changes the system and its models.](figures/operational-engineering.svg)
 
-The fifth field does the most work during a scenario: a decision recorded without its revision condition cannot be revisited honestly. The sixth is filled in once the incident is over, and it is the one we collect.
+## Acceptable operation
 
-Every scenario sits somewhere on one loop.
+The performance and reliability unit asked whether the system could satisfy its requirements under specified workloads and failures. Operations evaluates those properties continuously, while users are being served.
 
-![Seven stages form one cycle, read across two rows. The upper row runs left to right through four boxes. RUNNING SYSTEM, sub-labeled serving real users now, leads to OBSERVATIONS, sub-labeled only what we instrumented, which leads to DIAGNOSIS, sub-labeled a hypothesis, not a cause, which leads to RESPONSE, sub-labeled chosen under uncertainty. A dashed arc arches back above the row from DIAGNOSIS to OBSERVATIONS, labeled returns for more evidence, because a diagnosis commonly asks for an observation nobody has yet made. From RESPONSE a connector runs out to the right margin and down into the lower row, reaching RECOVERY, sub-labeled the incident ends here. The lower row then runs right to left in the warm color that marks what happens after the incident: RECOVERY leads to POSTMORTEM, sub-labeled contributing conditions, which leads to NEW CONTROLS, sub-labeled the durable change. From NEW CONTROLS a return edge runs left to the margin, up the left side, and back into RUNNING SYSTEM, labeled feeds back into production, closing the cycle. A legend distinguishes the stages during the incident, drawn in blue, from the stages after it, drawn in the warm color, and distinguishes the solid sequence edges from the dashed return for more evidence. A closing note reads that recovery ends the incident but does not change the conditions that produced it, and that only the last stage alters what the next incident will look like.](figures/operational-feedback-loop.svg)
+Three terms describe service behavior.
 
-## Defining service health
+- **Service level indicator.** A quantitative measure of one aspect of service behavior.
+- **Service level objective.** A target for an indicator over a stated measurement window.
+- **Service level agreement.** An agreement concerning service levels, generally specifying consequences if the agreed levels are not achieved.
 
-A **service level indicator** measures one aspect of observed behavior. A **service level objective** sets a target for an indicator over a stated interval. Both are choices, and the choosing is where the engineering happens.
+Consider possible objectives for the reservation service.
 
-Infrastructure measurements do not establish health. Processor utilization, memory consumption and the proportion of HTTP 200 responses can all look unremarkable while the service fails at its purpose, because none of them mentions a reservation. An indicator earns its place by naming behavior a user would recognize: a confirmation that arrives, a booking that still exists tomorrow.
+| Property | Indicator | Objective |
+|---|---|---|
+| Availability | Fraction of eligible requests completed successfully | At least 99.9% over 30 days |
+| Responsiveness | Fraction of searches completed within one second | At least 95% over seven days |
+| Freshness | Fraction of availability observations no more than 30 seconds out of date | At least 99% over 24 hours |
 
-An **error budget** converts an objective into a quantity you can spend, and one percentage denotes two different quantities. Under a time-based availability measure, 99.9% over thirty days permits 43.2 minutes of unavailable time. Under a request-based indicator, it permits 0.1% of eligible requests to fail, which need not correspond to 43.2 minutes of anything. Decide which you mean before quoting the figure.
+Defining an indicator takes the same care as defining any other engineering metric. What counts as success? Which requests are eligible? Where is the measurement taken? An HTTP 200 response does not establish that a student obtained a reservation, and requests that never reach the application server may be absent from its measurements altogether.
 
-Some obligations resist the percentage form. *No confirmed reservation is lost* states an integrity obligation, not an availability target: a budget permitting 0.1% of confirmed bookings to vanish is not a service level anyone would accept. Telling the two apart is worth the argument it provokes.
+The measurement window matters as well. A service can satisfy a monthly availability objective and still have been unavailable throughout a registration period.
 
-## Obtaining operational evidence
+### Error budgets and burn rates
 
-Three kinds of telemetry answer three different questions.
+Recall the distinction between tolerance and margin from the Modeling unit. An objective states a tolerance for service behavior; operational measurement establishes the remaining margin.
 
-| Evidence | What it answers |
+An error budget expresses the amount of unsuccessful service an objective permits. For an objective requiring a fraction `s` of `N` eligible requests to succeed, the budget is `B = (1 - s)N`.
+
+Suppose the reservation service receives one million requests over 30 days under a 99.9% availability objective. Its error budget is 1,000 unsuccessful requests. If 750 requests have failed, 250 remain permissible at the stated request volume.
+
+A time-based availability objective of 99.9% yields a different quantity: 43.2 minutes of unavailability over 30 days. The two measures are not interchangeable. Ten minutes of unavailability during registration affects far more users than ten minutes overnight.
+
+The burn rate describes how fast the budget is being consumed relative to the rate the objective permits. For an observed failure fraction `e`, the burn rate is `r = e / (1 - s)`.
+
+| Observed failure rate | Burn rate |
 |---|---|
-| Metrics | How much? How often? How widespread? |
-| Logs | What event occurred, with what context? |
-| Traces | Where did a particular request spend time? |
+| 0.01% | 0.1 |
+| 0.1% | 1 |
+| 1% | 10 |
 
-None substitutes for another. Metrics establish scope and trend and seldom explain a cause. Logs carry context about particular events and will not say how many users were affected. A trace follows one request across components and attributes its elapsed time, which makes it the only one that answers *where did the time go* directly.
+Against the 99.9% objective, a failure rate of 1% produces a burn rate of 10. Sustained at a constant request rate, that behavior consumes an entire 30-day budget in three days.
 
-Evidence also costs. Instrumentation consumes capacity, storage and attention, so nobody observes everything. An operator decides in advance which behavior to make visible, and that decision settles which incidents will be diagnosable at all.
+![Observed error-budget consumption against the sustainable rate: 250 of 1,000 permitted failures remain, and the current segment burns budget ten times as fast.](figures/error-budget.svg)
 
-## Responding to incidents
+Remaining budget and burn rate support different decisions. A service may hold substantial margin and be consuming it rapidly, which warrants immediate investigation. It may instead hold little margin after an earlier incident, which warrants caution about the next deployment.
 
-An **alert** claims that a person should act now. Alerting on a symptom users feel keeps the claim honest. Alerting on every threshold crossing trains people to dismiss it.
+An error-budget policy connects the measurement to engineering activity. An organization might suspend discretionary releases once the budget is exhausted and prioritize reliability work. That is a decision model: it can guide engineers, or it can be built into a deployment control.
 
-A **runbook** states the symptoms, the diagnostic checks, the permitted actions, the escalation conditions, and how to verify that the service has recovered. It records decisions the organization made in advance, while leaving room for judgment when the incident differs from expectations. Followed mechanically through a situation it does not describe, a runbook is worse than none.
+Not every obligation admits an error budget. The university may tolerate occasional unsuccessful reservation attempts and still prohibit conflicting confirmed reservations. Preserving such an invariant can justify reducing availability on purpose.
 
-Mitigations trade one obligation against another, rarely symmetrically. Stopping writes, failing requests explicitly, queueing work for later, failing over, and continuing to retry each cost something specific. Queueing is the instructive case. Accepting a reservation request you cannot complete may be unsafe if the user believes a queued request is a confirmed booking, so failing explicitly may be preferable to accepting work whose outcome cannot be guaranteed. Timing is the other trap: an event that coincides with the onset of an incident is not thereby its cause, and a mitigation aimed at the wrong cause spends time the users are paying for.
+## Observability
 
-## Learning from incidents
+With indicators defined, we can measure selected properties of a running system and evaluate them against their objectives. The next question is how much of the observed behavior we can explain.
 
-Recovery ends the incident. It does not change the conditions that produced it.
+Observability concerns the extent to which relevant aspects of a system's internal state and behavior can be inferred from available evidence about its execution. Three forms of telemetry support that inference.
 
-A useful postmortem records the impact and timeline, the technical and organizational conditions that contributed, how the problem was detected and handled, the corrective actions with named owners, and the evidence required to close each one. Avoid reducing it to a root cause. A complex incident usually involves several contributing conditions, and the single-cause account appeals because it is short rather than because it is true.
+| Representation | Information retained | Example |
+|---|---|---|
+| Metrics | Quantitative observations and aggregates | Request latency, connection-pool utilization |
+| Logs | Individual events and their context | A transaction exceeded its timeout |
+| Traces | Related operations within one execution | The sequence and duration of operations servicing a request |
 
-Corrective actions differ in reach. Repairing a defect addresses that defect. A regression test addresses its recurrence. A new testing method addresses defects of the same kind. An alert shortens detection. A revised runbook improves the response. An architectural limit bounds the damage. Only some alter the conditions under which a similar incident can happen again, and separating the local repair from the durable change is the judgment this unit asks you to exercise.
+Recall the performance model of the reservation service as a network of queues and service stations. An end-to-end measurement establishes that a request took two seconds. Instrumenting the constituent operations can establish that 1.8 seconds of that time were spent waiting for a database connection.
+
+![Measurement attributes 1.8 of a request's two seconds to connection wait; three candidate explanations of that wait still require evidence.](figures/measuring-and-explaining.svg)
+
+The constituent measurements explain where the time was spent. They do not establish why connections were unavailable. Long transactions, lock contention, and connections retained longer than necessary all remain plausible, and each motivates different measurements and different interventions.
+
+An observability gap arises when the available evidence cannot answer a consequential engineering question. Observability is therefore a design concern: the engineer decides which questions the system should allow us to answer, and provides the instrumentation that answers them.
+
+### Monitoring and alerting
+
+Monitoring is the systematic collection and evaluation of operational measurements. Google's site reliability practice identifies four broadly useful classes of measurement, the four golden signals.
+
+| Signal | What it measures |
+|---|---|
+| Latency | Duration of operations |
+| Traffic | Demand placed on the system |
+| Errors | Unsuccessful operations |
+| Saturation | Proximity to resource limits |
+
+These measurements reuse concepts from performance and reliability engineering, and they do not establish every consequential property. A reservation service can show ordinary latency and ordinary resource utilization while returning incorrect room availability. Application-specific measurements remain necessary.
+
+An alert communicates an observed condition that may warrant intervention. An alerting policy establishes the conditions, the urgency, and the intended recipients. Alerts may concern violations of a service objective, rapid error-budget consumption, or an internal condition that predicts impending failure.
+
+Instrumentation, telemetry retention, and alerting all consume resources, engineering attention among them. The appropriate measurements and alerts depend on the decisions they support.
+
+## Operational control
+
+Observability supports understanding of a running system. Exercising control additionally requires mechanisms through which engineers direct its behavior.
+
+The deployment and reliability units introduced many such mechanisms: rollback, configuration change, traffic routing, resource allocation, feature flags, isolation, and recovery. Which ones exist, and which ones apply, follows from architectural and design decisions made earlier.
+
+### Incident response
+
+An incident is an operational event that disrupts or threatens acceptable service and warrants a coordinated response. Incident response encompasses detection, assessment of impact, mitigation, diagnosis, remediation, and recovery.
+
+Suppose reservation failures increase shortly after a deployment that introduced laboratory reservations. Engineers could investigate further, roll back the deployment, disable the new functionality, or restrict incoming requests.
+
+These alternatives carry different risks. Rollback may be unsafe after an incompatible database migration. Additional application capacity may aggravate contention for a shared database. Disabling laboratory reservations may preserve ordinary reservation functionality.
+
+Mitigation reduces ongoing harm; remediation addresses the conditions that produced the failure. Mitigation need not await a complete diagnosis. An engineer may reasonably disable a failing feature while still investigating its behavior.
+
+A system may also support degraded operation. If the university authentication service becomes unavailable, the reservation service might continue to display public room information while suspending operations that require authentication. The degraded mode has requirements of its own, and resuming normal operation requires evidence that it is safe to do so.
+
+### Runbooks, automation, and authority
+
+A runbook represents operational knowledge about investigating or responding to a class of situations. It may specify diagnostic procedures, permitted interventions, escalation conditions, and the evidence required to establish recovery.
+
+A runbook is a decision model. It externalizes engineering judgment about the relationship between observations, explanations, and interventions. Engineers can review those decisions before an incident occurs, establish whether the necessary instrumentation and controls exist, and rehearse the procedure.
+
+![A runbook as a decision model: observations, decisions, and interventions are drawn distinctly, and each branch ends by re-evaluating operation.](figures/operational-runbook.svg)
+
+Where the decision model is sufficiently precise, parts of the procedure may be automated or delegated to an agent. An autoscaler allocates resources according to a policy; a deployment controller suspends a rollout when observed behavior violates an established condition. The engineer must establish the conditions under which an intervention is authorized and the evidence required to determine whether it succeeded.
+
+Significant incidents require organizational coordination. An incident commander establishes priorities and coordinates the response, technical responders investigate and intervene, and other participants communicate with affected parties. A record of observations, decisions, and interventions supports both the coordination and the analysis that follows.
+
+## Engineering from operational experience
+
+A postmortem is a structured analysis of an incident, undertaken to understand its causes and consequences and to identify appropriate corrective action.
+
+Suppose investigation establishes that laboratory approval operations fail to release database connections under certain error conditions. Correcting the leak addresses the immediate defect. The incident also presents several opportunities for engineering improvement.
+
+| Finding | Possible corrective action |
+|---|---|
+| Connection ownership was inadequately specified | Establish and enforce an ownership model |
+| Validation omitted the relevant error condition | Extend failure testing |
+| Laboratory failures affected ordinary reservations | Strengthen resource isolation |
+| Resource exhaustion was detected too late | Improve instrumentation and alerting |
+
+A blameless postmortem examines the technical and organizational conditions that contributed to an incident rather than terminating once it has identified the person who made a mistake. This does not remove responsibility for evaluating decisions or for undertaking the corrective work.
+
+Recall **active** and **passive alignment** from the Alignment unit. Operational evidence may reveal a violation of an existing model, or a consequential property that was never modeled. Engineers can establish or revise the model, bring the implementation into alignment, and introduce mechanisms that preserve the property during subsequent changes.
+
+Corrective engineering can therefore produce engineering capital: models, validation methods, and controls whose benefit outlasts the incident that motivated them. The engineer must determine which of those investments the reduction in operational risk justifies.
+
+## Operations in context
+
+The discussion so far has assumed a mature organization operating its own infrastructure. The appropriate operational practices depend on the deployment environment and on the circumstances of the organization.
+
+### Centrally operated services and distributed fleets
+
+For a centrally operated web service, engineers can generally instrument server-side execution, change configurations, and replace deployed instances. Desktop, mobile, and embedded software may execute in environments controlled by customers or by other organizations.
+
+A fleet is a population of deployed installations or devices whose operational behavior, versions, and configurations an organization seeks to understand or manage.
+
+| Environment | Example indicators | Operational mechanisms |
+|---|---|---|
+| Web service | Request success, response time | Deployment, routing, scaling |
+| Desktop application | Successful operations, crashes | Updates, local diagnostics |
+| Mobile application | Crash-free sessions, startup latency | Application-store releases, remote configuration |
+| Device fleet | Successful device operations, sensor freshness | Remote management, firmware updates |
+
+![Operational authority differs by environment: an operator controls its own service, while a producer's authority stops at its own infrastructure.](figures/operational-environments.svg)
+
+Fleet measurements require particular care. Suppose 4,000 of 10,000 active desktop installations report telemetry, and 99.9% of their recorded operations succeed. That rate describes the recorded operations, not necessarily the fleet. A device that fails completely may also lose its ability to report the failure. Measurement coverage, freshness, and population differences must be considered alongside the indicators themselves.
+
+Operational control also differs. Publishing an update does not establish that customers have installed it. Multiple versions may remain in operation for years, each requiring compatibility with shared services and data representations. Progressive rollouts, version inventories, and recoverable update mechanisms help manage these obligations.
+
+### Telemetry and privacy
+
+Distributed software may transmit operational information to its producer, a practice sometimes described as calling home. Crash reports, version information, and performance measurements provide valuable engineering evidence, and collecting them crosses a trust boundary.
+
+A crash dump may contain confidential document contents or credentials. A device heartbeat may reveal patterns of household occupancy. Even a dependency introduced for crash reporting or analytics may initiate communication that the application engineer never implemented, and such a dependency must satisfy the telemetry policy like any other sender.
+
+Telemetry therefore requires its own specification: permitted information, collection purpose, authorization, transmission conditions, access, and retention. Local aggregation, structured diagnostic events, and user-initiated reports offer alternatives to transmitting complete execution records. Some environments prohibit remote telemetry altogether, leaving local diagnostics, authorized reports, or stronger predeployment assurance. Privacy requirements constrain the evidence available for operational engineering.
+
+### Maturity and consequentiality
+
+The practices introduced in this unit represent a repertoire, not a universal prescription. A small startup, an established commercial service, and a provider of critical infrastructure may make substantially different investments in operations.
+
+| Context | Representative operational arrangements |
+|---|---|
+| Early-stage product | Basic service measurements, crash reporting, manual investigation and recovery |
+| Established commercial service | Explicit objectives, on-call responsibilities, runbooks, controlled rollouts, postmortems |
+| Critical infrastructure | Extensive instrumentation, tested recovery procedures, redundancy, formal escalation and change controls |
+
+Organizational maturity and consequentiality are distinct. A mature organization may operate a low-consequence internal tool with modest controls. A startup developing medical software may require substantial operational assurance before its first deployment.
+
+The appropriate investment depends on the consequences of failure, the frequency and cost of intervention, the available engineering resources, and the organization's obligations. Operational practices should evolve as these conditions change.
 
 ## Engineering judgment
 
-Operational responsibility is continuous, which sets it apart from the activities in earlier units. There is no point at which the system has been operated. What an operator can know is bounded by what someone chose to observe, and every judgment is made while users are being served.
+Operations provides a continuing basis for evaluating the decisions made throughout software engineering. Requirements determine what constitutes acceptable service, models support understanding, instrumentation supplies evidence, and operational mechanisms allow engineers to intervene.
 
-This returns to Failure-Aware Engineering. An observed failure should change the software and the mechanisms that govern future work on it, and repairing one failure is not the same as changing the conditions that let its class recur. The concluding unit asks that question of the course as a whole: which models an organization maintains, what evidence it demands, and which obligations justify enforcement.
+The deployment environment and the organizational context determine which forms of observation and control are feasible and appropriate. Engineers must account for those limitations during design.
+
+The responsibility established at the beginning of this course remains: exercise informed control over the software system, and accept responsibility for its outcomes.

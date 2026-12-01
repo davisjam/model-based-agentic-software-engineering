@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-authored SVG (not Mermaid), per the self-communicate drawing escape hatch. The MEANING is
+     that operational evidence closes TWO loops of different periods over one running system, and the
+     reading depends on telling them apart: the inner, immediate loop reaches for a control that
+     already exists, while the outer, slower loop changes the system, its models and the requirements
+     they answer to. A graph auto-layout draws a single ring through all six nodes and the two
+     periods become indistinguishable; it also cannot hold the two return edges, which are the whole
+     argument, on opposite sides of the drawing.
+
+     Blue = the immediate operational loop. Warm = the longer engineering loop. The environment,
+     workload and failures enter from outside in the accent color because the engineer does not
+     choose them.
+
+     Palette, stroke weights and type follow the course figure vocabulary (siblings
+     ../../04-performance-and-reliability/figures/queues-and-service-stations.svg and
+     ../../03-technical-debt-architecture-and-dependencies/figures/internal-and-external-dependencies.svg). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 570" width="900" height="570"
+     role="img" aria-labelledby="oeTitle oeDesc"
+     font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
+  <title id="oeTitle">Operational engineering as feedback control: evidence from a running system drives a
+    decision that either applies an existing control or changes the system and its models</title>
+  <desc id="oeDesc">A control diagram with two nested loops. At the top, a warm-outlined box reads
+    REQUIREMENTS AND ENGINEERING MODELS, and an arrow leads down from it into a blue box, EVALUATE
+    EVIDENCE AND DECIDE, sub-labeled against the obligations the system owes. Two branches leave that
+    box. The left branch, labeled operational intervention and drawn in blue, reaches EXISTING
+    CONTROLS, sub-labeled rollback, routing, flags, capacity. The right branch, labeled corrective
+    engineering and drawn in the warm color, reaches MODIFY SYSTEM AND MODELS, sub-labeled and the
+    controls that hold the change. Both descend into one box at the center, RUNNING SOFTWARE SYSTEM,
+    sub-labeled serving real users now. From the right, an accent-colored arrow enters that box
+    carrying the environment, the workload and failures, none of which the engineer chooses. From the
+    bottom of the running system a blue edge labeled operational evidence runs down, left along the
+    margin, up the left side and back into the evaluate-and-decide box, closing the immediate loop.
+    From the right side of MODIFY SYSTEM AND MODELS a warm edge runs out to the right margin, up the
+    right side and back into the requirements box, labeled revised requirements and models, closing
+    the longer engineering loop. A legend distinguishes the immediate operational loop in blue from
+    the engineering loop in the warm color. A closing note reads that both loops run on the same
+    evidence, and that only the engineering loop changes what the next incident will meet.</desc>
+
+  <defs>
+    <marker id="oe-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5169"/>
+    </marker>
+    <marker id="oe-ah-warm" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a6a3f"/>
+    </marker>
+    <marker id="oe-ah-ext" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9a3f12"/>
+    </marker>
+  </defs>
+
+  <!-- solid paper ground so the figure stays legible on the dark theme -->
+  <rect x="0" y="0" width="900" height="570" fill="#fdfcf9"/>
+
+  <text x="430" y="32" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5169">OPERATIONAL ENGINEERING AS FEEDBACK CONTROL</text>
+
+  <!-- ===== the engineering layer: what the system owes, and what we believe about it ===== -->
+  <rect x="250" y="56" width="360" height="44" rx="8" fill="#f5efe3" stroke="#8a6a3f" stroke-width="2"/>
+  <text x="430" y="83" text-anchor="middle" font-size="14" fill="#1c1917">REQUIREMENTS AND ENGINEERING MODELS</text>
+  <line x1="430" y1="100" x2="430" y2="124" stroke="#8a6a3f" stroke-width="2" marker-end="url(#oe-ah-warm)"/>
+
+  <!-- ===== the decision: the one node both loops pass through ===== -->
+  <rect x="250" y="128" width="360" height="56" rx="8" fill="#dfe7ee" stroke="#2f5169" stroke-width="2.5"/>
+  <text x="430" y="153" text-anchor="middle" font-size="14" fill="#1c1917">EVALUATE EVIDENCE AND DECIDE</text>
+  <text x="430" y="172" text-anchor="middle" font-size="11.5" fill="#57534e">against the obligations the system owes</text>
+
+  <!-- left branch: reach for a control that already exists -->
+  <line x1="305" y1="184" x2="305" y2="250" stroke="#2f5169" stroke-width="2" marker-end="url(#oe-ah)"/>
+  <text x="295" y="216" text-anchor="end" font-size="12.5" fill="#2f5169">operational intervention</text>
+
+  <!-- right branch: change the system, and the models it answers to -->
+  <line x1="555" y1="184" x2="555" y2="250" stroke="#8a6a3f" stroke-width="2" marker-end="url(#oe-ah-warm)"/>
+  <text x="567" y="216" font-size="12.5" fill="#8a6a3f">corrective engineering</text>
+
+  <rect x="190" y="254" width="230" height="52" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
+  <text x="305" y="277" text-anchor="middle" font-size="13.5" fill="#1c1917">EXISTING CONTROLS</text>
+  <text x="305" y="295" text-anchor="middle" font-size="11.5" fill="#57534e">rollback, routing, flags</text>
+
+  <rect x="440" y="254" width="230" height="52" rx="8" fill="#f5efe3" stroke="#8a6a3f" stroke-width="2"/>
+  <text x="555" y="277" text-anchor="middle" font-size="13.5" fill="#1c1917">MODIFY SYSTEM AND MODELS</text>
+  <text x="555" y="295" text-anchor="middle" font-size="11.5" fill="#57534e">and the controls that hold it</text>
+
+  <line x1="305" y1="306" x2="305" y2="350" stroke="#2f5169" stroke-width="2" marker-end="url(#oe-ah)"/>
+  <line x1="555" y1="306" x2="555" y2="350" stroke="#8a6a3f" stroke-width="2" marker-end="url(#oe-ah-warm)"/>
+
+  <!-- ===== the system under control ===== -->
+  <rect x="190" y="354" width="480" height="52" rx="8" fill="#dfe7ee" stroke="#2f5169" stroke-width="2.5"/>
+  <text x="430" y="377" text-anchor="middle" font-size="14" fill="#1c1917">RUNNING SOFTWARE SYSTEM</text>
+  <text x="430" y="396" text-anchor="middle" font-size="11.5" fill="#57534e">serving real users now</text>
+
+  <!-- what the engineer does not choose -->
+  <line x1="762" y1="380" x2="676" y2="380" stroke="#9a3f12" stroke-width="2" marker-end="url(#oe-ah-ext)"/>
+  <g font-size="12" fill="#9a3f12">
+    <text x="770" y="364">Environment</text>
+    <text x="770" y="383">Workload</text>
+    <text x="770" y="402">Failures</text>
+  </g>
+
+  <!-- the immediate loop closes: evidence returns to the decision -->
+  <text x="245" y="462" text-anchor="middle" font-size="12.5" fill="#2f5169">operational evidence</text>
+  <path d="M 430,406 L 430,470 L 60,470 L 60,156 L 246,156" fill="none" stroke="#2f5169" stroke-width="2.5" marker-end="url(#oe-ah)"/>
+
+  <!-- the engineering loop closes: a revised model changes what counts as acceptable -->
+  <path d="M 670,280 L 720,280 L 720,78 L 614,78" fill="none" stroke="#8a6a3f" stroke-width="2.5" marker-end="url(#oe-ah-warm)"/>
+  <g font-size="12" fill="#8a6a3f">
+    <text x="730" y="182">revised requirements</text>
+    <text x="730" y="200">and models</text>
+  </g>
+
+  <!-- legend -->
+  <line x1="190" y1="504" x2="232" y2="504" stroke="#2f5169" stroke-width="2.5" marker-end="url(#oe-ah)"/>
+  <text x="242" y="509" font-size="13" fill="#41586c">immediate operational loop</text>
+  <line x1="470" y1="504" x2="512" y2="504" stroke="#8a6a3f" stroke-width="2.5" marker-end="url(#oe-ah-warm)"/>
+  <text x="522" y="509" font-size="13" fill="#41586c">longer engineering loop</text>
+
+  <g text-anchor="middle" font-size="13.5" font-style="italic" fill="#57534e">
+    <text x="430" y="540">Both loops run on the same evidence.</text>
+    <text x="430" y="560">Only the engineering loop changes what the next incident will meet.</text>
+  </g>
+</svg>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-authored SVG (not Mermaid), per the self-communicate drawing escape hatch. The MEANING is
+     where operational authority STOPS, so the drawing turns that into a property of the lines
+     themselves: a SOLID boundary encloses what its owner controls, a DASHED boundary encloses what
+     it does not, and the two edges that cross from the producer's infrastructure into the device
+     population are labeled conditional because neither is guaranteed to complete. The producer's
+     solid boundary therefore visibly terminates at its own infrastructure, which is the whole
+     comparison with panel (a).
+
+     Each installation gets its OWN box inside the dashed zone rather than being drawn as one
+     undifferentiated population, because a fleet is many independently controlled environments and
+     one of them here is disconnected.
+
+     The inset carries the denominator problem: 99.9% is a rate over the 4,000 installations that
+     report, and says nothing about the 6,000 that do not. A device that fails completely may also
+     lose its ability to report the failure, so the silent population is not a random sample.
+
+     Palette, stroke weights and type follow the course figure vocabulary. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" width="900" height="640"
+     role="img" aria-labelledby="envTitle envDesc"
+     font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
+  <title id="envTitle">Observation and control across operational environments: an operator's authority
+    covers every instance of its own service, while a producer's authority stops at its infrastructure
+    and its evidence covers only the part of the fleet that reports</title>
+  <desc id="envDesc">Two panels compared. Panel (a), a centrally operated service, draws one solid
+    boundary labeled OPERATOR-CONTROLLED ENVIRONMENT enclosing both OPERATIONS and SERVICE. An arrow
+    carries evidence from the service back to operations, and a second arrow carries intervention the
+    other way; both stay inside the boundary. Users enter from below. An annotation reads that
+    authority covers every instance of the service. Panel (b), a distributed software fleet, draws the
+    producer's solid boundary around only TELEMETRY COLLECTION and UPDATE SERVICE, and it ends there. A
+    second, dashed boundary below it encloses INDEPENDENTLY CONTROLLED DEVICES: three separately boxed
+    installations, a desktop at version 3 and a mobile at version 2, both reporting, and a device at
+    version 1 which is disconnected. Two edges cross between the boundaries, one upward labeled
+    conditional reporting and one downward labeled conditional installation; neither is guaranteed to
+    complete. An inset states the denominator problem: of 10,000 active installations, 4,000 report and
+    record 99.9% success, while 6,000 are silent and their success is unknown, so the measured rate
+    describes the recorded operations rather than the fleet. A list names the consequences for the
+    engineer: evidence coverage is incomplete, version distribution is heterogeneous, and operational
+    authority is conditional. A legend distinguishes a boundary of held authority, drawn solid, from a
+    boundary beyond the producer's authority, drawn dashed.</desc>
+
+  <defs>
+    <marker id="env-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5169"/>
+    </marker>
+    <marker id="env-ah-cond" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9a3f12"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="640" fill="#fdfcf9"/>
+
+  <text x="450" y="32" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5169">OBSERVATION AND CONTROL ACROSS OPERATIONAL ENVIRONMENTS</text>
+
+  <!-- ===== (a) authority over every instance ===== -->
+  <text x="36" y="66" font-size="14" font-weight="700" fill="#2f5169">(a) Centrally operated service</text>
+
+  <rect x="36" y="80" width="560" height="106" rx="10" fill="none" stroke="#2f5169" stroke-width="2"/>
+  <text x="316" y="100" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2f5169">OPERATOR-CONTROLLED ENVIRONMENT</text>
+
+  <rect x="66" y="112" width="160" height="46" rx="8" fill="#dfe7ee" stroke="#2f5169" stroke-width="2.5"/>
+  <text x="146" y="132" text-anchor="middle" font-size="13.5" fill="#1c1917">OPERATIONS</text>
+  <text x="146" y="150" text-anchor="middle" font-size="11.5" fill="#57534e">instrument and decide</text>
+
+  <rect x="406" y="112" width="160" height="46" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
+  <text x="486" y="132" text-anchor="middle" font-size="13.5" fill="#1c1917">SERVICE</text>
+  <text x="486" y="150" text-anchor="middle" font-size="11.5" fill="#57534e">every instance</text>
+
+  <line x1="402" y1="126" x2="230" y2="126" stroke="#2f5169" stroke-width="2" marker-end="url(#env-ah)"/>
+  <text x="316" y="120" text-anchor="middle" font-size="12" fill="#2f5169">evidence</text>
+  <line x1="230" y1="146" x2="402" y2="146" stroke="#2f5169" stroke-width="2" marker-end="url(#env-ah)"/>
+  <text x="316" y="172" text-anchor="middle" font-size="12" fill="#2f5169">intervention</text>
+
+  <line x1="486" y1="216" x2="486" y2="190" stroke="#57534e" stroke-width="2" marker-end="url(#env-ah)"/>
+  <text x="486" y="232" text-anchor="middle" font-size="12.5" font-weight="700" fill="#57534e">USERS</text>
+
+  <g font-size="12.5" font-style="italic" fill="#57534e">
+    <text x="616" y="124">Authority covers every</text>
+    <text x="616" y="142">instance of the service.</text>
+  </g>
+
+  <line x1="36" y1="262" x2="864" y2="262" stroke="#e6e1d7" stroke-width="1.5"/>
+
+  <!-- ===== (b) authority that stops at the producer's own infrastructure ===== -->
+  <text x="36" y="288" font-size="14" font-weight="700" fill="#2f5169">(b) Distributed software fleet</text>
+
+  <rect x="36" y="300" width="560" height="88" rx="10" fill="none" stroke="#2f5169" stroke-width="2"/>
+  <text x="316" y="320" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2f5169">PRODUCER-CONTROLLED ENVIRONMENT</text>
+
+  <rect x="66" y="332" width="200" height="42" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
+  <text x="166" y="358" text-anchor="middle" font-size="13" fill="#1c1917">TELEMETRY COLLECTION</text>
+  <rect x="366" y="332" width="200" height="42" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
+  <text x="466" y="358" text-anchor="middle" font-size="13" fill="#1c1917">UPDATE SERVICE</text>
+
+  <!-- the two edges that cross the boundary: neither is guaranteed to complete -->
+  <line x1="166" y1="472" x2="166" y2="378" stroke="#9a3f12" stroke-width="2" marker-end="url(#env-ah-cond)"/>
+  <g font-size="12" fill="#9a3f12">
+    <text x="176" y="414">conditional</text>
+    <text x="176" y="432">reporting</text>
+  </g>
+  <line x1="466" y1="378" x2="466" y2="468" stroke="#9a3f12" stroke-width="2" marker-end="url(#env-ah-cond)"/>
+  <g font-size="12" fill="#9a3f12">
+    <text x="476" y="414">conditional</text>
+    <text x="476" y="432">installation</text>
+  </g>
+
+  <!-- the producer's authority does not reach inside this boundary, so it is drawn dashed -->
+  <rect x="36" y="472" width="560" height="108" rx="10" fill="none" stroke="#8a6a3f" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="316" y="572" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8a6a3f">INDEPENDENTLY CONTROLLED DEVICES</text>
+
+  <g fill="#f5efe3" stroke="#8a6a3f" stroke-width="2">
+    <rect x="58" y="492" width="160" height="50" rx="8"/>
+    <rect x="238" y="492" width="160" height="50" rx="8"/>
+    <rect x="418" y="492" width="160" height="50" rx="8"/>
+  </g>
+  <g text-anchor="middle" font-size="13" fill="#1c1917">
+    <text x="138" y="514">DESKTOP v3</text>
+    <text x="318" y="514">MOBILE v2</text>
+    <text x="498" y="514">DEVICE v1</text>
+  </g>
+  <g text-anchor="middle" font-size="11.5">
+    <text x="138" y="532" fill="#57534e">reporting</text>
+    <text x="318" y="532" fill="#57534e">reporting</text>
+    <text x="498" y="532" fill="#9a3f12">disconnected</text>
+  </g>
+
+  <!-- the denominator problem, stated with its arithmetic -->
+  <rect x="612" y="310" width="272" height="82" rx="8" fill="#fbf7ef" stroke="#8a6a3f" stroke-width="1.5"/>
+  <text x="624" y="332" font-size="13" font-weight="700" fill="#5c4826">10,000 active installations</text>
+  <text x="630" y="356" font-size="12" fill="#2d2d2d">4,000 reporting: 99.9% success</text>
+  <text x="630" y="378" font-size="12" fill="#9a3f12">6,000 silent: success unknown</text>
+
+  <g font-size="12" font-style="italic" fill="#57534e">
+    <text x="616" y="414">The measured rate describes the</text>
+    <text x="616" y="432">recorded operations, not the fleet.</text>
+  </g>
+
+  <text x="616" y="482" font-size="12.5" font-weight="700" fill="#2f5169">Consequences for the engineer</text>
+  <g font-size="12.5" fill="#41586c">
+    <text x="616" y="506">Evidence coverage: incomplete</text>
+    <text x="616" y="528">Version distribution: heterogeneous</text>
+    <text x="616" y="550">Operational authority: conditional</text>
+  </g>
+
+  <!-- legend: the line itself carries the claim about authority -->
+  <rect x="36" y="598" width="24" height="16" rx="4" fill="none" stroke="#2f5169" stroke-width="2"/>
+  <text x="68" y="611" font-size="12.5" fill="#41586c">boundary of held authority</text>
+  <rect x="300" y="598" width="24" height="16" rx="4" fill="none" stroke="#8a6a3f" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="332" y="611" font-size="12.5" fill="#41586c">boundary beyond the producer's authority</text>
+</svg>
