@@ -110,10 +110,9 @@ The publication of detailed incident postmortems is therefore not merely an engi
 
 One lecture, beginning with an introduction to operational engineering and followed by a tabletop exercise using your semester project. The campus reservation service remains the running example for the introduction, and the architecture, workload, and failure modes established in the performance and reliability unit carry over.
 
-- **Part I, Engineering for operation.** Service objectives, observability, operational capabilities, and decision models.
-- **Part II, Operate your own system.** Establish operational objectives, inventory the capabilities your implementation actually provides, and construct an initial runbook. Respond to three successive developments in an operational incident, revising the runbook as necessary.
-- **Part III, Engineering from operational experience.** Evaluate the deficiencies the exercise exposed and prioritize corrective engineering.
-- **Part IV, Operations in context.** Consider how operational practices vary with deployment environment, organizational maturity, and the consequences of failure.
+- **Part I, Understanding a running system.** What do we need to know about its behavior? Service objectives, the levels at which a system can be measured, operational margin, and the diagnostic capabilities that make an unanticipated failure investigable.
+- **Part II, Exercising operational control.** What can we do, and what should we do? The two feedback loops of operational engineering, the capabilities an implementation must provide for each of them, degraded modes, and decision models.
+- **Part III, Operate your own system.** What capabilities did your team actually engineer? Establish operational objectives, inventory the capabilities your implementation actually provides, construct an initial runbook, and then evaluate it against an operational situation it did not anticipate.
 
 The sections below develop the engineering concepts the lecture introduces, in more detail than the lecture itself can reach.
 
