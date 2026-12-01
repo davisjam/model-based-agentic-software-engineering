@@ -67,6 +67,27 @@ class CitePlacementTests(unittest.TestCase):
         self.assertTrue(result.endswith('</sup>.'))
 
 
+    def test_web_references_stay_at_page_end_with_locators_and_nested_cites(self):
+        source = ('Evidence[cite:first, pp. 2–3][cite:second]. '
+                  'Later[cite:first, p. 7]. Note[note: Related[cite:second].]')
+        with patch.dict(bb._CITATIONS, {
+            'first': {'note_html': 'First note', 'works_cited_html': '<em>First source</em>'},
+            'second': {'note_html': 'Second note', 'works_cited_html': 'Second source'},
+        }, clear=True), patch.dict(bb._CITE_STATE, {}, clear=True):
+            bb._number_citations('test', source, end_references=True)
+            body = bb.md_to_html(source)
+            references = bb.works_cited_section()
+        self.assertNotIn('class="cite-note"', body)
+        self.assertNotIn('First source', body)
+        self.assertEqual(body.count('class="cite-ref"'), 4)
+        self.assertIn('</sup>. Later', body)
+        self.assertIn('id="wc-test-1"', references)
+        self.assertIn('id="wc-test-2"', references)
+        self.assertIn('<em>First source</em>', references)
+        self.assertIn('pp. 2–3; p. 7', references)
+        self.assertEqual(references.count('First source'), 1)
+
+
 class NativeCiteSpacingTests(unittest.TestCase):
     def test_glued_ordinary_and_linebreak_separators_are_reported(self):
         text = 'Evidence\\citep{a}. Evidence \\citep{b}. Evidence\n\\citet{c}.'

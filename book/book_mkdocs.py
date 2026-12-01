@@ -51,14 +51,9 @@ Phase C2 (dark mode + identity CSS, per the C0 spike Q1/Q3 verdicts) lives in th
     only through var(--…), so the whole plane follows the family dark scheme with zero hand hex.
   - LIGHT PLATES: light-baked inlined SVGs sit on a light-paper plate under slate
     (`_dark_extras_css`); the plate is slate-scoped, so light mode is untouched by construction.
-  - MARGIN SIDENOTES (web-polish 260916, superseding the C0 Q1 variant (a) in-column-only call):
-    every page front-matters `hide: [toc]` — the per-page right-TOC rail is DROPPED (author
-    decision 260916) and the freed right margin goes to Tufte-style sidenotes: on a wide viewport
-    the cite/editorial notes float into the margin beside their reference marks; below the margin
-    breakpoint they collapse back to the compact in-column cards (never clipped). A citation
-    marker whose note card directly precedes it is emitter-marked `cn-follow`
-    (`_mark_note_followers`) and visually hidden ONLY in the in-column fallback, where the card
-    breaks the line; in margin mode every mark stays inline.
+  - REFERENCES: numeric citation marks link to Works Cited at the page end on every screen size.
+    Complete references do not interrupt the prose or float into the margin. Editorial footnotes
+    and explicitly authored asides retain their responsive sidenote presentation.
 
 The content CSS is COMPOSED at emit time (`_compose_css`): the TRACKED, hand-owned
 `book/web-assets/mage-book.css` (frozen at C3 from the former inline strings) plus the projected

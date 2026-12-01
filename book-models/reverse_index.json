@@ -6804,12 +6804,12 @@
         }
       ]
     },
-    "section-id:reuse-across-tasks-and-obligations-reuse-across-tasks-and-obligations-unnumbered": {
+    "section-id:reuse-across-tasks-and-obligations": {
       "kind": "section-id",
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-what-the-theory-predicts::reuse-across-tasks-and-obligations-reuse-across-tasks-and-obligations-unnumbered",
+          "element": "6.2-what-the-theory-predicts::reuse-across-tasks-and-obligations",
           "role": "section-anchor"
         }
       ]

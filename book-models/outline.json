@@ -3,8 +3,8 @@
   "_counts": {
     "chapters": 39,
     "sections": 205,
-    "explicit_ids": 128,
-    "derived_ids": 77,
+    "explicit_ids": 129,
+    "derived_ids": 76,
     "missing_topic_sentence": 6,
     "sections_drained": 138,
     "paragraph_points": 478
@@ -3629,11 +3629,11 @@
           ]
         },
         {
-          "section_id": "reuse-across-tasks-and-obligations-reuse-across-tasks-and-obligations-unnumbered",
+          "section_id": "reuse-across-tasks-and-obligations",
           "level": 3,
-          "heading_text": "Reuse Across Tasks and Obligations {#reuse-across-tasks-and-obligations .unnumbered}",
+          "heading_text": "Reuse Across Tasks and Obligations",
           "topic_sentence": "Engineering capital can earn its return in two ways.",
-          "id_source": "derived",
+          "id_source": "explicit",
           "block_index": 62,
           "points": []
         },

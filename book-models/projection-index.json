@@ -117,7 +117,7 @@
           },
           {
             "file": "book/web/docs/5.4-other-agentic-software-factories.md",
-            "occ": 34
+            "occ": 29
           },
           {
             "file": "book/web/docs/5.5-engineering-the-factory.md",
@@ -149,7 +149,7 @@
           },
           {
             "file": "book/web/docs/7.2-software-rejoins-engineering.md",
-            "occ": 6
+            "occ": 4
           },
           {
             "file": "book/web/docs/7.3-agentic-engineering-beyond-software.md",
@@ -205,7 +205,7 @@
           },
           {
             "file": "book/web/docs/appendix-b-operating-a-gee.md",
-            "occ": 16
+            "occ": 15
           },
           {
             "file": "book/web/docs/bibliography.md",
@@ -605,7 +605,7 @@
           },
           {
             "file": "book/web/docs/appendix-b-operating-a-gee.md",
-            "occ": 3
+            "occ": 2
           },
           {
             "file": "book/web/docs/bibliography.md",
@@ -913,7 +913,7 @@
           },
           {
             "file": "book/web/docs/0.4-the-books-language.md",
-            "occ": 66
+            "occ": 59
           },
           {
             "file": "book/web/docs/0.5-preface.md",
@@ -933,7 +933,7 @@
           },
           {
             "file": "book/web/docs/1.4-the-agentic-substrate.md",
-            "occ": 38
+            "occ": 36
           },
           {
             "file": "book/web/docs/1.5-the-new-engineering-problem.md",
@@ -941,11 +941,11 @@
           },
           {
             "file": "book/web/docs/2.1-context-is-the-first-modeling-problem.md",
-            "occ": 52
+            "occ": 47
           },
           {
             "file": "book/web/docs/2.2-constructing-and-using-engineering-models.md",
-            "occ": 52
+            "occ": 49
           },
           {
             "file": "book/web/docs/2.3-structural.md",
@@ -961,7 +961,7 @@
           },
           {
             "file": "book/web/docs/2.6-system-knowledge.md",
-            "occ": 24
+            "occ": 20
           },
           {
             "file": "book/web/docs/2.7-modeling-summary.md",
@@ -969,11 +969,11 @@
           },
           {
             "file": "book/web/docs/3.1-from-engineering-models-to-enforcement.md",
-            "occ": 37
+            "occ": 32
           },
           {
             "file": "book/web/docs/3.2-governance-mechanisms.md",
-            "occ": 68
+            "occ": 61
           },
           {
             "file": "book/web/docs/3.3-where-obligations-can-be-enforced.md",
@@ -981,7 +981,7 @@
           },
           {
             "file": "book/web/docs/3.4-governance-conversion.md",
-            "occ": 36
+            "occ": 34
           },
           {
             "file": "book/web/docs/3.5-when-guardrails-collide.md",
@@ -993,15 +993,15 @@
           },
           {
             "file": "book/web/docs/4.1-the-dynamics-of-mage.md",
-            "occ": 19
+            "occ": 18
           },
           {
             "file": "book/web/docs/4.2-one-problem-many-models.md",
-            "occ": 23
+            "occ": 21
           },
           {
             "file": "book/web/docs/4.3-brownfield-engineering.md",
-            "occ": 38
+            "occ": 32
           },
           {
             "file": "book/web/docs/4.4-engineering-the-environment.md",
@@ -1013,7 +1013,7 @@
           },
           {
             "file": "book/web/docs/5.1-software-factory.md",
-            "occ": 35
+            "occ": 31
           },
           {
             "file": "book/web/docs/5.2-inside-docables-software-factory.md",
@@ -1025,7 +1025,7 @@
           },
           {
             "file": "book/web/docs/5.4-other-agentic-software-factories.md",
-            "occ": 113
+            "occ": 85
           },
           {
             "file": "book/web/docs/5.5-engineering-the-factory.md",
@@ -1033,11 +1033,11 @@
           },
           {
             "file": "book/web/docs/6.1-toward-a-theory-of-mage.md",
-            "occ": 49
+            "occ": 47
           },
           {
             "file": "book/web/docs/6.2-what-the-theory-predicts.md",
-            "occ": 46
+            "occ": 44
           },
           {
             "file": "book/web/docs/6.3-scope-conditions.md",
@@ -1045,7 +1045,7 @@
           },
           {
             "file": "book/web/docs/6.4-research-agenda.md",
-            "occ": 70
+            "occ": 64
           },
           {
             "file": "book/web/docs/6.5-what-the-theory-claims.md",
@@ -1053,19 +1053,19 @@
           },
           {
             "file": "book/web/docs/7.1-reorganization-of-se.md",
-            "occ": 78
+            "occ": 67
           },
           {
             "file": "book/web/docs/7.2-software-rejoins-engineering.md",
-            "occ": 69
+            "occ": 60
           },
           {
             "file": "book/web/docs/7.3-agentic-engineering-beyond-software.md",
-            "occ": 41
+            "occ": 38
           },
           {
             "file": "book/web/docs/7.4-the-engineer.md",
-            "occ": 119
+            "occ": 109
           },
           {
             "file": "book/web/docs/7.5-what-cannot-be-delegated.md",
@@ -1125,7 +1125,7 @@
           },
           {
             "file": "book/web/docs/appendix-b-brownfield-migration.md",
-            "occ": 19
+            "occ": 14
           },
           {
             "file": "book/web/docs/appendix-b-getting-started.md",
@@ -1133,11 +1133,11 @@
           },
           {
             "file": "book/web/docs/appendix-b-measuring-mage.md",
-            "occ": 35
+            "occ": 34
           },
           {
             "file": "book/web/docs/appendix-b-operating-a-gee.md",
-            "occ": 18
+            "occ": 17
           },
           {
             "file": "book/web/docs/appendix-handbook.md",
@@ -1185,7 +1185,7 @@
           },
           {
             "file": "book/web/docs/part-3-intro.md",
-            "occ": 29
+            "occ": 27
           },
           {
             "file": "book/web/docs/part-4-intro.md",
@@ -1493,7 +1493,7 @@
           },
           {
             "file": "book/web/docs/1.4-the-agentic-substrate.md",
-            "occ": 39
+            "occ": 38
           },
           {
             "file": "book/web/docs/1.5-the-new-engineering-problem.md",
@@ -1501,7 +1501,7 @@
           },
           {
             "file": "book/web/docs/2.1-context-is-the-first-modeling-problem.md",
-            "occ": 45
+            "occ": 44
           },
           {
             "file": "book/web/docs/2.2-constructing-and-using-engineering-models.md",
@@ -1513,7 +1513,7 @@
           },
           {
             "file": "book/web/docs/2.4-behavioral.md",
-            "occ": 47
+            "occ": 46
           },
           {
             "file": "book/web/docs/2.5-decision.md",
@@ -1533,7 +1533,7 @@
           },
           {
             "file": "book/web/docs/3.2-governance-mechanisms.md",
-            "occ": 96
+            "occ": 93
           },
           {
             "file": "book/web/docs/3.3-where-obligations-can-be-enforced.md",
@@ -1553,7 +1553,7 @@
           },
           {
             "file": "book/web/docs/4.1-the-dynamics-of-mage.md",
-            "occ": 24
+            "occ": 23
           },
           {
             "file": "book/web/docs/4.2-one-problem-many-models.md",
@@ -2351,11 +2351,11 @@
           },
           {
             "file": "book/web/docs/1.4-the-agentic-substrate.md",
-            "occ": 4
+            "occ": 3
           },
           {
             "file": "book/web/docs/2.1-context-is-the-first-modeling-problem.md",
-            "occ": 3
+            "occ": 2
           },
           {
             "file": "book/web/docs/2.2-constructing-and-using-engineering-models.md",
@@ -2363,27 +2363,27 @@
           },
           {
             "file": "book/web/docs/3.1-from-engineering-models-to-enforcement.md",
-            "occ": 7
+            "occ": 4
           },
           {
             "file": "book/web/docs/3.2-governance-mechanisms.md",
-            "occ": 7
+            "occ": 4
           },
           {
             "file": "book/web/docs/3.4-governance-conversion.md",
-            "occ": 5
-          },
-          {
-            "file": "book/web/docs/4.1-the-dynamics-of-mage.md",
             "occ": 3
           },
           {
-            "file": "book/web/docs/4.2-one-problem-many-models.md",
+            "file": "book/web/docs/4.1-the-dynamics-of-mage.md",
             "occ": 2
           },
           {
+            "file": "book/web/docs/4.2-one-problem-many-models.md",
+            "occ": 1
+          },
+          {
             "file": "book/web/docs/4.3-brownfield-engineering.md",
-            "occ": 12
+            "occ": 7
           },
           {
             "file": "book/web/docs/4.4-engineering-the-environment.md",
@@ -2391,7 +2391,7 @@
           },
           {
             "file": "book/web/docs/5.1-software-factory.md",
-            "occ": 11
+            "occ": 8
           },
           {
             "file": "book/web/docs/5.2-inside-docables-software-factory.md",
@@ -2403,7 +2403,7 @@
           },
           {
             "file": "book/web/docs/6.2-what-the-theory-predicts.md",
-            "occ": 2
+            "occ": 1
           },
           {
             "file": "book/web/docs/6.3-scope-conditions.md",
@@ -2411,19 +2411,19 @@
           },
           {
             "file": "book/web/docs/7.1-reorganization-of-se.md",
-            "occ": 24
+            "occ": 15
           },
           {
             "file": "book/web/docs/7.2-software-rejoins-engineering.md",
-            "occ": 12
+            "occ": 10
           },
           {
             "file": "book/web/docs/7.3-agentic-engineering-beyond-software.md",
-            "occ": 6
+            "occ": 5
           },
           {
             "file": "book/web/docs/7.4-the-engineer.md",
-            "occ": 23
+            "occ": 21
           },
           {
             "file": "book/web/docs/7.5-what-cannot-be-delegated.md",
@@ -2439,11 +2439,11 @@
           },
           {
             "file": "book/web/docs/appendix-b-brownfield-migration.md",
-            "occ": 11
+            "occ": 6
           },
           {
             "file": "book/web/docs/appendix-b-measuring-mage.md",
-            "occ": 2
+            "occ": 1
           },
           {
             "file": "book/web/docs/bibliography.md",
@@ -2467,7 +2467,7 @@
           },
           {
             "file": "book/web/docs/part-3-intro.md",
-            "occ": 4
+            "occ": 3
           },
           {
             "file": "book/web/docs/part-4-intro.md",

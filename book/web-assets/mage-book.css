@@ -64,7 +64,7 @@ h3{ font-size: 1.05rem; margin: 1.9rem 0 0.4rem; font-weight: 400; font-style: i
    Concept insets (`.concept-inset`, boxed primers) keep the default box. */
 blockquote.aside-sidenote{ background: transparent; }/* CITATIONS & EDITORIAL NOTES (bibliography subsystem). Two visibly-distinct in-text marker families:
    `[cite:]` → a NUMERIC superscript linked to the chapter's numbered Works Cited; `[note:]` → a SYMBOLIC
-   superscript (* † ‡ § …). Each is followed by a right-gutter note (an inline <span>, .md-typeset valid inside a <p>, .md-typeset styled to reuse the same Tufte gutter geometry as `.aside-sidenote`). The number/symbol sets are
+   superscript (* † ‡ § …). Full citations appear only in Works Cited at the page end; editorial notes retain their responsive sidenote layout. The number/symbol sets are
    disjoint by construction (a check asserts it). */
 sup.cite-ref, sup.note-ref{ line-height: 0; font-size: 0.72em; }sup.cite-ref a{ color: var(--accent); font-weight: 600; text-decoration: none; }sup.cite-ref a:hover{ text-decoration: underline; }sup.note-ref{ padding-left: 0.05em; }sup.note-ref a{ color: var(--muted); font-weight: 600; text-decoration: none; }sup.note-ref a:hover{ text-decoration: underline; }.cite-note, .editorial-note{
   display: block; margin: 0.3rem 0 1rem; padding: 0 0 0 0.9rem;
@@ -447,8 +447,8 @@ div.wrap.appendix h1{ text-transform: uppercase; letter-spacing: 0.015em; }
 .md-typeset .chapnav a { text-decoration: none; }
 
 /* ── Tufte margin sidenotes (web-polish 260916) ────────────────────────────────────────────────
-   The right margin — freed by dropping the per-page TOC rail — carries the footnotes, citation
-   notes, and plain asides beside their reference marks. Geometry: the reading column is 45rem;
+   The right margin — freed by dropping the per-page TOC rail — carries editorial footnotes
+   and plain asides beside their reference marks. Geometry: the reading column is 45rem;
    at ≥89em the content area (grid minus the nav rail minus the inner margins) exceeds 56.5rem,
    so a 10.5rem note pulled 12rem past the column edge (1.5rem gutter gap) fits without
    horizontal overflow. At ≥106em the family shell steps rem up and the margin widens; the note

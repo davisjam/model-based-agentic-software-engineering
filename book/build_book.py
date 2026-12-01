@@ -1045,11 +1045,11 @@ def _cite_ns(slug: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", slug.lower()).strip("-")
 
 
-def _number_citations(slug: str, body_md: str) -> None:
+def _number_citations(slug: str, body_md: str, *, end_references: bool = False) -> None:
     """Set `_CITE_STATE` for one chapter: assign each DISTINCT cite key the next integer in first-reference
     order (a repeat reuses its number), and reset the editorial-note counter. Runs before md_to_html so
-    inline() can look the numbers up. This is what makes the sidebar number equal the Works-Cited entry
-    number (BIB-4 mirror) — both read this one ordering."""
+    inline() can look the numbers up. Citation marks and Works-Cited entries read this one ordering
+    (BIB-4 mirror). Web pages use end_references; auxiliary/counting renders retain note-form text."""
     numbers: dict[str, int] = {}
     order: list[str] = []
     for key in iter_cite_keys(body_md):
@@ -1063,8 +1063,8 @@ def _number_citations(slug: str, body_md: str) -> None:
     _stripped, fn_defs = collect_footnote_defs(body_md)
     _CITE_STATE.clear()
     _CITE_STATE.update({"ns": _cite_ns(slug), "numbers": numbers, "order": order,
-                        "notes_emitted": set(), "note_i": 0,
-                        "fn_defs": fn_defs, "fn_marks": {}, "fn_i": 0})
+                        "notes_emitted": set(), "note_i": 0, "end_references": end_references,
+                        "locators": {}, "fn_defs": fn_defs, "fn_marks": {}, "fn_i": 0})
 
 
 def _note_glyph(i: int) -> str:
@@ -1082,9 +1082,10 @@ def _ensure_citations() -> None:
 
 def _render_cite_marker(spec: str, deferred_notes: list[str] | None = None) -> str:
     """Render one `[cite: …]` payload → numeric superscript(s) linked to the chapter's Works Cited, each
-    followed (first occurrence of the key only) by a right-gutter citation NOTE carrying the Chicago
-    note-form string. Fails loud on a key absent from citations.json OR unnumbered (a cite outside a
-    numbered chapter) — a dead citation must stop the build, like an unknown `{{token}}` / `[data:]`."""
+    with complete references at the page end in the web edition. Auxiliary/counting renders
+    retain the note-form strings; end_references suppresses their duplicate inline cards. Fails loud
+    on a key absent from citations.json OR unnumbered (a cite outside a numbered chapter) — a dead
+    citation must stop the build, like an unknown `{{token}}` / `[data:]`."""
     _ensure_citations()
     ns = _CITE_STATE["ns"]
     numbers = _CITE_STATE["numbers"]
@@ -1100,10 +1101,14 @@ def _render_cite_marker(spec: str, deferred_notes: list[str] | None = None) -> s
             numbers[key] = len(_CITE_STATE["order"]) + 1
             _CITE_STATE["order"].append(key)
         n = numbers[key]
-        label = html.escape(f"citation {n}", quote=True)
+        label = html.escape(f"citation {n}" + (f", {loc}" if loc else ""), quote=True)
+        if loc:
+            locators = _CITE_STATE.setdefault("locators", {}).setdefault(key, [])
+            if loc not in locators:
+                locators.append(loc)
         sup = f'<sup class="cite-ref"><a href="#wc-{ns}-{n}" aria-label="{label}">{n}</a></sup>'
         note = ""
-        if key not in emitted:
+        if key not in emitted and not _CITE_STATE.get("end_references"):
             emitted.add(key)
             loc_txt = f", {html.escape(loc)}" if loc else ""
             note = (f'<span class="cite-note"><span class="cn-mark">{n}.</span> '
@@ -1178,8 +1183,14 @@ def works_cited_section() -> str:
     if not order:
         return ""
     ns = _CITE_STATE["ns"]
+    def cited_passages(key: str) -> str:
+        locators = _CITE_STATE.get("locators", {}).get(key, [])
+        if not locators:
+            return ""
+        return '<span class="cite-locators"> Cited passages: ' + html.escape('; '.join(locators)) + '.</span>'
+
     items = "".join(
-        f'<li id="wc-{ns}-{n}">{_CITATIONS[key]["works_cited_html"]}</li>'
+        f'<li id="wc-{ns}-{n}">{_CITATIONS[key]["works_cited_html"]}{cited_passages(key)}</li>'
         for n, key in enumerate(order, 1)
     )
     return (f'<section class="works-cited" aria-labelledby="wc-{ns}-h">'
@@ -1560,18 +1571,26 @@ def _figure_iframe_block(comment: str) -> str:
     )
 
 
-_HEADING_ANCHOR_RE = re.compile(r"\s*\{#([A-Za-z0-9_-]+)\}\s*$")
+# Pandoc adds classes to starred native headings, including headings without an ID.
+# Keep group 1 as the optional ID: book_symbols shares this parser.
+_HEADING_ANCHOR_RE = re.compile(
+    r"\s*\{(?:#([A-Za-z0-9_-]+))?((?:\s*\.[A-Za-z][A-Za-z0-9_-]*)*)\}\s*$")
 
 
 def _heading_anchor(text: str) -> tuple[str, str]:
-    """Split a trailing `{#slug}` id-anchor off a heading's text. Returns (visible_text, id_attr) where
+    """Strip trailing Pandoc heading attributes, retaining any `{#slug}` anchor. Returns (visible_text, id_attr) where
     id_attr is ` id="slug"` (already escaped) or "". The appendix uses this so its per-pattern `<h2>`
     carries a stable id the rewired mechanism-map figure deep-links to."""
     m = _HEADING_ANCHOR_RE.search(text)
     if not m:
         return text, ""
     slug = m.group(1)
-    return text[: m.start()].rstrip(), f' id="{html.escape(slug, quote=True)}"'
+    return text[: m.start()].rstrip(), (f' id="{html.escape(slug, quote=True)}"' if slug else "")
+
+
+def _heading_unnumbered(text: str) -> bool:
+    match = _HEADING_ANCHOR_RE.search(text)
+    return bool(match and ".unnumbered" in match.group(2).split())
 
 
 _ROLE_KICKER_RE = re.compile(r"^\s*\[role:\s*([^\]]+?)\s*\]\s*")
@@ -2101,7 +2120,7 @@ def md_to_html(md: str, anchor_map: dict[tuple[str, str, int], str] | None = Non
             # N counts `## ` headings in reading order; `###`/`####` subsections stay unnumbered (3-level
             # scheme). Deeper levels don't advance the counter, so the section number is stable.
             heading_no = None
-            if section_prefix is not None and block.strip().startswith("## "):
+            if section_prefix is not None and block.strip().startswith("## ") and not _heading_unnumbered(block):
                 section_no += 1
                 heading_no = f"{section_prefix}.{section_no}"
             _emit(_render_heading(block, heading_no))
@@ -5707,7 +5726,7 @@ def _collect_section_refs(chapters: list[dict]) -> dict[str, dict]:
             if not match:
                 continue
             level, raw = match.groups()
-            if level == "##":
+            if level == "##" and not _heading_unnumbered(raw):
                 count += 1
             visible, attr = _heading_anchor(raw)
             anchor = (html.unescape(re.search(r'id="([^"]+)"', attr)[1]) if attr else
@@ -5715,10 +5734,10 @@ def _collect_section_refs(chapters: list[dict]) -> dict[str, dict]:
             key = slug + ":heading:" + anchor
             if key not in wanted:
                 continue
-            text = "Section " + prefix + "." + str(count) if prefix and level == "##" else visible
+            text = "Section " + prefix + "." + str(count) if prefix and level == "##" and not _heading_unnumbered(raw) else visible
             refs[key] = dict(kind="section", slug=slug, anchor=anchor, text=text)
             if not attr:
-                c["body_md"] = c["body_md"].replace(block, block.rstrip() + " {#" + anchor + "}")
+                c["body_md"] = c["body_md"].replace(block, level + " " + visible + " {#" + anchor + (" .unnumbered" if _heading_unnumbered(raw) else "") + "}")
     return refs
 
 
@@ -7235,7 +7254,7 @@ def build_pages() -> "tuple[list[dict], list[dict]]":
         )
         # Assign this chapter's citation numbers (first-reference order) BEFORE rendering, so inline()'s
         # `[cite:]` superscripts and the Works Cited list below both read the one ordering (BIB-4 mirror).
-        _number_citations(c["slug"], c["body_md"])
+        _number_citations(c["slug"], c["body_md"], end_references=True)
         cited_keys = list(_CITE_STATE["order"])
         # `## ` sections carry a `part.chapter.N` display prefix wherever the chapter H1 is numbered (body
         # Parts 1-6); front/back-matter apparatus and the appendix stay unnumbered (`chap_num` None).
@@ -7255,7 +7274,7 @@ def build_pages() -> "tuple[list[dict], list[dict]]":
         body = _resolve_xrefs(body, ref_map, for_print=False)
         if _stem_to_label(c["slug"]) == GLOSSARY_CHAPTER_LABEL:
             body = _link_glossary_sites(body, gloss_link_map)
-        body += works_cited_section()  # per-chapter numbered Works Cited (empty when nothing is cited)
+        body += works_cited_section()  # Full references live here, never between prose sentences.
         if c.get("is_part_page"):
             body += _roadmap_nav_html(c["part"])  # interactive book-roadmap replaces the flat pill bar (web only)
         # The single left→right sequence bar (Table of contents « … │ THIS CHAPTER │ … » Index), bottom-only.

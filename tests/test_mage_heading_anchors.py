@@ -24,6 +24,25 @@ class DeepHeadingTests(unittest.TestCase):
                 self.assertEqual(build_book.md_to_html(raw), expected)
 
 
+    def test_starred_heading_attributes_do_not_leak(self):
+        for attrs in ('{#reuse .unnumbered}', '{.unnumbered}', '{#reuse .unnumbered .unlisted}'):
+            with self.subTest(attrs=attrs):
+                result = build_book.md_to_html('### Reuse Across Tasks ' + attrs)
+                self.assertNotIn('unnumbered', result)
+                self.assertNotIn('{', result)
+                self.assertIn('Reuse Across Tasks</h3>', result)
+                if '#reuse' in attrs:
+                    self.assertIn('id="reuse"', result)
+
+    def test_unnumbered_section_does_not_advance_numbering(self):
+        result = build_book.md_to_html(
+            '## First {#first}\n\n## Aside {#aside .unnumbered}\n\n## Second {#second}',
+            section_prefix='6.2')
+        self.assertIn('<h2 id="aside">Aside</h2>', result)
+        self.assertIn('6.2.2</span> Second', result)
+        self.assertNotIn('6.2.3', result)
+
+
 @unittest.skipUnless(shutil.which('pandoc'), 'Pandoc required')
 class HeadingAnchorTests(unittest.TestCase):
     def project(self, native):
