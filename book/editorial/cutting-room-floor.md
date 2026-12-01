@@ -40262,3 +40262,71 @@ mechanically decidable properties
 ```latex
 Some candidate conflicts are mechanically decidable;
 ```
+
+
+## 2026-12-01 — Encoding, inference, and collaborative modeling
+
+Replaced to distinguish adequate encoding from correctness, move collaborative model construction earlier, and explain productive capital through the existing recovery episode.
+
+### `book/latex/sources/part6/6.1-toward-a-theory-of-mage.tex` — revision `05b0ba64e`, lines 42–95
+
+```latex
+Let us begin with a single engineering task that an engineer chooses to delegate to an agent. The engineer must express the consequential obligations, and the agent must interpret them and produce an acceptable result. Either can fail. The representation may omit or misstate what matters, or express it in a form the agent cannot use effectively. Even with an adequate representation, the agent may misunderstand an obligation or fail to implement it.
+
+We can model these sources of failure. Let \(E\) mean that the encoding captures the consequential engineering intent and \(F\) that the resulting artifact fulfills the encoded obligations. Let \(R\) denote the representation used to communicate that intent, such as a natural-language prompt, an engineering model, or a collection of requirements and design documents. The probability of both events is
+
+\[
+p_R = P(E \cap F \mid R) = \underbrace{P(E \mid R)}_{\substack{\text{Encoding: engineers state}\\\text{what must hold}}} \;\underbrace{P(F \mid E,R)}_{\substack{\text{Realization: agents fulfill}\\\text{those obligations}}}
+\]
+
+The \textbf{encoding–realization decomposition} separates two questions: whether the engineer has adequately expressed the intended obligations, and whether the agent produces an artifact satisfying them.\magefootnote{encoding-realization-chain-rule}{In general, the probability that two events \(A\) and \(B\) both occur is the probability of \(A\) multiplied by the probability of \(B\) given \(A\): \(P(A\cap B)=P(A)P(B\mid A)\). This is the probability chain rule; it does not require the events to be independent. Here we apply the same identity conditional on the representation \(R\), with \(A=E\) (correct encoding) and \(B=F\) (fulfillment), yielding \(P(E\cap F\mid R)=P(E\mid R)P(F\mid E,R)\).} The joint event \(E\cap F\) represents faithful realization of adequately encoded intent. Fulfillment of the encoding alone does not establish that the engineer expressed the right obligations. We write \(p_R\) as a shorthand for this joint probability; \(P(\cdot)\) denotes probability in the equation. Realization includes interpreting the representation, planning, implementing, checking, and correcting the result. An agent may initially misunderstand an obligation and later repair its work; it may also infer an obligation that the encoding omitted. Consequently, faithful production through the representation and observed task correctness are not identical.
+
+% <!-- point: the-probabilities-belong-to-a-production-system | The probabilities belong to a production system: the factory of Chapter 5, redrawn with each step of the realization path carrying the probability that it succeeds and the encoded property also supplying the tolerance the result is evaluated against. | terms: tolerance -->
+
+\autoref{probability-in-the-software-factory} places this decomposition inside the software factory introduced in \autoref{process-design-and-tolerance}. The earlier diagram distinguished process design from tolerances. Here, the process is divided into encoding and realization, and the encoded property defines the region of acceptable results. Independent evidence helps establish whether a realization falls within that region. The figure therefore connects the probability model to the factory's production and admission decisions. Its probability labels omit the conditioning on \(R\) for legibility.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/probability-in-the-software-factory-13c48ad51e.pdf}
+\caption{\emph{Probability in the software factory.} Engineering intent is encoded into obligations that agents attempt to fulfill. The encoded property defines the acceptable region for realizations, allowing independent evidence to inform admission or rejection.}
+\label{probability-in-the-software-factory}
+\end{figure}
+
+\paragraph{What Affects the Two Probabilities?}
+
+% <!-- point: the-encoding-term-is-also-a-human-channel | A representation can improve P(E | R) by helping the engineer express intent correctly even if conditional realization is unchanged; Modeling improves the human channel as well as the agent channel. -->
+
+The first term is easy to overlook in an agentic setting. A structured model may help a machine interpret intent more reliably than prose, and it can also help the engineer express the intended property correctly in the first place. Different representations make different distinctions visible, force different decisions to be made explicitly, and make omissions easier or harder to notice. A representation can therefore improve \(P(E \mid R)\) even if it leaves \(P(F \mid E,R)\) unchanged. This is one reason Modeling is an engineering activity rather than merely a technique for supplying context to an agent.
+
+These probabilities also depend on the work and the engineering arrangement in which the representation is used. A dependency model that helps an agent modify a familiar service may be inadequate for a new architectural design. The same representation may produce different results with different agents, tools, or evaluation procedures. Comparing representations therefore requires attention to the tasks and conditions under which they are used, rather than treating the probability of success as an intrinsic property of the representation.
+
+% <!-- point: capable-agents-can-raise-the-encoding-term-through-feedback | Feedback from a failed realization can help diagnose an encoding problem; capable agents may improve encoding indirectly when that diagnosis supports revising intent. -->
+
+Agents can also help engineers improve an encoding. When an implementation fails to express the intended behavior, the discrepancy may reveal an omitted obligation or an ambiguity in the representation. The engineer must determine whether the failure arose from the encoding or from the agent's realization. This is one use of Modeling during and after implementation (\cref{4.1-the-dynamics-of-mage:heading:greenfield-and-brownfield-mage}): implementation and evaluation can expose what the engineer has not yet made explicit.
+
+% <!-- point: the-two-factory-techniques-act-on-different-factors | Process design changes the conditions and cost of realization. Explicit tolerances help encode intent and make selected properties available for independent evaluation. | terms: tolerance -->
+
+Process design changes the conditions under which agents realize intent: context, tools, decomposition, routing, permissions, and other features of the harness can change \(P(F\mid E,R)\), its cost, or both. A better agent can improve the same term. Explicit tolerances help engineers state the intended property and make it available for independent evaluation. Tests, analysis, measurement, or human judgment can assess whether a realization falls within that tolerance. Where the evidence supports enforcement, a gate can reject work that violates the obligation. This separates helping production succeed from deciding whether its result should be admitted.
+
+Some parts of realization need not depend on an agent interpreting the representation. As \autoref{3.2-governance-mechanisms:heading:semantic-commitment-and-mechanization} showed, a model with sufficiently defined semantics can determine parts of an implementation mechanically, or supply rules that executable machinery interprets directly. For the properties preserved by a correct transformation or interpreter, fulfillment no longer depends on the reliability of an agent's interpretation. The correctness of the encoding and of the machinery remains an engineering concern.
+
+% <!-- point: stronger-reasoners-can-recover-meaning | Better reasoners may reconstruct meaning from a weak representation, but some lost distinctions require a different representation or additional evidence. -->
+
+A stronger reasoner can sometimes recover meaning that a weaker one misses. A terse requirement may be enough for an agent that knows the domain and can inspect the surrounding system. Better retrieval, tools, and feedback can also help it discover what the representation leaves implicit. These possibilities affect the cost and reliability of realization; they are reasons to compare richer representations with more capable inference rather than assume that either must win.
+
+Implicit information differs from unavailable information. A reasoner may recover an unstated obligation from domain knowledge, surrounding code, or evidence it can obtain. But if two cases require different decisions and nothing available to the reasoner distinguishes them, further reasoning over the same information cannot determine which decision is appropriate. Progress then requires additional evidence and, where necessary, a revised representation that preserves the distinction.
+
+% <!-- point: reliable-realization-does-not-repair-wrong-encoding | With encoding quality fixed, perfectly reliable fulfillment leaves faithful production bounded by the encoding term; this does not imply complete specification. -->
+
+Suppose the agent becomes increasingly reliable at fulfilling the encoded obligations. With the encoding held fixed, the probability of faithful production then approaches \(P(E\mid R)\). More reliable fulfillment does not correct errors in what we ask them to build. The practical consequence is to examine the encoding when better agents keep faithfully producing the wrong thing.
+
+% <!-- point: the-bound-does-not-argue-for-complete-specification | Useful freedom lets agents choose satisfactory realizations while engineers specify consequential obligations; complete specification is not the objective. -->
+
+The appropriate degree of specification depends on the work. Some transformations leave little useful freedom, and the cost of ambiguity may outweigh any benefit from delegation. Elsewhere, specifying nearly every realization decision in advance recreates much of the specification cost discussed in \magevalue{chapter:software-factories}. It also sacrifices a major advantage of commodity intelligence: agents can explore implementation choices that engineers need not make themselves. The engineer can specify consequential obligations, leave other choices open, and let the agent find a satisfactory realization. The economic value of Modeling and Alignment therefore depends partly on how much useful freedom the environment can preserve while maintaining adequate control.
+```
+
+### `book/latex/sources/part6/6.2-what-the-theory-predicts.tex` — revision `05b0ba64e`, lines 184–184
+
+```latex
+A record can preserve information without changing what later engineers or agents can accomplish. An engineering asset becomes capital when its reuse provides capability, reduces cost, or controls risk. Governance conversion is the intervention; reusable engineering structure is what it produces. Whether that structure provides productive value is a question for subsequent work. An unsuccessful conversion remains a governance conversion, and its failure to produce useful engineering capital is evidence relevant to P3. A useful record can certainly do that; its format does not decide the question. When a model, validator, or procedure preserves the relevant distinction, its benefit need not depend on the continued presence of the engineer who supplied the original judgment. Later work can use the result without reconstructing all the reasoning that produced it.
+```

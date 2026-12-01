@@ -508,3 +508,24 @@ p.letter-signature { width: 50%; margin: 1.25em 0 0 auto; text-align: center; te
   background: var(--code-bg);
   overflow-x: auto;
 }
+
+/* Preserve readable words and Yes/No outcomes in the six-column encoding example. */
+@media (max-width: 40rem) {
+  .md-typeset table[data-label="encoding-fulfillment-correctness"] {
+    display: block;
+    overflow-x: auto;
+  }
+  .md-typeset table[data-label="encoding-fulfillment-correctness"] caption {
+    display: block;
+    max-width: calc(100vw - 2rem);
+  }
+  .md-typeset table[data-label="encoding-fulfillment-correctness"] :is(th, td) {
+    overflow-wrap: normal;
+  }
+  .md-typeset table[data-label="encoding-fulfillment-correctness"] :is(th, td):nth-child(-n+2) {
+    min-width: 8rem;
+  }
+  .md-typeset table[data-label="encoding-fulfillment-correctness"] :is(th, td):nth-child(n+3) {
+    white-space: nowrap;
+  }
+}

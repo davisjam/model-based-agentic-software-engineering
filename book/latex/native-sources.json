@@ -64,8 +64,8 @@
     {
       "source": "book/latex/sources/part1/1.4-the-agentic-substrate.tex",
       "projection": "book/part1/1.4-the-agentic-substrate.md",
-      "source_hash": "7dc64ea58c2edb509054d9d4374b3d5053ff4a3ff3ba170c82f1cdf0d4229680",
-      "projection_hash": "91eb2b93d759157284a6262d072286afe414e36a4ad248bd95582c5bd7ca11c4"
+      "source_hash": "5a6f2dc16ffab8a7cd2662b3895d0f61a194fed9de854d508da1429825232ff6",
+      "projection_hash": "b545419381172b0088452831288a6c5b2ce7aaeb13c86f4e240293f7630973a4"
     },
     {
       "source": "book/latex/sources/part1/1.5-the-new-engineering-problem.tex",
@@ -96,8 +96,8 @@
     {
       "source": "book/latex/sources/part2/2.2-constructing-and-using-engineering-models.tex",
       "projection": "book/part2/2.2-constructing-and-using-engineering-models.md",
-      "source_hash": "1d04f600b66c2cbe9340504cac2b843b92e4e3a3a5f73ca79c523f103b5ca63a",
-      "projection_hash": "03334a55f92ac7a8db35786549d2a569c212aa87357646bb96f233ebd1275c15"
+      "source_hash": "269a8e339d9f85879042e1b58684382fbf73c6a39f2be22f85a1b0fb75506fde",
+      "projection_hash": "ea2181d9eba768350bb6aeeeaf6692ddcd7c97ec164f3eff97bf95d9e0247b89"
     },
     {
       "source": "book/latex/sources/part2/2.3-structural.tex",
@@ -252,14 +252,14 @@
     {
       "source": "book/latex/sources/part6/6.1-toward-a-theory-of-mage.tex",
       "projection": "book/part6/6.1-toward-a-theory-of-mage.md",
-      "source_hash": "edaa0fd6f8aa2ffefa1b1368c6b5bf97ffe93e956e51f6dd2f76abd8e8131ff1",
-      "projection_hash": "56f0f538092f25be302937ab602f8480235abe7528693ae4321ca2f3721aa72a"
+      "source_hash": "a941b04bac9b02bc7ba2085bc1dce783ce80ee54ec226aa1cd16e61d2e7d92b4",
+      "projection_hash": "92c909ab94f85dafb2dc0ee023cd41f466abb022dc88d47a7752b97dff477bce"
     },
     {
       "source": "book/latex/sources/part6/6.2-what-the-theory-predicts.tex",
       "projection": "book/part6/6.2-what-the-theory-predicts.md",
-      "source_hash": "14908aef8082e8a288f2d9e3cd100b5eaca57f0afd9666fb2a9dc34a7dfdeff8",
-      "projection_hash": "f3a8b61559e2349a2bc3d646e79991dd11645e84eecfcbb5a182f7ce159c8f3b"
+      "source_hash": "b1c0b0df9b30600acbaef4074907f1254d028e58d8222bf5d90cda66e63cb8af",
+      "projection_hash": "97a6d1faf652d440a977651f4c5ca17b8dc2a5bd0a6d3b5c1238c4fb63ce5f7a"
     },
     {
       "source": "book/latex/sources/part6/6.3-scope-conditions.tex",
@@ -270,14 +270,14 @@
     {
       "source": "book/latex/sources/part6/6.4-research-agenda.tex",
       "projection": "book/part6/6.4-research-agenda.md",
-      "source_hash": "a60f4957b029ae17cf3eaa2e135fc4df510bf9a638b962f06e55c1a77d1bd435",
-      "projection_hash": "a7081ace9744accbda795241948fa5146138147fec48fb37939f0a933dfa2e24"
+      "source_hash": "33ea5b4275a51458cfcddb074d9a52febe73683c39199dcc21e10ee0284701dd",
+      "projection_hash": "73839725e473c4d0b550c6dc3df1e572ac6b8b2e12bc004a2b092e401b9ac25e"
     },
     {
       "source": "book/latex/sources/part6/6.5-what-the-theory-claims.tex",
       "projection": "book/part6/6.5-what-the-theory-claims.md",
-      "source_hash": "bef7c2918c4e59a01363b0eb77bceb548850a643d2efe3f155152408bcf33c79",
-      "projection_hash": "3656b0f799bc173dfb62f7647b4931ff7a63f711b609dad06ece76d61ff7a27b"
+      "source_hash": "27ea128ea1109dc6b56aa5837319db026df9ae5fd2f27167d2c98044384d388c",
+      "projection_hash": "bda71b710d2635a04be7fdfb7b59f57cbe4be133e159dd26190d7939eae6788e"
     },
     {
       "source": "book/latex/sources/part7/00-part-intro.tex",

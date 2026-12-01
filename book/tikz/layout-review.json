@@ -7009,25 +7009,23 @@
     {
       "source": "book/assets/probability-in-the-software-factory.svg",
       "candidate": "book/tikz/figures/probability-in-the-software-factory.tex",
-      "source_sha256": "5aab83bed95f6d45bb3cc2d76b84f43575118a46ef9b366d6f8269a551cf2b22",
-      "candidate_sha256": "b98ae7d6cd678e7f6756b2c1cd72896e7e9befe703ceec4c4368ad7cdea9ab04",
+      "source_sha256": "5b9434162a2040fc5319544b3f0aaa16e65db1d1cf551fb87487f040649819b1",
+      "candidate_sha256": "eb3e11a01b22f69160506ed3dd0247ccc860986b62ab0332f65ed8069e70e488",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Replace the agent-only realization annotation with Agents and machinery realize encoded intent. Preserve all geometry and typography.",
+      "reason": "Revised encoding and obligation labels; two-line annotations retain existing typography and avoid crowding.",
       "validation": {
-        "date": "2026-11-24",
+        "date": "2026-12-01",
         "status": "passed",
         "proof": "latex/build/tikz/candidates.pdf",
-        "proof_sha256": "de941bab85e7dc2f2a198dd6c14d2c5f01ada98093b48c6d82c903a1ecaaf692",
+        "proof_sha256": "0dff7b185d3490741c4d83665f192213a7007f5963a81a9b1ea9986c578c4889",
         "page": 70,
         "width_bp": 449.972,
-        "height_bp": 349.974,
+        "height_bp": 360.973,
         "geometry_findings": 0,
         "typography_findings": 0,
-        "unapproved_compile_diagnostics": 0,
-        "monochrome_pixels": true,
         "reviewed_visually": true,
-        "notes": "Parent inspected rendered native figure at 2x: labels fit, arrows remain clear, authored type preserved."
+        "notes": "Inspected native proof and rendered SVG. Two-line labels fit without reducing type; web process-design spacing widened to accommodate its font."
       },
       "previous_review": "book/editorial/figure-redraws-20261113/probability-in-the-software-factory-superseded/layout-review.json",
       "contracts": {},
@@ -7076,6 +7074,21 @@
           "date": "2026-11-24",
           "status": "requires-rendered-review",
           "scope": "Source text revision prepared; previous proof remains historical. New native and SVG proof review not asserted."
+        },
+        {
+          "date": "2026-11-24",
+          "status": "passed",
+          "proof": "latex/build/tikz/candidates.pdf",
+          "proof_sha256": "de941bab85e7dc2f2a198dd6c14d2c5f01ada98093b48c6d82c903a1ecaaf692",
+          "page": 70,
+          "width_bp": 449.972,
+          "height_bp": 349.974,
+          "geometry_findings": 0,
+          "typography_findings": 0,
+          "unapproved_compile_diagnostics": 0,
+          "monochrome_pixels": true,
+          "reviewed_visually": true,
+          "notes": "Parent inspected rendered native figure at 2x: labels fit, arrows remain clear, authored type preserved."
         }
       ]
     },

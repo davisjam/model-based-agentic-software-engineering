@@ -759,6 +759,8 @@ def _prepare_record(task):
                                   row_gap_bp=3, row_stretch=1.05)
     latex = layout_selected_table(latex, 'theory-experimental-comparisons', (.20, .45, .35),
                                   row_gap_bp=3, row_stretch=1.05)
+    latex = layout_selected_table(latex, 'encoding-fulfillment-correctness',
+                                  (.28, .28, .08, .08, .12, .16), row_gap_bp=3, row_stretch=1.05)
     latex = layout_selected_table(latex, 'docable-evaluation-questions', (.40, .60),
                                   row_gap_bp=3, row_stretch=1.05)
     latex = layout_selected_table(latex, 'agentic-engineering-factories', (.15, .35, .50),
