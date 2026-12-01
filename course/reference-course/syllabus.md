@@ -87,7 +87,7 @@ The course uses three forms of assessment:
 - **Oral Exams:** individual explanation and defense of engineering decisions.
 - **In-class Activities:** formative practice with course concepts.
 
-The oral exams complement the team project by assessing each student's individual command of the system and the engineering judgment behind it.
+The oral exams complement the team project by assessing each student's individual command of the system and the engineering judgment behind it. This distinction is particularly important when students use generative AI: the quality of a team's engineering deliverables does not necessarily reflect the knowledge and competencies acquired by its individual members.
 
 ## Reference grading scheme
 
@@ -99,17 +99,24 @@ The Purdue Fall 2026 offering used:
 
 These weights are an example, not a requirement of the curriculum.
 
-## Generative AI
+## Generative AI and personal responsibility
 
 Students use generative AI throughout the software engineering lifecycle.
 
 Students remain responsible for:
 
 - the systems they submit;
-- the engineering decisions embodied in them; and
-- demonstrating sufficient command of those systems to explain, evaluate, and defend their engineering work.
+- the engineering decisions embodied in them;
+- demonstrating sufficient command of those systems to explain, evaluate, and defend their engineering work; and
+- developing their own knowledge, technical competencies, and engineering judgment.
 
-Delegating work to an agent does not delegate responsibility.
+This course employs project-based learning. The project is designed not only to produce a working software system but also to develop the knowledge and abilities of the engineers who produce it. Some material is deliberately left for students to learn through investigation, experimentation, and experience.
+
+Generative AI makes it possible to complete engineering tasks without acquiring the knowledge or developing the competencies that those tasks would otherwise require. A successful project outcome is therefore not necessarily evidence of successful learning.
+
+Students are expected to use generative AI in ways that advance both the project and their own education. This includes identifying gaps in their understanding, studying unfamiliar concepts and mechanisms, and developing the ability to reason independently about their engineering decisions. When an agent performs work that would otherwise have been a learning opportunity, students should consider what they need to learn from that work.
+
+Delegating work to an agent does not delegate professional responsibility. Nor does it relieve students of responsibility for their own learning.
 
 ## Readings
 
