@@ -12,7 +12,10 @@ readings:
         - cite: beyer2016sre
           locator: 'chapter 15, Postmortem Culture: Learning from Failure'
           annotation: 'Beyer, Jones, Petoff and Murphy (eds.), *Site Reliability Engineering* (O''Reilly, 2016), [chapter 15, "Postmortem Culture: Learning from Failure"](https://sre.google/sre-book/postmortem-culture/). The chapter explains how an incident becomes organizational learning instead of an occasion to identify whoever made a mistake, and it ties each corrective action to an owner and to the evidence that closes it. Set it against the Failure-Aware Engineering unit, where the same argument appears as converting an observed failure into a durable control. The templates and tooling matter less than the insistence that the record exists to be acted on.'
-      note: 'The second chapter is the one that bears most directly on this unit.'
+        - cite: grahamcumming2019cloudflare
+          locator: 'the published postmortem'
+          annotation: 'John Graham-Cumming, ["Details of the Cloudflare Outage on July 2, 2019"](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/) (Cloudflare, 2019). A postmortem of the kind this unit opens by describing, published in public detail by a company whose customers mostly could not have compelled it. It sets out a managed firewall rule whose regular expression backtracked catastrophically, the global configuration push that put it everywhere within seconds, and the release and kill-switch controls the company changed afterwards. Read it for what the document does as well as for what it says, and notice how much of the account concerns why the organization could not see the failure coming.'
+      note: 'The chapter bears most directly on this unit; the postmortem shows the practice it describes carried out on a real incident.'
 exercises:
   - title: Define health for your own project
     slug: define-health
@@ -93,15 +96,24 @@ Operations draws on every activity developed in this course. Requirements establ
 
 We examine operations first in a mature organization responsible for centrally operated software, such as a web application and its supporting infrastructure. We close by considering how the practices vary across deployment environments, organizations, and systems whose failures carry different consequences.
 
+## Problem-solving as a business strategy
+
+An engineer may resolve a problem without understanding its cause. However, without such an understanding, the engineer has limited grounds for confidence that the problem will not recur or that the intervention has not introduced other problems. Understanding a failure also reduces the cost of resolving it and informs the preventive engineering that follows.
+
+This distinction matters to customers as well as to engineers. Customers prefer reliable products, but they also have reason to prefer vendors that demonstrate competence in investigating and resolving failures. A customer purchases not only software but also, implicitly, the engineering organization's ability to maintain it. An engineering organization that experiences an outage, explains its causes, and describes the measures it has taken to prevent recurrence may retain customer confidence despite the outage.
+
+The publication of detailed incident postmortems is therefore not merely an engineering practice. It can also be a business strategy. Such reports demonstrate the organization's capacity to understand its systems, learn from failures, and improve its engineering practices. They reflect an emphasis this course has maintained throughout: confidence as an engineering deliverable, rather than merely functioning software.
+
 ## Structure of this unit
 
-One lecture: an introduction to operational engineering, followed by tabletop exercises in which teams make operational decisions about their semester projects. The campus reservation service remains the running example, and the architecture, workload, and failure modes established in the performance and reliability unit carry over.
+One lecture, beginning with an introduction to operational engineering and followed by a tabletop exercise using your semester project. The campus reservation service remains the running example for the introduction, and the architecture, workload, and failure modes established in the performance and reliability unit carry over.
 
-- **Part I, Acceptable operation.** What constitutes acceptable service? Service level indicators, objectives, error budgets, and their use in engineering decisions.
-- **Part II, Observability.** What can we measure, and how much of the observed behavior can we explain? Instrumentation, monitoring, alerting, and observability gaps.
-- **Part III, Operational control.** How and when should we intervene? Incident response, operational mechanisms, runbooks, and the allocation of authority.
-- **Part IV, Engineering from operational experience.** What should we change? Postmortems, corrective engineering, and improvements to engineering models and controls.
-- **Part V, Operations in context.** Which operational practices suit this system and this organization? Distributed software, fleet management, telemetry privacy, organizational maturity, and consequentiality.
+- **Part I, Engineering for operation.** Service objectives, observability, operational capabilities, and decision models.
+- **Part II, Operate your own system.** Establish operational objectives, inventory the capabilities your implementation actually provides, and construct an initial runbook. Respond to three successive developments in an operational incident, revising the runbook as necessary.
+- **Part III, Engineering from operational experience.** Evaluate the deficiencies the exercise exposed and prioritize corrective engineering.
+- **Part IV, Operations in context.** Consider how operational practices vary with deployment environment, organizational maturity, and the consequences of failure.
+
+The sections below develop the engineering concepts the lecture introduces, in more detail than the lecture itself can reach.
 
 Operational engineering closes a control loop over a running system. The evidence it produces feeds two loops of different periods, and the figure separates them: an immediate loop that reaches for an existing control, and a longer engineering loop that changes the system, its models, and its requirements.
 
@@ -129,33 +141,7 @@ Defining an indicator takes the same care as defining any other engineering metr
 
 The measurement window matters as well. A service can satisfy a monthly availability objective and still have been unavailable throughout a registration period.
 
-### Error budgets and burn rates
-
-Recall the distinction between tolerance and margin from the Modeling unit. An objective states a tolerance for service behavior; operational measurement establishes the remaining margin.
-
-An error budget expresses the amount of unsuccessful service an objective permits. For an objective requiring a fraction `s` of `N` eligible requests to succeed, the budget is `B = (1 - s)N`.
-
-Suppose the reservation service receives one million requests over 30 days under a 99.9% availability objective. Its error budget is 1,000 unsuccessful requests. If 750 requests have failed, 250 remain permissible at the stated request volume.
-
-A time-based availability objective of 99.9% yields a different quantity: 43.2 minutes of unavailability over 30 days. The two measures are not interchangeable. Ten minutes of unavailability during registration affects far more users than ten minutes overnight.
-
-The burn rate describes how fast the budget is being consumed relative to the rate the objective permits. For an observed failure fraction `e`, the burn rate is `r = e / (1 - s)`.
-
-| Observed failure rate | Burn rate |
-|---|---|
-| 0.01% | 0.1 |
-| 0.1% | 1 |
-| 1% | 10 |
-
-Against the 99.9% objective, a failure rate of 1% produces a burn rate of 10. Sustained at a constant request rate, that behavior consumes an entire 30-day budget in three days.
-
-![Observed error-budget consumption against the sustainable rate: 250 of 1,000 permitted failures remain, and the current segment burns budget ten times as fast.](figures/error-budget.svg)
-
-Remaining budget and burn rate support different decisions. A service may hold substantial margin and be consuming it rapidly, which warrants immediate investigation. It may instead hold little margin after an earlier incident, which warrants caution about the next deployment.
-
-An error-budget policy connects the measurement to engineering activity. An organization might suspend discretionary releases once the budget is exhausted and prioritize reliability work. That is a decision model: it can guide engineers, or it can be built into a deployment control.
-
-Not every obligation admits an error budget. The university may tolerate occasional unsuccessful reservation attempts and still prohibit conflicting confirmed reservations. Preserving such an invariant can justify reducing availability on purpose.
+Not every obligation is usefully expressed as a target. The university may tolerate occasional unsuccessful reservation attempts while prohibiting conflicting confirmed reservations altogether. Preserving an obligation of that kind can justify reducing availability on purpose, and engineers must account for such obligations alongside the service objectives.
 
 ## Observability
 
@@ -176,6 +162,8 @@ Recall the performance model of the reservation service as a network of queues a
 The constituent measurements explain where the time was spent. They do not establish why connections were unavailable. Long transactions, lock contention, and connections retained longer than necessary all remain plausible, and each motivates different measurements and different interventions.
 
 An observability gap arises when the available evidence cannot answer a consequential engineering question. Observability is therefore a design concern: the engineer decides which questions the system should allow us to answer, and provides the instrumentation that answers them.
+
+An engineer can model the observability of a system by enumerating its consequential runtime properties, the internal properties that help explain them, and the instrumentation through which each can be measured. For the reservation service, request latency may depend on connection acquisition time, query execution time, and transaction duration. Such a model supports identifying gaps in instrumentation, establishing corresponding validation requirements, and determining which measurements should be examined after a change to the system.
 
 ### Monitoring and alerting
 
@@ -200,6 +188,23 @@ Observability supports understanding of a running system. Exercising control add
 
 The deployment and reliability units introduced many such mechanisms: rollback, configuration change, traffic routing, resource allocation, feature flags, isolation, and recovery. Which ones exist, and which ones apply, follows from architectural and design decisions made earlier.
 
+### Engineering operational capabilities
+
+The interventions available to an operator depend on the capabilities engineered into the system. A deployment mechanism may support restoring an earlier software version, but the earlier version must remain compatible with persistent data and external dependencies. Feature flags may permit selected functionality to be disabled without redeployment, provided that the architecture supports independent control of that functionality. Switching to a different provider of a component requires not only a stable interface but compatible semantics and operational arrangements with the alternative.
+
+| Desired operational capability | Representative mechanisms |
+|---|---|
+| Restore an earlier version | Versioned artifacts, rollback mechanisms |
+| Disable selected functionality | Feature flags, configuration controls |
+| Preserve essential service | Functional isolation, degraded modes |
+| Replace an unavailable dependency | Stable interfaces, alternative providers, failover |
+| Limit demand | Rate limiting, admission control |
+| Recover persistent state | Backups, restoration, reconciliation |
+
+Designing for degraded operation requires distinguishing essential functionality from functionality that may be suspended or deferred. If the reservation service's notification provider becomes unavailable, engineers might continue accepting reservations and queue notifications for later delivery. This requires both a specification that permits delayed notification and an architecture that separates notification from reservation confirmation. If the university authentication service becomes unavailable, the system might continue displaying public room information while suspending operations that require authentication. A degraded mode has requirements of its own, and resuming normal operation requires evidence that it is safe to do so.
+
+Operational flexibility therefore has architectural, behavioral, and validation requirements. Engineers must establish which interventions are appropriate, provide the mechanisms through which they can be performed, and obtain evidence that those mechanisms work under the conditions in which they will be needed.
+
 ### Incident response
 
 An incident is an operational event that disrupts or threatens acceptable service and warrants a coordinated response. Incident response encompasses detection, assessment of impact, mitigation, diagnosis, remediation, and recovery.
@@ -209,8 +214,6 @@ Suppose reservation failures increase shortly after a deployment that introduced
 These alternatives carry different risks. Rollback may be unsafe after an incompatible database migration. Additional application capacity may aggravate contention for a shared database. Disabling laboratory reservations may preserve ordinary reservation functionality.
 
 Mitigation reduces ongoing harm; remediation addresses the conditions that produced the failure. Mitigation need not await a complete diagnosis. An engineer may reasonably disable a failing feature while still investigating its behavior.
-
-A system may also support degraded operation. If the university authentication service becomes unavailable, the reservation service might continue to display public room information while suspending operations that require authentication. The degraded mode has requirements of its own, and resuming normal operation requires evidence that it is safe to do so.
 
 ### Runbooks, automation, and authority
 
@@ -223,6 +226,34 @@ A runbook is a decision model. It externalizes engineering judgment about the re
 Where the decision model is sufficiently precise, parts of the procedure may be automated or delegated to an agent. An autoscaler allocates resources according to a policy; a deployment controller suspends a rollout when observed behavior violates an established condition. The engineer must establish the conditions under which an intervention is authorized and the evidence required to determine whether it succeeded.
 
 Significant incidents require organizational coordination. An incident commander establishes priorities and coordinates the response, technical responders investigate and intervene, and other participants communicate with affected parties. A record of observations, decisions, and interventions supports both the coordination and the analysis that follows.
+
+### Error budgets and burn rates
+
+Site reliability engineering provides several techniques for incorporating operational evidence into engineering decisions. An error budget, developed in Google's site reliability practice, expresses the margin available under a service level objective. Recall the distinction between tolerance and margin from the Modeling unit: an objective establishes a tolerance for service behavior, and measurement establishes how much of that tolerance remains.
+
+For an objective requiring a fraction `s` of `N` eligible requests to succeed, the error budget is `B = (1 - s)N`. When the total request volume is not yet known, the corresponding count of unsuccessful requests is an estimate based on anticipated demand.
+
+Suppose the reservation service receives one million requests over 30 days under a 99.9% availability objective. Its error budget is 1,000 unsuccessful requests. If 750 requests have failed, 250 remain permissible at the stated request volume.
+
+A time-based availability objective of 99.9% yields a different quantity: 43.2 minutes of unavailability over 30 days. The two measures are not interchangeable. Ten minutes of unavailability during registration affects far more users than ten minutes overnight.
+
+The burn rate describes how fast the budget is being consumed relative to the rate the objective permits. For an observed failure fraction `e`, the burn rate is `r = e / (1 - s)`.
+
+| Observed failure rate | Burn rate |
+|---|---|
+| 0.01% | 0.1 |
+| 0.1% | 1 |
+| 1% | 10 |
+
+Against the 99.9% objective, a failure rate of 1% produces a burn rate of 10. Sustained at a constant request rate, that behavior consumes an entire 30-day budget in three days.
+
+![Observed error-budget consumption against the sustainable rate: 250 of 1,000 permitted failures remain, and the current segment burns budget ten times as fast.](figures/error-budget.svg)
+
+Remaining budget and burn rate support different decisions. A service may hold substantial margin and be consuming it rapidly, which warrants immediate investigation. It may instead hold little margin after an earlier incident, which warrants caution about the next deployment.
+
+An organization might defer discretionary releases while its service is failing to meet its objectives, or prioritize reliability improvements while the budget is being consumed rapidly. Such policies are engineering decisions rather than consequences of the error-budget calculation itself, and they can guide engineers or be built into a deployment control.
+
+Not every operational obligation is appropriately represented by an error budget. The prohibition on conflicting confirmed reservations is one such obligation. Engineers must account for these obligations alongside service objectives when deciding whether to deploy a change or permit degraded operation.
 
 ## Engineering from operational experience
 
