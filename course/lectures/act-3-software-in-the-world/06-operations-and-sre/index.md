@@ -14,7 +14,7 @@ readings:
           annotation: 'Beyer, Jones, Petoff and Murphy (eds.), *Site Reliability Engineering* (O''Reilly, 2016), [chapter 15, "Postmortem Culture: Learning from Failure"](https://sre.google/sre-book/postmortem-culture/). The chapter explains how an incident becomes organizational learning instead of an occasion to identify whoever made a mistake, and it ties each corrective action to an owner and to the evidence that closes it. Set it against the Failure-Aware Engineering unit, where the same argument appears as converting an observed failure into a durable control. The templates and tooling matter less than the insistence that the record exists to be acted on.'
         - cite: grahamcumming2019cloudflare
           locator: 'the published postmortem'
-          annotation: 'John Graham-Cumming, ["Details of the Cloudflare Outage on July 2, 2019"](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/) (Cloudflare, 2019). A postmortem of the kind this unit opens by describing, published in public detail by a company whose customers mostly could not have compelled it. It sets out a managed firewall rule whose regular expression backtracked catastrophically, the global configuration push that put it everywhere within seconds, and the release and kill-switch controls the company changed afterwards. Read it for what the document does as well as for what it says, and notice how much of the account concerns why the organization could not see the failure coming.'
+          annotation: 'John Graham-Cumming, ["Details of the Cloudflare Outage on July 2, 2019"](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/) (Cloudflare, 2019). A postmortem of the kind this unit opens by describing, published in public detail by a company whose customers mostly could not have compelled it. It sets out a managed firewall rule whose regular expression backtracked catastrophically, the global configuration push that put it everywhere within seconds, and the release and kill-switch controls the company changed afterwards. Notice how much of the account concerns why the organization could not see the failure coming.'
       note: 'The chapter bears most directly on this unit; the postmortem shows the practice it describes carried out on a real incident.'
 exercises:
   - title: Define health for your own project
@@ -40,9 +40,9 @@ exercises:
       hour it deserves.
 
       Name the hardest problem to diagnose in your project, then the one observation that would expose
-      it. The pair is the answer: the failure stated specifically enough that two teams could disagree
-      about its cause, and the observation stated specifically enough that somebody could instrument it
-      tomorrow. Four starting points if your team is stuck — a dependency you do not own gets slower
+      it. State the failure specifically enough that two teams could disagree about its cause, and the
+      observation specifically enough that somebody could instrument it tomorrow. Four starting points
+      if your team is stuck — a dependency you do not own gets slower
       and nothing in your code changed; one user's request is slow and the aggregate never moves; the
       cost per request doubles and the latency does not; it happens only under load you have never
       generated.
@@ -53,25 +53,23 @@ exercises:
     slug: critical-dependency
     about: |
       Which dependency could disable your project, and what behavior would you permit while it is
-      unavailable? Harder than listing your dependencies, because the second half is a policy. Write
-      three lines — the dependency whose absence stops a consequential operation, which need not be
-      one that stops you serving users at all; the permitted
-      behavior, stated as a rule, for what the system may do while it is gone; and the tempting action
-      you are ruling out in advance.
+      unavailable? Write three lines — the dependency whose absence stops a consequential operation,
+      which need not be one that stops you serving users at all; the permitted behavior, stated as a
+      rule, for what the system may do while it is gone; and the tempting action you are ruling out
+      in advance.
 
       Three minutes, and two teams read all three lines rather than the first. The third line is the
-      runbook's permitted-actions row, and it is the only one still useful at three in the morning.
+      runbook's permitted-actions row.
   - title: What must change permanently?
     slug: permanent-control
     about: |
       Choose a failure your team has encountered. Propose a control that would prevent, detect, or
       limit similar failures in the future. The distinction is not control-versus-code — a durable
       control is often implemented in code, and a code fix can be part of one. It is between
-      repairing the one instance and preventing, detecting or limiting a recurrence. Four lines, and
-      the last two are the test — the failure, one you have actually had rather
-      than one you fear; the control, which may be a lint, a gate, a test, an alert, or an
-      architectural limit; the owner, a named accountable person; and the closing evidence,
-      what someone could check to call it done.
+      repairing the one instance and preventing, detecting or limiting a recurrence. Four lines — the
+      failure, one you have actually had rather than one you fear; the control, which may be a lint,
+      a gate, a test, an alert, or an architectural limit; the owner, a named accountable person; and
+      the closing evidence, what someone could check to call it done.
 
       The test of reach is four-way: would your control prevent the failure, detect it, limit its
       consequences, or improve recovery from it? One control per team, and this is the artifact the
@@ -98,11 +96,11 @@ We examine operations first in a mature organization responsible for centrally o
 
 ## Problem-solving as a business strategy
 
-An engineer may resolve a problem without understanding its cause. However, without such an understanding, the engineer has limited grounds for confidence that the problem will not recur or that the intervention has not introduced other problems. Understanding a failure also reduces the cost of resolving it and informs the preventive engineering that follows.
+An engineer may resolve a problem without understanding its cause. However, without such an understanding, the engineer has limited grounds for confidence that the problem will not recur or that the intervention has not introduced other problems. Understanding a failure can also reduce the cost of resolving it and inform subsequent preventive engineering.
 
 This distinction matters to customers as well as to engineers. Customers prefer reliable products, but they also have reason to prefer vendors that demonstrate competence in investigating and resolving failures. A customer purchases not only software but also, implicitly, the engineering organization's ability to maintain it. An engineering organization that experiences an outage, explains its causes, and describes the measures it has taken to prevent recurrence may retain customer confidence despite the outage.
 
-The publication of detailed incident postmortems is therefore not merely an engineering practice. It can also be a business strategy. Such reports demonstrate the organization's capacity to understand its systems, learn from failures, and improve its engineering practices. They reflect an emphasis this course has maintained throughout: confidence as an engineering deliverable, rather than merely functioning software.
+The publication of detailed incident postmortems is therefore not merely an engineering practice. It can also be a business strategy. Such reports demonstrate the organization's capacity to understand its systems, learn from failures, and improve its engineering practices. Operational engineering contributes to both the reliability of a product and customers' confidence in its producer.
 
 ## Structure of this unit
 
@@ -139,7 +137,7 @@ Consider possible objectives for the reservation service.
 
 Defining an indicator takes the same care as defining any other engineering metric. What counts as success? Which requests are eligible? Where is the measurement taken? An HTTP 200 response does not establish that a student obtained a reservation, and requests that never reach the application server may be absent from its measurements altogether.
 
-The measurement window matters as well. A service can satisfy a monthly availability objective and still have been unavailable throughout a registration period.
+The measurement window matters as well. A service can satisfy a monthly availability objective while failing disproportionately during a critical registration period.
 
 Not every obligation is usefully expressed as a target. The university may tolerate occasional unsuccessful reservation attempts while prohibiting conflicting confirmed reservations altogether. Preserving an obligation of that kind can justify reducing availability on purpose, and engineers must account for such obligations alongside the service objectives.
 
@@ -162,6 +160,8 @@ Recall the performance model of the reservation service as a network of queues a
 The constituent measurements explain where the time was spent. They do not establish why connections were unavailable. Long transactions, lock contention, and connections retained longer than necessary all remain plausible, and each motivates different measurements and different interventions.
 
 An observability gap arises when the available evidence cannot answer a consequential engineering question. Observability is therefore a design concern: the engineer decides which questions the system should allow us to answer, and provides the instrumentation that answers them.
+
+Instrumentation is an investment in future problem-solving. Its value depends on the frequency and consequences of the failures it helps engineers diagnose, and on how much it reduces the time and effort required to investigate them. Engineers must weigh this value against the costs of collecting, transmitting, storing, and analyzing operational evidence.
 
 An engineer can model the observability of a system by enumerating its consequential runtime properties, the internal properties that help explain them, and the instrumentation through which each can be measured. For the reservation service, request latency may depend on connection acquisition time, query execution time, and transaction duration. Such a model supports identifying gaps in instrumentation, establishing corresponding validation requirements, and determining which measurements should be examined after a change to the system.
 
@@ -253,7 +253,7 @@ Remaining budget and burn rate support different decisions. A service may hold s
 
 An organization might defer discretionary releases while its service is failing to meet its objectives, or prioritize reliability improvements while the budget is being consumed rapidly. Such policies are engineering decisions rather than consequences of the error-budget calculation itself, and they can guide engineers or be built into a deployment control.
 
-Not every operational obligation is appropriately represented by an error budget. The prohibition on conflicting confirmed reservations is one such obligation. Engineers must account for these obligations alongside service objectives when deciding whether to deploy a change or permit degraded operation.
+As noted under acceptable operation, not every obligation is usefully expressed as a target; such obligations are not represented by an error budget either, and engineers must weigh them alongside the budget when deciding whether to deploy a change or permit degraded operation.
 
 ## Engineering from operational experience
 
@@ -268,7 +268,9 @@ Suppose investigation establishes that laboratory approval operations fail to re
 | Laboratory failures affected ordinary reservations | Strengthen resource isolation |
 | Resource exhaustion was detected too late | Improve instrumentation and alerting |
 
-A blameless postmortem examines the technical and organizational conditions that contributed to an incident rather than terminating once it has identified the person who made a mistake. This does not remove responsibility for evaluating decisions or for undertaking the corrective work.
+A blameless postmortem examines the technical and organizational conditions that contributed to an incident rather than terminating once it has identified the person who made a mistake. This does not remove responsibility for evaluating decisions or for undertaking the corrective work. Each corrective action should have an accountable owner and criteria for establishing its completion.
+
+A postmortem also provides a basis for communicating with customers. As discussed at the beginning of this unit, a credible account of an incident can help preserve confidence in the engineering organization. The account should distinguish established causes from remaining uncertainties, describe the measures taken to restore service, and identify the engineering work that remains. The Cloudflare postmortem in the readings illustrates this practice.
 
 Recall **active** and **passive alignment** from the Alignment unit. Operational evidence may reveal a violation of an existing model, or a consequential property that was never modeled. Engineers can establish or revise the model, bring the implementation into alignment, and introduce mechanisms that preserve the property during subsequent changes.
 
