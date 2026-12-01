@@ -941,6 +941,22 @@ re-deriving these, so they live here:**
     not merge because surrounding content moved, check whether the target strings survived and apply
     the edits directly to current main rather than resolving unrelated conflicts — that worked the
     same day for a Learn copyedit (5 strings intact, applied by hand, 1521 pass / 0 fail).
+  - **The same hazard at BRANCH scope, which is the common case in a busy checkout: a worktree
+    branch carries a stale copy of EVERYTHING that landed after it was cut.** The bullet above
+    tells you to check the history of the file you came for; that is not enough, because the branch
+    also silently holds the pre-landing version of every other file anyone has touched since.
+    Measured twice on 261201: a branch cut minutes earlier carried the previous version of a deck
+    that had just been published, and a second one additionally carried a stale lander, six stale
+    figures, and twenty-odd files of a concurrent session's book work. Landing either wholesale
+    would have reverted all of it, with no conflict and no warning.
+    - **Before landing, LIST the branch's whole footprint** — `git diff --name-only main..<branch>`
+      — **and land only the paths the task owns.** Extract a path-scoped patch
+      (`git diff main..<branch> -- <unit-path>`) for text, or `git show <branch>:<path> > <path>`
+      for a binary, then verify by object id. Never `git merge` a branch in a checkout where
+      anything else has landed since it was cut.
+    - **Then assert the negative.** After applying, confirm the files you did NOT intend to touch
+      are still unmodified: `git diff --quiet HEAD -- <other-unit>`. That is the check that catches
+      the revert you did not think to look for, and it costs one command.
 
 - **`fatal: Unable to write index` means a stale `index.lock` — and in THIS repo it is not where you
   will look.** gc is a submodule: `governance-catalog/.git` is a FILE, not a directory, so `ls
