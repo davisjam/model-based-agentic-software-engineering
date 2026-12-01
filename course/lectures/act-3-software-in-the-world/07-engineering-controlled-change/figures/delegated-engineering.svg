@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-authored SVG (not Mermaid), per the self-communicate drawing escape hatch: the figure's
+     argument needs CONTAINMENT (the agent works inside an engineering environment the engineer built)
+     set against a left-to-right flow (models in, evidence out) and a BAND of five identically styled
+     activities whose uniformity is the whole point, since any of them may be delegated. A graph
+     auto-layout flattens the containment into another node and would rank the five activities, which
+     reintroduces exactly the implication the figure exists to remove. Palette, stroke weights and type
+     follow the course figure vocabulary (siblings
+     ../../../act-2-delegation-and-control/01-delegation/figures/agent-layers.svg,
+     ../../../act-2-delegation-and-control/01-delegation/figures/delegation-model.svg). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620"
+     role="img" aria-labelledby="deTitle deDesc"
+     font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
+  <title id="deTitle">Delegated engineering: the engineer sets intent and authority, the agent works
+    inside the engineering environment on any of five activities, and evidence returns for the
+    engineer's decision</title>
+  <desc id="deDesc">At the top, ENGINEER, sub-labeled sets the objectives, context, constraints and
+    authority, and accepts, revises or rejects the result while remaining answerable for the outcome. A
+    labeled arrow, delegates work, leads down into a large enclosing panel, ENGINEERING ENVIRONMENT,
+    whose footer reads repositories, specifications, models, documentation, tests, and build and
+    deployment systems. Three elements sit inside the panel in a row: MODELS on the left, sub-labeled
+    obligations, representations and context; AGENT in the centre, sub-labeled interprets, reasons and
+    acts within the authority granted; and EVIDENCE on the right, sub-labeled what the delegated work
+    actually produced. Solid arrows run from MODELS into AGENT and from AGENT into EVIDENCE. Beneath the
+    AGENT, a band headed ANY OF THESE ACTIVITIES MAY BE DELEGATED holds five chips of identical weight
+    and colour: INVESTIGATE, MODEL, DESIGN, REALIZE and EVALUATE. A note under the band reads that
+    realization is one of the five, not the only one. From EVIDENCE a dashed edge leaves the panel at the
+    right, runs up the right margin and re-enters ENGINEER, labeled evidence returns for the decision.
+    Closing notes read that delegation transfers the performance of an activity and not the authority or
+    the answerability for it, and that what an agent can be trusted with depends on the environment the
+    engineer built around it.</desc>
+
+  <defs>
+    <marker id="de-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5169"/>
+    </marker>
+    <marker id="de-ah-back" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#9a3f12"/>
+    </marker>
+  </defs>
+
+  <!-- solid paper ground so the figure stays legible on the dark theme -->
+  <rect x="0" y="0" width="900" height="620" fill="#fdfcf9"/>
+
+  <text x="430" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5169">DELEGATED ENGINEERING</text>
+
+  <!-- ===== the engineer, who delegates and remains answerable ===== -->
+  <rect x="210" y="48" width="440" height="76" rx="8" fill="#e7edf3" stroke="#2f5169" stroke-width="2.5"/>
+  <text x="430" y="74" text-anchor="middle" font-size="15" font-weight="700" fill="#1c1917">ENGINEER</text>
+  <text x="430" y="95" text-anchor="middle" font-size="12" fill="#41586c">sets the objectives, context, constraints and authority</text>
+  <text x="430" y="113" text-anchor="middle" font-size="12" fill="#41586c">accepts, revises or rejects the result; answerable for the outcome</text>
+
+  <line x1="430" y1="124" x2="430" y2="156" stroke="#2f5169" stroke-width="2" marker-end="url(#de-ah)"/>
+  <text x="442" y="146" font-size="12" fill="#41586c">delegates work</text>
+
+  <!-- ===== the environment the delegated work happens inside ===== -->
+  <rect x="34" y="160" width="792" height="356" rx="12" fill="#faf7f0" stroke="#2f5169" stroke-width="2"/>
+  <text x="430" y="190" text-anchor="middle" font-size="15" font-weight="700" fill="#2f5169">ENGINEERING ENVIRONMENT</text>
+  <text x="430" y="496" text-anchor="middle" font-size="12.5" fill="#41586c">repositories · specifications · models · documentation · tests · build and deployment systems</text>
+
+  <!-- models in, agent at the centre, evidence out -->
+  <rect x="56" y="216" width="196" height="76" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
+  <text x="154" y="248" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1917">MODELS</text>
+  <text x="154" y="268" text-anchor="middle" font-size="12" fill="#41586c">obligations, representations</text>
+  <text x="154" y="284" text-anchor="middle" font-size="12" fill="#41586c">and context</text>
+
+  <rect x="302" y="210" width="256" height="88" rx="8" fill="#e7edf3" stroke="#2f5169" stroke-width="2.5"/>
+  <text x="430" y="246" text-anchor="middle" font-size="15" font-weight="700" fill="#1c1917">AGENT</text>
+  <text x="430" y="268" text-anchor="middle" font-size="12" fill="#41586c">interprets, reasons and acts</text>
+  <text x="430" y="284" text-anchor="middle" font-size="12" fill="#41586c">within the authority granted</text>
+
+  <rect x="608" y="216" width="196" height="76" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
+  <text x="706" y="248" text-anchor="middle" font-size="14" font-weight="700" fill="#1c1917">EVIDENCE</text>
+  <text x="706" y="268" text-anchor="middle" font-size="12" fill="#41586c">what the delegated work</text>
+  <text x="706" y="284" text-anchor="middle" font-size="12" fill="#41586c">actually produced</text>
+
+  <g stroke="#2f5169" stroke-width="2" marker-end="url(#de-ah)">
+    <line x1="252" y1="254" x2="298" y2="254"/>
+    <line x1="558" y1="254" x2="604" y2="254"/>
+  </g>
+
+  <!-- the band whose uniformity is the argument -->
+  <line x1="430" y1="298" x2="430" y2="328" stroke="#2f5169" stroke-width="2" marker-end="url(#de-ah)"/>
+  <rect x="56" y="332" width="748" height="106" rx="10" fill="#f5efe3" stroke="#8a6a3f" stroke-width="2"/>
+  <text x="430" y="358" text-anchor="middle" font-size="13.5" font-weight="700" fill="#8a6a3f">ANY OF THESE ACTIVITIES MAY BE DELEGATED</text>
+
+  <g>
+    <rect x="76" y="370" width="132" height="34" rx="6" fill="#fdfcf9" stroke="#8a6a3f" stroke-width="2"/>
+    <text x="142" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#1c1917">INVESTIGATE</text>
+    <rect x="220" y="370" width="132" height="34" rx="6" fill="#fdfcf9" stroke="#8a6a3f" stroke-width="2"/>
+    <text x="286" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#1c1917">MODEL</text>
+    <rect x="364" y="370" width="132" height="34" rx="6" fill="#fdfcf9" stroke="#8a6a3f" stroke-width="2"/>
+    <text x="430" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#1c1917">DESIGN</text>
+    <rect x="508" y="370" width="132" height="34" rx="6" fill="#fdfcf9" stroke="#8a6a3f" stroke-width="2"/>
+    <text x="574" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#1c1917">REALIZE</text>
+    <rect x="652" y="370" width="132" height="34" rx="6" fill="#fdfcf9" stroke="#8a6a3f" stroke-width="2"/>
+    <text x="718" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#1c1917">EVALUATE</text>
+  </g>
+  <text x="430" y="426" text-anchor="middle" font-size="12.5" font-style="italic" fill="#57534e">Realization is one of the five, not the only one.</text>
+
+  <!-- evidence returns to the engineer, who decides -->
+  <path d="M804,254 H858 V79 H654" fill="none" stroke="#9a3f12" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#de-ah-back)"/>
+  <g font-size="12" fill="#9a3f12" text-anchor="middle">
+    <text x="756" y="99">evidence returns</text>
+    <text x="756" y="115">for the decision</text>
+  </g>
+
+  <g text-anchor="middle" font-size="13.5" font-style="italic" fill="#57534e">
+    <text x="430" y="560">Delegation transfers the performance of an activity. It does not transfer the authority or the answerability.</text>
+    <text x="430" y="582">What an agent can be trusted with depends on the environment the engineer built around it.</text>
+  </g>
+</svg>

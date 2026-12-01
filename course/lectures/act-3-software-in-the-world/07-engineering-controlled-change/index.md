@@ -6,18 +6,18 @@ readings:
       items:
         - cite: davis2026mage
           locator: 'chap. 6, §6.1 A Theory of MAGE and §6.2 What the Theory Predicts'
-          annotation: '{mage:6.1} and {mage:6.2} Davis, 2026. The economic argument underneath the lecture''s third and fourth sections: governance conversion, engineering capital, and why a change inherits the architecture, representations, conventions, obligations and tests that earlier work produced. §6.2 is the more useful of the two here, because it treats engineering capital as a quantity that can fail to materialize, and gives the conditions under which a conversion does not pay.'
+          annotation: '{mage:6.1} and {mage:6.2} Davis, 2026. The economic argument underneath the lecture''s treatment of engineering capital and of the changing profession: governance conversion, and why a change inherits the architecture, representations, conventions, obligations and tests that earlier work produced. §6.2 is the more useful of the two here, because it treats engineering capital as a quantity that can fail to materialize, and gives the conditions under which a conversion does not pay.'
         - cite: davis2026mage
           locator: 'chap. 7, §7.1 The Reorganization of Software Work'
-          annotation: '{mage:7.1} Davis, 2026. Required. The chapter argues that commodity intelligence changes software engineering''s cost structure rather than invalidating it: when implementation consumes less of the engineering budget, the relative value of specification, architecture, modeling, validation, measurement and governance rises. Read it for the distinction the lecture turns on, between accelerating the coding portion of the work and reorganizing the whole production process. Ask yourself which of your own project''s activities got cheaper this semester, and which got more consequential as a result.'
+          annotation: '{mage:7.1} Davis, 2026. The chapter argues that commodity intelligence changes software engineering''s cost structure rather than invalidating it: when implementation consumes less of the engineering budget, the relative value of specification, architecture, modeling, validation, measurement and governance rises. Read it for the distinction the lecture turns on, between accelerating the coding portion of the work and reorganizing the whole production process. Ask yourself which of your own project''s activities got cheaper this semester, and which got more consequential as a result.'
     - heading: What the engineer still owes
       items:
         - cite: beyer2016sre
           locator: 'chapter 15, Postmortem Culture: Learning from Failure'
-          annotation: 'Beyer, Jones, Petoff and Murphy (eds.), *Site Reliability Engineering* (O''Reilly, 2016), [chapter 15](https://sre.google/sre-book/postmortem-culture/). Optional, and carried over from Operations & SRE. Reread the section on corrective actions against this unit''s closing questions: it is the clearest short account of the difference between repairing one failure and changing the conditions that let its class recur.'
+          annotation: 'Beyer, Jones, Petoff and Murphy (eds.), *Site Reliability Engineering* (O''Reilly, 2016), [chapter 15](https://sre.google/sre-book/postmortem-culture/). Carried over from Operations & SRE. Reread the section on corrective actions against this unit''s closing questions: it is the clearest short account of the difference between repairing one failure and changing the conditions that let its class recur.'
         - cite: davis2026mage
           locator: 'chap. 7, §7.4 The Engineer and §7.5 What Cannot Be Delegated?'
-          annotation: '{mage:7.4} and {mage:7.5} Davis, 2026. Required. These two sections pose the question the final lecture closes on: if agents can implement changes, maintain models, run analyses and propose engineering moves, what remains the engineer''s work? The answer offered is not a list of tasks machines currently perform badly, because such lists expire. It is informed control and responsibility for what the system should mean. Read §7.5 last; it is the book''s coda and it states where the difficulty moves rather than claiming the difficulty disappears.'
+          annotation: '{mage:7.4} and {mage:7.5} Davis, 2026. These two sections pose the question the final lecture closes on: if agents can implement changes, maintain models, run analyses and propose engineering moves, what remains the engineer''s work? The answer offered is not a list of tasks machines currently perform badly, because such lists expire. It is informed control and responsibility for what the system should mean. Read §7.5 last; it is the book''s coda and it states where the difficulty moves rather than claiming the difficulty disappears.'
 instructor_materials: []
 student_materials: []
 assignments: []
@@ -28,9 +28,15 @@ materials:
     src: 3-7-Engineering-Controlled-Change.pptx
 ---
 
-**Premise.** *The activities of this course are not stages of a process; they are the standing obligations of an engineer who remains answerable for a system that keeps changing.*
+**Premise.** *Software engineering is the exercise of informed control over software systems and the acceptance of responsibility for their outcomes; what changes is the means by which engineers do it.*
 
-The course opened with a claim about what makes software development an engineering discipline. Since then you have studied how engineers decide what software should do, how they delegate its realization without surrendering control, and what technical properties a deployed system must preserve. This unit brings those subjects together and then looks forward, because you are entering a profession whose means of production are changing while you train for it.
+This course began by asking what distinguishes software engineering from programming. We then studied the activities through which engineers establish what software should accomplish, determine how it should work, and obtain evidence that it satisfies its obligations. We examined how those activities can be delegated to agents, and how the same engineering method applies to the technical concerns of a deployed system.
+
+This final unit brings those subjects together. We revisit the software development life cycle, make the common method of Act III explicit, and consider how the profession is changing. We close on the directions your own career might take.
+
+## Structure of this unit
+
+One lecture: a retrospective on the three acts, followed by discussions of the nature and future of software engineering, professional responsibility, career directions, and opportunities for further study. Throughout, we draw on what you learned building the semester project.
 
 ## The objects of our discipline
 
@@ -42,105 +48,188 @@ Three definitions have been in force since week one, reproduced here in the word
 
 > **Engineering.** Engineering is the discipline of exercising informed control over consequential systems and accepting responsibility for their outcomes. Engineers need not personally perform every act required to realize a system. They must retain sufficient command to understand and direct it, evaluate the evidence for its consequential properties, recognize when its assumptions fail, and intervene when necessary. They remain answerable for the consequential decisions made under their authority.
 
-Read in order they establish a hierarchy: what we engineer, what software engineering does with it, and what makes the activity engineering at all. Nothing in the third definition requires you to write the code.
+Read in order, they name the medium we work in, the engineering activity associated with that medium, and the characteristics that make an activity engineering at all. Nothing in the third definition requires the engineer to write the code.
 
-## One system, many engineering questions
+Programming is one important means of realizing software. Software engineering covers the decisions about what should be realized, how it should be organized, which properties it must preserve, and what evidence justifies its use. The two activities are related and distinct.
 
-Act III followed one campus room reservation service through the concerns that arrive when a useful program becomes a software system. Each unit asked a different question and built the representation needed to answer it.
+*How would you explain that difference to someone entering the course today, and has your answer changed since August?*
 
-| Unit | Engineering question | Representative model |
-| --- | --- | --- |
-| Compute Environments & Deployment | Where does the software run, and how does it get there? | Deployment topology, release pipeline |
-| Data Management | How is information represented and preserved? | Relational schema, constraints, transactions |
-| Architecture & Dependencies | How do components relate, and what constrains change? | Dependency graph, coupling measures |
-| Performance & Reliability | How does the system behave under load and failure? | Workload model, failure model |
-| Security Engineering | What may an adversary do? | Threat model, trust boundaries |
-| Operations & SRE | How do operators understand and recover the running system? | Objectives, telemetry, incident records |
+## Act I: Foundations
 
-None of these describes the software completely. Their value comes from what each one leaves out.
+Act I examined the activities of the software development life cycle in terms of the engineering problems they address and the decisions they support.
 
-Consider a change to the service: students may reserve a room for a recurring weekly meeting. It looks like a change to application behavior. It reaches five models.
+![Eight life cycle activities, each paired with the engineering question it answers, with three feedback returns that differ in how far back they reach.](figures/sdlc.svg)
+
+Software processes arrange these activities differently. A process may establish distinct phases, interleave activities within short iterations, or undertake them continuously. The engineering problems remain whichever arrangement is chosen, which is why the figure shows feedback rather than a sequence of gates.
+
+Act I also examined metrics, modeling, and engineering judgment. Measurements and models support decisions throughout the life cycle. The engineer determines which properties matter, which representations are appropriate, and what evidence is sufficient given the consequences of the decision.
+
+Consider how your team organized its work this semester. Many teams spend the early weeks implementing, then find that requirements, architectural decisions, integration, or validation needed more attention than they had planned for.
+
+*If you began the semester project again tomorrow, what would you do differently in its first two weeks?*
+
+## Act II: Engineering with Agents
+
+Act II examined how the availability of agents changes the organization of engineering work. Delegation is familiar in engineering: engineers rely on other people, suppliers, tools, and automatic machinery to realize their intentions. Agents widen the range of activities that can be delegated.
+
+Three subjects carried the act.
+
+- **Agents and delegation.** The engineer establishes the objectives, context, constraints, and authority under which an agent operates. Delegation may cover investigation, design, implementation, and evaluation. The engineer determines which decisions require oversight and what evidence is needed to judge the resulting work.
+- **Modeling.** Models represent selected engineering knowledge in forms that people, agents, and other tools can use. They establish obligations while preserving freedom in realization. The engineer judges which properties warrant explicit representation and how much precision is appropriate.
+- **Alignment and governance.** Active alignment brings a system into correspondence with a model; passive alignment preserves established properties across later changes. A governed engineering environment carries mechanisms that enforce selected obligations, which reduces how much depends on a person or an agent remembering them.
+
+![The engineer delegates work into an engineering environment where an agent may perform any of five activities, and evidence returns for decision.](figures/delegated-engineering.svg)
+
+These ideas reach past implementation. An agent may construct an architectural model, propose alternative designs, build validation mechanisms, or investigate an operational failure. The engineer's responsibility concerns the adequacy of the delegated work and the conditions under which its results are accepted.
+
+Your semester project gave you room to experiment with these arrangements. Some delegated activities worked immediately. Others required better specifications, models, instructions, tools, or validation mechanisms before they did.
+
+*Which activities did you learn to delegate well, and what changes to your engineering environment made that delegation possible?*
+
+## Act III: Engineering Software Systems
+
+Act III examined the technical concerns that arrive when a useful program becomes a software system. The subjects differed considerably, and every unit followed the same engineering method.
+
+![Six stages from understanding a problem to evaluating a result, bracketed by Pólya's phases, with three returns named by what the evaluation found.](figures/common-engineering-method.svg)
+
+Pólya's account of problem solving brackets the stages: understand the problem, devise a plan, carry out the plan, and look back. Our treatment emphasized the part models play in devising a solution, the judgment involved in choosing among alternatives, and the evidence needed to evaluate the result.
+
+The method appeared in each unit over a different subject.
+
+| Unit | Problem | Representative models | Engineering decisions | Evidence |
+| --- | --- | --- | --- | --- |
+| Compute Environments & Deployment | Establish an execution environment and introduce changes into it | Deployment topology, release pipeline | Placement, isolation, deployment strategy | Deployment and recovery checks |
+| Data Management | Represent and preserve information | Schemas, invariants, transaction models | Storage, consistency, coordination | Constraint and transaction tests |
+| Technical Debt, Architecture & Dependencies | Maintain understanding and manage the cost of change | Dependency graphs, cost models | Retain, restructure, replace | Change-impact and compatibility evidence |
+| Performance & Reliability | Satisfy obligations under load and under failure | Queueing models, FMEA, fault trees | Capacity, optimization, containment, recovery | Measurements and failure testing |
+| Security Engineering | Protect consequential assets and behavior | Threat models, trust boundaries | Security mechanisms and mitigations | Security analyses and tests |
+| Operations & SRE | Maintain acceptable service | Objectives, error budgets, runbooks | Operational policies and interventions | Telemetry and incident evidence |
+
+Each unit introduced technical knowledge and a repertoire of mechanisms. The engineer's task was to determine which mechanisms suited a particular system. A database transaction, a container, a circuit breaker, and a deployment gate solve different problems, and choosing any of them requires understanding its guarantees, assumptions, costs, and limitations.
+
+## One system, many models
+
+Throughout Act III we examined the same campus room reservation service from different perspectives. Its deployment topology, data model, dependency model, workload and failure model, threat model, and operational objectives describe different properties of one system.
+
+![Six engineering models, each describing selected properties of one reservation service, every connection carrying the same relationship.](figures/models-of-one-system.svg)
+
+Consider a new requirement: students may reserve a room for a recurring weekly meeting. It looks like a change to application behavior, and it reaches five models.
 
 - **Data.** How is a recurrence represented, and can the no-overlap invariant still be enforced where it was enforced before?
 - **Architecture.** Which component owns recurrence rules, and which owns conflict detection?
-- **Performance.** What additional work does conflict-checking a recurring series demand, and at what point in the request path?
-- **Security.** Who may create, modify or cancel a series, as distinct from one of its occurrences?
+- **Performance.** What additional work does conflict-checking a series demand, and at what point in the request path?
+- **Security.** Who may create, modify, or cancel a series, as distinct from one of its occurrences?
 - **Operations.** How would an operator detect a series that was accepted when it should have been refused?
 
-The engineer decides which of those questions are consequential here, which models therefore need revision, and what evidence would establish that the changed system is still acceptable. That triage is the work. It is not a step that precedes the work.
+Not every change requires revisiting every model. The engineer identifies the consequential properties of the proposed change and determines which analyses and which evidence are warranted. That triage is the work, not a step that precedes it.
 
-![A tall central box labeled ONE SOFTWARE SYSTEM, sub-labeled the reservation service, stands between two columns of three panels. Each panel is joined to the central box by a solid line, because all six describe the same artifact. The left column holds the structural descriptions: DEPLOYMENT TOPOLOGY, sub-labeled where components execute; DATA SCHEMA, sub-labeled what is preserved; and DEPENDENCY GRAPH, sub-labeled what constrains change. The right column holds the behavioral and adversarial descriptions: WORKLOAD AND FAILURE, sub-labeled how it behaves under stress; THREAT MODEL, sub-labeled what an adversary may do; and OPERATIONAL OBJECTIVES, sub-labeled what counts as healthy. Beneath the central box a wide band in the warm qualifying color is labeled WHERE THEY OVERLAP THEY MUST AGREE, and notes that the models need not share a representation, only the things they both name: the same service, the same table, the same boundary. From that band a single arrow leads down to ENGINEERING DECISION, sub-labeled accept, revise, or reject. Two dashed edges in the invalid-state color run up the outside of each column, from DEPENDENCY GRAPH to DEPLOYMENT TOPOLOGY and from OPERATIONAL OBJECTIVES to WORKLOAD AND FAILURE; the legend names them drift, distinguishing them from the solid describes edges. Closing notes read that a model which has drifted still answers questions and answers them wrongly, and that two models disagreeing about a thing they both name is a finding about the system, not a formatting problem.](figures/models-of-one-system.svg)
+Models must also stay sufficiently consistent with one another and with the system they describe. A deployment model that omits a newly introduced service can invalidate a failure analysis. A changed data representation can invalidate an assumption in an authorization model. A stale model is worse than a missing one, because it still answers.
 
-Models also go stale, and a stale model is worse than a missing one because it still answers. The implementation changes and the architecture diagram does not. A migration changes the schema and a consumer still assumes the old shape. An objective survives the workload it was set against. Keeping consequential representations in correspondence with the system is engineering, not documentation.
+*Suppose the semester project were deployed across ten organizations rather than one. Which engineering concerns would become more important, and which models would you build or revise?*
 
 ## Engineering controlled change
 
-The three acts examined different parts of one problem.
+The three acts examined complementary aspects of one discipline.
 
-| Act | Central question | Contribution to controlled change |
-| --- | --- | --- |
-| I. Foundations | What should the software accomplish, and how do we reason about it? | Establishes what must be true |
-| II. Engineering with Agents | How is realization delegated without surrendering control? | Organizes and governs delegated work |
-| III. Engineering Software Systems | What must the resulting system preserve? | Holds consequential properties in an operating system |
+| Act | Contribution |
+| --- | --- |
+| I. Foundations | Establishes the activities and decisions through which software is engineered |
+| II. Engineering with Agents | Examines how those activities can be delegated and governed |
+| III. Engineering Software Systems | Applies the engineering method to consequential technical properties |
 
-The acts are not sequential phases. Their activities recur for as long as the system lives. An incident exposes a missing requirement. A measurement forces an architectural change. An agent finds a better design while implementing a feature. A security review decides that an interface everyone had accepted now needs restricting. What orders these activities is whatever you have just learned.
+These activities recur for as long as a system lives. An incident exposes a missing requirement. A performance measurement forces an architectural change. An implementation experiment shows that a simpler design is feasible.
 
-![Seven stages run down a single column. CHANGE REQUEST leads to ENGINEERING JUDGMENT, sub-labeled which questions are consequential here, which leads to MODELS AND OBLIGATIONS, sub-labeled what knowledge must be made explicit, which leads to REALIZATION, sub-labeled a human or an agent performs the work. REALIZATION is the one box drawn in the warm color rather than the blue of the others, because it is the stage that may be delegated; every other stage is the engineer's. REALIZATION leads to EVIDENCE, sub-labeled what the change actually produced, which leads to ENGINEERING DECISION, sub-labeled accept, revise, or reject, which leads to RUNNING SYSTEM, sub-labeled serving real users. Two return edges close the loop and differ in reach. A short dashed edge on the right runs from EVIDENCE back up to REALIZATION, labeled revise and re-realize, for when the evidence rejects the work rather than the design. A long dashed edge on the left leaves RUNNING SYSTEM, runs out to the left margin, up the height of the figure, and re-enters MODELS AND OBLIGATIONS, labeled observation revises the models, obligations and controls, because what the running system teaches changes what the next change will be directed through. A legend distinguishes the engineer's stages from the delegable one and the two returns from the forward sequence. Closing notes read that the effort spent on each stage should follow the consequences of the decision, that for many changes the modeling stage is correctly almost empty, and that only the long return changes what the next change will inherit.](figures/engineering-controlled-change.svg)
+![A proposed change passes through five engineering activities, any of which may be delegated, inside a boundary of authority that is not.](figures/engineering-controlled-change.svg)
 
-This is an account of how the activities relate, not a workflow to follow. Many changes deserve almost no explicit modeling. A few deserve analysis, independent validation and a carefully staged deployment. Judging that proportion is itself an engineering decision you will be held to.
+Engineering also produces capabilities that later work reuses. Specifications preserve knowledge about obligations. Architectural models make change-impact analysis cheap. Regression tests detect the recurrence of selected failures. Deployment gates carry a release policy across every future release. Runbooks preserve operational knowledge.
 
-**Engineering capability accumulates.** An organization holds more than its source code. It holds knowledge of the system, the means to reason about a proposed change, and mechanisms that hold the properties it cares about. Some of that stays in people. Some becomes durable structure: models, tests, validators, architectural boundaries, runbooks.
+These artifacts and mechanisms become engineering capital when their continuing value exceeds the cost of building and maintaining them. None of it is free: models drift, tests go obsolete, and controls interfere with one another. An organization can invest in its capacity to engineer software as well as in the software itself.
 
-Durable structure becomes engineering capital when later work inherits the judgment rather than reconstructing it. A regression test retires one defect permanently. A dependency model makes impact analysis cheap. A deployment gate carries an operational obligation across every future release. None of it is free: models drift, tests go obsolete, and controls interfere with each other. Keep the ones whose continuing value covers their cost.
+*What has your team accumulated this semester that would make the next change easier or safer than the last one?*
 
-## The changing work of software engineers
+## The changing profession
 
-Software engineering has been reorganized before, each time by something that made one activity cheap. Compilers removed the need to write machine instructions. Libraries, frameworks and cloud platforms turned whole implementation and operational capabilities into services somebody else runs.
+Software engineering has been reorganized before, each time by something that made one activity cheap. Compilers removed the need to write machine instructions. Libraries and frameworks made existing implementations reusable. Cloud platforms made sophisticated execution environments available without requiring every organization to build its own infrastructure.
 
-Coding agents belong to that history, with a broader reach. They participate in activities that previously required human interpretation: reading a repository, proposing a design, implementing a change, constructing tests, diagnosing a failure, revising an implementation against evidence. The consequence is not that programmers type less. As implementation gets cheaper, every other constraint on engineering gets relatively more expensive.
+Agents take part in a broader range of engineering activities: interpreting requirements, proposing designs, implementing changes, building tests, and investigating failures. Their availability changes both the cost of individual activities and the ways those activities can be organized.
 
-| Engineering activity | Effect of cheaper implementation | The question that remains yours |
-| --- | --- | --- |
-| Requirements | More alternatives can be explored | Which problem should be solved? |
-| Design | Alternatives can be realized and compared | Which tradeoffs are acceptable? |
-| Implementation | Most realization can be delegated | What freedom should the implementer have? |
-| Validation | Tests and analyses are cheap to generate | What evidence establishes correctness? |
-| Maintenance | Changes are produced rapidly | What must remain true across them? |
-| Operations | Diagnosis and recovery are increasingly assisted | Which actions are safe and authorized? |
+As implementation becomes less expensive, organizations may find that other activities limit their engineering capacity. They may invest more heavily in requirements, architecture, validation, integration, or operational control. Agents may then reduce the cost of those activities too, producing further change in how engineering work is arranged.
 
-The right column is not a list of things machines cannot do. Agents may come to do much of the modeling, analysis and validation as well, and there is no principled reason to assume otherwise. The column records where the consequence of being wrong currently lands.
+Several directions are plausible. Some organizations will keep familiar development processes while using more capable tools. Others will adopt more extensive model-based engineering, or build agentic software factories. In some domains, inexpensive implementation may make short-lived, highly customized software economically attractive. These directions are not mutually exclusive: the arrangements that suit a disposable application differ considerably from those that suit financial infrastructure or medical software.
 
-**More implementation is not more engineering.** Suppose your team can now produce ten times as many changes. If its capacity to understand, evaluate, integrate and operate them has not moved, the extra output buys little. The bottleneck relocated; it did not disappear. An organization that notices this invests in the system through which software is produced: better representations, stronger automated checks, integration that holds, operational mechanisms that remove repeated human intervention. Those investments raise how much work the organization can *govern*, which is a different quantity from how much code it can write.
+*Is an engineer who delegates nearly all implementation still doing software engineering? What if that engineer also delegates design, modeling, and validation? What must remain under informed control?*
 
-## What remains the engineer's responsibility?
+Distinguish the capability to perform an activity, the authority to make a decision, and the responsibility for its consequences. Those distinctions will remain useful as the capabilities of our tools change.
 
-Delegation is not new to engineering. Engineers have always relied on other people, specialized tools, suppliers and automatic machinery to realize what they designed. Agents widen the range of what can be delegated. They do not transfer the authority or the responsibility that attaches to an engineering decision.
+## Careers in software engineering
 
-An engineer answerable for a consequential system keeps enough control to answer five questions.
+Software engineering covers a wide range of professional activity. Your first position may emphasize implementation, and your responsibilities and technical interests are likely to move over the course of a career.
 
-1. **Intent.** What is the system supposed to accomplish?
-2. **Knowledge.** What must be understood about it to decide responsibly?
-3. **Evidence.** What would justify believing a proposed change is acceptable?
-4. **Control.** Which obligations must be preserved, and what enforces them?
-5. **Responsibility.** Who is answerable for the decision and its consequences?
+### Technical and managerial directions
 
-Answering these does not require performing every task yourself. It requires knowing what you delegated, what remains uncertain, and when to intervene. Nor does it mean settling everything in advance. Good engineering preserves legitimate freedom: an implementer may choose among many acceptable realizations, and an experiment sometimes finds a better answer than the one you specified. Your task is to tell acceptable freedom apart from consequential uncertainty, and to say which one you were relying on.
+Many engineering organizations distinguish a technical path from a managerial one.
 
-So, returning to the definition in force since week one:
+![A shared early trunk forks into a technical and a management ladder of equal height, joined by a lateral move between the two paths.](figures/engineering-career-paths.svg)
 
-> Software engineering is the engineering discipline of controlled change in software systems. It creates and evolves software while preserving sufficient control over the properties and consequences that matter.
+On the technical path, engineers progress through senior, staff, principal, and distinguished positions. Responsibilities expand from individual components to architectural decisions, cross-system technical problems, engineering practice, and technical leadership.
 
-Four of its terms now carry the semester's weight. **Controlled** does not mean prevented; it means subject to informed judgment, with the evidence to back it. **Change** is the normal condition of software, not an exception to be managed. **Properties** are the things you decided must stay true, which is why you had to make them explicit. **Consequences** reach past the system to the people who depend on it, and they are what responsibility attaches to.
+On the managerial path, engineers become engineering managers, directors, and executives. Responsibilities increasingly concern people, organizational capability, resource allocation, coordination, and engineering strategy.
 
-The means of producing software will keep changing. The obligation to understand and govern what it does will not.
+Both paths require engineering judgment. Technical leadership does not require personally implementing every consequential change, and engineering management requires enough technical understanding to evaluate decisions and organize the work responsibly. Titles and responsibilities vary among organizations, and engineers move between the paths.
+
+### Roles and specializations
+
+The activities studied in this course also correspond to professional specializations.
+
+| Representative role | Engineering emphasis |
+| --- | --- |
+| Software engineer, application developer | Application behavior, design, realization, validation |
+| Systems or embedded software engineer | Execution environments, hardware interaction, resource constraints |
+| Software architect | System structure, interfaces, technical strategy |
+| Data engineer | Information representation, transformation, storage, integrity |
+| Platform or infrastructure engineer | Execution environments, deployment, engineering automation |
+| Performance or reliability engineer | Resource behavior, failure analysis, system guarantees |
+| Security engineer | Threat modeling, security mechanisms, assurance |
+| Site reliability engineer | Observability, operational control, service reliability |
+| Verification or quality engineer | Specification, analysis, validation, assurance |
+| Research engineer | Investigation and development of new technical capabilities |
+
+These roles overlap. A small organization may expect one engineer to cover many of them; a large one may staff specialized teams. The distinctions are directions for developing expertise rather than rigid professional categories.
+
+## Further study
+
+This course surveyed a broad range of engineering problems. Addressing a particular problem in greater depth requires specialized technical knowledge, and graduate study is one way to develop it.
+
+| Area of advanced study | Connections to this course |
+| --- | --- |
+| Operating systems | Isolation, scheduling, concurrency, resource management, execution environments |
+| Computer networking | Communication, deployment, latency, network failures, security boundaries |
+| Distributed systems | Replication, coordination, consistency, fault tolerance |
+| Databases | Data models, transactions, query processing, information integrity |
+| Programming languages and compilers | Software representations, type systems, static analysis, transformations |
+| Formal methods and verification | Precise specifications, invariants, automated reasoning, correctness guarantees |
+| Computer security | Adversarial behavior, vulnerability analysis, protection mechanisms |
+| Computer architecture | Hardware constraints, performance, embedded and heterogeneous systems |
+| Artificial intelligence and machine learning | Agent capabilities, automated reasoning, uncertainty, evaluation |
+| Human-computer interaction | User requirements, usability, accessibility, human evaluation |
+
+A master's degree can provide depth in one or more of these areas. Research-oriented graduate study offers the chance to investigate problems for which established engineering methods are inadequate or unavailable.
+
+Specialization complements the broad perspective this course develops. An engineer with deep knowledge of operating systems is better equipped to reason about isolation and resource constraints. An engineer with expertise in formal verification can establish properties for which testing provides insufficient evidence.
+
+*Which engineering problems did you find most interesting this semester, and what additional technical knowledge would help you address them?*
 
 ## Closing questions
 
-Bring your semester project.
+You are entering a profession whose technologies and organization are changing quickly. The engineering activities studied in this course will keep evolving, as will the knowledge and mechanisms through which engineers perform them.
 
-1. Which engineering models would another team need in order to maintain your system responsibly?
-2. Which of your important properties does your engineering environment enforce, and which still rest on someone remembering?
-3. What has your team accumulated that would make the next change easier than the last one?
-4. If agents became ten times more capable, what would change about your process, and what would still be yours?
+Bring your semester project, and consider these questions in light of it.
 
-Answer the fourth question twice. The second time, ask whether you are keeping each task because human judgment is genuinely required, or because you are used to a human doing it. Telling those apart is the last thing this course asks of you, and you will keep answering it long after the course ends.
+1. How is software engineering different from coding?
+2. How has working with agents changed your understanding of engineering?
+3. Which activities would you delegate if agents became substantially more capable?
+4. What responsibilities would remain yours?
+5. How do you expect software engineering to change during your career?
+6. What kind of engineer would you like to become?
+
+Answer the fourth question twice. The second time, ask whether you are keeping each task because judgment is genuinely required or because you are used to a person doing it. We close on the definition we began with: engineering is the discipline of exercising informed control over consequential systems and accepting responsibility for their outcomes.
