@@ -2,20 +2,19 @@
 title: Operations & SRE
 readings:
   groups:
-    - heading: Deciding what counts as healthy
+    - heading: Defining acceptable operation
       items:
         - cite: beyer2016sre
-          locator: 'chapter 4, Service Level Objectives'
-          annotation: 'Beyer, Jones, Petoff and Murphy (eds.), *Site Reliability Engineering: How Google Runs Production Systems* (O''Reilly, 2016), [chapter 4, "Service Level Objectives"](https://sre.google/sre-book/service-level-objectives/); the publisher keeps the book free at [sre.google/books](https://sre.google/books/). The chapter separates the indicator from the objective and treats choosing an indicator as an engineering decision rather than a reporting convenience. An objective is stated over an interval and against a defined set of eligible events, which is what makes an error budget a quantity you can spend. Notice also that an aggregate measure can look healthy while a subset of users is served badly, the argument for reporting distributions rather than means.'
-    - heading: Turning an incident into organizational learning
+          locator: 'chap. 4, "Service Level Objectives"'
+          annotation: "This chapter introduces service level indicators, objectives, and agreements. Pay particular attention to the engineering decisions involved in selecting indicators and establishing acceptable service levels."
+    - heading: Learning from operational failures
       items:
         - cite: beyer2016sre
-          locator: 'chapter 15, Postmortem Culture: Learning from Failure'
-          annotation: 'Beyer, Jones, Petoff and Murphy (eds.), *Site Reliability Engineering* (O''Reilly, 2016), [chapter 15, "Postmortem Culture: Learning from Failure"](https://sre.google/sre-book/postmortem-culture/). The chapter explains how an incident becomes organizational learning instead of an occasion to identify whoever made a mistake, and it ties each corrective action to an owner and to the evidence that closes it. Set it against the Failure-Aware Engineering unit, where the same argument appears as converting an observed failure into a durable control. The templates and tooling matter less than the insistence that the record exists to be acted on.'
+          locator: 'chap. 15, "Postmortem Culture: Learning from Failure"'
+          annotation: "This chapter describes how engineering organizations investigate incidents and undertake corrective action. Relate these practices to our discussion of durable controls in the Failure-Aware Engineering unit."
         - cite: grahamcumming2019cloudflare
           locator: 'the published postmortem'
-          annotation: 'John Graham-Cumming, ["Details of the Cloudflare Outage on July 2, 2019"](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/) (Cloudflare, 2019). A postmortem of the kind this unit opens by describing, published in public detail by a company whose customers mostly could not have compelled it. It sets out a managed firewall rule whose regular expression backtracked catastrophically, the global configuration push that put it everywhere within seconds, and the release and kill-switch controls the company changed afterwards. Notice how much of the account concerns why the organization could not see the failure coming.'
-      note: 'The chapter bears most directly on this unit; the postmortem shows the practice it describes carried out on a real incident.'
+          annotation: "Cloudflare's public postmortem explains how a firewall rule caused a global outage and what engineering changes followed. Consider both the technical value of this investigation and the business value of publishing its findings."
 exercises:
   - title: Define health for your own project
     slug: define-health

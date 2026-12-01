@@ -2,22 +2,23 @@
 title: "Course in Review: Engineering Controlled Change"
 readings:
   groups:
-    - heading: Where engineering work moves
+    - heading: The changing engineering profession
       items:
         - cite: davis2026mage
-          locator: 'chap. 6, §6.1 A Theory of MAGE and §6.2 What the Theory Predicts'
-          annotation: '{mage:6.1} and {mage:6.2} Davis, 2026. The economic argument underneath the lecture''s treatment of engineering capital and of the changing profession: governance conversion, and why a change inherits the architecture, representations, conventions, obligations and tests that earlier work produced. §6.2 is the more useful of the two here, because it treats engineering capital as a quantity that can fail to materialize, and gives the conditions under which a conversion does not pay.'
-        - cite: davis2026mage
-          locator: 'chap. 7, §7.1 The Reorganization of Software Work'
-          annotation: '{mage:7.1} Davis, 2026. The chapter argues that commodity intelligence changes software engineering''s cost structure rather than invalidating it: when implementation consumes less of the engineering budget, the relative value of specification, architecture, modeling, validation, measurement and governance rises. Read it for the distinction the lecture turns on, between accelerating the coding portion of the work and reorganizing the whole production process. Ask yourself which of your own project''s activities got cheaper this semester, and which got more consequential as a result.'
-    - heading: What the engineer still owes
+          locator: 'chap. 7'
+          annotation: "This chapter examines how inexpensive implementation changes the organization of engineering work, the role of engineering models, and the responsibilities of the engineer. As you read, consider how your understanding of software engineering has changed during this semester and what capabilities you should continue to develop as you enter the profession."
+    - heading: Putting these ideas into practice
       items:
-        - cite: beyer2016sre
-          locator: 'chapter 15, Postmortem Culture: Learning from Failure'
-          annotation: 'Beyer, Jones, Petoff and Murphy (eds.), *Site Reliability Engineering* (O''Reilly, 2016), [chapter 15](https://sre.google/sre-book/postmortem-culture/). Carried over from Operations & SRE. Reread the section on corrective actions against this unit''s closing questions: it is the clearest short account of the difference between repairing one failure and changing the conditions that let its class recur.'
         - cite: davis2026mage
-          locator: 'chap. 7, §7.4 The Engineer and §7.5 What Cannot Be Delegated?'
-          annotation: '{mage:7.4} and {mage:7.5} Davis, 2026. These two sections pose the question the final lecture closes on: if agents can implement changes, maintain models, run analyses and propose engineering moves, what remains the engineer''s work? The answer offered is not a list of tasks machines currently perform badly, because such lists expire. It is informed control and responsibility for what the system should mean. Read §7.5 last; it is the book''s coda and it states where the difficulty moves rather than claiming the difficulty disappears.'
+          locator: 'appendix B, "Practicing MAGE"'
+          annotation: "This appendix offers practical guidance for introducing, operating, and evaluating model-based agentic engineering practices in new and existing projects. Consider how you would approach your semester project if you were starting it again, and how you might apply these practices in the next engineering organization you join."
+    - heading: Industry perspectives on the future of software engineering
+      items:
+        - cite: orosz2026craft
+          annotation: "Orosz draws on contemporary industrial experiences to discuss how engineering organizations are adapting their practices to AI-assisted development and what these changes mean for software engineers and their careers."
+        - cite: bender2026tipping
+          annotation: "Bender examines the changing software engineering ecosystem from a systems perspective, considering how engineering practices, environments, and professional capabilities must evolve as AI becomes more capable."
+      note: "These two talks are also eligible for your reading reflection. They offer independent industry perspectives on how artificial intelligence is changing software engineering. As you watch, compare their observations and recommendations with the principles and practices we have studied this semester."
 instructor_materials: []
 student_materials: []
 assignments: []
