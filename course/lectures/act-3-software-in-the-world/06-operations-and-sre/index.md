@@ -7,6 +7,11 @@ readings:
         - cite: beyer2016sre
           locator: 'chap. 4, "Service Level Objectives"'
           annotation: "This chapter introduces service level indicators, objectives, and agreements. Pay particular attention to the engineering decisions involved in selecting indicators and establishing acceptable service levels."
+    - heading: Designing operational measurement
+      items:
+        - cite: beyer2016sre
+          locator: 'chap. 6, "Monitoring Distributed Systems"'
+          annotation: "This chapter discusses the selection of operational measurements, the design of monitoring systems, and the conditions under which operators should be alerted. Relate these decisions to our discussion of observability, diagnostic capabilities, and operational margin."
     - heading: Learning from operational failures
       items:
         - cite: beyer2016sre
@@ -112,10 +117,6 @@ One lecture, beginning with an introduction to operational engineering and follo
 
 The sections below develop the engineering concepts the lecture introduces, in more detail than the lecture itself can reach.
 
-Operational engineering closes a control loop over a running system. The evidence it produces feeds two loops of different periods, and the figure separates them: an immediate loop that reaches for an existing control, and a longer engineering loop that changes the system, its models, and its requirements.
-
-![Engineering as feedback control: operational evidence drives a decision that either applies an existing control or changes the system and its models.](figures/operational-engineering.svg)
-
 ## Acceptable operation
 
 The performance and reliability unit asked whether the system could satisfy its requirements under specified workloads and failures. Operations evaluates those properties continuously, while users are being served.
@@ -138,7 +139,7 @@ Defining an indicator takes the same care as defining any other engineering metr
 
 The measurement window matters as well. A service can satisfy a monthly availability objective while failing disproportionately during a critical registration period.
 
-Not every obligation is usefully expressed as a target. The university may tolerate occasional unsuccessful reservation attempts while prohibiting conflicting confirmed reservations altogether. Preserving an obligation of that kind can justify reducing availability on purpose, and engineers must account for such obligations alongside the service objectives.
+Some operational objectives permit a bounded number of violations; others permit none. The university may tolerate occasional unsuccessful reservation attempts while prohibiting conflicting confirmed reservations altogether. Preserving the latter obligation can justify reducing availability on purpose. Engineers must account for both kinds of objectives when evaluating operational behavior and deciding whether to intervene.
 
 ## Observability
 
@@ -152,44 +153,110 @@ Observability concerns the extent to which relevant aspects of a system's intern
 | Logs | Individual events and their context | A transaction exceeded its timeout |
 | Traces | Related operations within one execution | The sequence and duration of operations servicing a request |
 
+These representations are complementary. Engineers may use metrics to identify unusual behavior, traces to identify the operations contributing to it, and logs to examine the circumstances under which those operations occurred.
+
+### Levels of operational measurement
+
+Engineers can measure a software system at several levels of abstraction.
+
+At the infrastructure level, operating systems and execution environments provide measurements of resource utilization, including processor activity, memory consumption, persistent storage, and network traffic. These measurements are broadly applicable across software systems, and standard instrumentation is available for collecting them.
+
+At the application level, engineers measure properties of the service provided to users, such as the fraction of reservation requests that succeed and the time required to complete them. Many of these measurements are also relatively straightforward to obtain once the corresponding indicators have been defined.
+
+Between these levels lie measurements particular to the internal organization and behavior of the system. The reservation service might measure the time spent acquiring database connections, the number of requests awaiting laboratory approval, or the age of undelivered notifications. Identifying these properties requires knowledge of the system's architecture and design.
+
+![Three levels of operational measurement: application measurements establish whether objectives are met, infrastructure measurements establish what resources are used, and the intermediate system-specific measurements are what relate the two.](figures/operational-measurement-levels.svg)
+
+The intermediate measurements help engineers relate application behavior to the mechanisms responsible for it. An increase in end-to-end latency establishes that users are experiencing slower service. An increase in processor utilization establishes that more computational resources are being consumed. Neither measurement alone establishes which operation is responsible for the change or what intervention would improve the situation.
+
 Recall the performance model of the reservation service as a network of queues and service stations. An end-to-end measurement establishes that a request took two seconds. Instrumenting the constituent operations can establish that 1.8 seconds of that time were spent waiting for a database connection.
 
 ![Measurement attributes 1.8 of a request's two seconds to connection wait; three candidate explanations of that wait still require evidence.](figures/measuring-and-explaining.svg)
 
 The constituent measurements explain where the time was spent. They do not establish why connections were unavailable. Long transactions, lock contention, and connections retained longer than necessary all remain plausible, and each motivates different measurements and different interventions.
 
-An observability gap arises when the available evidence cannot answer a consequential engineering question. Observability is therefore a design concern: the engineer decides which questions the system should allow us to answer, and provides the instrumentation that answers them.
+An engineer can model the observability of a system by enumerating its consequential runtime properties, the internal properties that help explain them, and the instrumentation through which each can be measured. Architectural and behavioral models provide a starting point for identifying these relationships. Such an observability model supports identifying gaps in instrumentation, establishing corresponding validation requirements, and determining which measurements should be examined after a change to the system.
 
-Instrumentation is an investment in future problem-solving. Its value depends on the frequency and consequences of the failures it helps engineers diagnose, and on how much it reduces the time and effort required to investigate them. Engineers must weigh this value against the costs of collecting, transmitting, storing, and analyzing operational evidence.
+### Monitoring and dashboards
 
-An engineer can model the observability of a system by enumerating its consequential runtime properties, the internal properties that help explain them, and the instrumentation through which each can be measured. For the reservation service, request latency may depend on connection acquisition time, query execution time, and transaction duration. Such a model supports identifying gaps in instrumentation, establishing corresponding validation requirements, and determining which measurements should be examined after a change to the system.
+Monitoring is the systematic collection and evaluation of operational measurements. Engineers commonly monitor the following properties of running software systems.
 
-### Monitoring and alerting
-
-Monitoring is the systematic collection and evaluation of operational measurements. Google's site reliability practice identifies four broadly useful classes of measurement, the four golden signals.
-
-| Signal | What it measures |
+| Property | Representative measurements |
 |---|---|
 | Latency | Duration of operations |
-| Traffic | Demand placed on the system |
-| Errors | Unsuccessful operations |
-| Saturation | Proximity to resource limits |
+| Traffic | Requests per unit time |
+| Errors | Frequency and distribution of unsuccessful operations |
+| Saturation | Utilization of resources relative to their capacity |
 
-These measurements reuse concepts from performance and reliability engineering, and they do not establish every consequential property. A reservation service can show ordinary latency and ordinary resource utilization while returning incorrect room availability. Application-specific measurements remain necessary.
+These measurements are broadly applicable but do not establish every consequential property of a system. A reservation service can exhibit normal latency and resource utilization while returning incorrect room availability. Application-specific measurements are also necessary.
+
+A dashboard presents selected operational measurements to support decisions about a system. Consider the dashboard of an automobile. It typically presents speed, fuel level or battery charge, and warnings about selected operating conditions. It may provide little information about tire wear, the condition of the brake pads, or the condition of the vehicle's body.
+
+These omissions reflect engineering decisions. Some properties are expensive to instrument. Others can be established through inspection. Still others change sufficiently slowly that periodic examination is adequate. The dashboard presents the information its designers consider most useful to the driver during operation.
+
+Software engineers face similar decisions, although the economics of instrumentation differ. Software can often be instrumented extensively without introducing additional physical sensors. It is therefore feasible to collect evidence about many more aspects of a system's behavior than an operator can usefully examine at once.
+
+Engineers must distinguish the evidence that should be collected from the evidence that should be presented prominently during routine operation. A dashboard for the reservation service might prominently display request success, response time, and the number of pending reservations. Measurements of individual database operations may be available for investigating unusual behavior without appearing on the principal dashboard.
+
+Recall the discussion of representations in the Modeling unit. A dashboard is a selective representation of a running system, and its adequacy depends on the decisions it is intended to support. Different operators may need different representations of the same system.
 
 An alert communicates an observed condition that may warrant intervention. An alerting policy establishes the conditions, the urgency, and the intended recipients. Alerts may concern violations of a service objective, rapid error-budget consumption, or an internal condition that predicts impending failure.
 
-Instrumentation, telemetry retention, and alerting all consume resources, engineering attention among them. The appropriate measurements and alerts depend on the decisions they support.
+Instrumentation, monitoring, and the presentation of operational evidence are distinct engineering decisions. A property may be instrumented without being routinely monitored, and a monitored property need not appear on a dashboard.
+
+### Measuring margin
+
+Operational measurements can support intervention before a system violates its objectives. Recall the distinction between tolerance and margin from the Modeling unit. An objective establishes the limits of acceptable behavior, and measurements can establish how closely the system is approaching those limits.
+
+Consider a service whose execution environment imposes a memory limit of two gigabytes. An indicator that records whether the service has exceeded its memory limit establishes when a failure has occurred. An indicator that records memory consumption establishes how much capacity remains and how that quantity is changing.
+
+![A binary indicator and a quantitative one over the same memory behavior: the binary indicator changes only once the limit is crossed, while the quantitative one shows the margin shrinking and opens an interval in which engineers can still intervene.](figures/operational-margin.svg)
+
+The quantitative measurement can support a preventive intervention. Engineers might investigate the increase in memory consumption, allocate additional memory, or restrict incoming work before the limit is reached. A measurement that distinguishes only acceptable from unacceptable behavior does not provide the same opportunity.
+
+The distinction is not that every operational property should be represented by a continuous quantity. Some properties are naturally discrete, and some failures occur without observable precursors. Rather, where deterioration can be measured, engineers should consider whether measuring it would support earlier or more economical intervention.
+
+The choice of operational indicator therefore affects not only what engineers know about a system, but also when they can exercise control over it.
+
+### Engineering diagnostic capabilities
+
+An observability gap arises when the available evidence cannot answer a consequential engineering question. Observability is therefore a design concern: the engineer decides which questions the system should allow us to answer, and provides the instrumentation that answers them.
+
+Some gaps arise because engineers anticipated a failure but did not provide adequate instrumentation. Others arise because engineers did not anticipate the failure at all. The latter are particularly challenging. Engineers may have to acquire additional evidence before they can establish an explanation, while the system continues to operate incorrectly or remains unavailable.
+
+Engineers can prepare for such circumstances by providing mechanisms through which the instrumentation itself can be reconfigured or extended during operation.
+
+For example, a logging mechanism may associate each event with a component and a severity level in addition to its message. If the mechanism supports runtime configuration, an operator can increase the verbosity of logging for a particular component without rebuilding and redeploying the application. This allows the operator to obtain additional evidence about a suspected problem while limiting the volume of unrelated diagnostic information.
+
+Such a mechanism can expose observations that were already instrumented but were not ordinarily recorded. Obtaining observations that the existing instrumentation cannot produce may require additional mechanisms, such as dynamically enabled probes, or a change to the implementation.
+
+Instrumentation is an investment in future problem-solving. Its value depends on the frequency and consequences of the failures it helps engineers diagnose, and on how much it reduces the time and effort required to investigate them. Engineers must weigh this value against the costs of collecting, transmitting, storing, and analyzing operational evidence.
+
+These costs interact. Increasing the verbosity of logging increases the volume of information available about recent activity. Under a fixed storage or retention budget, it may also reduce the amount of historical activity for which evidence remains available. More detailed instrumentation can therefore make some investigations easier while making others more difficult.
+
+For a system whose failures have modest consequences, engineers may reasonably collect detailed diagnostic information only when a problem is suspected. Where a single failure could cause substantial or irreversible harm, waiting for the failure to recur may be unacceptable. Engineers may instead invest in collecting and retaining the evidence needed to investigate the first occurrence.
+
+The appropriate diagnostic capabilities depend both on what engineers currently understand about their system and on how rapidly they may need to extend that understanding during operation.
 
 ## Operational control
 
 Observability supports understanding of a running system. Exercising control additionally requires mechanisms through which engineers direct its behavior.
 
-The deployment and reliability units introduced many such mechanisms: rollback, configuration change, traffic routing, resource allocation, feature flags, isolation, and recovery. Which ones exist, and which ones apply, follows from architectural and design decisions made earlier.
+Operational engineering involves two related feedback loops. In the first, engineers evaluate operational evidence against their objectives and intervene using the controls already available to them. In the second, engineers use operational experience to reconsider the design, implementation, models, and controls of the system itself.
+
+![Engineering as feedback control: operational evidence drives a decision that either applies an existing control or changes the system and its models.](figures/operational-engineering.svg)
+
+Consider the service whose memory consumption is approaching its allocated limit. An operator may increase the memory allocation to preserve acceptable service. This intervention exercises an existing control and may be performed without changing the implementation.
+
+The additional memory, however, comes at a cost. Engineers may subsequently investigate the application's memory consumption and identify opportunities to reduce it. A change to the implementation may allow the service to operate within its original allocation, eliminating the additional operating cost.
+
+The two interventions serve different purposes and typically occur on different timescales. The first maintains acceptable operation under the circumstances at hand. The second changes the system to improve its subsequent behavior or to expand the interventions available to its operators.
+
+The deployment and reliability units introduced many mechanisms for operational intervention: rollback, configuration change, traffic routing, resource allocation, feature flags, isolation, and recovery. Which ones exist, and which ones apply, follows from architectural and design decisions made earlier.
 
 ### Engineering operational capabilities
 
-The interventions available to an operator depend on the capabilities engineered into the system. A deployment mechanism may support restoring an earlier software version, but the earlier version must remain compatible with persistent data and external dependencies. Feature flags may permit selected functionality to be disabled without redeployment, provided that the architecture supports independent control of that functionality. Switching to a different provider of a component requires not only a stable interface but compatible semantics and operational arrangements with the alternative.
+The interventions available to an operator depend on the capabilities engineered into the system. A deployment mechanism may support restoring an earlier software version, but the earlier version must remain compatible with persistent data and external dependencies, and retaining deployable artifacts for that purpose incurs storage and management costs of its own. Feature flags may permit selected functionality to be disabled without redeployment, provided that the architecture supports independent control of that functionality. Switching to a different provider of a component requires not only a stable interface but compatible semantics and operational arrangements with the alternative.
 
 | Desired operational capability | Representative mechanisms |
 |---|---|
@@ -197,6 +264,7 @@ The interventions available to an operator depend on the capabilities engineered
 | Disable selected functionality | Feature flags, configuration controls |
 | Preserve essential service | Functional isolation, degraded modes |
 | Replace an unavailable dependency | Stable interfaces, alternative providers, failover |
+| Adjust available resources | Configurable resource allocations, scaling policies |
 | Limit demand | Rate limiting, admission control |
 | Recover persistent state | Backups, restoration, reconciliation |
 
@@ -222,13 +290,25 @@ A runbook is a decision model. It externalizes engineering judgment about the re
 
 ![A runbook as a decision model: observations, decisions, and interventions are drawn distinctly, and each branch ends by re-evaluating operation.](figures/operational-runbook.svg)
 
+Runbooks are particularly valuable during incidents, when engineers may have limited time, incomplete evidence, and substantial pressure to intervene. Establishing a procedure in advance allows engineers to consider alternatives and their consequences under more favorable conditions.
+
+As with other engineering models, a runbook represents selected aspects of its subject. Engineers must decide which operational situations to address and how precisely to prescribe the responses to them.
+
+Consider a runbook for responding to reports of incorrect reservation results. It might direct engineers to investigate the reports. During an actual incident, however, the responding engineer must decide how to begin that investigation. Should the engineer reproduce an individual failure, establish how many users are affected, or examine recent changes to the system? Each investigation can produce useful evidence, but the available engineering time may not permit all three to be undertaken immediately.
+
+A runbook may therefore recognize a situation without providing sufficient guidance for the decisions that arise within it. Engineers can improve the model by extending the situations it addresses or by developing more precise decision criteria for situations it already addresses.
+
+There are limits to the extent to which operational decisions can usefully be externalized. The possible circumstances of an incident are numerous, and appropriate responses depend on the system, its operating environment, and the consequences of failure. These change over time. Engineers must determine which decisions warrant explicit representation and which should remain within the discretion of qualified responders.
+
 Where the decision model is sufficiently precise, parts of the procedure may be automated or delegated to an agent. An autoscaler allocates resources according to a policy; a deployment controller suspends a rollout when observed behavior violates an established condition. The engineer must establish the conditions under which an intervention is authorized and the evidence required to determine whether it succeeded.
+
+Delegating operational decisions does not eliminate the need for engineering expertise. The operator, whether human or automated, may encounter circumstances outside those anticipated by the runbook. Engineers must establish how such circumstances are recognized, which decisions the operator remains authorized to take, and when additional expertise or authority is required.
 
 Significant incidents require organizational coordination. An incident commander establishes priorities and coordinates the response, technical responders investigate and intervene, and other participants communicate with affected parties. A record of observations, decisions, and interventions supports both the coordination and the analysis that follows.
 
 ### Error budgets and burn rates
 
-Site reliability engineering provides several techniques for incorporating operational evidence into engineering decisions. An error budget, developed in Google's site reliability practice, expresses the margin available under a service level objective. Recall the distinction between tolerance and margin from the Modeling unit: an objective establishes a tolerance for service behavior, and measurement establishes how much of that tolerance remains.
+Site reliability engineering provides several techniques for incorporating operational evidence into engineering decisions. An error budget, developed in Google's site reliability practice, expresses the margin available under a service level objective that permits a bounded quantity of unsuccessful operation. It is a particular application of the relationship between tolerance and margin discussed earlier in this unit.
 
 For an objective requiring a fraction `s` of `N` eligible requests to succeed, the error budget is `B = (1 - s)N`. When the total request volume is not yet known, the corresponding count of unsuccessful requests is an estimate based on anticipated demand.
 
@@ -252,7 +332,7 @@ Remaining budget and burn rate support different decisions. A service may hold s
 
 An organization might defer discretionary releases while its service is failing to meet its objectives, or prioritize reliability improvements while the budget is being consumed rapidly. Such policies are engineering decisions rather than consequences of the error-budget calculation itself, and they can guide engineers or be built into a deployment control.
 
-As noted under acceptable operation, not every obligation is usefully expressed as a target; such obligations are not represented by an error budget either, and engineers must weigh them alongside the budget when deciding whether to deploy a change or permit degraded operation.
+An error budget represents the margin available under a particular objective. It does not establish that other obligations have been satisfied. In particular, an obligation that permits no violations provides no error budget to spend. Engineers must account for such obligations alongside error budgets when deciding whether to deploy a change or permit degraded operation.
 
 ## Engineering from operational experience
 
@@ -270,6 +350,8 @@ Suppose investigation establishes that laboratory approval operations fail to re
 A blameless postmortem examines the technical and organizational conditions that contributed to an incident rather than terminating once it has identified the person who made a mistake. This does not remove responsibility for evaluating decisions or for undertaking the corrective work. Each corrective action should have an accountable owner and criteria for establishing its completion.
 
 A postmortem also provides a basis for communicating with customers. As discussed at the beginning of this unit, a credible account of an incident can help preserve confidence in the engineering organization. The account should distinguish established causes from remaining uncertainties, describe the measures taken to restore service, and identify the engineering work that remains. The Cloudflare postmortem in the readings illustrates this practice.
+
+Operational experience also provides evidence about the adequacy of operational decision models. An incident may reveal a situation the runbook did not anticipate, a decision for which it provided insufficient guidance, or an assumption about the available evidence or controls that proved incorrect. Corrective engineering may therefore involve revising the runbook, improving the instrumentation or controls on which it depends, or developing the expertise of the personnel responsible for applying it.
 
 Recall **active** and **passive alignment** from the Alignment unit. Operational evidence may reveal a violation of an existing model, or a consequential property that was never modeled. Engineers can establish or revise the model, bring the implementation into alignment, and introduce mechanisms that preserve the property during subsequent changes.
 
@@ -320,10 +402,16 @@ Organizational maturity and consequentiality are distinct. A mature organization
 
 The appropriate investment depends on the consequences of failure, the frequency and cost of intervention, the available engineering resources, and the organization's obligations. Operational practices should evolve as these conditions change.
 
+The consequences of failure also affect how extensively organizations validate their operational capabilities. A recovery procedure can be evaluated before an actual incident occurs by deliberately introducing a failure into a suitable environment and asking operators to diagnose and recover from it.
+
+Such an exercise evaluates more than the software. It evaluates the evidence available to the operators, the controls they can exercise, the procedures that guide their decisions, and their ability to respond to circumstances those procedures did not anticipate. Where the consequences of failure justify the investment, organizations may rehearse such procedures regularly and revise them in response to the deficiencies those exercises reveal.
+
 ## Engineering judgment
 
 Operations provides a continuing basis for evaluating the decisions made throughout software engineering. Requirements determine what constitutes acceptable service, models support understanding, instrumentation supplies evidence, and operational mechanisms allow engineers to intervene.
 
-The deployment environment and the organizational context determine which forms of observation and control are feasible and appropriate. Engineers must account for those limitations during design.
+During operation, deficiencies in these earlier engineering activities become consequential. Engineers may discover that they cannot determine whether their system is behaving acceptably, explain a departure from expected behavior, or perform an intervention they consider necessary. Each discovery identifies a limitation on the control they can exercise over the system.
+
+The deployment environment and the organizational context determine which forms of observation and control are feasible and appropriate. Engineers must account for those limitations during design, and reconsider their decisions as they acquire operational experience.
 
 The responsibility established at the beginning of this course remains: exercise informed control over the software system, and accept responsibility for its outcomes.

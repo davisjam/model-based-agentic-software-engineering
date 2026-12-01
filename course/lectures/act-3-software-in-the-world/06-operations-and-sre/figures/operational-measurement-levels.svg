@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-authored SVG (not Mermaid), per the self-communicate drawing escape hatch. The MEANING is
+     that the OUTER two levels are broadly standard across systems while the level BETWEEN them must
+     be identified from this system's own architecture — which is why the middle band carries the
+     visual weight. A three-node graph auto-layout would render three peer categories and lose that
+     asymmetry, which is the entire argument.
+
+     The arrows read as a direction of investigation, not as a claim that every explanation
+     ultimately concerns infrastructure.
+
+     Palette, stroke weights and type follow the course figure vocabulary (siblings
+     ./operational-engineering.svg and ./measuring-and-explaining.svg). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600"
+     role="img" aria-labelledby="omlTitle omlDesc"
+     font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
+  <title id="omlTitle">Three levels of operational measurement, with the system-specific middle level
+    carrying the engineering work</title>
+  <desc id="omlDesc">Three stacked horizontal bands. The top band, APPLICATION, gives reservation
+    success and request latency as examples, and asks whether the service is meeting its objectives.
+    An arrow labeled Explain leads down to the middle band, INTERNAL SYSTEM, drawn with a heavier
+    border and a deeper fill. Its examples are connection wait, pending approvals, notification queue
+    and transaction duration, and it asks which mechanisms contribute to the observed behavior. A
+    second arrow, labeled Investigate, leads down to the bottom band, INFRASTRUCTURE, whose examples
+    are processor utilization, memory consumption, storage and network traffic, and which asks what
+    resources are available and being used. A closing note observes that the application and
+    infrastructure levels are broadly standard across systems, while the level between them must be
+    identified from this system's own architecture.</desc>
+
+  <defs>
+    <marker id="oml-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5169"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="900" height="600" fill="#fdfcf9"/>
+
+  <text x="450" y="32" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5169">THREE LEVELS OF OPERATIONAL MEASUREMENT</text>
+
+  <!-- ===== application: what the service owes its users ===== -->
+  <rect x="110" y="60" width="680" height="110" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
+  <text x="132" y="92" font-size="12.5" font-weight="700" fill="#2f5169">APPLICATION</text>
+  <g font-size="14" fill="#1c1917">
+    <text x="300" y="100">Reservation success</text>
+    <text x="560" y="100">Request latency</text>
+  </g>
+  <text x="300" y="142" font-size="11.5" font-style="italic" fill="#57534e">Is the service meeting its objectives?</text>
+
+  <line x1="450" y1="170" x2="450" y2="210" stroke="#2f5169" stroke-width="2" marker-end="url(#oml-ah)"/>
+  <text x="462" y="195" font-size="12.5" fill="#2f5169">Explain</text>
+
+  <!-- ===== the level the engineer must identify: deeper fill, heavier border ===== -->
+  <rect x="110" y="214" width="680" height="134" rx="8" fill="#dfe7ee" stroke="#2f5169" stroke-width="3"/>
+  <text x="132" y="246" font-size="12.5" font-weight="700" fill="#2f5169">INTERNAL SYSTEM</text>
+  <g font-size="14" fill="#1c1917">
+    <text x="300" y="254">Connection wait</text>
+    <text x="560" y="254">Pending approvals</text>
+    <text x="300" y="282">Notification queue</text>
+    <text x="560" y="282">Transaction duration</text>
+  </g>
+  <text x="300" y="322" font-size="11.5" font-style="italic" fill="#57534e">Which mechanisms contribute to this behavior?</text>
+
+  <line x1="450" y1="348" x2="450" y2="388" stroke="#2f5169" stroke-width="2" marker-end="url(#oml-ah)"/>
+  <text x="462" y="373" font-size="12.5" fill="#2f5169">Investigate</text>
+
+  <!-- ===== infrastructure: what the environment reports about itself ===== -->
+  <rect x="110" y="392" width="680" height="134" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
+  <text x="132" y="424" font-size="12.5" font-weight="700" fill="#2f5169">INFRASTRUCTURE</text>
+  <g font-size="14" fill="#1c1917">
+    <text x="300" y="432">Processor utilization</text>
+    <text x="560" y="432">Memory consumption</text>
+    <text x="300" y="460">Storage</text>
+    <text x="560" y="460">Network traffic</text>
+  </g>
+  <text x="300" y="500" font-size="11.5" font-style="italic" fill="#57534e">What resources are available and being used?</text>
+
+  <g text-anchor="middle" font-size="13.5" font-style="italic" fill="#57534e">
+    <text x="450" y="560">The application and infrastructure levels are broadly standard across systems.</text>
+    <text x="450" y="580">The level between them must be identified from this system's own architecture.</text>
+  </g>
+</svg>

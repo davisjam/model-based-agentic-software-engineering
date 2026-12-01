@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-authored SVG (not Mermaid), per the self-communicate drawing escape hatch. The MEANING is
+     that two indicators over the SAME underlying behavior differ in when they can be acted on: the
+     binary one changes state only at the crossing, while the quantitative one exposes a shrinking
+     margin beforehand. The argument depends on the two plots sharing a time axis and on the step
+     landing exactly under the crossing, which no chart library will guarantee across two series.
+
+     Warm = margin, following the sibling ./error-budget.svg, where remaining margin is already drawn
+     in the warm color. Accent = the limit, which the engineer does not choose.
+
+     The interval is deliberately labeled an OPPORTUNITY: it marks when deterioration is visible, not
+     a guarantee that an intervention mounted within it will succeed.
+
+     Palette, stroke weights and type follow the course figure vocabulary. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 620" width="880" height="620"
+     role="img" aria-labelledby="omgTitle omgDesc"
+     font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
+  <title id="omgTitle">A binary and a quantitative indicator over the same memory behavior: only the
+    quantitative one exposes the margin before the limit is crossed</title>
+  <desc id="omgDesc">Two plots stacked on a shared time axis. The upper plot, labeled a binary
+    indicator, answers whether the memory limit has been exceeded; it stays at No across most of the
+    axis and steps up to Yes at one instant. The lower plot, labeled a quantitative indicator, shows
+    memory used as a curve that rises gradually and then more steeply, crossing a dashed line marking
+    the two gigabyte memory limit at exactly the moment the binary indicator steps. A dashed vertical
+    guide connects the step to the crossing. Earlier along the curve, a warm double-headed arrow
+    measures the vertical distance between the curve and the limit, labeled margin. Beneath the axis,
+    a warm bracket spans from that earlier moment to the crossing and is labeled an opportunity for
+    earlier intervention. A closing note observes that the interval marks when deterioration becomes
+    visible, not that an intervention mounted within it will succeed.</desc>
+
+  <defs>
+    <marker id="omg-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#57534e"/>
+    </marker>
+    <marker id="omg-warm-s" viewBox="0 0 10 10" refX="1.5" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M10,0 L0,5 L10,10 z" fill="#8a6a3f"/>
+    </marker>
+    <marker id="omg-warm-e" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a6a3f"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="880" height="620" fill="#fdfcf9"/>
+
+  <text x="440" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5169">MEASURING MARGIN</text>
+
+  <!-- the alignment that carries the argument: the step sits under the crossing -->
+  <line x1="600" y1="88" x2="600" y2="512" stroke="#c9c2b6" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- ===== (a) the binary indicator ===== -->
+  <text x="150" y="66" font-size="13.5" font-weight="600" fill="#1c1917">(a) Binary indicator: has the limit been exceeded?</text>
+  <g font-size="12" fill="#57534e" text-anchor="end">
+    <text x="140" y="104">Yes</text>
+    <text x="140" y="164">No</text>
+  </g>
+  <path d="M150,160 L600,160 L600,100 L790,100" fill="none" stroke="#2f5169" stroke-width="2.5"/>
+  <line x1="150" y1="190" x2="800" y2="190" stroke="#57534e" stroke-width="1.5" marker-end="url(#omg-ah)"/>
+  <text x="806" y="194" font-size="12" fill="#57534e">Time</text>
+
+  <!-- ===== (b) the quantitative indicator over the same behavior ===== -->
+  <text x="150" y="258" font-size="13.5" font-weight="600" fill="#1c1917">(b) Quantitative indicator: how much memory is in use?</text>
+
+  <!-- the limit the engineer does not choose -->
+  <line x1="150" y1="300" x2="790" y2="300" stroke="#9a3f12" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="790" y="292" text-anchor="end" font-size="12" fill="#9a3f12">Memory limit (2 GiB)</text>
+
+  <path d="M150,478 C 280,470 360,452 420,430 S 540,372 600,300 C 648,272 700,248 790,208"
+        fill="none" stroke="#2f5169" stroke-width="2.5"/>
+  <circle cx="600" cy="300" r="4.5" fill="#9a3f12"/>
+
+  <!-- margin: the vertical distance still available, measured before the crossing -->
+  <line x1="420" y1="430" x2="420" y2="300" stroke="#8a6a3f" stroke-width="2"
+        marker-start="url(#omg-warm-s)" marker-end="url(#omg-warm-e)"/>
+  <text x="432" y="370" font-size="13" fill="#8a6a3f">Margin</text>
+  <circle cx="420" cy="430" r="3.5" fill="#2f5169"/>
+
+  <line x1="150" y1="500" x2="800" y2="500" stroke="#57534e" stroke-width="1.5" marker-end="url(#omg-ah)"/>
+  <text x="806" y="504" font-size="12" fill="#57534e">Time</text>
+  <text x="128" y="400" font-size="12" fill="#57534e" text-anchor="middle" transform="rotate(-90 128 400)">Memory used</text>
+
+  <!-- the interval in which the deterioration is already visible -->
+  <path d="M420,524 L420,534 L600,534 L600,524" fill="none" stroke="#8a6a3f" stroke-width="2"/>
+  <text x="510" y="556" text-anchor="middle" font-size="13" fill="#8a6a3f">Opportunity for earlier intervention</text>
+
+  <g text-anchor="middle" font-size="13.5" font-style="italic" fill="#57534e">
+    <text x="440" y="596">The interval marks when the deterioration becomes visible, not that an intervention mounted within it will succeed.</text>
+  </g>
+</svg>
