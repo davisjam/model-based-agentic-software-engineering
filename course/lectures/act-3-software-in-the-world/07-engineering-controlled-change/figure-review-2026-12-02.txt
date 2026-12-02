@@ -1,0 +1,22 @@
+Figure review, 2026-12-02
+Reviewed all 36 slides. Replaced figures on slides 11, 12, 19, and 20. Other 32 slides, layouts, masters, and themes preserved.
+
+Slide 11: Act II: Engineering with agents
+MAGE §1.2, The engineering object, figure “Where engineering leverage acts”. book/assets/engineering-leverage.svg
+Compare the point of control in the two rows. Agents widen the work that can be delegated. Ask students which instructions, models, tests, and permissions formed their engineering environment. Delegation does not itself transfer decision authority or accountability.
+
+Slide 12: Modeling, alignment, and governance
+MAGE Part III introduction, figure “Engineer–agent interaction through Modeling and Alignment”. book/assets/engineer-agent-interaction.svg
+Trace the left channel from engineering knowledge to implementation, then the right channel from results back to engineering judgment. Constraints also act during realization. These are complementary channels, not a waterfall. A test result supplies evidence; acceptance must depend on that evidence for it to govern work.
+
+Slide 19: Governing a proposed change
+MAGE §3.2, Governance mechanisms, figure “Governance around a proposed change”. book/assets/governance-proposed-change.svg
+Bridge from the room-reservation exercise: the same reasoning applies to any consequential change. This book example requires reporting to use the billing API rather than access its database directly. Trace the constraint, observed interactions, architectural obligation, and admission decision. Ask: what could evade both the module restriction and the exercised tests? Passing checks is scoped evidence, not universal proof. For the reservation service, substitute the recurrence ownership and no-overlap obligations discussed on the preceding slides.
+
+Slide 20: Engineering capability accumulates
+MAGE §3.4, Governance conversion, figure “Governance conversion” and section “Engineering Capital”. book/assets/governance-conversion.svg
+Ask students to name a specific recurring failure and identify what was missing: representation, obligation, evidence, evaluation, or enforcement. Follow one branch into durable engineering structure. Preserve the previous slide’s examples orally: a specification preserves obligations, a regression test detects recurrence, an architectural model supports impact analysis, a deployment gate enforces a release policy, and a runbook preserves operational knowledge. A new gate is useful only if it addresses the diagnosed gap. Engineering capital is conditional on continued usefulness.
+
+Preserved the course-review sequence, room-reservation exercise, reflective prompts, profession discussion, and career material.
+Book figures are embedded images; titles and discussion prompts remain editable. Figure sources and teaching cues are in speaker notes.
+Slide 19 uses the book reporting/billing example, with an explicit bridge back to the reservation example in notes. Shortened the rejection-path label to prevent clipping.
