@@ -244,6 +244,7 @@ class SectionArtworkTests(unittest.TestCase):
         import mage_latex
         import mage_tikz_links
         import mage_tikz_review
+        import pdf_monochrome
         import pdf_structure
 
         temporary = tempfile.TemporaryDirectory()
@@ -300,6 +301,7 @@ class SectionArtworkTests(unittest.TestCase):
         patched(pdf_structure, 'check_pdf')
         self.bookmarks = patched(pdf_structure, 'check_numbered_bookmarks')
         self.verified = patched(mage_tikz_links, 'verify_book')
+        self.monochrome = patched(pdf_monochrome, 'assert_monochrome')
         self.environment = patch.dict(os.environ, {'MAGE_PDF_SPLIT_FORCE': ''})
         self.environment.start()
         self.addCleanup(self.environment.stop)
@@ -356,6 +358,7 @@ class SectionArtworkTests(unittest.TestCase):
         self.assertEqual(self.compiled.call_count, 2)
         self.assertEqual(self.verified.call_count, 2)
         self.assertEqual(self.bookmarks.call_count, 2)
+        self.assertEqual(self.monochrome.call_count, 2)
         for call, (_, slugs) in zip(self.bookmarks.call_args_list, self.sections):
             self.assertEqual(call.args[1:], (self.records, slugs))
         guide_manifest = self.verified.call_args_list[0].args[2]
@@ -367,6 +370,7 @@ class SectionArtworkTests(unittest.TestCase):
         self.assertEqual(self.build(), 0)
         self.assertEqual(self.compiled.call_count, 2, 'identical projected inputs should reuse')
         self.assertEqual(self.bookmarks.call_count, 4, 'reused PDFs must still pass bookmark checks')
+        self.assertEqual(self.monochrome.call_count, 4, 'reused PDFs must still pass color checks')
 
         self.pool.write_bytes(b'revised native figure pool')
         self.assertEqual(self.build(), 0)
@@ -374,6 +378,12 @@ class SectionArtworkTests(unittest.TestCase):
 
     def test_failed_native_link_verification_does_not_publish_or_stamp(self):
         self.verified.side_effect = ValueError('misdirected TikZ book links')
+        self.assertEqual(self.build(), 1)
+        self.assertEqual(list(self.book.glob('mage-book-*.pdf')), [])
+        self.assertEqual(list(self.book.rglob('*.cache.json')), [])
+
+    def test_colored_interior_does_not_publish_or_stamp(self):
+        self.monochrome.side_effect = RuntimeError('color after physical page 1')
         self.assertEqual(self.build(), 1)
         self.assertEqual(list(self.book.glob('mage-book-*.pdf')), [])
         self.assertEqual(list(self.book.rglob('*.cache.json')), [])
@@ -588,7 +598,7 @@ class ExcerptHeadingReferences(unittest.TestCase):
             with patch.object(mage_latex, "ROOT", root):
                 mage_latex.resolve_external_references(["excerpt.tex"])
             self.assertEqual(excerpt.read_text(),
-                r"\label{local}\autoref{local}; Section~2.4.2; Section~2.4")
+                r"\label{local}\autoref{local}; \textit{Section~2.4.2}; \textit{Section~2.4}")
 
     def test_missing_heading_still_rejects_unverified_reference(self):
         import mage_latex
