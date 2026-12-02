@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-authored SVG, per the self-communicate drawing escape hatch. Unlike the sibling
+     figures in this directory this one is a DRAWING rather than a box-and-arrow diagram: the
+     whole argument is that two artifacts doing the same job, carrying a person across a gap,
+     sit on opposite sides of a professional boundary, and only a picture of the two objects
+     makes the asymmetry immediate. A node-and-edge layout cannot carry it.
+
+     PALETTE NOTE, deliberate and worth stating because it differs from the siblings. The
+     sibling figures here (models-of-one-system.svg, sdlc.svg and the rest) render into the
+     unit's web lander and follow the course web palette. This one is rasterized onto a slide
+     of 3-7-Engineering-Controlled-Change.pptx, so it follows the DECK's vocabulary instead:
+     bronze 8E6F3E for structure, 5C4826 for the heavier members, F5F1E8 for filled ground,
+     2D2D2D for captions, Calibri. The web palette on a bronze slide would read as a foreign
+     object.
+
+     PAINT ORDER IS LOAD-BEARING on the right-hand panel: cables are drawn before the towers
+     so that each tower occludes the cable crossing at its head. Drawn the other way round the
+     cable appears to pierce the tower, which is what the first version did.
+
+     The hanger feet land on the main span's computed height. The span is the quadratic
+     M555,120 Q670,282 785,120, whose height is y = 120 + 324 t (1 - t) with t = (x - 555)/230.
+
+     Spec source: MAGE 7.4.1, professional authority and the judgment frontier. The revision
+     guidance asks for "two photographs or simple illustrations"; photographs would carry a
+     licensing question onto a published deck, so these are the illustrations. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 400" width="880" height="400"
+     role="img" aria-labelledby="bridgeTitle bridgeDesc"
+     font-family="Calibri, 'Source Sans 3', -apple-system, sans-serif">
+  <title id="bridgeTitle">A plank across a ditch beside a long-span suspension bridge</title>
+  <desc id="bridgeDesc">Two line drawings side by side. On the left, a single plank laid
+    across a narrow ditch between two banks of earth, captioned one member, one span, no
+    analysis, and that anyone may build it. On the right, a long-span suspension bridge: two
+    towers, a main cable draped between them and carried down to anchorages at each end,
+    vertical hangers holding a roadway deck, and water beneath. It is captioned load paths,
+    materials, wind, fatigue, failure, and that it is built under an engineer’s authority. The
+    two drawings pose the question of why one artifact requires a professional engineer and
+    the other ordinarily does not.</desc>
+
+  <g fill="none" stroke="#8E6F3E" stroke-width="2.5" stroke-linecap="butt">
+
+    <!-- ======================= left: a plank across a ditch ======================= -->
+    <text x="210" y="36" text-anchor="middle" font-size="19" font-weight="700"
+          fill="#8E6F3E" stroke="none">A PLANK ACROSS A DITCH</text>
+
+    <!-- the two banks, with the void between them -->
+    <rect x="40" y="252" width="140" height="62" fill="#F5F1E8"/>
+    <rect x="250" y="252" width="140" height="62" fill="#F5F1E8"/>
+    <path d="M180,252 L198,322 L232,322 L250,252" stroke-width="2"/>
+
+    <!-- one member, resting on both banks -->
+    <rect x="156" y="241" width="118" height="11" fill="#8E6F3E" stroke="none"/>
+    <path d="M156,241 H274 V252 H156 Z" stroke-width="2"/>
+
+    <text x="210" y="360" text-anchor="middle" font-size="17" fill="#2D2D2D"
+          stroke="none">One member, one span, no analysis</text>
+    <text x="210" y="384" text-anchor="middle" font-size="17" fill="#2D2D2D"
+          stroke="none">Anyone may build it</text>
+
+    <!-- =============================== the divider =============================== -->
+    <path d="M440,66 V336" stroke-width="1.5"/>
+
+    <!-- ========================= right: a suspension bridge ========================= -->
+    <text x="670" y="36" text-anchor="middle" font-size="19" font-weight="700"
+          fill="#8E6F3E" stroke="none">A LONG-SPAN SUSPENSION BRIDGE</text>
+
+    <!-- water -->
+    <path d="M466,314 H874" stroke-width="2"/>
+    <path d="M492,330 q13,-9 26,0 q13,9 26,0" stroke-width="1.5"/>
+    <path d="M620,336 q13,-9 26,0 q13,9 26,0" stroke-width="1.5"/>
+    <path d="M748,330 q13,-9 26,0 q13,9 26,0" stroke-width="1.5"/>
+
+    <!-- main cable, anchorage to tower head to anchorage; drawn BEFORE the towers -->
+    <path d="M478,250 Q518,196 555,120" stroke-width="3.5"/>
+    <path d="M555,120 Q670,282 785,120" stroke-width="3.5"/>
+    <path d="M785,120 Q822,196 862,250" stroke-width="3.5"/>
+
+    <!-- hangers from the main span down to the deck -->
+    <path d="M580,151 V264" stroke-width="1.5"/>
+    <path d="M610,179 V264" stroke-width="1.5"/>
+    <path d="M640,195 V264" stroke-width="1.5"/>
+    <path d="M670,201 V264" stroke-width="1.5"/>
+    <path d="M700,195 V264" stroke-width="1.5"/>
+    <path d="M730,179 V264" stroke-width="1.5"/>
+    <path d="M760,151 V264" stroke-width="1.5"/>
+
+    <!-- towers, occluding the cable at their heads, carried to the water line -->
+    <rect x="549" y="114" width="12" height="200" fill="#5C4826" stroke="none"/>
+    <rect x="779" y="114" width="12" height="200" fill="#5C4826" stroke="none"/>
+
+    <!-- anchorages -->
+    <rect x="466" y="248" width="26" height="30" fill="#5C4826" stroke="none"/>
+    <rect x="848" y="248" width="26" height="30" fill="#5C4826" stroke="none"/>
+
+    <!-- the deck, passing through both towers -->
+    <rect x="470" y="264" width="400" height="12" fill="#8E6F3E" stroke="none"/>
+    <path d="M470,264 H870 V276 H470 Z" stroke-width="2"/>
+
+    <text x="670" y="360" text-anchor="middle" font-size="17" fill="#2D2D2D"
+          stroke="none">Load paths, materials, wind, fatigue, failure</text>
+    <text x="670" y="384" text-anchor="middle" font-size="17" fill="#2D2D2D"
+          stroke="none">Built under an engineer’s authority</text>
+  </g>
+</svg>
