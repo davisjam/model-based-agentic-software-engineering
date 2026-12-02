@@ -319,3 +319,22 @@ pre {
 
 /* Signed closing in the Author’s Note. */
 p.letter-signature { width: 50%; margin: 1.25em 0 0 auto; text-align: center; text-indent: 0; break-inside: avoid; }
+
+/* Canonical definitions remain in the main reading sequence. */
+blockquote.box-definition {
+  position: static; float: none; width: auto; max-width: none;
+  margin: 1.25em 0; padding: .8em 1em;
+  background: #f4f4f4; color: #000;
+  border: 1px solid #000; border-left: 2px solid #000;
+  border-radius: 0; font-style: normal;
+  break-inside: avoid;
+}
+blockquote.box-definition .definition-label {
+  display: inline; margin-right: .65em; font: inherit;
+  font-weight: 700; color: #000;
+}
+blockquote.box-definition .inset-title {
+  margin: .25em 0 .5em; padding: 0; background: none;
+  border: 0; color: #000; font-style: normal; font-weight: 700;
+}
+blockquote.box-definition p:last-child { margin-bottom: 0; }

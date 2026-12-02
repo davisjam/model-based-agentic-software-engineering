@@ -112,9 +112,9 @@ Recall from \cref{1.4-the-agentic-substrate:heading:foundation-models-the-source
 
 Implicit information differs from unavailable information. A reasoner may recover an unstated obligation from domain knowledge, surrounding code, or evidence it can obtain. But if two cases require different decisions and nothing available to the reasoner distinguishes them, further reasoning over the same information cannot determine which decision is appropriate. Progress then requires additional evidence or an engineering decision and, where necessary, a revised representation that preserves the distinction.
 
-% <!-- point: reliable-realization-does-not-repair-wrong-encoding | With the encoding arrangement fixed, reliable conditional fulfillment leaves faithful production bounded by the encoding term; inference may separately compensate for omissions. -->
+% <!-- point: reliable-realization-does-not-repair-wrong-encoding | With the probability of adequate encoding fixed, reliable conditional fulfillment leaves faithful production bounded by that encoding probability; inference may separately compensate for omissions. -->
 
-Suppose we hold the encoding arrangement fixed and make agents increasingly reliable at fulfilling adequately encoded obligations. The probability of faithful production then approaches \(P(E\mid R)\). Better inference may also compensate for omissions, as \autoref{encoding-fulfillment-correctness} illustrates, but more reliable fulfillment of encoded obligations does not by itself correct the encoding. When capable agents repeatedly produce software that we do not want, we should examine what we have asked them to build.
+Suppose the probability of adequate encoding remains fixed while agents become increasingly reliable at fulfilling adequately encoded obligations. As \(P(F\mid E,R)\) approaches one, the probability of faithful production approaches \(P(E\mid R)\). Better inference may also compensate for omissions, as \autoref{encoding-fulfillment-correctness} illustrates, but more reliable fulfillment of encoded obligations does not by itself correct the encoding. When capable agents repeatedly produce software that we do not want, we should examine what we have asked them to build.
 
 \paragraph{Co-designing Engineering Models}
 

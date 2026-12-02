@@ -104,7 +104,14 @@ When introducing new checks into DocAble, I often used a three-stage procedure: 
 
 Auditing establishes where the implementation and the proposed obligation disagree. Draining is a form of active alignment. Promoting the check establishes passive alignment for subsequent changes. Cloudflare reports a similar practice: introduce policy checks in advisory mode, repair existing violations, and enforce them once the codebase is clean~\citep{reimann2026codex}.
 
-I call the introduction of an authoritative model that deliberately disagrees with an existing implementation, followed by engineering work to bring the implementation into conformance, \emph{ratcheteering}. Audit, Drain, Promote is one way to undertake such a transformation.
+% <!-- box-family: definition -->
+% mage-box-prefix: Definition —
+\begin{bookbox}{Definition}{Ratcheteering}
+\label{definition-ratcheteering}
+\emph{Ratcheteering} introduces an authoritative model that deliberately disagrees with an existing implementation, then brings the implementation into conformance through engineering work.
+\end{bookbox}
+
+Audit, Drain, Promote is one way to undertake such a transformation.
 
 % Evidence: E30 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E30.md | kind: audit-and-mechanism
 In DocAble, the primitive-density threshold could block acceptance when an internal-boundary finding remained, but an explicit exemption could permit appropriate primitive-heavy code. The detector identified code that warranted investigation; I still had to decide whether it needed an exemption, cleanup, or a recovered model. The lint enforced the threshold and its exemptions; it did not verify that this review had occurred. More specific controls could then protect the obligations discovered during that investigation.

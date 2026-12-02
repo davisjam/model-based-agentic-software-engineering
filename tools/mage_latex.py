@@ -157,8 +157,9 @@ def migrate(source: Path, destination: Path, driver_enabled=True, raw_override=N
                 match = re.match(r'####\s+(.*?)\s*\{#([^}]+)\}\n+', inner)
                 if match:
                     heading, label = match.groups()
-                    prefix = re.match(r'^(?:Inset|MAGE Move)\s*[—–-]\s*', heading)
-                    family = 'move' if heading.startswith('MAGE Move') else 'inset'
+                    prefix = re.match(r'^(?:Inset|MAGE Move|Definition)\s*[—–-]\s*', heading)
+                    family = ('Definition' if heading.startswith('Definition') else
+                              'move' if heading.startswith('MAGE Move') else 'inset')
                     result.append(('% mage-box-prefix: ' + (prefix[0] if prefix else '')).rstrip())
                     box_title = heading[prefix.end():] if prefix else heading
                     result.append(r'\begin{bookbox}{' + family + '}{' + inline(box_title) + '}\n' + r'\label{' + label + '}\n' + render_blocks(inner[match.end():]) + '\n' + r'\end{bookbox}')
@@ -973,7 +974,7 @@ def resolve_external_references(chapters):
             if key in available: return match[0]
             if key not in external:
                 raise RuntimeError('Build the full native PDF before excerpts; no verified external reference for ' + key)
-            return external[key]
+            return r'\textit{' + external[key] + '}'
         text = re.sub(r'\\autoref\{([^}]+)\}', reference, path.read_text())
         # An excerpt can name a heading in another chapter, but cannot jump to it.
         # Keep the authored link text (including nested formatting) as a TeX group.

@@ -521,6 +521,7 @@ jobs:
           python3 tools/test_mage_tikz_links.py
           python3 tools/test_mage_tikz_typography.py
           python3 tools/test_qpdf_repack.py
+          python3 tools/test_pdf_monochrome.py
           python3 tools/mage_tikz_charts.py --check
       - name: Fingerprint print cache environment
         id: print-cache

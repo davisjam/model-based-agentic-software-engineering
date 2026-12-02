@@ -31,9 +31,24 @@
 \definecolor{bookmuted}{HTML}{57534E}
 \definecolor{boxrule}{HTML}{1F6FAE}
 \definecolor{boxfill}{HTML}{EEF4FB}
+% MAGE interiors use neutral ink and paper; the cover defines its own palette.
+\ifmageedition
+  \definecolor{bookink}{gray}{0}
+  \definecolor{bookpaper}{gray}{1}
+  \definecolor{bookaccent}{gray}{0}
+  \definecolor{bookrule}{gray}{0.85}
+  \definecolor{bookmuted}{gray}{0.3}
+  \definecolor{boxrule}{gray}{0}
+  \definecolor{boxfill}{gray}{0.955}
+\fi
 \color{bookink}
 \pagecolor{bookpaper}
 \hypersetup{colorlinks=true,linkcolor=bookaccent,urlcolor=bookaccent,citecolor=bookaccent,unicode=true}
+% Italics identify cross-references without color; citations remain upright.
+\ifmageedition
+  \NewCommandCopy{\bookoriginalautoref}{\autoref}
+  \RenewDocumentCommand{\autoref}{s m}{\textit{\IfBooleanTF{#1}{\bookoriginalautoref*{#2}}{\bookoriginalautoref{#2}}}}
+\fi
 \newcommand{\bookheadingfont}{\booksans}
 \ifmageedition
   \bookmarksetup{numbered}
@@ -142,9 +157,10 @@
   {\tag_mc_artifact_group_end:}
 \ExplSyntaxOff
 \newcommand{\bookboxcolors}[1]{%
+  \ifstrequal{#1}{Definition}{\definecolor{boxrule}{gray}{0}\definecolor{boxfill}{gray}{0.955}}{}%
   \ifstrequal{#1}{decision}{\definecolor{boxrule}{HTML}{9A3F12}\definecolor{boxfill}{HTML}{FAF1E6}}{}%
   \ifstrequal{#1}{tradeoff}{\definecolor{boxrule}{HTML}{7C6BB0}\definecolor{boxfill}{HTML}{F2EFFB}}{}%
-  \ifstrequal{#1}{inset}{\definecolor{boxrule}{HTML}{7C6BB0}\definecolor{boxfill}{HTML}{F2EFFB}}{}%
+  \ifstrequal{#1}{inset}{\definecolor{boxrule}{gray}{0}\definecolor{boxfill}{gray}{0.955}}{}%
   \ifstrequal{#1}{note}{\definecolor{boxrule}{HTML}{57534E}\definecolor{boxfill}{HTML}{F6F4EF}}{}%
   \ifstrequal{#1}{read further}{\definecolor{boxrule}{HTML}{57534E}\definecolor{boxfill}{HTML}{F6F4EF}}{}%
   \ifstrequal{#1}{quotation}{\definecolor{boxrule}{HTML}{57534E}\definecolor{boxfill}{HTML}{F6F4EF}}{}%
@@ -155,6 +171,7 @@
   \ifstrequal{#1}{case-study}{\definecolor{boxrule}{HTML}{2F5169}\definecolor{boxfill}{HTML}{E7EDF3}}{}%
   \ifstrequal{#1}{warning}{\definecolor{boxrule}{HTML}{B23B3B}\definecolor{boxfill}{HTML}{FBEAEA}}{}%
   \ifstrequal{#1}{exercise}{\definecolor{boxrule}{HTML}{9A3F12}\definecolor{boxfill}{HTML}{FAF1E6}}{}%
+  \ifmageedition\definecolor{boxrule}{gray}{0}\definecolor{boxfill}{gray}{0.955}\fi%
 }
 % Inset listings share a quiet frame. Keep the ordinary verbatim environment
 % (and its Code tagging); frame decoration remains outside the reading order.
@@ -178,6 +195,7 @@
     \def\bookboxkind{MAGE Move}%
     \tcbset{bookboxlayout/.style={unbreakable,left=8pt,right=8pt,top=6pt,bottom=6pt}}%
   }{\tcbset{bookboxlayout/.style={breakable}}}%
+  \ifstrequal{#1}{Definition}{\Needspace{6\baselineskip}\tcbset{bookboxlayout/.style={unbreakable,boxrule=.35pt,leftrule=1.2pt}}}{}%
   \bookboxcolors{#1}%
   \begin{tcolorbox}[enhanced,sharp corners,boxrule=0pt,leftrule=2pt,colframe=boxrule,colback=boxfill,left=10pt,right=10pt,top=8pt,bottom=8pt,before skip=10pt,after skip=10pt,bookboxlayout,after upper={\bookboxtagpause},before upper={\bookboxtagtext\ifmageedition\setlength{\parskip}{0.25\baselineskip}\else\setlength{\parskip}{0.45em}\fi\ifstrequal{#1}{move}{\setlength{\parindent}{0pt}}{\setlength{\parindent}{1.2em}}}]
   \noindent{\booksans\bfseries\small\color{boxrule}\MakeUppercase{\bookboxkind}\ifstrempty{#2}{}{\enspace #2}}\par\smallskip

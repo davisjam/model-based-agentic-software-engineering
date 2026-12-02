@@ -2425,7 +2425,12 @@ def _render_blockquote(block: str, is_def: bool = False, is_pullquote: bool = Fa
     if box_family:
         # The explicit four-family grammar (box-grammar-IMPL-260823) — outranks the shape inference below.
         furniture = ""
-        if box_family == "inset" and inset_domain:
+        if box_family == "definition":
+            inner_html = re.sub(r'(<p class="inset-title"[^>]*>)\s*Definition\s*—\s*', r'\1', inner_html)
+            inner_html = re.sub(r'(<p class="inset-title"[^>]*>)',
+                                r'\1<span class="definition-label">DEFINITION</span> ',
+                                inner_html, count=1)
+        elif box_family == "inset" and inset_domain:
             _cav = " box-badge-caveat" if inset_domain == "CAVEAT" else ""
             furniture = f'<span class="box-badge{_cav}">{html.escape(inset_domain)}</span>'
         elif box_family == "model-card":
@@ -6360,6 +6365,14 @@ def verify_pdf(pdf_path: pathlib.Path) -> int:
       6. words-per-page density: ≥80% of the first 100 pages exceed 400 words (O'Reilly-dense body)."""
     problems: list[str] = []
 
+    sys.path.insert(0, str(ROOT / "tools"))
+    from pdf_monochrome import assert_monochrome
+    try:
+        assert_monochrome(pdf_path)
+    except RuntimeError as error:
+        print(str(error), file=sys.stderr)
+        problems.append(str(error))
+
     pages = _pdf_page_count(pdf_path)
     if pages < _PDF_PAGE_FLOOR:
         problems.append(f"page count {pages} < floor {_PDF_PAGE_FLOOR} (render collapsed/truncated)")
@@ -6931,6 +6944,7 @@ _SECTION_KEY_INPUTS = (
     "tools/latex_build.py",       # the pass loop AND the diagnostics allow-list — a gate input
     "tools/latex_reuse.py",       # the cache key and the stamp guard themselves
     "tools/pdf_structure.py",     # check_pdf: the per-section structure gate itself
+    "tools/pdf_monochrome.py",    # rendered interior-color gate
     "tools/mage_tikz_links.py",   # native-figure link geometry and destination gate
 )
 
@@ -7041,6 +7055,7 @@ def build_pdf_split() -> int:
     reused = []
 
     def compile_section(task):
+        from pdf_monochrome import assert_monochrome
         suffix, name, driver, active_figures = task
         try:
             driver_text, chapter_texts, bibliography = mage_latex.pdf_sources(driver)
@@ -7051,6 +7066,7 @@ def build_pdf_split() -> int:
             destination = HERE / (name + ".pdf")
             stamp = driver.with_suffix(".cache.json")
             if _section_is_current(stamp, key, destination):
+                assert_monochrome(destination)
                 check_numbered_bookmarks(destination, bookmark_records, bookmark_slugs[suffix])
                 reused.append(suffix)
                 return suffix, (f"Section PDF: {destination.name} "
@@ -7061,6 +7077,7 @@ def build_pdf_split() -> int:
             check_numbered_bookmarks(pdf, bookmark_records, bookmark_slugs[suffix])
             mage_tikz_links.verify_book(pdf, driver.with_suffix('.aux'), active_figures,
                                         anchor_prefix='tikz-figure:')
+            assert_monochrome(pdf)
             shutil.copy2(pdf, destination)
             pages = _pdf_page_count(destination)  # one `pdfinfo` per section, not two
             # Stamped only now — after the compile converged, the diagnostics allow-list passed, and

@@ -5,7 +5,7 @@
     "sections": 208,
     "explicit_ids": 130,
     "derived_ids": 78,
-    "missing_topic_sentence": 6,
+    "missing_topic_sentence": 8,
     "sections_drained": 140,
     "paragraph_points": 478
   },
@@ -173,27 +173,27 @@
           "heading_text": "When Agents Produce the Wrong Result",
           "topic_sentence": "“’Tis a poor craftsman who blames his tools.” A 3D-printed bracket may fail because the printer lacks the required accuracy, but also because its design or fabrication instructions were unsuitable.",
           "id_source": "explicit",
-          "block_index": 15,
+          "block_index": 18,
           "points": [
             {
               "slug": "suspect-the-engineered-setup-before-a-machine-limit",
               "text": "Before blaming productive machinery, examine the engineer’s work in representing the problem, choosing required properties, and arranging how the result will be checked.",
-              "block_index": 17
+              "block_index": 20
             },
             {
               "slug": "inferred-completion-is-not-explicit",
               "text": "Agent inference can fill gaps in the engineering supplied to it, hiding omissions; a completed artifact does not establish that the inferred choices satisfy the intended properties or acceptable tradeoffs.",
-              "block_index": 18
+              "block_index": 21
             },
             {
               "slug": "inspect-what-the-engineer-controlled-first",
               "text": "Inspect the instructions, problem representation, task boundary, tools, and required evidence before diagnosing a capability limit; failed output alone does not establish that limit.",
-              "block_index": 20
+              "block_index": 23
             },
             {
               "slug": "velocity-amplifies-sound-and-bad-engineering-alike",
               "text": "Abundant implementation raises the stakes: capable agents execute a bad direction at extraordinary speed, and velocity amplifies sound engineering and bad engineering alike.",
-              "block_index": 22
+              "block_index": 25
             }
           ]
         }
@@ -406,7 +406,7 @@
           "section_id": "a-model-is-a-purposeful-reduction",
           "level": 2,
           "heading_text": "Purposeful Reduction and Engineering Freedom",
-          "topic_sentence": "A **model** is a purposeful reduction of a system.",
+          "topic_sentence": null,
           "id_source": "explicit",
           "block_index": 20,
           "points": [
@@ -423,12 +423,12 @@
           "heading_text": "Choosing the Level of Detail",
           "topic_sentence": "Choosing a model also means choosing its granularity: how much detail should it contain?",
           "id_source": "derived",
-          "block_index": 25,
+          "block_index": 27,
           "points": [
             {
               "slug": "a-reduction-must-preserve-the-distinctions-its-question-requires",
               "text": "Omitting a service boundary can hide a prohibited call, while including every internal dependency can obscure the boundary being examined.",
-              "block_index": 27
+              "block_index": 29
             }
           ]
         },
@@ -438,17 +438,17 @@
           "heading_text": "Obligations and Degrees of Freedom",
           "topic_sentence": "A model is not the system it represents.",
           "id_source": "derived",
-          "block_index": 29,
+          "block_index": 31,
           "points": [
             {
               "slug": "reduction-preserves-degrees-of-freedom",
               "text": "Obligations rarely fix one implementation; a tolerance bounds permitted variation, a degree of freedom is a choice left open.",
-              "block_index": 30
+              "block_index": 32
             },
             {
               "slug": "freedom-defers-commitment",
               "text": "Preserving a degree of freedom defers a decision to a reasoner better positioned to make it: information may arrive later, and the implementing agent can acquire evidence before deciding.",
-              "block_index": 34
+              "block_index": 36
             }
           ]
         },
@@ -458,22 +458,22 @@
           "heading_text": "Scaffolding the Implementer",
           "topic_sentence": "An engineering model may establish the obligations without providing enough guidance for a particular implementer to satisfy them.",
           "id_source": "derived",
-          "block_index": 36,
+          "block_index": 38,
           "points": [
             {
               "slug": "capability-moves-the-specification-boundary-not-the-obligation",
               "text": "The engineering problem sets the obligations regardless of the implementer; a more capable human or agent may need less scaffolding but still needs the relevant information in the model or from other evidence.",
-              "block_index": 37
+              "block_index": 39
             },
             {
               "slug": "tacit-obligation-vs-genuinely-free",
               "text": "A tacit obligation can look free; the \"not that\" test reveals a boundary that was never written down.",
-              "block_index": 41
+              "block_index": 43
             },
             {
               "slug": "there-is-no-model-of-the-system",
               "text": "A model earns its place by the question it settles, not by how much of the system it represents.",
-              "block_index": 43
+              "block_index": 45
             }
           ]
         },
@@ -483,7 +483,7 @@
           "heading_text": "Models Are Not a Silver Bullet",
           "topic_sentence": "Modeling is not a silver bullet, to borrow Brooks’s phrase [cite: brooks1987].",
           "id_source": "derived",
-          "block_index": 50,
+          "block_index": 52,
           "points": []
         }
       ],
@@ -1440,57 +1440,57 @@
             {
               "slug": "a-mechanism-is-one-of-two-moves-prevent-or-observe",
               "text": "Constraints exclude particular actions or states; sensors supply evidence about behavior that remains possible.",
-              "block_index": 12
+              "block_index": 13
             },
             {
               "slug": "constraint-and-sensor-echo-control-engineering",
               "text": "The accompanying note connects constraints and feedback to systems-safety engineering without identifying agent engineering with a control system.",
-              "block_index": 14
+              "block_index": 15
             },
             {
               "slug": "a-soft-instruction-becomes-alignment-only-when-the-environment-can-act-on-it",
               "text": "An instruction is enforced only when a mechanism in the environment acts on it.",
-              "block_index": 16
+              "block_index": 17
             },
             {
               "slug": "a-constraint-prevents-drift-within-the-iteration-and-costs-no-iteration",
               "text": "A constraint excludes particular actions or representations within the scope of its language, interface, or runtime permissions; a closed type does not govern every possible behavior.",
-              "block_index": 17
+              "block_index": 18
             },
             {
               "slug": "a-sensor-observes-and-produces-evidence-and-costs-iterations",
               "text": "A sensor produces evidence about artifacts, attempted actions, or observed executions; observability exposes the state or behavior that the environment must inspect.",
-              "block_index": 21
+              "block_index": 22
             },
             {
               "slug": "a-sensor-is-only-as-good-as-its-observability",
               "text": "Evidence must preserve the distinctions needed to judge the obligation, such as caller identity, destination, and architectural component.",
-              "block_index": 26
+              "block_index": 27
             },
             {
               "slug": "a-gate-supplies-the-consequence-and-a-gate-is-a-commitment",
               "text": "A gate evaluates whether an action or result may proceed, locally or through a delegated check, and enforces the decision; a blocking check can reject both genuine violations and false positives.",
-              "block_index": 29
+              "block_index": 30
             },
             {
               "slug": "a-ci-suite-bundles-three-roles-without-collapsing-the-distinction",
               "text": "Instrumented tests produce observations, a checker compares them with the architectural model, and the merge gate requires the build and interaction checks to pass.",
-              "block_index": 31
+              "block_index": 32
             },
             {
               "slug": "a-validator-turns-evidence-into-a-judgment",
               "text": "The merge gate uses build and interaction check results to decide whether a candidate meets its admission conditions.",
-              "block_index": 32
+              "block_index": 33
             },
             {
               "slug": "two-roles-act-on-the-work-two-act-at-the-door",
               "text": "Defense in depth combines protections with different coverage; tests and the gate that enforces their results constitute one protection together.",
-              "block_index": 36
+              "block_index": 37
             },
             {
               "slug": "the-alignment-principle-stated-whole",
               "text": "The Alignment Principle, stated whole: make engineering obligations enforceable by encoding them into mechanisms — constrain, sense, evaluate, admit — that can enforce them; an agent can misunderstand or forget an obligation while its enforcing mechanisms continue to operate.",
-              "block_index": 45
+              "block_index": 46
             }
           ]
         },
@@ -1500,7 +1500,7 @@
           "heading_text": "Constructing and Validating Mechanisms",
           "topic_sentence": "Knowing a mechanism’s function does not establish that it enforces the intended obligation.",
           "id_source": "explicit",
-          "block_index": 47,
+          "block_index": 48,
           "points": []
         },
         {
@@ -1509,17 +1509,17 @@
           "heading_text": "Alignment by Construction",
           "topic_sentence": "One way to preserve an engineering obligation is to restrict how an implementation can be constructed or changed.",
           "id_source": "explicit",
-          "block_index": 49,
+          "block_index": 50,
           "points": [
             {
               "slug": "typed-document-edits-separate-proposal-from-controlled-application",
               "text": "In DocAble's PDF changeset interface, a closed operation vocabulary constrains proposals, the applier refuses unsupported targets or missing evidence, and subsequent validation checks selected properties of the resulting document.",
-              "block_index": 50
+              "block_index": 51
             },
             {
               "slug": "selected-structure-can-be-generated-from-a-model",
               "text": "A generator can embody selected obligations in implementation structure; this requires a valid model, a property-preserving transformation, and protection against bypass.",
-              "block_index": 54
+              "block_index": 55
             }
           ]
         },
@@ -1529,17 +1529,17 @@
           "heading_text": "Semantic Commitment and Mechanization",
           "topic_sentence": "Recall the discussion of semantic commitment in [ref:2.2-constructing-and-using-engineering-models:heading:semantic-commitment-and-analysis].",
           "id_source": "explicit",
-          "block_index": 58,
+          "block_index": 59,
           "points": [
             {
               "slug": "human-process-instantiates-the-same-roles-logging-senses-reviewer-validates-approver-gates",
               "text": "Humans or agents may review an obligation, construct a bespoke check, or build reusable machinery that evaluates obligations expressed in a model.",
-              "block_index": 60
+              "block_index": 61
             },
             {
               "slug": "agents-can-construct-checking-and-enforcement-machinery",
               "text": "Agents can construct checkers or controls for explicit obligations; generating a checker does not establish the checked implementation's correctness.",
-              "block_index": 68
+              "block_index": 69
             }
           ]
         },
@@ -1549,7 +1549,7 @@
           "heading_text": "Testing Against Models",
           "topic_sentence": "Tests can evaluate whether an implementation satisfies obligations expressed in a model.",
           "id_source": "explicit",
-          "block_index": 85,
+          "block_index": 86,
           "points": []
         },
         {
@@ -1558,7 +1558,7 @@
           "heading_text": "Testing Failure Responses",
           "topic_sentence": "Testing expected behavior is not enough when a system must also respond correctly to failures.",
           "id_source": "explicit",
-          "block_index": 95,
+          "block_index": 96,
           "points": []
         },
         {
@@ -1567,7 +1567,7 @@
           "heading_text": "Testing the Governance Machinery",
           "topic_sentence": "A passing test establishes that the implementation satisfied the checks performed.",
           "id_source": "explicit",
-          "block_index": 101,
+          "block_index": 102,
           "points": []
         },
         {
@@ -1576,12 +1576,12 @@
           "heading_text": "Choosing Mechanisms",
           "topic_sentence": "Chapter 2 selected representations according to the engineering questions they could answer.",
           "id_source": "explicit",
-          "block_index": 109,
+          "block_index": 110,
           "points": [
             {
               "slug": "a-modeled-obligation-does-not-imply-one-enforcement",
               "text": "Generation, runtime constraints, tests, and model checking supply different kinds of restriction or evidence and can be combined for the obligation at hand.",
-              "block_index": 112
+              "block_index": 113
             }
           ]
         },
@@ -1591,12 +1591,12 @@
           "heading_text": "Preventing Violations or Detecting Them",
           "topic_sentence": "Where practical, we can choose an operation that excludes a forbidden state rather than detect the state after it occurs.",
           "id_source": "explicit",
-          "block_index": 114,
+          "block_index": 115,
           "points": [
             {
               "slug": "prefer-the-constraint-when-you-can-exclude-the-state",
               "text": "An atomic conditional update can prevent competing claimants from both acquiring the same claim; tests and analysis can examine the surrounding protocol.",
-              "block_index": 115
+              "block_index": 116
             }
           ]
         },
@@ -1606,22 +1606,22 @@
           "heading_text": "Analyzing Models or Testing Implementations",
           "topic_sentence": "*Model checking* and *model-based testing* answer different questions.",
           "id_source": "explicit",
-          "block_index": 118,
+          "block_index": 119,
           "points": [
             {
               "slug": "interleaving-properties-need-a-validator-over-the-state-space",
               "text": "Model checking explores the behavior admitted by an explicit model; model-based testing exercises an implementation against expected model behavior.",
-              "block_index": 119
+              "block_index": 120
             },
             {
               "slug": "temporal-obligations-require-another-shape-of-evidence",
               "text": "A universal eventuality claim requires reasoning about modeled executions and stated scheduling or recovery assumptions; a finite passing test does not establish it.",
-              "block_index": 121
+              "block_index": 122
             },
             {
               "slug": "recovery-is-not-permission",
               "text": "In DocAble, a lease makes abandoned work recoverable, while a separate durable claim restricts who may perform the protected effect; recovery alone does not supply that permission.",
-              "block_index": 123
+              "block_index": 124
             }
           ]
         },
@@ -1631,7 +1631,7 @@
           "heading_text": "Deriving Verification Requirements",
           "topic_sentence": "In the recovery protocol, I chose different verification techniques for different obligations.",
           "id_source": "explicit",
-          "block_index": 129,
+          "block_index": 130,
           "points": []
         },
         {
@@ -1640,17 +1640,17 @@
           "heading_text": "Establishing That a Required Operation Occurred",
           "topic_sentence": "We can sometimes protect an obligation more effectively by requiring an authorized operation than by trying to enumerate every forbidden alternative.",
           "id_source": "explicit",
-          "block_index": 136,
+          "block_index": 137,
           "points": [
             {
               "slug": "a-constraint-can-forbid-an-action-or-require-an-evidence-producing-one",
               "text": "An admission mechanism may require reliable evidence that a protected operation passed through an authorized interface.",
-              "block_index": 137
+              "block_index": 138
             },
             {
               "slug": "whichever-validator-supplies-the-judgment-the-consequence-depends-on-the-environment",
               "text": "A gate can require evidence that a prescribed discovery procedure occurred; that evidence has limits distinct from whether the procedure was performed.",
-              "block_index": 140
+              "block_index": 141
             }
           ]
         },
@@ -1660,7 +1660,7 @@
           "heading_text": "Preserving Engineering Freedom",
           "topic_sentence": "Choosing an enforcement mechanism also changes which implementation choices remain available.",
           "id_source": "explicit",
-          "block_index": 142,
+          "block_index": 143,
           "points": []
         },
         {
@@ -1669,12 +1669,12 @@
           "heading_text": "Tolerances and Margins",
           "topic_sentence": "Chapter 2 introduced tolerances as bounds on acceptable variation and degrees of freedom as choices left open to implementation.",
           "id_source": "explicit",
-          "block_index": 144,
+          "block_index": 145,
           "points": [
             {
               "slug": "a-quantitative-tolerance-can-expose-margin",
               "text": "Quantitative models define bounds; Alignment measures conformance and the remaining margin, making implementation freedom visible.",
-              "block_index": 146
+              "block_index": 147
             }
           ]
         },
@@ -1684,27 +1684,27 @@
           "heading_text": "Underconstraint and Overconstraint",
           "topic_sentence": "Alignment should preserve the implementation freedom that Modeling deliberately leaves open.",
           "id_source": "explicit",
-          "block_index": 153,
+          "block_index": 154,
           "points": [
             {
               "slug": "preserving-freedom-has-positive-value",
               "text": "Controls can exclude alternatives that satisfy the stated obligations; cheap implementation makes more of those alternatives worth exploring.",
-              "block_index": 155
+              "block_index": 156
             },
             {
               "slug": "defer-consequential-commitments-until-the-last-responsible-moment",
               "text": "Defer consequential commitments until the last responsible moment; cheap implementation changes the economics of waiting, and enforcement makes the deferral safer.",
-              "block_index": 157
+              "block_index": 158
             },
             {
               "slug": "realization-space-underconstraint-vs-overconstraint",
               "text": "Obligations accept the region A, controls permit the region P; underconstraint is P minus A, overconstraint is A minus P.",
-              "block_index": 159
+              "block_index": 160
             },
             {
               "slug": "matching-permitted-to-acceptable-is-an-idealization-restriction-must-be-justified",
               "text": "Making the permitted region coincide with the acceptable one is an idealization; a deliberate restriction is legitimate — the point is a justified decision, not an accidental consequence.",
-              "block_index": 165
+              "block_index": 166
             }
           ]
         },
@@ -1714,42 +1714,42 @@
           "heading_text": "Where Enforcement Stops",
           "topic_sentence": "Greater semantic commitment gives us more opportunities for mechanization, but we need not pursue all of them.",
           "id_source": "explicit",
-          "block_index": 167,
+          "block_index": 168,
           "points": [
             {
               "slug": "where-a-goal-lands-turns-on-three-questions-starting-with-explicit-in-usable-form",
               "text": "Where a goal lands turns on three questions; the first is whether the obligation is explicit in a form the environment can use.",
-              "block_index": 169
+              "block_index": 170
             },
             {
               "slug": "the-residual-is-an-obligation-nobody-made-explicit-enough-for-the-environment-to-use",
               "text": "The residual is an obligation nobody made explicit enough for the environment to use.",
-              "block_index": 172
+              "block_index": 173
             },
             {
               "slug": "an-explicit-obligation-may-still-resist-cheap-mechanical-evaluation",
               "text": "An explicit obligation may still resist cheap mechanical evaluation — an honest boundary, not failed Alignment.",
-              "block_index": 175
+              "block_index": 176
             },
             {
               "slug": "observed-only-is-explicit-and-evaluated-but-un-gated-because-a-gate-is-a-commitment",
               "text": "Evaluated only: explicit and evaluated, but the result does not control whether work may proceed.",
-              "block_index": 177
+              "block_index": 178
             },
             {
               "slug": "a-governed-obligation-carries-a-binding-consequence-appropriate-to-its-risk",
               "text": "A governed obligation is enforced in a form appropriate to the engineering decision.",
-              "block_index": 179
+              "block_index": 180
             },
             {
               "slug": "stronger-alignment-is-not-narrower-tolerance",
               "text": "Making a tolerance explicit does not mean tightening it; stronger Alignment means dependable enforcement of the obligation engineers chose, not a narrower acceptable set.",
-              "block_index": 181
+              "block_index": 182
             },
             {
               "slug": "three-different-reasons-non-enforcement-is-sometimes-the-engineered-result",
               "text": "An obligation can stop short of a gate for three different reasons; non-enforcement is sometimes the engineered result.",
-              "block_index": 183
+              "block_index": 184
             }
           ]
         }
@@ -1882,12 +1882,12 @@
           "heading_text": "Establishing Known Obligations",
           "topic_sentence": "Some engineering obligations are known before implementation begins.",
           "id_source": "explicit",
-          "block_index": 10,
+          "block_index": 12,
           "points": [
             {
               "slug": "up-front-encode-obligations-you-can-state-before-the-work-begins",
               "text": "Establish mechanisms for known obligations when violations are costly or evaluation recurs.",
-              "block_index": 12
+              "block_index": 14
             }
           ]
         },
@@ -1897,32 +1897,32 @@
           "heading_text": "Learning from Failures: Governance Conversion",
           "topic_sentence": "A failure may reveal that the engineering environment lacks something needed to guide or govern subsequent work.",
           "id_source": "explicit",
-          "block_index": 16,
+          "block_index": 18,
           "points": [
             {
               "slug": "diagnose-what-was-missing-do-not-assume-every-failure-wants-a-gate",
               "text": "Diagnose what was missing; not every failure calls for another gate.",
-              "block_index": 18
+              "block_index": 20
             },
             {
               "slug": "the-mechanism-that-discovers-need-not-carry-the-enforcement",
               "text": "The mechanism that discovers an obligation need not be the one that ultimately enforces it; Chapter 4 follows that migration.",
-              "block_index": 20
+              "block_index": 22
             },
             {
               "slug": "the-conversion-lands-in-one-of-five-places",
               "text": "A failure can expose missing representation, obligation, evidence, evaluation, or enforcement.",
-              "block_index": 22
+              "block_index": 24
             },
             {
               "slug": "correct-judgment-without-enforcement",
               "text": "A correct validation result does not protect the system unless an appropriate mechanism acts on it.",
-              "block_index": 26
+              "block_index": 28
             },
             {
               "slug": "modeling-and-alignment-form-a-feedback-loop",
               "text": "A failure may require changes to models, sensors, evaluators, and enforcement mechanisms together; subsequent work uses the revised environment.",
-              "block_index": 29
+              "block_index": 31
             }
           ]
         },
@@ -1930,44 +1930,44 @@
           "section_id": "engineering-capital",
           "level": 2,
           "heading_text": "Engineering Capital",
-          "topic_sentence": "Governance conversion motivates a useful concept: **engineering capital**.",
+          "topic_sentence": null,
           "id_source": "explicit",
-          "block_index": 32,
+          "block_index": 34,
           "points": [
             {
               "slug": "governance-conversion-forms-engineering-capital-the-positive-stock",
               "text": "Governance conversion forms engineering capital — the concrete positive stock software engineering has lacked a name for.",
-              "block_index": 34
+              "block_index": 36
             },
             {
               "slug": "the-asset-is-something-you-can-point-at",
               "text": "Engineering capital consists of reusable models, checks, and other engineering machinery.",
-              "block_index": 37
+              "block_index": 41
             },
             {
               "slug": "capital-earns-a-return-lower-marginal-engineering-cost",
               "text": "Capital earns a return: lower marginal engineering cost. Conversion is capital formation.",
-              "block_index": 38
+              "block_index": 42
             },
             {
               "slug": "engineering-capital-can-transfer-between-projects",
               "text": "Engineering capital can transfer through reusable mechanisms or through the design judgment behind them; its value depends on work saved after adaptation and maintenance costs.",
-              "block_index": 41
+              "block_index": 45
             },
             {
               "slug": "inherited-capital-improves-starting-conditions-without-supplying-every-control",
               "text": "Inherited automation and principles improve a new project's starting conditions; they do not supply every representation or control the new system needs.",
-              "block_index": 42
+              "block_index": 46
             },
             {
               "slug": "capital-depreciates-so-accumulation-cannot-be-the-objective",
               "text": "Capital depreciates; maintenance, reconciliation, and retirement manage it, so accumulation cannot be the objective.",
-              "block_index": 44
+              "block_index": 48
             },
             {
               "slug": "the-point-is-not-the-rightmost-leaf-it-is-knowing-where-each-obligation-sits-and-why",
               "text": "Governance conversion creates a portfolio of controls that can themselves become inconsistent, redundant, or orphaned.",
-              "block_index": 46
+              "block_index": 50
             }
           ]
         }
@@ -2168,7 +2168,7 @@
           "heading_text": "Modeling Before, During, and After Implementation",
           "topic_sentence": "In an existing system, we can recover models from the implementation.",
           "id_source": "explicit",
-          "block_index": 22,
+          "block_index": 23,
           "points": []
         }
       ],
@@ -2488,22 +2488,22 @@
             {
               "slug": "representations-of-software-carry-a-carrying-cost",
               "text": "Representations of changing software incur construction and maintenance costs.",
-              "block_index": 22
+              "block_index": 23
             },
             {
               "slug": "organizations-judge-the-carrying-cost-differently",
               "text": "Organizations weigh reusable representations against the cost of skilled judgment during implementation.",
-              "block_index": 23
+              "block_index": 24
             },
             {
               "slug": "the-question-was-where-judgment-is-carried-most-economically",
               "text": "The economic question is where consequential knowledge can be maintained and applied most economically without losing control.",
-              "block_index": 24
+              "block_index": 25
             },
             {
               "slug": "commodity-intelligence-changes-the-tradeoff",
               "text": "Engineers can preserve selected consequential judgments while leaving agents substantial implementation freedom.",
-              "block_index": 29
+              "block_index": 30
             }
           ]
         },
@@ -2513,17 +2513,17 @@
           "heading_text": "Comparing Software Factories",
           "topic_sentence": "If we are to adopt the metaphor of a software factory, we must consider how such factories might be organized.",
           "id_source": "derived",
-          "block_index": 31,
+          "block_index": 32,
           "points": [
             {
               "slug": "four-questions-orient-a-walkthrough",
               "text": "Four questions guide comparison: what the factory produces, what people do, how production is organized, and which product tolerances must be satisfied.",
-              "block_index": 32
+              "block_index": 33
             },
             {
               "slug": "the-four-questions-are-broader-than-mage",
               "text": "A longitudinal case explains development and mechanisms, while public industrial accounts expose variation in the allocation of work, authority, and control.",
-              "block_index": 38
+              "block_index": 39
             }
           ]
         }

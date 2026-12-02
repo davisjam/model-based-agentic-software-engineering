@@ -558,3 +558,36 @@ The native projection check also regenerates chapter-map geometry. Install
 `python3 tools/mage_latex.py sync --check`; this includes the font-metric
 reader used to wrap map labels. CI installs this prerequisite before every
 projection consumer and runs the map regeneration tests at that boundary.
+
+### Canonical definition boxes
+
+Use a Definition box at the substantive introduction of a central recurring concept,
+not at every mention or for every technical term. Keep the defining statement brief
+and retain its examples and qualifications in the surrounding main text. These boxes
+are part of the main argument, not optional Deep Dives. The Modeling and Alignment
+Principles retain their existing emphasis within Key Ideas.
+
+Author in the canonical native manuscript using `bookbox` with kind `Definition`,
+a descriptive title, and a stable `definition-...` label. Precede it with
+`% <!-- box-family: definition -->` and `% mage-box-prefix: Definition —` so the
+web and EPUB projections preserve the same semantic category. PDF, HTML, and EPUB
+use black text and rules on pale gray; short definitions remain together on a page.
+
+Definition headings use one line: **DEFINITION** followed by horizontal space and
+the term, matching inset headings. Do not stack the label above the term.
+
+### Monochrome PDF interior
+
+Physical page 1 (the cover) is the only color exception. The MAGE print palette
+uses neutral black/gray on white; all box families share a light gray fill.
+Cross-references are black italics; numeric citations and URLs remain black and
+clickable. The web edition retains its separate palette.
+
+`tools/pdf_monochrome.py` is a blocking gate in full-book verification and in
+standalone PDF builds, including cached artifacts. It renders every interior
+page in RGB at 144 dpi, including visible annotations, and rejects any pixel
+whose channels differ by more than one 8-bit level (renderer-rounding allowance).
+Failures report physical page numbers and locations. This checks the assembled
+result, including embedded artwork, rather than trusting source color names.
+`tools/test_pdf_monochrome.py` exercises a colored cover, neutral interiors, and
+negative controls for colored text, vectors, raster images, and annotations.

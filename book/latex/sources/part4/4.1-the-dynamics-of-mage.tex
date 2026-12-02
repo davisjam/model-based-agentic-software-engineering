@@ -43,7 +43,12 @@ Active alignment presents a particular danger. In directing agents to satisfy a 
 
 % <!-- index-def: alignment-kernel -->
 
-Before undertaking a transformation, we should identify the properties it must preserve and establish the models and controls needed to protect them. I call this collection of models and controls the \emph{alignment kernel} (\autoref{alignment-kernel}).
+% <!-- box-family: definition -->
+% mage-box-prefix: Definition —
+\begin{bookbox}{Definition}{Alignment kernel}
+\label{definition-alignment-kernel}
+The \emph{alignment kernel} comprises the models and controls that protect the properties an engineering transformation must preserve (\autoref{alignment-kernel}).
+\end{bookbox}
 
 The order is system-dependent. For a conventional information system, behavioral correctness and state management may belong in the initial kernel: later structural changes must preserve what the system does. For an embedded system, resource properties such as latency, memory, or energy may need to enter first. An implementation may contain unusual structure precisely because it satisfies a timing constraint. Asking an agent first to make an implicit state machine explicit could invite a reasonable-looking refactoring that removes those optimizations. If the timing model is already aligned and enforced, the agent remains free to restructure the implementation---but only within the performance envelope that must survive.
 
