@@ -1,128 +1,105 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Hand-authored SVG (not Mermaid), per the self-communicate drawing escape hatch: the figure carries
-     two alignments at once. Pólya's four phases SPAN the six engineering stages (two bands cover two
-     stages each), which is a bracket geometry rather than a graph edge; and the three returns differ in
-     REACH, nested so that the outermost return reopens the problem and the innermost only re-runs the
-     work. A graph auto-layout has no representation for a phase that spans two nodes, and it gives all
-     three returns the same weight, which is the one distinction the figure exists to draw. Palette,
-     stroke weights and type follow the course figure vocabulary (siblings
-     ./engineering-controlled-change.svg,
-     ../../04-performance-and-reliability/figures/reservation-request-state-model.svg). -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 660" width="920" height="660"
+<!-- Hand-authored SVG (not Mermaid), per the self-communicate drawing escape hatch: the figure's
+     argument is that the four returns differ in WHAT THE EVALUATION FOUND, and therefore in how far
+     back they reach, so they are routed in nested lanes whose depth carries that reach. A graph
+     auto-layout gives all four returns the same weight, which is the one distinction the figure
+     exists to draw. Judgment is drawn as a bracket spanning every stage rather than as a stage of its
+     own, because it is exercised throughout. Palette, stroke weights and type follow the course figure
+     vocabulary (siblings ./engineering-controlled-change.svg,
+     ../../04-performance-and-reliability/figures/reservation-request-state-model.svg), set about 30%
+     larger relative to the page than those siblings. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650" width="900" height="650"
      role="img" aria-labelledby="cemTitle cemDesc"
      font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
-  <title id="cemTitle">The common engineering method of Act III: six stages from understanding a problem
-    to evaluating a result, bracketed by Pólya's four phases, with three returns that differ in how far
-    back the evidence reaches</title>
-  <desc id="cemDesc">Six stages run down a column on the right of the figure. UNDERSTAND THE PROBLEM,
-    sub-labeled what decision is actually at stake, leads to MODEL WHAT MATTERS, sub-labeled represent
-    the consequential properties, which leads to EXERCISE ENGINEERING JUDGMENT, sub-labeled choose among
-    the alternatives, which leads to REALIZE A SOLUTION, sub-labeled a person or an agent performs the
-    work, which leads to OBTAIN EVIDENCE, sub-labeled measurement, analysis, test, which leads to
-    EVALUATE THE RESULT, sub-labeled accept, revise, or reject. A column on the left, headed PÓLYA'S
-    PHASES, brackets the stages into four bands: UNDERSTANDING THE PROBLEM covers the first stage;
-    DEVISING A PLAN covers modeling and judgment; CARRYING OUT THE PLAN covers realization; and LOOKING
-    BACK covers evidence and evaluation. Three dashed returns leave EVALUATE THE RESULT and run up the
-    right side in nested lanes, each labeled with what the evaluation found. The innermost returns to
-    REALIZE A SOLUTION, labeled the work was not acceptable. The middle one returns to MODEL WHAT
-    MATTERS, labeled the model was inadequate. The outermost returns to UNDERSTAND THE PROBLEM, labeled
-    the problem was misunderstood. A legend distinguishes the forward sequence from the returns. Closing
-    notes read that every unit of the act followed this method over a different technical subject, and
-    that how much effort each stage deserves is itself an engineering decision.</desc>
+  <title id="cemTitle">A common engineering method: six stages from understanding a problem to
+    evaluating a result, with four returns named by what the evaluation found</title>
+  <desc id="cemDesc">Six stages run down a column. UNDERSTAND THE PROBLEM, sub-labeled identify
+    objectives and consequential properties, leads to MODEL THE SYSTEM, sub-labeled represent the
+    relevant properties, which leads to CHOOSE AN APPROACH, sub-labeled analyze alternatives and their
+    tradeoffs, which leads to REALIZE THE SOLUTION, sub-labeled construct or modify the system, which
+    leads to OBTAIN EVIDENCE, sub-labeled measurement, analysis, testing, which leads to EVALUATE THE
+    RESULT, sub-labeled accept, revise, or reject. A bracket down the left side spans every stage and
+    is labeled ENGINEERING JUDGMENT THROUGHOUT. Four dashed returns leave EVALUATE THE RESULT and run
+    up the right side in nested lanes, each labeled with what the evaluation found. The innermost
+    returns to REALIZE THE SOLUTION, labeled implementation defect. The next returns to CHOOSE AN
+    APPROACH, labeled inadequate design. The next returns to MODEL THE SYSTEM, labeled inadequate
+    model. The outermost returns to UNDERSTAND THE PROBLEM, labeled misunderstood problem. A legend
+    distinguishes the forward sequence from the returns. A closing note reads that how much effort
+    each stage deserves is itself an engineering decision.</desc>
 
   <defs>
-    <marker id="cem-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+    <marker id="cem-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M0,0 L10,5 L0,10 z" fill="#2f5169"/>
     </marker>
-    <marker id="cem-ah-back" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+    <marker id="cem-ah-back" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M0,0 L10,5 L0,10 z" fill="#9a3f12"/>
     </marker>
   </defs>
 
   <!-- solid paper ground so the figure stays legible on the dark theme -->
-  <rect x="0" y="0" width="920" height="660" fill="#fdfcf9"/>
+  <rect x="0" y="0" width="900" height="650" fill="#fdfcf9"/>
 
-  <text x="465" y="30" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5169">A COMMON ENGINEERING METHOD</text>
+  <text x="330" y="40" text-anchor="middle" font-size="23" font-weight="700" fill="#2f5169">A COMMON ENGINEERING METHOD</text>
 
-  <!-- ===== the four phases, bracketing the six stages ===== -->
-  <text x="145" y="56" text-anchor="middle" font-size="12.5" font-weight="700" fill="#8a6a3f">PÓLYA'S PHASES</text>
-  <g fill="#f5efe3" stroke="#8a6a3f" stroke-width="2">
-    <rect x="40" y="70" width="210" height="58" rx="8"/>
-    <rect x="40" y="150" width="210" height="138" rx="8"/>
-    <rect x="40" y="310" width="210" height="58" rx="8"/>
-    <rect x="40" y="390" width="210" height="138" rx="8"/>
-  </g>
-  <g text-anchor="middle" font-size="12.5" font-weight="700" fill="#8a6a3f">
-    <text x="145" y="104">UNDERSTANDING THE PROBLEM</text>
-    <text x="145" y="224">DEVISING A PLAN</text>
-    <text x="145" y="344">CARRYING OUT THE PLAN</text>
-    <text x="145" y="464">LOOKING BACK</text>
-  </g>
-  <g stroke="#8a6a3f" stroke-width="1.5">
-    <line x1="250" y1="99" x2="286" y2="99"/>
-    <line x1="250" y1="219" x2="286" y2="219"/>
-    <line x1="250" y1="339" x2="286" y2="339"/>
-    <line x1="250" y1="459" x2="286" y2="459"/>
-  </g>
+  <!-- ===== judgment spans every stage; it is not a stage ===== -->
+  <path d="M62,76 H46 V548 H62" fill="none" stroke="#8a6a3f" stroke-width="1.5"/>
+  <text transform="rotate(-90 30 312)" x="30" y="312" text-anchor="middle"
+        font-size="15.5" font-weight="700" letter-spacing="0.4" fill="#8a6a3f">ENGINEERING JUDGMENT THROUGHOUT</text>
 
   <!-- ===== the six stages ===== -->
-  <g>
-    <rect x="290" y="70" width="350" height="58" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="465" y="96" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c1917">UNDERSTAND THE PROBLEM</text>
-    <text x="465" y="116" text-anchor="middle" font-size="12.5" fill="#41586c">what decision is actually at stake</text>
+  <g fill="#eef2f6" stroke="#2f5169" stroke-width="2">
+    <rect x="80" y="76" width="500" height="62" rx="8"/>
+    <rect x="80" y="158" width="500" height="62" rx="8"/>
+    <rect x="80" y="240" width="500" height="62" rx="8"/>
+    <rect x="80" y="322" width="500" height="62" rx="8"/>
+    <rect x="80" y="404" width="500" height="62" rx="8"/>
+    <rect x="80" y="486" width="500" height="62" rx="8"/>
+  </g>
 
-    <rect x="290" y="150" width="350" height="58" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="465" y="176" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c1917">MODEL WHAT MATTERS</text>
-    <text x="465" y="196" text-anchor="middle" font-size="12.5" fill="#41586c">represent the consequential properties</text>
-
-    <rect x="290" y="230" width="350" height="58" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="465" y="256" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c1917">EXERCISE ENGINEERING JUDGMENT</text>
-    <text x="465" y="276" text-anchor="middle" font-size="12.5" fill="#41586c">choose among the alternatives</text>
-
-    <rect x="290" y="310" width="350" height="58" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="465" y="336" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c1917">REALIZE A SOLUTION</text>
-    <text x="465" y="356" text-anchor="middle" font-size="12.5" fill="#41586c">a person or an agent performs the work</text>
-
-    <rect x="290" y="390" width="350" height="58" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="465" y="416" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c1917">OBTAIN EVIDENCE</text>
-    <text x="465" y="436" text-anchor="middle" font-size="12.5" fill="#41586c">measurement, analysis, test</text>
-
-    <rect x="290" y="470" width="350" height="58" rx="8" fill="#eef3ee" stroke="#3d6b4a" stroke-width="2.5"/>
-    <text x="465" y="496" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1c1917">EVALUATE THE RESULT</text>
-    <text x="465" y="516" text-anchor="middle" font-size="12.5" fill="#41586c">accept, revise, or reject</text>
+  <g text-anchor="middle" fill="#1c1917" font-size="19" font-weight="700">
+    <text x="330" y="104">UNDERSTAND THE PROBLEM</text>
+    <text x="330" y="186">MODEL THE SYSTEM</text>
+    <text x="330" y="268">CHOOSE AN APPROACH</text>
+    <text x="330" y="350">REALIZE THE SOLUTION</text>
+    <text x="330" y="432">OBTAIN EVIDENCE</text>
+    <text x="330" y="514">EVALUATE THE RESULT</text>
+  </g>
+  <g text-anchor="middle" fill="#41586c" font-size="16.5">
+    <text x="330" y="126">Identify objectives and consequential properties</text>
+    <text x="330" y="208">Represent the relevant properties</text>
+    <text x="330" y="290">Analyze alternatives and their tradeoffs</text>
+    <text x="330" y="372">Construct or modify the system</text>
+    <text x="330" y="454">Measurement, analysis, testing</text>
+    <text x="330" y="536">Accept, revise, or reject</text>
   </g>
 
   <g stroke="#2f5169" stroke-width="2" marker-end="url(#cem-ah)">
-    <line x1="465" y1="128" x2="465" y2="148"/>
-    <line x1="465" y1="208" x2="465" y2="228"/>
-    <line x1="465" y1="288" x2="465" y2="308"/>
-    <line x1="465" y1="368" x2="465" y2="388"/>
-    <line x1="465" y1="448" x2="465" y2="468"/>
+    <line x1="330" y1="138" x2="330" y2="155"/>
+    <line x1="330" y1="220" x2="330" y2="237"/>
+    <line x1="330" y1="302" x2="330" y2="319"/>
+    <line x1="330" y1="384" x2="330" y2="401"/>
+    <line x1="330" y1="466" x2="330" y2="483"/>
   </g>
 
-  <!-- ===== three returns, nested by what the evaluation found ===== -->
-  <g fill="none" stroke="#9a3f12" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#cem-ah-back)">
-    <path d="M640,490 H676 V339 H644"/>
-    <path d="M640,499 H712 V179 H644"/>
-    <path d="M640,508 H748 V99 H644"/>
+  <!-- ===== four returns, nested by how far back the finding reaches ===== -->
+  <g fill="none" stroke="#9a3f12" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#cem-ah-back)">
+    <path d="M580,498 H604 V353 H585"/>
+    <path d="M580,510 H628 V271 H585"/>
+    <path d="M580,522 H652 V189 H585"/>
+    <path d="M580,534 H676 V107 H585"/>
   </g>
-  <g font-size="12" fill="#9a3f12">
-    <text x="762" y="86">the problem was</text>
-    <text x="762" y="102">misunderstood</text>
-    <text x="762" y="200">the model was</text>
-    <text x="762" y="216">inadequate</text>
-    <text x="762" y="360">the work was</text>
-    <text x="762" y="376">not acceptable</text>
+  <g font-size="16.5" fill="#9a3f12">
+    <text x="690" y="113">Misunderstood problem</text>
+    <text x="690" y="195">Inadequate model</text>
+    <text x="690" y="277">Inadequate design</text>
+    <text x="690" y="359">Implementation defect</text>
   </g>
 
   <!-- legend -->
-  <line x1="290" y1="566" x2="328" y2="566" stroke="#2f5169" stroke-width="2" marker-end="url(#cem-ah)"/>
-  <text x="338" y="571" font-size="13" fill="#41586c">sequence</text>
-  <line x1="440" y1="566" x2="478" y2="566" stroke="#9a3f12" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#cem-ah-back)"/>
-  <text x="488" y="571" font-size="13" fill="#41586c">return</text>
+  <line x1="80" y1="584" x2="126" y2="584" stroke="#2f5169" stroke-width="2" marker-end="url(#cem-ah)"/>
+  <text x="136" y="590" font-size="17" fill="#41586c">sequence</text>
+  <line x1="250" y1="584" x2="296" y2="584" stroke="#9a3f12" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#cem-ah-back)"/>
+  <text x="306" y="590" font-size="17" fill="#41586c">return</text>
 
-  <g text-anchor="middle" font-size="13.5" font-style="italic" fill="#57534e">
-    <text x="465" y="614">Every unit of this act followed this method over a different technical subject.</text>
-    <text x="465" y="636">How much effort each stage deserves is itself an engineering decision.</text>
-  </g>
+  <text x="330" y="626" text-anchor="middle" font-size="17" font-style="italic" fill="#57534e">How much effort each stage deserves is itself an engineering decision.</text>
 </svg>

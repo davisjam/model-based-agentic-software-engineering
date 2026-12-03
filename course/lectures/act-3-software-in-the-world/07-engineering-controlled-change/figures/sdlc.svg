@@ -6,8 +6,11 @@
      them through the column, and loses both the activity/question pairing and the nesting. Palette,
      stroke weights and type follow the course figure vocabulary (siblings
      ../../01-compute-environments-and-deployment/figures/ci-cd-pipeline.svg,
-     ../../06-operations-and-sre/figures/operational-engineering.svg). -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 668" width="940" height="668"
+     ../../06-operations-and-sre/figures/operational-engineering.svg), set about 30% larger relative
+     to the page than those siblings because this figure carries the unit's longest labels. The
+     activity column takes 70% of the width, which leaves the returns a gutter wide enough to label at
+     the same size as the rest of the figure; questions wrap to two lines rather than shrink. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 730" width="1000" height="730"
      role="img" aria-labelledby="sdlcTitle sdlcDesc"
      font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
   <title id="sdlcTitle">The software development life cycle as eight engineering activities, each paired
@@ -15,101 +18,107 @@
   <desc id="sdlcDesc">Eight activities run down a single column, each box carrying the activity name on
     the left and the engineering question it answers on the right. REQUIREMENTS asks what problem we
     should solve, and for whom. SPECIFICATION asks what the software must do, and under what conditions.
-    ARCHITECTURE asks what consequential structure the system should have. DESIGN asks how particular
-    obligations should be realized. IMPLEMENTATION asks how we realize the intended behavior. VALIDATION
-    asks what evidence establishes that the system is acceptable. DEPLOYMENT AND OPERATION asks how we
-    establish and maintain acceptable service. EVOLUTION asks how we change the system while preserving
-    its obligations. Solid arrows join each activity to the next. Three dashed feedback returns run up
-    the right side in nested lanes, and the lane depth shows how far each one reaches: a short return
-    from IMPLEMENTATION to DESIGN, labeled realization teaches the design; a longer return from
-    VALIDATION to SPECIFICATION, labeled evidence reopens what must be true; and the outermost return
-    from EVOLUTION to REQUIREMENTS, labeled operation and evolution reopen the problem. A legend
-    distinguishes the forward sequence from the feedback returns. Closing notes read that a process
-    arranges these activities into phases, iterations or a continuous flow, and that the engineering
-    questions remain whichever arrangement is chosen.</desc>
+    ARCHITECTURE asks how the system should be organized. DESIGN asks how particular engineering
+    obligations should be satisfied. IMPLEMENTATION asks how we realize the design. VALIDATION asks what
+    evidence establishes that the system is acceptable. DEPLOYMENT AND OPERATION asks how we establish
+    and maintain acceptable service. EVOLUTION asks how we change the system while preserving its
+    obligations. Solid arrows join each activity to the next. Three dashed feedback returns run up the
+    right side in nested lanes, and the lane depth shows how far each one reaches: a short return from
+    IMPLEMENTATION to DESIGN, labeled implementation reveals design problems; a longer return from
+    VALIDATION to SPECIFICATION, labeled validation reveals specification problems; and the outermost
+    return from EVOLUTION to REQUIREMENTS, labeled experience reveals new requirements. A legend
+    distinguishes the typical progression from the feedback returns.</desc>
 
   <defs>
-    <marker id="sdlc-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+    <marker id="sdlc-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M0,0 L10,5 L0,10 z" fill="#2f5169"/>
     </marker>
-    <marker id="sdlc-ah-back" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+    <marker id="sdlc-ah-back" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="9" markerHeight="9" orient="auto" markerUnits="userSpaceOnUse">
       <path d="M0,0 L10,5 L0,10 z" fill="#9a3f12"/>
     </marker>
   </defs>
 
   <!-- solid paper ground so the figure stays legible on the dark theme -->
-  <rect x="0" y="0" width="940" height="668" fill="#fdfcf9"/>
+  <rect x="0" y="0" width="1000" height="730" fill="#fdfcf9"/>
 
-  <text x="350" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5169">THE SOFTWARE DEVELOPMENT LIFE CYCLE</text>
+  <text x="378" y="38" text-anchor="middle" font-size="23" font-weight="700" fill="#2f5169">THE SOFTWARE DEVELOPMENT LIFE CYCLE</text>
 
   <!-- ===== the eight activities, each with the question it answers ===== -->
-  <g>
-    <rect x="40" y="64" width="620" height="44" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="58" y="92" font-size="13.5" font-weight="700" fill="#1c1917">REQUIREMENTS</text>
-    <text x="272" y="92" font-size="12.5" fill="#41586c">What problem should we solve, and for whom?</text>
+  <g fill="#eef2f6" stroke="#2f5169" stroke-width="2">
+    <rect x="28" y="64" width="700" height="58" rx="8"/>
+    <rect x="28" y="142" width="700" height="58" rx="8"/>
+    <rect x="28" y="220" width="700" height="58" rx="8"/>
+    <rect x="28" y="298" width="700" height="58" rx="8"/>
+    <rect x="28" y="376" width="700" height="58" rx="8"/>
+    <rect x="28" y="454" width="700" height="58" rx="8"/>
+    <rect x="28" y="532" width="700" height="58" rx="8"/>
+    <rect x="28" y="610" width="700" height="58" rx="8"/>
+  </g>
 
-    <rect x="40" y="128" width="620" height="44" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="58" y="156" font-size="13.5" font-weight="700" fill="#1c1917">SPECIFICATION</text>
-    <text x="272" y="156" font-size="12.5" fill="#41586c">What must the software do, and under what conditions?</text>
+  <g font-size="18.5" font-weight="700" fill="#1c1917">
+    <text x="46" y="100">REQUIREMENTS</text>
+    <text x="46" y="178">SPECIFICATION</text>
+    <text x="46" y="256">ARCHITECTURE</text>
+    <text x="46" y="334">DESIGN</text>
+    <text x="46" y="412">IMPLEMENTATION</text>
+    <text x="46" y="490">VALIDATION</text>
+    <text x="46" y="568">DEPLOYMENT AND OPERATION</text>
+    <text x="46" y="646">EVOLUTION</text>
+  </g>
 
-    <rect x="40" y="192" width="620" height="44" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="58" y="220" font-size="13.5" font-weight="700" fill="#1c1917">ARCHITECTURE</text>
-    <text x="272" y="220" font-size="12.5" fill="#41586c">What consequential structure should the system have?</text>
+  <g font-size="17" fill="#41586c">
+    <text x="326" y="99">What problem should we solve, and for whom?</text>
 
-    <rect x="40" y="256" width="620" height="44" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="58" y="284" font-size="13.5" font-weight="700" fill="#1c1917">DESIGN</text>
-    <text x="272" y="284" font-size="12.5" fill="#41586c">How should particular obligations be realized?</text>
+    <text x="326" y="166">What must the software do, and under</text>
+    <text x="326" y="188">what conditions?</text>
 
-    <rect x="40" y="320" width="620" height="44" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="58" y="348" font-size="13.5" font-weight="700" fill="#1c1917">IMPLEMENTATION</text>
-    <text x="272" y="348" font-size="12.5" fill="#41586c">How do we realize the intended behavior?</text>
+    <text x="326" y="255">How should the system be organized?</text>
 
-    <rect x="40" y="384" width="620" height="44" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="58" y="412" font-size="13.5" font-weight="700" fill="#1c1917">VALIDATION</text>
-    <text x="272" y="412" font-size="12.5" fill="#41586c">What evidence establishes that the system is acceptable?</text>
+    <text x="326" y="322">How should particular engineering</text>
+    <text x="326" y="344">obligations be satisfied?</text>
 
-    <rect x="40" y="448" width="620" height="44" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-    <text x="58" y="476" font-size="13.5" font-weight="700" fill="#1c1917">DEPLOYMENT AND OPERATION</text>
-    <text x="272" y="476" font-size="12.5" fill="#41586c">How do we establish and maintain acceptable service?</text>
+    <text x="326" y="411">How do we realize the design?</text>
 
-    <rect x="40" y="512" width="620" height="44" rx="8" fill="#eef3ee" stroke="#3d6b4a" stroke-width="2.5"/>
-    <text x="58" y="540" font-size="13.5" font-weight="700" fill="#1c1917">EVOLUTION</text>
-    <text x="272" y="540" font-size="12.5" fill="#41586c">How do we change the system while preserving its obligations?</text>
+    <text x="326" y="478">What evidence establishes that the</text>
+    <text x="326" y="500">system is acceptable?</text>
+
+    <text x="326" y="556">How do we establish and maintain</text>
+    <text x="326" y="578">acceptable service?</text>
+
+    <text x="326" y="634">How do we change the system while</text>
+    <text x="326" y="656">preserving its obligations?</text>
   </g>
 
   <g stroke="#2f5169" stroke-width="2" marker-end="url(#sdlc-ah)">
-    <line x1="350" y1="108" x2="350" y2="126"/>
-    <line x1="350" y1="172" x2="350" y2="190"/>
-    <line x1="350" y1="236" x2="350" y2="254"/>
-    <line x1="350" y1="300" x2="350" y2="318"/>
-    <line x1="350" y1="364" x2="350" y2="382"/>
-    <line x1="350" y1="428" x2="350" y2="446"/>
-    <line x1="350" y1="492" x2="350" y2="510"/>
+    <line x1="378" y1="122" x2="378" y2="139"/>
+    <line x1="378" y1="200" x2="378" y2="217"/>
+    <line x1="378" y1="278" x2="378" y2="295"/>
+    <line x1="378" y1="356" x2="378" y2="373"/>
+    <line x1="378" y1="434" x2="378" y2="451"/>
+    <line x1="378" y1="512" x2="378" y2="529"/>
+    <line x1="378" y1="590" x2="378" y2="607"/>
   </g>
 
   <!-- ===== three feedback returns, nested by how far back they reach ===== -->
-  <g fill="none" stroke="#9a3f12" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#sdlc-ah-back)">
-    <path d="M660,338 H684 V278 H664"/>
-    <path d="M660,410 H712 V150 H664"/>
-    <path d="M660,534 H740 V86 H664"/>
+  <g fill="none" stroke="#9a3f12" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#sdlc-ah-back)">
+    <path d="M728,405 H752 V327 H733"/>
+    <path d="M728,483 H776 V171 H733"/>
+    <path d="M728,639 H800 V93 H733"/>
   </g>
-  <g font-size="12" fill="#9a3f12">
-    <text x="754" y="106">operation and evolution</text>
-    <text x="754" y="122">reopen the problem</text>
-    <text x="754" y="200">evidence reopens</text>
-    <text x="754" y="216">what must be true</text>
-    <text x="754" y="300">realization teaches</text>
-    <text x="754" y="316">the design</text>
+  <g font-size="16.5" fill="#9a3f12">
+    <text x="812" y="85">Experience reveals</text>
+    <text x="812" y="107">new requirements</text>
+
+    <text x="812" y="163">Validation reveals</text>
+    <text x="812" y="185">specification problems</text>
+
+    <text x="812" y="319">Implementation reveals</text>
+    <text x="812" y="341">design problems</text>
   </g>
 
   <!-- legend -->
-  <line x1="40" y1="592" x2="78" y2="592" stroke="#2f5169" stroke-width="2" marker-end="url(#sdlc-ah)"/>
-  <text x="88" y="597" font-size="13" fill="#41586c">sequence</text>
-  <line x1="190" y1="592" x2="228" y2="592" stroke="#9a3f12" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#sdlc-ah-back)"/>
-  <text x="238" y="597" font-size="13" fill="#41586c">feedback</text>
-
-  <g text-anchor="middle" font-size="13.5" font-style="italic" fill="#57534e">
-    <text x="350" y="630">A process arranges these activities into phases, into short iterations, or into a continuous flow.</text>
-    <text x="350" y="652">The engineering questions remain whichever arrangement is chosen.</text>
-  </g>
+  <line x1="28" y1="702" x2="74" y2="702" stroke="#2f5169" stroke-width="2" marker-end="url(#sdlc-ah)"/>
+  <text x="84" y="708" font-size="17" fill="#41586c">typical progression</text>
+  <line x1="310" y1="702" x2="356" y2="702" stroke="#9a3f12" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#sdlc-ah-back)"/>
+  <text x="366" y="708" font-size="17" fill="#41586c">feedback</text>
 </svg>
