@@ -8,8 +8,8 @@ readings:
     - heading: Performance
       items:
         - cite: davis2026mage
-          locator: 'chap. 4, §§4.1–4.2'
-          annotation: '**Modeling and improving a real system.** {mage:4.1} and {mage:4.2} Davis, 2026. The DocAble performance episode follows a memory failure through changes in representation, execution, and resource models. Notice how a performance obligation becomes a model against which candidate implementations can be evaluated, and how active alignment differs from preserving the established property during subsequent changes.'
+          locator: 'chap. 4, §4.2'
+          annotation: '**Modeling and improving performance.** {mage:4.2} Davis, 2026. The DocAble performance episode follows a memory failure through changes in representation, execution, and resource models. Consider how the engineer uses models to predict performance, measurements to evaluate those predictions, and controls to preserve established performance properties during subsequent changes. Read §4.1 as optional background if you have not already.'
         - cite: yanacek_backlogs
           annotation: '**Understanding queues and overload.** Yanacek, ["Avoiding Insurmountable Queue Backlogs"](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/), Amazon Builders'' Library. Queues absorb bursts, but sustained arrivals above capacity can produce a backlog that is no longer useful to serve. As you read, look for the engineering decisions behind bounded queues and overload protection. When is rejecting work preferable to accepting work that will time out?'
         - cite: gregg_use_method
@@ -20,6 +20,12 @@ readings:
           annotation: '**Measuring one level deeper.** Ousterhout, "Always Measure One Level Deeper" (2018). An aggregate measurement identifies a symptom but often not the mechanism worth changing. Consider the DocAble case: peak memory was observed, and media residency explained it.'
     - heading: Reliability
       items:
+        - cite: davis2026mage
+          locator: 'chap. 3, §3.2.2 and §3.2.3'
+          annotation: '**Modeling failures and engineering reliability.** Davis, 2026, "Testing Failure Responses", "Testing the Governance Machinery", and "Choosing Mechanisms". These sections examine how failure models can guide fault injection, how engineers can evaluate recovery mechanisms, and how they can test the adequacy of their own validation machinery. Consider how the failure modes identified through FMEA could inform both the design of your system and the tests used to evaluate it.'
+        - cite: davis2026mage
+          locator: 'appendices A.8 and A.9'
+          annotation: '**Optional further reading.** Davis, 2026, "Job Ownership and Recovery" and "Resource Models and Execution Design". More advanced, construction-oriented treatments of job recovery and of resource and execution machinery. Worth your time if you are drawn to distributed systems or infrastructure engineering.'
         - cite: stamatelatos2002faulttree
           locator: '§2.3, §2.4, and §§3.1–3.4'
           annotation: '**Two directions for failure analysis.** Stamatelatos et al., [*Fault Tree Handbook with Aerospace Applications*, Version 1.1](https://www.mwftr.com/CS2/Fault%20Tree%20Handbook_NASA.pdf) (NASA, 2002). Read only §2.3 ("Inductive Methods," and within it "Failure Mode and Effect Analysis"), §2.4 ("Comparison of FTA with Inductive Methods"), and §§3.1–3.4 ("Fault Tree Analysis," with its steps, paradigm, boundaries, and top event). Those are printed pages 12–20 and 22–25; the PDF page numbers differ because of the front matter. The handbook covers both analyses, so no second source is needed. Compare the component-up and system-down questions, and consider how each analysis depends on an architecture model. The later chapters on quantitative probability calculations are not assigned.'
