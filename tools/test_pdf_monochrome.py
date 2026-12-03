@@ -1,6 +1,8 @@
 """Positive and negative controls for the rendered-color publication gate."""
 import tempfile
 import unittest
+from types import SimpleNamespace
+from unittest.mock import patch
 from pathlib import Path
 import fitz
 from pdf_monochrome import inspect_monochrome, assert_monochrome
@@ -31,6 +33,21 @@ class MonochromeTests(unittest.TestCase):
         self.fixture(lambda page: page.insert_text((5, 70), '[144]', color=(.6, .25, .07)))
         with self.assertRaisesRegex(RuntimeError, 'p2:'):
             assert_monochrome(self.path)
+
+    def test_ci_grayscale_compositing_rounding_passes(self):
+        self.fixture(lambda page: None)
+        # Observed RGB from DeviceGray artwork in the frozen CI build. Model the
+        # renderer output because its exact rounding varies by MuPDF version.
+        pix = SimpleNamespace(width=1, height=1, samples=bytes((134, 136, 134)))
+        with patch.object(fitz.Page, 'get_pixmap', return_value=pix):
+            self.assertEqual(inspect_monochrome(self.path), [])
+
+    def test_tint_just_outside_rounding_tolerance_fails(self):
+        pix = fitz.Pixmap(fitz.csRGB, fitz.IRect(0, 0, 5, 5), False)
+        pix.clear_with(0)
+        pix.set_pixel(2, 2, (100, 103, 100))
+        self.fixture(lambda page: page.insert_image((5, 60, 30, 85), pixmap=pix))
+        self.assertEqual(len(inspect_monochrome(self.path)), 1)
 
     def test_colored_vector_fails(self):
         self.fixture(lambda page: page.draw_line((5, 65), (90, 65), color=(.5, .4, .7)))

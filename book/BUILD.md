@@ -586,7 +586,10 @@ clickable. The web edition retains its separate palette.
 `tools/pdf_monochrome.py` is a blocking gate in full-book verification and in
 standalone PDF builds, including cached artifacts. It renders every interior
 page in RGB at 144 dpi, including visible annotations, and rejects any pixel
-whose channels differ by more than one 8-bit level (renderer-rounding allowance).
+whose channels differ by more than two 8-bit levels. This narrow rounding allowance
+accounts for MuPDF color management of grayscale transparency groups in the CI
+TeX output; a three-level tint fails, as do colored text, vectors, images, and
+annotations. ICC handling remains enabled, and there is no colored-pixel quota.
 Failures report physical page numbers and locations. This checks the assembled
 result, including embedded artwork, rather than trusting source color names.
 `tools/test_pdf_monochrome.py` exercises a colored cover, neutral interiors, and
