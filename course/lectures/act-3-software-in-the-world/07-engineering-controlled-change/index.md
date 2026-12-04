@@ -163,6 +163,8 @@ Full-stack engineering describes breadth across implementation layers, from the 
 
 As agents become more capable of performing this work, individual engineers may increasingly take responsibility for entire software systems. A full-system engineer can take a product concept and work through its requirements, architecture, design, implementation, validation, deployment, operation, and evolution. This requires reasoning about properties that span the system, including security, performance, reliability, and regulatory obligations.
 
+![Two kinds of engineering breadth. Full-stack engineering spans the implementation layers of one feature, from user interface through application, data, infrastructure and deployment. Full-system engineering spans the engineering activities of a whole product, from requirements and obligations through architecture, implementation and validation, deployment and operation, to evolution. The two are different directions of breadth rather than more and less of the same thing.](figures/full-system-engineering.svg)
+
 Full-system engineering builds on the technical breadth associated with full-stack engineering. Engineers need sufficient understanding of the underlying technologies to direct delegated work, evaluate its results, and recognize when intervention is necessary.
 
 As delegation becomes more effective, the scope of engineering responsibility that an individual can assume may continue to expand. Work that previously required a team may become feasible for one engineer supported by agents and appropriate engineering infrastructure.
