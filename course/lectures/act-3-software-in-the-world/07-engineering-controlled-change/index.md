@@ -23,7 +23,7 @@ instructor_materials: []
 student_materials: []
 assignments: []
 instructor_notes: ""
-status: draft
+status: ready
 materials:
   - title: "Lecture slides — Course in Review: Engineering Controlled Change"
     src: 3-7-Engineering-Controlled-Change.pptx
@@ -67,7 +67,7 @@ Throughout the life cycle, engineers use measurements and models to inform their
 
 *If you began the semester project again tomorrow, what would you do differently in its first two weeks?*
 
-In reflecting on your project, distinguish ordinary engineering work from avoidable rework. A specification may appropriately leave decisions to be made during implementation. An ambiguity or inconsistency, by contrast, may require previously completed work to be redone. Implementation may also reveal information that could not reasonably have been obtained earlier. These situations warrant different engineering responses.
+In reflecting on your project, distinguish ordinary engineering work from avoidable rework. A specification may appropriately leave decisions to be made during implementation. An ambiguity or inconsistency, by contrast, may require previously completed work to be redone. Implementation may also reveal information that could not reasonably have been obtained earlier. Additional specification is worthwhile when it prevents expensive rework. Other decisions can be deferred until implementation, and some uncertainties are best resolved through experimentation.
 
 ## Act II: Engineering with Agents
 
@@ -78,6 +78,8 @@ Delegation, and the judgment required to delegate effectively, are becoming part
 - **Agents and delegation.** Engineers establish the objectives, context, constraints, and authority under which agents work. They determine which decisions to delegate and what evidence is needed to evaluate the results.
 - **Modeling.** Engineering models make knowledge and intent explicit so that people and agents can reason about a system. Engineers specify the obligations that matter while deliberately preserving degrees of freedom.
 - **Alignment and governance.** Engineers establish mechanisms that enforce selected obligations. Active alignment establishes desired properties; passive alignment preserves them during subsequent changes.
+
+Engineering models can both communicate intent and support validation. A state machine can guide implementation and provide a basis for checking execution traces. An architectural model can guide the organization of components and provide a basis for analyzing their interactions.
 
 ![The engineer delegates work into an engineering environment where an agent may perform any of five activities, and evidence returns for decision.](figures/delegated-engineering.svg)
 
@@ -110,12 +112,15 @@ Throughout Act III we examined the same campus room reservation service from dif
 
 ![Six engineering models, each describing selected properties of one reservation service, every connection carrying the same relationship.](figures/models-of-one-system.svg)
 
+Some engineering questions require information from several models. A security analysis, for example, may draw on the data model to identify sensitive information, the architectural model to determine which components can access it, and the deployment model to establish which interfaces are externally accessible.
+
 Consider a new requirement: students may reserve a room for a recurring weekly meeting. Introducing recurring reservations affects several engineering properties of the system.
 
 - **Data.** How should recurring reservations be represented, and how can the system prevent overlapping reservations?
 - **Architecture.** Which component should own recurrence rules, and which should detect conflicts?
 - **Performance.** How does the cost of conflict detection grow with the number of occurrences in a series?
 - **Security.** Who may create, modify, or cancel a series or an individual occurrence?
+- **Deployment.** Does the change require a data migration or a coordinated release?
 - **Operations.** What evidence would reveal incorrectly accepted or rejected reservations in production?
 
 Not every change requires revisiting every model. Engineers identify the properties that a proposed change could affect and determine which models, analyses, and validation activities are warranted.
@@ -132,6 +137,8 @@ Software engineering involves making changes while preserving the properties tha
 
 Engineering work can also improve our capacity to undertake subsequent engineering work. Specifications preserve knowledge about obligations. Architectural models support change-impact analysis. Regression tests detect recurring defects, and deployment gates enforce release policies. Runbooks preserve knowledge about operating the system.
 
+When a failure occurs, engineers can examine the engineering environment that permitted it and determine whether additional models, obligations, measurements, or controls would reduce the likelihood of recurrence. We called this process governance conversion.
+
 We studied technical debt as a consequence of decisions that make future engineering more expensive. Engineering capital describes investments that make future engineering less expensive or less uncertain. Both can accumulate as a system evolves.
 
 Like the software itself, engineering capital requires maintenance. Models can become inaccurate, tests can become obsolete, and controls can interfere with one another. Engineers must judge which investments remain worthwhile.
@@ -140,7 +147,7 @@ Like the software itself, engineering capital requires maintenance. Models can b
 
 ## The changing profession
 
-Technological advances have repeatedly changed the organization of software engineering. Compilers removed the need to write machine instructions. Libraries and frameworks made existing implementations reusable. Cloud platforms made sophisticated execution environments available without requiring every organization to build its own infrastructure.
+Technological advances have repeatedly changed the organization of software engineering. Compilers removed the need to write machine instructions. Libraries and frameworks made existing implementations reusable. Cloud platforms made sophisticated execution environments available without requiring every organization to build its own infrastructure. Agents are making another capability available as a commodity: machine reasoning.
 
 Agents can participate in requirements analysis, design, implementation, validation, and operational diagnosis. As the costs of these activities change, organizations will reconsider how they allocate engineering effort. Inexpensive implementation may justify greater investment in architectural modeling, validation, or engineering automation. As agents become more capable, the costs of those activities may decline as well.
 
@@ -150,15 +157,19 @@ Engineering organizations may also reconsider their division of labor. An indivi
 
 *As agents become more capable, how would you reorganize the work of an engineering team? Which decisions would you delegate, and how would you retain sufficient control over the resulting system?*
 
-### Full-system engineering
+### From full-stack to full-system engineering
 
-Full-stack engineering describes the ability to realize software behavior across implementation layers, from the user interface through application logic, data management, and infrastructure.
+Full-stack engineering describes breadth across implementation layers, from the user interface through application logic, data management, and infrastructure. A full-stack engineer can take responsibility for realizing a feature across these layers.
 
-As agents become more capable of performing this work, individual engineers may increasingly assume responsibility for entire software systems. Full-system engineering requires reasoning across the engineering activities involved in creating, deploying, operating, and evolving a product, as well as across technical concerns such as security, performance, and reliability.
+As agents become more capable of performing this work, individual engineers may increasingly take responsibility for entire software systems. A full-system engineer can take a product concept and work through its requirements, architecture, design, implementation, validation, deployment, operation, and evolution. This requires reasoning about properties that span the system, including security, performance, reliability, and regulatory obligations.
 
-This broader scope of responsibility does not eliminate the need for technical expertise. Engineers need sufficient understanding of the underlying technologies to direct delegated work, evaluate its results, and recognize when intervention is necessary.
+Full-system engineering builds on the technical breadth associated with full-stack engineering. Engineers need sufficient understanding of the underlying technologies to direct delegated work, evaluate its results, and recognize when intervention is necessary.
 
-Distinguish the capability to perform an activity, the authority to make a decision, and the responsibility for its consequences. Those distinctions will remain useful as the capabilities of our tools change.
+As delegation becomes more effective, the scope of engineering responsibility that an individual can assume may continue to expand. Work that previously required a team may become feasible for one engineer supported by agents and appropriate engineering infrastructure.
+
+The breadth of this course was intended to prepare you for this kind of engineering work. We studied the engineering activities in Act I, how to delegate them in Act II, and the technical concerns of software systems in Act III.
+
+*What additional expertise would you need to take engineering responsibility for an entire product?*
 
 ## Careers in software engineering
 
@@ -170,15 +181,17 @@ Many engineering organizations distinguish a technical path from a managerial on
 
 ![A shared early trunk forks into a technical and a management ladder of equal height, joined by a lateral move between the two paths.](figures/engineering-career-paths.svg)
 
-On the technical path, engineers progress through senior, staff, principal, and distinguished positions. Responsibilities expand from individual components to architectural decisions, cross-system technical problems, engineering practice, and technical leadership.
+On the technical path, engineers progress through senior, staff, principal, and distinguished positions. Responsibilities expand from individual components to architectural decisions, cross-system technical problems, engineering practice, and technical leadership. Some organizations employ distinguished engineers and technical fellows whose responsibilities include assessing new technologies for their engineering and commercial value.
 
 On the managerial path, engineers become engineering managers, directors, and executives. Responsibilities increasingly concern people, organizational capability, resource allocation, coordination, and engineering strategy.
 
-Both paths require engineering judgment. Technical leaders make decisions affecting increasingly large portions of a system. Engineering managers organize the people, resources, and processes through which those decisions are made and carried out. Engineers may move between these paths during their careers, and titles and responsibilities vary among organizations.
+Technical leaders increase their contribution by applying technical expertise to problems of increasing scope, from individual components to products, portfolios of products, and the technological direction of an organization. Engineering managers increase their contribution by improving the effectiveness of progressively larger groups of engineers.
+
+Engineers may choose to remain at a particular level of responsibility. Movement between the technical and managerial paths is possible, although it may become more difficult as the expertise required by the two paths diverges. Titles and responsibilities vary among organizations.
 
 ### Developing engineering judgment
 
-Junior engineers have traditionally developed expertise through implementation, investigation, code review, and participation in engineering decisions. As routine implementation is increasingly delegated to agents, engineers and their employers must consider how to preserve these opportunities for learning.
+Junior engineers have traditionally developed expertise through implementation, investigation, code review, and participation in engineering decisions. As routine implementation is increasingly delegated to agents, engineering organizations face two distinct problems: how junior engineers can contribute productively today, and how they can acquire the expertise required to become senior engineers.
 
 Delegation can help an engineer investigate more alternatives, conduct more experiments, and encounter more technical problems. It can also allow an engineer to complete work without acquiring the understanding that would support greater responsibility in the future.
 
@@ -225,13 +238,17 @@ A master's degree can provide depth in one or more of these areas. Research-orie
 
 Expertise in operating systems helps an engineer reason about isolation and resource constraints. Expertise in distributed systems helps an engineer reason about consistency and recovery. Expertise in formal verification provides techniques for establishing properties that testing alone may not establish. Such technical depth complements the broad engineering perspective developed in this course.
 
-Graduate study is not the only means of acquiring depth. Engineers read books and technical papers, attend technical seminars, and experiment with emerging technologies to establish what those technologies can and cannot do. Senior engineers are commonly expected to do this as part of their work, and some organizations employ distinguished engineers and technical fellows whose responsibilities include assessing new technologies for their engineering and commercial value. These activities are more useful when conducted on a regular schedule than when undertaken only as a particular problem requires.
+Graduate study is not the only means of acquiring technical depth. Engineers read books and technical papers, attend seminars and conferences, and experiment with emerging technologies. Make time for these activities as part of your professional work, rather than undertaking them only when a particular problem requires additional knowledge.
+
+> Software engineers shall participate in lifelong learning regarding the practice of their profession and shall promote an ethical approach to the practice of the profession.
+>
+> — ACM/IEEE-CS Software Engineering Code of Ethics and Professional Practice, Principle 8: Self
 
 *Which engineering problems did you find most interesting this semester, and what additional technical knowledge would help you address them?*
 
 ## Closing questions
 
-Bring your semester project, and consider these questions in light of it.
+Engineers occupy a position of trust because the people who depend on their work often cannot evaluate it independently. As you enter the profession, distinguish your capability to perform an activity, your authority to make a decision, and your responsibility for its consequences.
 
 1. How has your understanding of software engineering changed this semester?
 2. What would you do differently if you were beginning your semester project again?
