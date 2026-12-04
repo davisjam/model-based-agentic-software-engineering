@@ -45,6 +45,10 @@ Recall our definitions of software, software engineering, and engineering.
 
 > **Engineering.** Engineering is the discipline of exercising informed control over consequential systems and accepting responsibility for their outcomes. Engineers need not personally perform every act required to realize a system. They must retain sufficient command to understand and direct it, evaluate the evidence for its consequential properties, recognize when its assumptions fail, and intervene when necessary. They remain answerable for the consequential decisions made under their authority.
 
+Software is distinctive among engineering media in the ease with which it can be changed. We therefore often allocate to software the responsibilities we expect to change, such as business rules, regulatory obligations, and user requirements. The ease of modifying software creates a corresponding need to manage its evolution.
+
+Over the life of a software system, knowledge of its original design may dissipate, its architecture may deteriorate, and its obligations may become increasingly difficult to establish. Software engineering seeks to maintain informed control throughout this evolution.
+
 The distinction between engineering and realization is common across engineering disciplines. The engineering of a bridge involves decisions about its structure, materials, loads, and safety, independently of how the concrete is poured. Similarly, the engineering of a software system involves decisions about its behavior, architecture, operating conditions, and acceptable risks, independently of how the code is written.
 
 Engineers may participate directly in realization, and doing so can inform their engineering decisions. The exercise of engineering judgment and the responsibility for those decisions are distinct from the means of realization.
@@ -62,6 +66,8 @@ Waterfall, iterative development, and continuous delivery organize these activit
 Throughout the life cycle, engineers use measurements and models to inform their decisions. Engineering judgment is required to determine which properties matter, how to represent them, and what evidence is sufficient.
 
 *If you began the semester project again tomorrow, what would you do differently in its first two weeks?*
+
+In reflecting on your project, distinguish ordinary engineering work from avoidable rework. A specification may appropriately leave decisions to be made during implementation. An ambiguity or inconsistency, by contrast, may require previously completed work to be redone. Implementation may also reveal information that could not reasonably have been obtained earlier. These situations warrant different engineering responses.
 
 ## Act II: Engineering with Agents
 
@@ -144,6 +150,14 @@ Engineering organizations may also reconsider their division of labor. An indivi
 
 *As agents become more capable, how would you reorganize the work of an engineering team? Which decisions would you delegate, and how would you retain sufficient control over the resulting system?*
 
+### Full-system engineering
+
+Full-stack engineering describes the ability to realize software behavior across implementation layers, from the user interface through application logic, data management, and infrastructure.
+
+As agents become more capable of performing this work, individual engineers may increasingly assume responsibility for entire software systems. Full-system engineering requires reasoning across the engineering activities involved in creating, deploying, operating, and evolving a product, as well as across technical concerns such as security, performance, and reliability.
+
+This broader scope of responsibility does not eliminate the need for technical expertise. Engineers need sufficient understanding of the underlying technologies to direct delegated work, evaluate its results, and recognize when intervention is necessary.
+
 Distinguish the capability to perform an activity, the authority to make a decision, and the responsibility for its consequences. Those distinctions will remain useful as the capabilities of our tools change.
 
 ## Careers in software engineering
@@ -161,6 +175,14 @@ On the technical path, engineers progress through senior, staff, principal, and 
 On the managerial path, engineers become engineering managers, directors, and executives. Responsibilities increasingly concern people, organizational capability, resource allocation, coordination, and engineering strategy.
 
 Both paths require engineering judgment. Technical leaders make decisions affecting increasingly large portions of a system. Engineering managers organize the people, resources, and processes through which those decisions are made and carried out. Engineers may move between these paths during their careers, and titles and responsibilities vary among organizations.
+
+### Developing engineering judgment
+
+Junior engineers have traditionally developed expertise through implementation, investigation, code review, and participation in engineering decisions. As routine implementation is increasingly delegated to agents, engineers and their employers must consider how to preserve these opportunities for learning.
+
+Delegation can help an engineer investigate more alternatives, conduct more experiments, and encounter more technical problems. It can also allow an engineer to complete work without acquiring the understanding that would support greater responsibility in the future.
+
+*How did your use of agents this semester affect the engineering expertise you developed?*
 
 ### Roles and specializations
 
@@ -182,7 +204,7 @@ The activities studied in this course also correspond to professional specializa
 
 These roles overlap. A small organization may expect one engineer to cover many of them; a large one may staff specialized teams. The distinctions are directions for developing expertise rather than rigid professional categories.
 
-## Further study
+## Continuing professional education
 
 Software engineering draws on many areas of computer engineering and computer science. The engineering decisions we studied often require deeper technical knowledge than we could develop in a single course. Graduate study is one way to acquire that knowledge.
 
@@ -202,6 +224,8 @@ Software engineering draws on many areas of computer engineering and computer sc
 A master's degree can provide depth in one or more of these areas. Research-oriented graduate study offers the chance to investigate problems for which established engineering methods are inadequate or unavailable.
 
 Expertise in operating systems helps an engineer reason about isolation and resource constraints. Expertise in distributed systems helps an engineer reason about consistency and recovery. Expertise in formal verification provides techniques for establishing properties that testing alone may not establish. Such technical depth complements the broad engineering perspective developed in this course.
+
+Graduate study is not the only means of acquiring depth. Engineers read books and technical papers, attend technical seminars, and experiment with emerging technologies to establish what those technologies can and cannot do. Senior engineers are commonly expected to do this as part of their work, and some organizations employ distinguished engineers and technical fellows whose responsibilities include assessing new technologies for their engineering and commercial value. These activities are more useful when conducted on a regular schedule than when undertaken only as a particular problem requires.
 
 *Which engineering problems did you find most interesting this semester, and what additional technical knowledge would help you address them?*
 
