@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Hand-authored SVG (not Mermaid), per the self-communicate drawing escape hatch: the whole reading
+     depends on TWO COLUMNS OF EQUAL HEIGHT sitting side by side, because the claim is that one breadth
+     is not the other. A graph auto-layout has no notion of two independent stacks held at matched
+     heights, and it has nowhere to put the cross-cutting rail, which annotates the right-hand column
+     as a whole rather than any node in it. Extracted from the lecture slide "From full-stack to
+     full-system engineering" so the lander and the deck carry one drawing rather than two. Palette,
+     stroke weights and type follow the course figure vocabulary (siblings ./engineering-career-paths.svg,
+     ./models-of-one-system.svg). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" width="1000" height="620"
+     role="img" aria-labelledby="fseTitle fseDesc"
+     font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
+  <title id="fseTitle">Full-stack engineering is breadth across implementation layers; full-system
+    engineering is breadth across engineering activities</title>
+  <desc id="fseDesc">Two columns of equal height stand side by side. The left column is headed
+    FULL-STACK, sub-labeled breadth across implementation layers, and holds five stacked boxes: User
+    interface, Application, Data, Infrastructure, Deployment. Beneath it a bold line reads: Realize a
+    feature across the stack. The right column is headed FULL-SYSTEM, sub-labeled breadth across
+    engineering activities, and holds five boxes joined by downward arrows: Requirements and
+    obligations, Architecture and design, Implementation and validation, Deployment and operation,
+    Evolution. Beneath it a bold line reads: Engineer and sustain an entire product. To the right of
+    the second column a vertical rail labeled CROSS-CUTTING lists security, performance, reliability
+    and regulatory obligations, and ticks against every one of the five activities. A closing note
+    reads that full-system engineering includes implementation where necessary, and that its breadth
+    extends in a different direction rather than replacing the breadth below it.</desc>
+
+  <defs>
+    <marker id="fse-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2f5169"/>
+    </marker>
+  </defs>
+
+  <!-- solid paper ground so the figure stays legible on the dark theme -->
+  <rect x="0" y="0" width="1000" height="620" fill="#fdfcf9"/>
+
+  <text x="500" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5169">TWO KINDS OF ENGINEERING BREADTH</text>
+
+  <!-- ===== left column: breadth across implementation layers ===== -->
+  <text x="200" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#2f5169">FULL-STACK</text>
+  <text x="200" y="110" text-anchor="middle" font-size="13" fill="#41586c">breadth across implementation layers</text>
+
+  <g fill="#eef2f6" stroke="#2f5169" stroke-width="2">
+    <rect x="60" y="150" width="280" height="52" rx="7"/>
+    <rect x="60" y="220" width="280" height="52" rx="7"/>
+    <rect x="60" y="290" width="280" height="52" rx="7"/>
+    <rect x="60" y="360" width="280" height="52" rx="7"/>
+    <rect x="60" y="430" width="280" height="52" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="15" fill="#1c1917">
+    <text x="200" y="182">User interface</text>
+    <text x="200" y="252">Application</text>
+    <text x="200" y="322">Data</text>
+    <text x="200" y="392">Infrastructure</text>
+    <text x="200" y="462">Deployment</text>
+  </g>
+
+  <text x="200" y="528" text-anchor="middle" font-size="16" font-weight="700" fill="#1c1917">Realize a feature</text>
+  <text x="200" y="550" text-anchor="middle" font-size="16" font-weight="700" fill="#1c1917">across the stack</text>
+
+  <!-- ===== right column: breadth across engineering activities ===== -->
+  <text x="580" y="88" text-anchor="middle" font-size="16" font-weight="700" fill="#2f5169">FULL-SYSTEM</text>
+  <text x="580" y="110" text-anchor="middle" font-size="13" fill="#41586c">breadth across engineering activities</text>
+
+  <g fill="#e7edf3" stroke="#2f5169" stroke-width="2">
+    <rect x="400" y="150" width="360" height="52" rx="7"/>
+    <rect x="400" y="220" width="360" height="52" rx="7"/>
+    <rect x="400" y="290" width="360" height="52" rx="7"/>
+    <rect x="400" y="360" width="360" height="52" rx="7"/>
+    <rect x="400" y="430" width="360" height="52" rx="7"/>
+  </g>
+  <g text-anchor="middle" font-size="15" font-weight="700" fill="#1c1917">
+    <text x="580" y="182">Requirements and obligations</text>
+    <text x="580" y="252">Architecture and design</text>
+    <text x="580" y="322">Implementation and validation</text>
+    <text x="580" y="392">Deployment and operation</text>
+    <text x="580" y="462">Evolution</text>
+  </g>
+  <g fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#fse-ah)">
+    <path d="M580,202 V216"/>
+    <path d="M580,272 V286"/>
+    <path d="M580,342 V356"/>
+    <path d="M580,412 V426"/>
+  </g>
+
+  <text x="580" y="539" text-anchor="middle" font-size="16" font-weight="700" fill="#1c1917">Engineer and sustain an entire product</text>
+
+  <!-- ===== the rail: properties that cut across every activity ===== -->
+  <line x1="800" y1="150" x2="800" y2="482" stroke="#2f5169" stroke-width="2"/>
+  <g stroke="#2f5169" stroke-width="2">
+    <line x1="764" y1="176" x2="800" y2="176"/>
+    <line x1="764" y1="246" x2="800" y2="246"/>
+    <line x1="764" y1="316" x2="800" y2="316"/>
+    <line x1="764" y1="386" x2="800" y2="386"/>
+    <line x1="764" y1="456" x2="800" y2="456"/>
+  </g>
+  <text x="820" y="182" font-size="14" font-weight="700" fill="#2f5169">CROSS-CUTTING</text>
+  <g font-size="14" fill="#1c1917">
+    <text x="820" y="228">security</text>
+    <text x="820" y="258">performance</text>
+    <text x="820" y="288">reliability</text>
+    <text x="820" y="318">regulatory</text>
+    <text x="820" y="340">obligations</text>
+  </g>
+
+  <text x="500" y="594" text-anchor="middle" font-size="13.5" fill="#57534e">Full-system engineering includes implementation where necessary; its breadth extends in a different direction.</text>
+</svg>
