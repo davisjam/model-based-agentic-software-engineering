@@ -36,6 +36,7 @@ _ROOT = os.path.dirname(_HERE)
 #: Top-level files of the built MkDocs site that are NOT book pages (never pre-swap URLs, so no
 #: legacy stub): Material's error page. Non-.html siblings (sitemap.xml[.gz]) never match anyway.
 _NON_PAGE_HTML = {"404.html"}
+_REDIRECTS = os.path.join(_ROOT, "book", "data", "chapter-url-redirects.json")
 
 
 def _pages_url() -> str:
@@ -77,6 +78,19 @@ def relocate(site: str) -> int:
         print(f"ERROR: no built book pages found in {mage}.", file=sys.stderr)
         return 2
 
+    # Historical published URLs survive chapter insertions and renumbering in both homes.
+    # Validate the whole map before writing any redirect; never shadow a current page.
+    with open(_REDIRECTS, encoding="utf-8") as fh:
+        redirects = json.load(fh)
+    for old_name, new_name in redirects.items():
+        if (any(os.path.basename(n) != n or not n.endswith(".html")
+                for n in (old_name, new_name))
+                or old_name in page_names or new_name not in page_names
+                or os.path.exists(os.path.join(book, old_name))):
+            print(f"ERROR: invalid chapter redirect {old_name} -> {new_name}: "
+                  "target missing, unsafe name, or old URL already occupied.", file=sys.stderr)
+            return 1
+
     print("== publish_book_layout plan ==")
     print(f"  site           : {site}")
     print(f"  legacy stubs   : {len(page_names)} book/<slug>.html -> meta-refresh to book/mage-book/<slug>.html")
@@ -94,6 +108,14 @@ def relocate(site: str) -> int:
             return 1
         canonical = f"{pages_url}/book/mage-book/{name}"
         open(old, "w", encoding="utf-8").write(_stub(f"mage-book/{name}", canonical, name))
+        stubbed += 1
+
+    for old_name, new_name in redirects.items():
+        canonical = f"{pages_url}/book/mage-book/{new_name}"
+        with open(os.path.join(mage, old_name), "w", encoding="utf-8") as fh:
+            fh.write(_stub(new_name, canonical, old_name))
+        with open(os.path.join(book, old_name), "w", encoding="utf-8") as fh:
+            fh.write(_stub(f"mage-book/{new_name}", canonical, old_name))
         stubbed += 1
 
     # Whole-book PDF + ePub: copy each into the book's home (where the home page's relative download
