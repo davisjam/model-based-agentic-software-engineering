@@ -10,11 +10,11 @@
     {
       "source": "book/assets/book-map.svg",
       "candidate": "book/tikz/figures/book-map.tex",
-      "source_sha256": "435b8dcf1cece3f6eedfd081c82add9be8435847d94b75ea9526ad2d2baafccb",
+      "source_sha256": "aaec028333be524ad44cdf61478856058e8fbbf8db9d1c0cf8b260defb3a0419",
       "baseline_candidate_sha256": "42dc83693b0be13c9750c7ec743b3d55096b66c63e756ae4af9e9c5dce41b283",
-      "candidate_sha256": "14d2fb3db6c969591cedb3b5ef0cca29b166dab3392fc0176e7c01ff423dd1af",
+      "candidate_sha256": "6dd3ded26aafb3aeae4d433d9e7f86b3cfc314026af52fa1c658c450a06e0fa9",
       "decision": "refined",
-      "reason": "Engineering establishes the discipline before the agentic problem; the software-engineering case occupies Chapters 3–6, followed by theory and professional implications.",
+      "reason": "Conceptual chapter roles: Chapters 2–6 form the software-engineering case, Chapters 3–5 the methodology. Matching gray distinguishes the disciplinary framing of Chapters 1 and 8; unconnected appendices are practical companions. Compact authored size 200×467bp.",
       "reviewed_visually": true,
       "baseline_dimensions_bp": [
         362.00799560546875,
@@ -23,24 +23,14 @@
       "contracts": {},
       "page_layout": {
         "decision": "refined",
-        "reason": "Author requested two subordinate appendix reference destinations below the main argument: Appendix A Engineering Blueprints and Appendix B Practicing MAGE. Existing chapter order, chapter geometry, shaded Chapters 2–5 group, opening/closing questions, and 10pt print type remain. Dashed connectors have no arrowheads and do not extend the central argument sequence.",
-        "before_sha256": "695ca67463d23d12794455aa3c82a83f5eb519445ffe1e9b01ff366ce50f0455",
-        "after_sha256": "193d646c67e5696d3fd235e8235714b019571fb4dd5ab3c6914d081c16b6a454",
-        "before_dimensions_bp": [
-          192.22,
-          317.967
-        ],
+        "reason": "Conceptual chapter roles: Chapters 2–6 form the software-engineering case, Chapters 3–5 the methodology. Matching gray distinguishes the disciplinary framing of Chapters 1 and 8; unconnected appendices are practical companions. Compact authored size 200×467bp.",
+        "after_sha256": "6dd3ded26aafb3aeae4d433d9e7f86b3cfc314026af52fa1c658c450a06e0fa9",
         "after_dimensions_bp": [
-          192.761,
-          378.142
+          201.998,
+          468.995
         ],
-        "before_font_sizes_pt": [
-          10
-        ],
-        "after_font_sizes_pt": [
-          10
-        ],
-        "reviewed_visually": true
+        "reviewed_visually": true,
+        "validation_scope": "Isolated native figure; assembled frontmatter placement is reviewed separately."
       },
       "revision_history": [
         {
@@ -338,31 +328,49 @@
               "visual_review": "Compact map at native 10pt, with legible chapter boxes, clear arrows and a shaded Chapters 2–5 enclosure; full one-page guide proof inspected."
             }
           }
+        },
+        {
+          "date": "2026-12-07",
+          "reason": "Frontmatter conceptual map and established-engineering context revision",
+          "previous_review": "book/data/local-evidence/frontmatter-figures-20261207/before/layout-review.json"
         }
       ],
       "validation": {
-        "date": "2026-12-06",
-        "proof": "book/data/local-evidence/requirements-foundations-20261206/figures/proof.pdf",
-        "proof_sha256": "227db72a7139b542f47f62d7705c19986453138d303a7c3acfab81b301860147",
-        "page": 2,
-        "width_bp": 205.975,
-        "height_bp": 472.972,
-        "unapproved_compile_diagnostics": 0,
+        "figure": "book-map",
+        "date": "2026-12-07",
+        "proof": "book/data/local-evidence/frontmatter-figures-20261207/proof.pdf",
+        "proof_sha256": "32f7e0f3d20797852edaa868c5b4e1f820988127615f9f6dfa38bdf7d172864a",
+        "page": 1,
+        "width_bp": 201.998,
+        "height_bp": 468.995,
+        "geometry_audit": "book/data/local-evidence/frontmatter-figures-20261207/geometry-audit.json",
+        "geometry_audit_sha256": "1c80c92435e7a48810580906ce74a577708cadb09a36175a9f807c947787c5c8",
         "geometry_findings": 0,
-        "semantic_typography_checks": 21,
+        "unapproved_compile_diagnostics": 0,
+        "text_parity_checks": 28,
         "monochrome_pixels": true,
+        "svg_proof": "book/data/local-evidence/frontmatter-figures-20261207/book-map-svg-browser.png",
+        "svg_proof_sha256": "0ac9a4d42504bd4ddb32eae490b68cc672b6708a5f8a1302fafac54ed49ff911",
         "status": "passed",
-        "visual_review": "Inspected both native and SVG rendered outputs; labels fit their boxes and connector paths are unobscured. Book-map appendix labels wrap within their boxes."
-      }
+        "validation_scope": "Three isolated native figures and paired SVG browser screenshots, not whole-book or page-placement validation. LuaLaTeX TeX Live2025 with repository figure style and bundled fonts; Chromium screenshots load those same fonts.",
+        "visual_review": "Authored 200×467bp. Chapter labels 9.8pt, roles9.5pt, rotated case label9pt. No appendix connectors. Inspected native and browser-rendered SVG at readable output size; no clipping, overlaps, or unclear grouping.",
+        "typography_audit": "book/data/local-evidence/frontmatter-figures-20261207/typography-audit.json",
+        "typography_audit_sha256": "5dfd1c1e148b525bd3d597f49c4f66e3e13cd0ef8ddc16860454ce37148187de",
+        "typography_findings": 0,
+        "semantic_typography_checks": 28,
+        "layout_contract_audit": "book/data/local-evidence/frontmatter-figures-20261207/contract-audit.json",
+        "layout_contract_audit_sha256": "c1aebd9b1f5a00c80b525053c61137d2113644e5b84a682304237136df9c4f3a"
+      },
+      "revision_date": "2026-12-07"
     },
     {
       "source": "book/assets/mage-method.svg",
       "candidate": "book/tikz/figures/mage-method.tex",
-      "source_sha256": "3467bb7774b6be2395e1994bc98a0121e21d72ef9504a8957c46e482ca1e3ea5",
+      "source_sha256": "aec1c8580d8c50ef6064a3753b84ca0025ead3bb93af6c15ebd1e002a45ec9c0",
       "baseline_candidate_sha256": "c122d1a933772a5cad043ca6525cb4c3c08b216cf3bda7b1c0acc1938dc973ba",
-      "candidate_sha256": "d07a067b486a33306fbb9ab0ba738d359a7ffd4ad6638b4c0ef5dc82c5c45f68",
+      "candidate_sha256": "6df66d67a6c342cad29bf7f7381abe81094bdf4e13ebcb70752e2bac7fe8626a",
       "decision": "refined",
-      "reason": "Separated the final capital stage and moved the churn sidebar outward so both dashed arrow tips have forward terminal shafts instead of folding behind their bend. Raise conceptual labels/prose to11pt and relationship labels to10pt; spread causal ranks so annotations sit in clear shafts. Approved governance terminology updated; unchanged topology and typography reviewed against the current source.",
+      "reason": "Added unnumbered established-engineering context without a causal connector or seventh claim. Preserved box dimensions and typography; shortened inter-band whitespace to keep the native diagram about 521bp high.",
       "reviewed_visually": true,
       "baseline_dimensions_bp": [
         410.62799072265625,
@@ -371,26 +379,14 @@
       "contracts": {},
       "page_layout": {
         "decision": "refined",
-        "reason": "Raise conceptual labels/prose to11pt and relationship labels to10pt; spread causal ranks so annotations sit in clear shafts.",
-        "before_sha256": "fc853b9268db408175be4196ac18b8e947ceb79da5f4d6824f260c8f91817437",
-        "after_sha256": "2c41a2e5c02973282ecfacc6c2281fe537e123183c4b79873e4fb1420b46e56b",
-        "before_dimensions_bp": [
-          424.8009948730469,
-          387.8500061035156
-        ],
+        "reason": "Added unnumbered established-engineering context without a causal connector or seventh claim. Preserved box dimensions and typography; shortened inter-band whitespace to keep the native diagram about 521bp high.",
+        "after_sha256": "6df66d67a6c342cad29bf7f7381abe81094bdf4e13ebcb70752e2bac7fe8626a",
         "after_dimensions_bp": [
-          424.801,
-          487.874
+          444.895,
+          520.694
         ],
-        "before_font_sizes_pt": [
-          9.0,
-          10.0
-        ],
-        "after_font_sizes_pt": [
-          10.0,
-          11.0
-        ],
-        "reviewed_visually": true
+        "reviewed_visually": true,
+        "validation_scope": "Isolated native figure; assembled frontmatter placement is reviewed separately."
       },
       "revision_history": [
         {
@@ -416,23 +412,42 @@
             "width_bp": 424.801,
             "height_bp": 487.874
           }
+        },
+        {
+          "date": "2026-12-07",
+          "reason": "Frontmatter conceptual map and established-engineering context revision",
+          "previous_review": "book/data/local-evidence/frontmatter-figures-20261207/before/layout-review.json"
         }
       ],
       "governance_revision_date": "2026-11-08",
       "review_date": "2026-11-09",
       "validation": {
-        "date": "2026-11-09",
-        "proof": "latex/build/tikz/candidates.pdf",
-        "proof_sha256": "dc243e0578784a6ceb369d260c19b018481ebc80f79a366c41336753494fe8e6",
+        "figure": "mage-method",
+        "date": "2026-12-07",
+        "proof": "book/data/local-evidence/frontmatter-figures-20261207/proof.pdf",
+        "proof_sha256": "32f7e0f3d20797852edaa868c5b4e1f820988127615f9f6dfa38bdf7d172864a",
         "page": 2,
-        "width_bp": 448.872,
-        "height_bp": 515.722,
-        "status": "passed",
+        "width_bp": 444.895,
+        "height_bp": 520.694,
+        "geometry_audit": "book/data/local-evidence/frontmatter-figures-20261207/geometry-audit.json",
+        "geometry_audit_sha256": "1c80c92435e7a48810580906ce74a577708cadb09a36175a9f807c947787c5c8",
         "geometry_findings": 0,
-        "semantic_typography_checks": 9,
+        "unapproved_compile_diagnostics": 0,
+        "text_parity_checks": 43,
         "monochrome_pixels": true,
-        "visual_review": "Inspected native candidate and rendered facing-page proof at book size. Black connectors and feedback arrowheads are distinct, text is legible, and the claim-six prediction is separated from the mechanism flow. Claims fit on verso6; transition and diagram fit on recto7 without reducing the body font or baseline."
-      }
+        "svg_proof": "book/data/local-evidence/frontmatter-figures-20261207/mage-method-svg-browser.png",
+        "svg_proof_sha256": "4ae4a090df9c8af38354f3ae5411b47e773cda1787fd4bd214aaf825db8fa42d",
+        "status": "passed",
+        "validation_scope": "Three isolated native figures and paired SVG browser screenshots, not whole-book or page-placement validation. LuaLaTeX TeX Live2025 with repository figure style and bundled fonts; Chromium screenshots load those same fonts.",
+        "visual_review": "Added38bp context band plus7bp gap and removed40bp from existing inter-band whitespace. All existing font sizes and box dimensions retained. Native proof including border is about521bp tall. Feedback and numbered claims remain unchanged.",
+        "typography_audit": "book/data/local-evidence/frontmatter-figures-20261207/typography-audit.json",
+        "typography_audit_sha256": "5dfd1c1e148b525bd3d597f49c4f66e3e13cd0ef8ddc16860454ce37148187de",
+        "typography_findings": 0,
+        "semantic_typography_checks": 43,
+        "layout_contract_audit": "book/data/local-evidence/frontmatter-figures-20261207/contract-audit.json",
+        "layout_contract_audit_sha256": "c1aebd9b1f5a00c80b525053c61137d2113644e5b84a682304237136df9c4f3a"
+      },
+      "revision_date": "2026-12-07"
     },
     {
       "source": "book/assets/model-classes.svg",
@@ -1144,11 +1159,11 @@
     {
       "source": "book/assets/substrate-to-method.svg",
       "candidate": "book/tikz/figures/substrate-to-method.tex",
-      "source_sha256": "0d9c61c81579d97a3bf45f4c8c544c34045a668ef6074a82c3fbfa9e05da70d1",
-      "candidate_sha256": "18cea4707270c0a9f33d893a3d3a07c81aaf67a0ebcaea2d5a60dbd0bb2123be",
+      "source_sha256": "dc2958c3fcab80110058e5b3bdff465909c5c92a256613165d567805b98045e7",
+      "candidate_sha256": "7de0a3a005ed1ffdc772f6111bf553ef1aab5272c9429182c764d0954faec249",
       "decision": "refined",
-      "revision_date": "2026-11-10",
-      "reason": "Author-requested compact two-row, three-column synthesis. Retains the two motivations and MAGE responses; removes chapter pointers, explanatory subtitles, the interposable-seams qualification and the navigation footer. The arrows show primary motivations, not exclusive dependencies.",
+      "revision_date": "2026-12-07",
+      "reason": "Reordered columns to established engineering problem, contemporary agent property, and MAGE response. Wrapped long headings and widened the figure to retain 10pt text.",
       "reviewed_visually": true,
       "baseline_candidate_sha256": "be4bafc48391489e0abf1e3e1531bb261c66d377ff5cd6b09ef5679de908c3a5",
       "contracts": {
@@ -1170,7 +1185,7 @@
           {
             "name": "substrate-to-method aligned peer group 2",
             "labels": [
-              "Probabilistic agentic work",
+              "Fallible autonomous judgment",
               "Enforcement Problem",
               "Alignment"
             ],
@@ -1184,64 +1199,50 @@
         ]
       },
       "validation": {
-        "source_sha256": "549d3f5dc226b2bbcd95227511b452b0a45ee2a37eaef0765db04f60cea09708",
-        "candidate_sha256": "71910b617b65890c3b06364f707bd969a9a9be2c46cc8c858436d4b6ff34c55f",
-        "proof_sha256": "1e46918d052d1e29c56fb563cb52569e640986a4e7bff04d48c3e179dcc9ec81",
-        "width_bp": 317.9739990234375,
-        "height_bp": 105.97599792480469,
-        "fonts": [
-          "SourceSans3-Bold",
-          "SourceSans3-Regular"
-        ],
-        "font_sizes_pt": [
-          10.0
-        ],
-        "semantic_typography_checks": 9,
+        "figure": "substrate-to-method",
+        "date": "2026-12-07",
+        "proof": "book/data/local-evidence/frontmatter-figures-20261207/proof.pdf",
+        "proof_sha256": "32f7e0f3d20797852edaa868c5b4e1f820988127615f9f6dfa38bdf7d172864a",
+        "page": 3,
+        "width_bp": 411.995,
+        "height_bp": 131.998,
+        "geometry_audit": "book/data/local-evidence/frontmatter-figures-20261207/geometry-audit.json",
+        "geometry_audit_sha256": "1c80c92435e7a48810580906ce74a577708cadb09a36175a9f807c947787c5c8",
         "geometry_findings": 0,
-        "typography_findings": 0,
         "unapproved_compile_diagnostics": 0,
+        "text_parity_checks": 18,
         "monochrome_pixels": true,
-        "page": 2,
-        "reviewed_peer_groups": 2,
-        "svg_sensors": {
-          "overflow": 0,
-          "label_collision": 0,
-          "text_occlusion": 0,
-          "text_intrusion": 0,
-          "font_band_full_width_assumption": 13,
-          "font_band_at_declared_web_width": 0
-        },
-        "date": "2026-11-10",
+        "svg_proof": "book/data/local-evidence/frontmatter-figures-20261207/substrate-to-method-svg-browser.png",
+        "svg_proof_sha256": "85e974cd0fc8005cc0ac2d0d696b1fcabbacef7b6de5d607e06dcba2522c3bfe",
         "status": "passed",
-        "proof": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof.pdf",
-        "proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof-2.png",
-        "svg_proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/substrate-to-method-svg.png",
-        "geometry_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/geometry-audit.json",
-        "typography_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/typography-audit.json",
-        "validation_scope": "Two revised compact Chapter 1 figures only; not a whole-pool verdict.",
-        "reviewed_visually": true,
-        "shared_tikz_style_sha256": "e2dcd64b2cd8fcd0d5a903d737387957215615b19af2bdbe67653a7ee9363b6a",
-        "declared_web_width_px": 686.4,
-        "declared_web_label_sizes_px": [
-          22.0
-        ],
-        "web_font_band_note": "The audit-only shared sensor assumes a 1000px full-width figure and reports 13 TOO_BIG labels. At the declared natural web width the same sensor reports zero findings. No exemption or sensor change was added."
+        "validation_scope": "Three isolated native figures and paired SVG browser screenshots, not whole-book or page-placement validation. LuaLaTeX TeX Live2025 with repository figure style and bundled fonts; Chromium screenshots load those same fonts.",
+        "visual_review": "Authored410×130bp to fit three-line headings without reducing10pt type. Source Sans3 quoted correctly in SVG. Inspected native and browser-rendered SVG; headings and all six labels fit.",
+        "typography_audit": "book/data/local-evidence/frontmatter-figures-20261207/typography-audit.json",
+        "typography_audit_sha256": "5dfd1c1e148b525bd3d597f49c4f66e3e13cd0ef8ddc16860454ce37148187de",
+        "typography_findings": 0,
+        "semantic_typography_checks": 18,
+        "layout_contract_audit": "book/data/local-evidence/frontmatter-figures-20261207/contract-audit.json",
+        "layout_contract_audit_sha256": "c1aebd9b1f5a00c80b525053c61137d2113644e5b84a682304237136df9c4f3a"
       },
       "page_layout": {
         "decision": "refined",
-        "reason": "Author-requested compact two-row, three-column synthesis. Retains the two motivations and MAGE responses; removes chapter pointers, explanatory subtitles, the interposable-seams qualification and the navigation footer. The arrows show primary motivations, not exclusive dependencies.",
-        "before_sha256": "be4bafc48391489e0abf1e3e1531bb261c66d377ff5cd6b09ef5679de908c3a5",
-        "after_sha256": "71910b617b65890c3b06364f707bd969a9a9be2c46cc8c858436d4b6ff34c55f",
+        "reason": "Reordered columns to established engineering problem, contemporary agent property, and MAGE response. Wrapped long headings and widened the figure to retain 10pt text.",
+        "after_sha256": "7de0a3a005ed1ffdc772f6111bf553ef1aab5272c9429182c764d0954faec249",
         "after_dimensions_bp": [
-          317.9739990234375,
-          105.97599792480469
+          411.995,
+          131.998
         ],
-        "after_font_sizes_pt": [
-          10.0
-        ],
-        "reviewed_visually": true
+        "reviewed_visually": true,
+        "validation_scope": "Isolated native figure; assembled frontmatter placement is reviewed separately."
       },
-      "revision_note": "Only the three column headings are bold. All six box labels use regular type."
+      "revision_note": "Only the three column headings are bold. All six box labels use regular type.",
+      "revision_history": [
+        {
+          "date": "2026-12-07",
+          "reason": "Frontmatter conceptual map and established-engineering context revision",
+          "previous_review": "book/data/local-evidence/frontmatter-figures-20261207/before/layout-review.json"
+        }
+      ]
     },
     {
       "source": "book/assets/realization-space.svg",

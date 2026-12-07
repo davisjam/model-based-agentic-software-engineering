@@ -4,114 +4,186 @@
   "guidelines": "book/tikz/README.md#publisher-grayscale-drawing-guidelines",
   "candidate_count": 149,
   "refined_count": 122,
-  "check_count": 1749,
+  "check_count": 1797,
   "shared_style_sha256": "e2dcd64b2cd8fcd0d5a903d737387957215615b19af2bdbe67653a7ee9363b6a",
   "figures": [
     {
       "source": "book/assets/book-map.svg",
       "candidate": "book/tikz/figures/book-map.tex",
       "decision": "refined",
-      "source_sha256": "435b8dcf1cece3f6eedfd081c82add9be8435847d94b75ea9526ad2d2baafccb",
-      "candidate_sha256": "14d2fb3db6c969591cedb3b5ef0cca29b166dab3392fc0176e7c01ff423dd1af",
+      "source_sha256": "aaec028333be524ad44cdf61478856058e8fbbf8db9d1c0cf8b260defb3a0419",
+      "candidate_sha256": "6dd3ded26aafb3aeae4d433d9e7f86b3cfc314026af52fa1c658c450a06e0fa9",
       "evidence": [
+        {
+          "candidate_text": "SOFTWARE-ENGINEERING CASE",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
         {
           "candidate_text": "Preface",
           "candidate_style": "bold",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "1 The New Engineering Problem",
-          "candidate_style": "bold",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
+          "candidate_text": "How should we engineer when",
+          "candidate_style": "italic",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "2 Modeling",
-          "candidate_style": "bold",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
+          "candidate_text": "intelligence is abundant?",
+          "candidate_style": "italic",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "3 Alignment",
+          "candidate_text": "1  Engineering",
           "candidate_style": "bold",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "4 MAGE in Motion",
-          "candidate_style": "bold",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
+          "candidate_text": "Disciplinary foundations",
+          "candidate_style": "italic",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "5 DocAble Among Other Software Factories",
+          "candidate_text": "2  The New Engineering",
           "candidate_style": "bold",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "6 The Theory",
+          "candidate_text": "Problem",
           "candidate_style": "bold",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "7 The Profession",
+          "candidate_text": "Opportunity and challenge",
+          "candidate_style": "italic",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "The methodology",
+          "candidate_style": "italic",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "3  Modeling",
           "candidate_style": "bold",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "4  Alignment",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "5  MAGE in Motion",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "6  Software Factories",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Practice and evidence",
+          "candidate_style": "italic",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "7  The Theory",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Economic explanation",
+          "candidate_style": "italic",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "8  The Profession",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Implications for engineering",
+          "candidate_style": "italic",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
         },
         {
           "candidate_text": "Conclusion",
           "candidate_style": "bold",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
-        },
-        {
-          "candidate_text": "SOFTWARE-ENGINEERING CASE",
-          "candidate_style": "bold",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
-        },
-        {
-          "candidate_text": "How do we safely grant autonomy to commodity intelligence?",
-          "candidate_style": "italic",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
         },
         {
           "candidate_text": "What cannot be delegated?",
           "candidate_style": "italic",
-          "semantic_role": "Navigation destination or governing question",
-          "source_style": "Author-approved compact navigation revision"
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "PRACTICAL COMPANIONS",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
         },
         {
           "candidate_text": "Appendix A",
-          "candidate_style": "regular",
-          "semantic_role": "Subordinate appendix reference destination",
-          "source_style": "Regular-weight reference box"
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "Engineering Blueprints",
+          "candidate_text": "Engineering",
           "candidate_style": "regular",
-          "semantic_role": "Subordinate appendix reference destination",
-          "source_style": "Regular-weight reference box"
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Blueprints",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
         },
         {
           "candidate_text": "Appendix B",
-          "candidate_style": "regular",
-          "semantic_role": "Subordinate appendix reference destination",
-          "source_style": "Regular-weight reference box"
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "Practicing MAGE",
+          "candidate_text": "Practicing",
           "candidate_style": "regular",
-          "semantic_role": "Subordinate appendix reference destination",
-          "source_style": "Regular-weight reference box"
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "MAGE",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
         }
       ],
-      "reason": "Keep headings bold and explanations regular/italic at the authored sizes.",
+      "reason": "Conceptual chapter roles: Chapters 2–6 form the software-engineering case, Chapters 3–5 the methodology. Matching gray distinguishes the disciplinary framing of Chapters 1 and 8; unconnected appendices are practical companions. Compact authored size 200×467bp.",
       "checks": [
         {
           "text": "SOFTWARE-ENGINEERING CASE",
@@ -124,12 +196,12 @@
           "italic": false
         },
         {
-          "text": "How do we safely grant autonomy",
+          "text": "How should we engineer when",
           "bold": false,
           "italic": true
         },
         {
-          "text": "to commodity intelligence?",
+          "text": "intelligence is abundant?",
           "bold": false,
           "italic": true
         },
@@ -137,6 +209,11 @@
           "text": "1  Engineering",
           "bold": true,
           "italic": false
+        },
+        {
+          "text": "Disciplinary foundations",
+          "bold": false,
+          "italic": true
         },
         {
           "text": "2  The New Engineering",
@@ -147,6 +224,16 @@
           "text": "Problem",
           "bold": true,
           "italic": false
+        },
+        {
+          "text": "Opportunity and challenge",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "The methodology",
+          "bold": false,
+          "italic": true
         },
         {
           "text": "3  Modeling",
@@ -164,14 +251,14 @@
           "italic": false
         },
         {
-          "text": "6  DocAble Among Other",
+          "text": "6  Software Factories",
           "bold": true,
           "italic": false
         },
         {
-          "text": "Software Factories",
-          "bold": true,
-          "italic": false
+          "text": "Practice and evidence",
+          "bold": false,
+          "italic": true
         },
         {
           "text": "7  The Theory",
@@ -179,9 +266,19 @@
           "italic": false
         },
         {
+          "text": "Economic explanation",
+          "bold": false,
+          "italic": true
+        },
+        {
           "text": "8  The Profession",
           "bold": true,
           "italic": false
+        },
+        {
+          "text": "Implications for engineering",
+          "bold": false,
+          "italic": true
         },
         {
           "text": "Conclusion",
@@ -194,8 +291,13 @@
           "italic": true
         },
         {
+          "text": "PRACTICAL COMPANIONS",
+          "bold": true,
+          "italic": false
+        },
+        {
           "text": "Appendix A",
-          "bold": false,
+          "bold": true,
           "italic": false
         },
         {
@@ -210,11 +312,16 @@
         },
         {
           "text": "Appendix B",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Practicing",
           "bold": false,
           "italic": false
         },
         {
-          "text": "Practicing MAGE",
+          "text": "MAGE",
           "bold": false,
           "italic": false
         }
@@ -2296,68 +2403,524 @@
               "visual_review": "Compact map at native 10pt, with legible chapter boxes, clear arrows and a shaded Chapters 2–5 enclosure; full one-page guide proof inspected."
             }
           }
+        },
+        {
+          "date": "2026-12-07",
+          "reason": "Frontmatter conceptual map and established-engineering context revision",
+          "previous_review": "book/data/local-evidence/frontmatter-figures-20261207/before/typography-review.json"
         }
       ],
       "reviewed_visually": true,
       "validation": {
-        "date": "2026-12-06",
-        "proof": "book/data/local-evidence/requirements-foundations-20261206/figures/proof.pdf",
-        "proof_sha256": "227db72a7139b542f47f62d7705c19986453138d303a7c3acfab81b301860147",
-        "page": 2,
-        "width_bp": 205.975,
-        "height_bp": 472.972,
-        "unapproved_compile_diagnostics": 0,
+        "figure": "book-map",
+        "date": "2026-12-07",
+        "proof": "book/data/local-evidence/frontmatter-figures-20261207/proof.pdf",
+        "proof_sha256": "32f7e0f3d20797852edaa868c5b4e1f820988127615f9f6dfa38bdf7d172864a",
+        "page": 1,
+        "width_bp": 201.998,
+        "height_bp": 468.995,
+        "geometry_audit": "book/data/local-evidence/frontmatter-figures-20261207/geometry-audit.json",
+        "geometry_audit_sha256": "1c80c92435e7a48810580906ce74a577708cadb09a36175a9f807c947787c5c8",
         "geometry_findings": 0,
-        "semantic_typography_checks": 21,
+        "unapproved_compile_diagnostics": 0,
+        "text_parity_checks": 28,
         "monochrome_pixels": true,
+        "svg_proof": "book/data/local-evidence/frontmatter-figures-20261207/book-map-svg-browser.png",
+        "svg_proof_sha256": "0ac9a4d42504bd4ddb32eae490b68cc672b6708a5f8a1302fafac54ed49ff911",
         "status": "passed",
-        "visual_review": "Inspected both native and SVG rendered outputs; labels fit their boxes and connector paths are unobscured. Book-map appendix labels wrap within their boxes."
-      }
+        "validation_scope": "Three isolated native figures and paired SVG browser screenshots, not whole-book or page-placement validation. LuaLaTeX TeX Live2025 with repository figure style and bundled fonts; Chromium screenshots load those same fonts.",
+        "visual_review": "Authored 200×467bp. Chapter labels 9.8pt, roles9.5pt, rotated case label9pt. No appendix connectors. Inspected native and browser-rendered SVG at readable output size; no clipping, overlaps, or unclear grouping.",
+        "typography_audit": "book/data/local-evidence/frontmatter-figures-20261207/typography-audit.json",
+        "typography_audit_sha256": "5dfd1c1e148b525bd3d597f49c4f66e3e13cd0ef8ddc16860454ce37148187de",
+        "typography_findings": 0,
+        "semantic_typography_checks": 28,
+        "layout_contract_audit": "book/data/local-evidence/frontmatter-figures-20261207/contract-audit.json",
+        "layout_contract_audit_sha256": "c1aebd9b1f5a00c80b525053c61137d2113644e5b84a682304237136df9c4f3a"
+      },
+      "revision_date": "2026-12-07"
     },
     {
       "source": "book/assets/mage-method.svg",
       "candidate": "book/tikz/figures/mage-method.tex",
       "decision": "redesigned",
-      "source_sha256": "3467bb7774b6be2395e1994bc98a0121e21d72ef9504a8957c46e482ca1e3ea5",
-      "candidate_sha256": "d07a067b486a33306fbb9ab0ba738d359a7ffd4ad6638b4c0ef5dc82c5c45f68",
-      "evidence": [],
-      "reason": "Author-directed six-claims spread. Numbers link prose claims to the diagram; named roles are bold, explanations regular. Exact approved can wording is retained.",
+      "source_sha256": "aec1c8580d8c50ef6064a3753b84ca0025ead3bb93af6c15ebd1e002a45ec9c0",
+      "candidate_sha256": "6df66d67a6c342cad29bf7f7381abe81094bdf4e13ebcb70752e2bac7fe8626a",
+      "evidence": [
+        {
+          "candidate_text": "ESTABLISHED ENGINEERING",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Requirements · decisions · knowledge · evidence · responsibility",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "1 · Commodity intelligence",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "changes the economics",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "of software engineering",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Implementation capacity becomes",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "abundant relative to",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "engineering judgment.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "2 · Scale creates",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "a reasoning problem",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Large software systems exceed",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "the reasoning horizon of",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "humans and agents.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "3 · Modeling",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Purposeful models can reduce",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "the cost of engineering reasoning.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Capture consequential knowledge",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "and intent while leaving",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "irrelevant choices open.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "4 · Alignment",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Explicit obligations can make",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "autonomous implementation",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "governable.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Constraints restrict; sensors",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "observe; gates control admission.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Governed engineering work",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Substantial implementation freedom;",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "control over the properties that matter.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "5 · Governance conversion",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Recurring judgment becomes durable structure.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Future work inherits models and controls.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Engineering capital when later work keeps benefiting.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "6 · Predicted reorganization of engineering work",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Engineering work will reorganize around what remains scarce.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Representation · evidence · governance · coordination · judgment",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Responsibility for consequential decisions remains.",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "motivate the two principles",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "guide and govern",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "recurring failures and judgment",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "adapt",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "models",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "adapt",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "controls",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        }
+      ],
+      "reason": "Added unnumbered established-engineering context without a causal connector or seventh claim. Preserved box dimensions and typography; shortened inter-band whitespace to keep the native diagram about 521bp high.",
       "checks": [
         {
-          "text": "Commodity intelligence",
-          "bold": true
+          "text": "ESTABLISHED ENGINEERING",
+          "bold": true,
+          "italic": false
         },
         {
-          "text": "Scale creates",
-          "bold": true
+          "text": "Requirements · decisions · knowledge · evidence · responsibility",
+          "bold": false,
+          "italic": false
         },
         {
-          "text": "Modeling",
-          "bold": true
+          "text": "1 · Commodity intelligence",
+          "bold": true,
+          "italic": false
         },
         {
-          "text": "Alignment",
-          "bold": true
+          "text": "changes the economics",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "of software engineering",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Implementation capacity becomes",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "abundant relative to",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "engineering judgment.",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "2 · Scale creates",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "a reasoning problem",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Large software systems exceed",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "the reasoning horizon of",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "humans and agents.",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "3 · Modeling",
+          "bold": true,
+          "italic": false
         },
         {
           "text": "Purposeful models can reduce",
-          "bold": false
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "the cost of engineering reasoning.",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Capture consequential knowledge",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "and intent while leaving",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "irrelevant choices open.",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "4 · Alignment",
+          "bold": true,
+          "italic": false
         },
         {
           "text": "Explicit obligations can make",
-          "bold": false
+          "bold": false,
+          "italic": false
         },
         {
-          "text": "Governance conversion",
-          "bold": true
+          "text": "autonomous implementation",
+          "bold": false,
+          "italic": false
         },
         {
-          "text": "Predicted reorganization",
-          "bold": true
+          "text": "governable.",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Constraints restrict; sensors",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "observe; gates control admission.",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Governed engineering work",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Substantial implementation freedom;",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "control over the properties that matter.",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "5 · Governance conversion",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Recurring judgment becomes durable structure.",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Future work inherits models and controls.",
+          "bold": false,
+          "italic": false
         },
         {
           "text": "Engineering capital when later work keeps benefiting.",
-          "bold": false
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "6 · Predicted reorganization of engineering work",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Engineering work will reorganize around what remains scarce.",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Representation · evidence · governance · coordination · judgment",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Responsibility for consequential decisions remains.",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "motivate the two principles",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "guide and govern",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "recurring failures and judgment",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "adapt",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "models",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "adapt",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "controls",
+          "bold": false,
+          "italic": false
         }
       ],
       "revision_history": [
@@ -2377,23 +2940,43 @@
             "monochrome_pixels": true,
             "semantic_typography_checks": 16
           }
+        },
+        {
+          "date": "2026-12-07",
+          "reason": "Frontmatter conceptual map and established-engineering context revision",
+          "previous_review": "book/data/local-evidence/frontmatter-figures-20261207/before/typography-review.json"
         }
       ],
       "governance_revision_date": "2026-11-08",
       "review_date": "2026-11-09",
       "validation": {
-        "date": "2026-11-09",
-        "proof": "latex/build/tikz/candidates.pdf",
-        "proof_sha256": "dc243e0578784a6ceb369d260c19b018481ebc80f79a366c41336753494fe8e6",
+        "figure": "mage-method",
+        "date": "2026-12-07",
+        "proof": "book/data/local-evidence/frontmatter-figures-20261207/proof.pdf",
+        "proof_sha256": "32f7e0f3d20797852edaa868c5b4e1f820988127615f9f6dfa38bdf7d172864a",
         "page": 2,
-        "width_bp": 448.872,
-        "height_bp": 515.722,
-        "status": "passed",
+        "width_bp": 444.895,
+        "height_bp": 520.694,
+        "geometry_audit": "book/data/local-evidence/frontmatter-figures-20261207/geometry-audit.json",
+        "geometry_audit_sha256": "1c80c92435e7a48810580906ce74a577708cadb09a36175a9f807c947787c5c8",
         "geometry_findings": 0,
-        "semantic_typography_checks": 9,
+        "unapproved_compile_diagnostics": 0,
+        "text_parity_checks": 43,
         "monochrome_pixels": true,
-        "visual_review": "Inspected native candidate and rendered facing-page proof at book size. Black connectors and feedback arrowheads are distinct, text is legible, and the claim-six prediction is separated from the mechanism flow. Claims fit on verso6; transition and diagram fit on recto7 without reducing the body font or baseline."
-      }
+        "svg_proof": "book/data/local-evidence/frontmatter-figures-20261207/mage-method-svg-browser.png",
+        "svg_proof_sha256": "4ae4a090df9c8af38354f3ae5411b47e773cda1787fd4bd214aaf825db8fa42d",
+        "status": "passed",
+        "validation_scope": "Three isolated native figures and paired SVG browser screenshots, not whole-book or page-placement validation. LuaLaTeX TeX Live2025 with repository figure style and bundled fonts; Chromium screenshots load those same fonts.",
+        "visual_review": "Added38bp context band plus7bp gap and removed40bp from existing inter-band whitespace. All existing font sizes and box dimensions retained. Native proof including border is about521bp tall. Feedback and numbered claims remain unchanged.",
+        "typography_audit": "book/data/local-evidence/frontmatter-figures-20261207/typography-audit.json",
+        "typography_audit_sha256": "5dfd1c1e148b525bd3d597f49c4f66e3e13cd0ef8ddc16860454ce37148187de",
+        "typography_findings": 0,
+        "semantic_typography_checks": 43,
+        "layout_contract_audit": "book/data/local-evidence/frontmatter-figures-20261207/contract-audit.json",
+        "layout_contract_audit_sha256": "c1aebd9b1f5a00c80b525053c61137d2113644e5b84a682304237136df9c4f3a"
+      },
+      "reviewed_visually": true,
+      "revision_date": "2026-12-07"
     },
     {
       "source": "book/assets/model-classes.svg",
@@ -4362,141 +4945,248 @@
     {
       "source": "book/assets/substrate-to-method.svg",
       "candidate": "book/tikz/figures/substrate-to-method.tex",
-      "source_sha256": "0d9c61c81579d97a3bf45f4c8c544c34045a668ef6074a82c3fbfa9e05da70d1",
-      "candidate_sha256": "18cea4707270c0a9f33d893a3d3a07c81aaf67a0ebcaea2d5a60dbd0bb2123be",
+      "source_sha256": "dc2958c3fcab80110058e5b3bdff465909c5c92a256613165d567805b98045e7",
+      "candidate_sha256": "7de0a3a005ed1ffdc772f6111bf553ef1aab5272c9429182c764d0954faec249",
       "decision": "refined",
-      "revision_date": "2026-11-10",
+      "revision_date": "2026-12-07",
       "checks": [
         {
-          "text": "Finite working state",
-          "bold": false
+          "text": "ESTABLISHED",
+          "bold": true,
+          "italic": false
         },
         {
-          "text": "Representation Problem",
-          "bold": false
-        },
-        {
-          "text": "Modeling",
-          "bold": false
-        },
-        {
-          "text": "Probabilistic agentic work",
-          "bold": false
-        },
-        {
-          "text": "Enforcement Problem",
-          "bold": false
-        },
-        {
-          "text": "Alignment",
-          "bold": false
-        },
-        {
-          "text": "MOTIVATING PROPERTY",
-          "bold": true
+          "text": "ENGINEERING",
+          "bold": true,
+          "italic": false
         },
         {
           "text": "PROBLEM",
-          "bold": true
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "PARTICULARLY IMPORTANT",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "WITH CONTEMPORARY",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "AGENTS",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "MAGE",
+          "bold": true,
+          "italic": false
         },
         {
           "text": "RESPONSE",
-          "bold": true
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Representation",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Problem",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Finite working",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "state",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Modeling",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Enforcement",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Problem",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Fallible autonomous",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "judgment",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Alignment",
+          "bold": false,
+          "italic": false
         }
       ],
-      "reason": "Source Sans 3 figure profile; 10 pt principal labels and 10 pt column headings. Bold identifies the shared premise, comparison sources and named problems/responses; process and cost labels stay regular. Web artwork uses 21–22 px labels at its declared natural width. No shrink-to-fit.",
+      "reason": "Reordered columns to established engineering problem, contemporary agent property, and MAGE response. Wrapped long headings and widened the figure to retain 10pt text.",
       "evidence": [
         {
-          "candidate_text": "Finite working state",
-          "candidate_style": "regular",
-          "semantic_role": "Named category or process/comparison explanation."
-        },
-        {
-          "candidate_text": "Representation Problem",
+          "candidate_text": "ESTABLISHED",
           "candidate_style": "bold",
-          "semantic_role": "Named category or process/comparison explanation."
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "Modeling",
+          "candidate_text": "ENGINEERING",
           "candidate_style": "bold",
-          "semantic_role": "Named category or process/comparison explanation."
-        },
-        {
-          "candidate_text": "Probabilistic agentic work",
-          "candidate_style": "regular",
-          "semantic_role": "Named category or process/comparison explanation."
-        },
-        {
-          "candidate_text": "Enforcement Problem",
-          "candidate_style": "bold",
-          "semantic_role": "Named category or process/comparison explanation."
-        },
-        {
-          "candidate_text": "Alignment",
-          "candidate_style": "bold",
-          "semantic_role": "Named category or process/comparison explanation."
-        },
-        {
-          "candidate_text": "MOTIVATING PROPERTY",
-          "candidate_style": "bold",
-          "semantic_role": "Named category or process/comparison explanation."
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
         },
         {
           "candidate_text": "PROBLEM",
           "candidate_style": "bold",
-          "semantic_role": "Named category or process/comparison explanation."
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "PARTICULARLY IMPORTANT",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "WITH CONTEMPORARY",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "AGENTS",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "MAGE",
+          "candidate_style": "bold",
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
         },
         {
           "candidate_text": "RESPONSE",
           "candidate_style": "bold",
-          "semantic_role": "Named category or process/comparison explanation."
+          "semantic_role": "Heading",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Representation",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Problem",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Finite working",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "state",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Modeling",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Enforcement",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Problem",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Fallible autonomous",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "judgment",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
+        },
+        {
+          "candidate_text": "Alignment",
+          "candidate_style": "regular",
+          "semantic_role": "Role or explanation",
+          "source_style": "Paired native/SVG typography"
         }
       ],
       "validation": {
-        "source_sha256": "549d3f5dc226b2bbcd95227511b452b0a45ee2a37eaef0765db04f60cea09708",
-        "candidate_sha256": "71910b617b65890c3b06364f707bd969a9a9be2c46cc8c858436d4b6ff34c55f",
-        "proof_sha256": "1e46918d052d1e29c56fb563cb52569e640986a4e7bff04d48c3e179dcc9ec81",
-        "width_bp": 317.9739990234375,
-        "height_bp": 105.97599792480469,
-        "fonts": [
-          "SourceSans3-Bold",
-          "SourceSans3-Regular"
-        ],
-        "font_sizes_pt": [
-          10.0
-        ],
-        "semantic_typography_checks": 9,
+        "figure": "substrate-to-method",
+        "date": "2026-12-07",
+        "proof": "book/data/local-evidence/frontmatter-figures-20261207/proof.pdf",
+        "proof_sha256": "32f7e0f3d20797852edaa868c5b4e1f820988127615f9f6dfa38bdf7d172864a",
+        "page": 3,
+        "width_bp": 411.995,
+        "height_bp": 131.998,
+        "geometry_audit": "book/data/local-evidence/frontmatter-figures-20261207/geometry-audit.json",
+        "geometry_audit_sha256": "1c80c92435e7a48810580906ce74a577708cadb09a36175a9f807c947787c5c8",
         "geometry_findings": 0,
-        "typography_findings": 0,
         "unapproved_compile_diagnostics": 0,
+        "text_parity_checks": 18,
         "monochrome_pixels": true,
-        "page": 2,
-        "reviewed_peer_groups": 2,
-        "svg_sensors": {
-          "overflow": 0,
-          "label_collision": 0,
-          "text_occlusion": 0,
-          "text_intrusion": 0,
-          "font_band_full_width_assumption": 13,
-          "font_band_at_declared_web_width": 0
-        },
-        "date": "2026-11-10",
+        "svg_proof": "book/data/local-evidence/frontmatter-figures-20261207/substrate-to-method-svg-browser.png",
+        "svg_proof_sha256": "85e974cd0fc8005cc0ac2d0d696b1fcabbacef7b6de5d607e06dcba2522c3bfe",
         "status": "passed",
-        "proof": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof.pdf",
-        "proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof-2.png",
-        "svg_proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/substrate-to-method-svg.png",
-        "geometry_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/geometry-audit.json",
-        "typography_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/typography-audit.json",
-        "validation_scope": "Two revised compact Chapter 1 figures only; not a whole-pool verdict.",
-        "reviewed_visually": true,
-        "shared_tikz_style_sha256": "e2dcd64b2cd8fcd0d5a903d737387957215615b19af2bdbe67653a7ee9363b6a",
-        "declared_web_width_px": 686.4,
-        "declared_web_label_sizes_px": [
-          22.0
-        ],
-        "web_font_band_note": "The audit-only shared sensor assumes a 1000px full-width figure and reports 13 TOO_BIG labels. At the declared natural web width the same sensor reports zero findings. No exemption or sensor change was added."
+        "validation_scope": "Three isolated native figures and paired SVG browser screenshots, not whole-book or page-placement validation. LuaLaTeX TeX Live2025 with repository figure style and bundled fonts; Chromium screenshots load those same fonts.",
+        "visual_review": "Authored410×130bp to fit three-line headings without reducing10pt type. Source Sans3 quoted correctly in SVG. Inspected native and browser-rendered SVG; headings and all six labels fit.",
+        "typography_audit": "book/data/local-evidence/frontmatter-figures-20261207/typography-audit.json",
+        "typography_audit_sha256": "5dfd1c1e148b525bd3d597f49c4f66e3e13cd0ef8ddc16860454ce37148187de",
+        "typography_findings": 0,
+        "semantic_typography_checks": 18,
+        "layout_contract_audit": "book/data/local-evidence/frontmatter-figures-20261207/contract-audit.json",
+        "layout_contract_audit_sha256": "c1aebd9b1f5a00c80b525053c61137d2113644e5b84a682304237136df9c4f3a"
       },
-      "revision_note": "Only the three column headings are bold. All six box labels use regular type."
+      "revision_note": "Only the three column headings are bold. All six box labels use regular type.",
+      "revision_history": [
+        {
+          "date": "2026-12-07",
+          "reason": "Frontmatter conceptual map and established-engineering context revision",
+          "previous_review": "book/data/local-evidence/frontmatter-figures-20261207/before/typography-review.json"
+        }
+      ],
+      "reviewed_visually": true
     },
     {
       "source": "book/assets/realization-space.svg",

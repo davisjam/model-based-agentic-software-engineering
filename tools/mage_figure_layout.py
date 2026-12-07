@@ -111,17 +111,16 @@ def reading_guide_columns(latex: str) -> str:
         raise ValueError('Reading routes must follow the introductory paragraphs')
     paragraphs = prose.split('\n\n')
     if len(paragraphs) != 4:
-        raise ValueError('Reading guide requires its inventory, two signposts, and overview')
-    introduction = '\n\n'.join(paragraphs[:2])
-    navigation = '\n\n'.join(paragraphs[2:]) + '\n\n' + routes
+        raise ValueError('Reading guide requires four paragraphs: first-reading advice, argument, refresher, and chapter overview')
+    navigation = '\n\n'.join(paragraphs) + '\n\n' + routes
     navigation = re.sub(r'\bChapter (\d+)', r'Chapter~\1', navigation)
     artwork = re.sub(r'^\\begin\{figure\}(?:\[[^]]*\])?', '', figure[0])
     artwork = artwork.removesuffix(r'\end{figure}')
     alt = ('The Preface and eight chapters lead to the Conclusion. '
-           'Chapter 1 establishes engineering foundations; Chapters 3--6 form the software-engineering case. '
-           'Two separate reference destinations are Appendix A, Engineering Blueprints, '
+           'Chapter 1 establishes engineering foundations; Chapters 2--6 form the software-engineering case. '
+           'Two practical companions are Appendix A, Engineering Blueprints, '
            'and Appendix B, Practicing MAGE.')
-    return (prefix + marker + '\n\n' + introduction + '\n\n' +
+    return (prefix + marker + '\n\n' +
             r'\noindent\begin{minipage}[t]{.52\linewidth}\vspace{0pt}' +
             r'\raggedright\setlength{\parskip}{0.25\baselineskip}' + '\n' + navigation + '\n' +
             r'\end{minipage}\hfill\begin{minipage}[t]{.46\linewidth}\vspace{0pt}' + '\n' +
@@ -307,7 +306,7 @@ def claims_spread(latex: str) -> str:
     figure = figures[0][0]
     artwork = re.sub(r'^\\begin\{figure\}(?:\[[^]]*\])?', '', figure)
     artwork = artwork.removesuffix(r'\end{figure}')
-    alt = ('The six claims connect commodity intelligence and scale to Modeling, '
+    alt = ('Established engineering provides the context for six claims connecting commodity intelligence and scale to Modeling, '
            'Alignment and governance conversion. The conversion loop adapts both '
            'models and controls. Reorganization of engineering work is a prediction.')
     # Fit the native diagram, its caption, and the introductory paragraph on the recto.

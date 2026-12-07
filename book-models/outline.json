@@ -7,7 +7,7 @@
     "derived_ids": 81,
     "missing_topic_sentence": 8,
     "sections_drained": 140,
-    "paragraph_points": 479
+    "paragraph_points": 476
   },
   "chapters": [
     {
@@ -18,7 +18,7 @@
           "section_id": "how-do-we-safely-grant-autonomy-to-commodity-intelligence",
           "level": 2,
           "heading_text": "How do we safely grant autonomy to commodity intelligence?",
-          "topic_sentence": "This is a book about engineering: what engineering becomes when reasoning capacity is abundant.",
+          "topic_sentence": "*More broadly, how should we engineer when intelligence is abundant?* This is a book about engineering and the opportunities that commodity intelligence creates for it.",
           "id_source": "explicit",
           "block_index": 1,
           "points": []
@@ -36,7 +36,7 @@
           "section_id": "why-mage-why-models",
           "level": 2,
           "heading_text": "Why MAGE? Why Models?",
-          "topic_sentence": "One way to understand MAGE is as a classical software-engineering move: **add a level of indirection.**[^indirection] Engineering models preserve decisions across the separation between designing a product and realizing it.",
+          "topic_sentence": "One way to understand MAGE is as a classical software-engineering move: **add a level of indirection.**[^indirection] Engineering models preserve knowledge and decisions independently of their realization in a particular product.",
           "id_source": "explicit",
           "block_index": 13,
           "points": []
@@ -150,29 +150,14 @@
       "sections": [],
       "preamble_points": [
         {
-          "slug": "agents-made-implementation-cheap-not-reliable",
-          "text": "Coding agents make software implementation cheap enough to change the engineering problem, creating the question of what engineers should do with the new productive capacity.",
-          "block_index": 1
-        },
-        {
-          "slug": "the-3d-printer-is-open-ended",
-          "text": "A printer can produce many kinds of artifacts, subject to the capabilities and limitations of its machinery.",
-          "block_index": 4
-        },
-        {
-          "slug": "open-ended-capacity-must-be-engineered",
-          "text": "People make broad productive capacity useful by developing forms and ways of working.",
-          "block_index": 5
-        },
-        {
           "slug": "agent-inference-needs-engineered-boundaries",
           "text": "Software agents supply broad productive capacity and can infer implementation decisions that incomplete instructions leave unspecified.",
-          "block_index": 7
+          "block_index": 2
         },
         {
           "slug": "delegating-judgment-is-an-opportunity-not-a-requirement",
           "text": "Delegation can leave useful judgment to the agent, but the engineer decides which decisions to make explicit and which to delegate.",
-          "block_index": 9
+          "block_index": 3
         }
       ]
     },

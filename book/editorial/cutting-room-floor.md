@@ -41838,3 +41838,323 @@ The software factory is itself an object of engineering. DocAble developed its p
 Source: `book/latex/sources/part6/6.2-inside-docables-software-factory.tex` line 298, revision `b70682461491c435a37701c171f40e9da3c40ace`
 
 The requirements registry gives the factory a population against which to examine the support its machinery provides. At the December 6, 2026 snapshot, it contains 22 active requirements associated with six user stories.
+
+
+## Front matter continuity — 2026-12-07
+
+Original passages before the approved front-matter revision. The Author’s Note and origins narrative remain unchanged.
+
+### 0.5-preface.tex
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-title: Orientation and Reference -->
+
+% <!-- chapter-title: Preface -->
+
+% <!-- frontmatter-order: -1 -->
+
+\chapter{Preface}
+
+\section{How do we safely grant autonomy to commodity
+intelligence?}\label{heading:how-do-we-safely-grant-autonomy-to-commodity-intelligence}
+
+This is a book about engineering: what engineering becomes when reasoning capacity is abundant. Engineers can delegate increasingly substantial work while retaining responsibility for deciding what is needed and establishing whether the resulting system is acceptable. MAGE examines how to equip the environment in which that work occurs.
+
+Society has long entrusted consequential work to computers. Software
+tallies tax returns, flies aircraft, and operates power plants.
+Traditionally, software engineers translated human intent into programs
+and controls that computers could execute. Now, general-purpose machine
+intelligence can interpret intent, make judgments, and produce
+implementation cheaply enough and at enough scale to become an ordinary
+engineering resource. In this book, I call this increasingly available
+capability \emph{commodity intelligence}~\citep{nosta2026commodity}~\citep{ling2026barrel},
+and the tools that supply it, \emph{agents}.
+
+Agents can be used to produce and modify software at rates far exceeding what human engineers can review.
+Engineers need ways to preserve control, because engineers remain responsible for ensuring that the resulting systems satisfy their requirements.
+Important decisions must survive successive changes, and engineers need evidence
+for properties that may be difficult to see in any one change. How
+should we engineer the environment in which that autonomous work takes
+place?
+
+\section{MAGE: Model-Based Agentic
+Engineering}\label{heading:the-mage-method}
+
+\emph{Agentic engineering} is the engineering of systems and
+environments in which autonomous agents perform consequential work.
+Model-Based Agentic Engineering (MAGE) is the approach this book
+develops. It rests on two principles. \textbf{Modeling} makes
+consequential engineering knowledge and intent explicit in purposeful
+representations. \textbf{Alignment} makes selected engineering
+obligations enforceable, so those obligations can hold independently of an agent's judgment.
+
+The MAGE method combines these principles through four recurring
+engineering activities:
+
+\begin{enumerate}
+\item
+  \textbf{Establish what matters and model the knowledge needed to reason about it.} Choose the engineering
+  question, then represent the facts, relationships, and decisions
+  needed to answer it without carrying unnecessary detail.
+\item
+  \textbf{Enforce important obligations.} Use constraints to restrict
+  actions or states, or gates to admit work only when required
+  conditions hold.
+\item
+  \textbf{Do the governed work.} Let agents operate within the resulting
+  environment, using its models and mechanisms while exercising the
+  implementation freedom engineers have left open.
+\item
+  \textbf{Convert recurring judgment.} Identify engineering decisions that require repeated human intervention, then encode them in models, procedures, or mechanisms that subsequent work can inherit.
+\end{enumerate}
+
+Together, these activities develop a \textbf{governed engineering
+environment}: representations help humans and agents reason about the
+system, while mechanisms enforce selected obligations. The activities
+need not occur in a fixed order, and the environment can change as
+experience reveals what needs better understanding or control. Useful
+structure becomes \textbf{engineering capital} when later work benefits
+from it.
+
+\section{Why MAGE? Why Models?}\label{heading:why-mage-why-models}
+
+One way to understand MAGE is as a classical software-engineering move:
+\textbf{add a level of indirection.}\magefootnote{indirection}{In software engineering, adding a level of
+  indirection is so commonly a solution that it is jokingly
+  called the \emph{Fundamental Theorem of Software Engineering}.}
+Engineering models preserve decisions across the separation between designing a product and realizing it. \magevalue{chapter:engineering} examines this familiar arrangement; the remainder of the book develops its implications for agentic engineering.
+
+When software engineers wrote most of the code themselves, they could
+make design decisions and implement them directly. Much of their
+knowledge remained implicit in the implementation and in their minds.
+That arrangement of work is less effective with agents. An agent needs to know
+which dependencies are permitted, who owns a resource, and what behaviors
+must survive changes. Engineering models give that knowledge an explicit
+form that engineers and agents can inspect and reason through, without
+repeatedly reconstructing it from the code.
+
+The purpose of this indirection is to preserve important engineering
+decisions while leaving other implementation choices open. Agents can
+search, implement, revise, and improve solutions within that freedom.
+Engineers can impose additional constraints, but more structure is not automatically valuable.
+The engineer must decide what matters enough to make explicit and whether the resulting understanding,
+assurance, or efficiency justifies the cost. Commodity intelligence changes this calculation in two ways. Delegating implementation increases the value of preserving engineering knowledge in models and controls. The same intelligence can help construct and maintain those models and controls, reducing their cost. Engineering arrangements that were previously too expensive to justify may now be worthwhile.
+
+\section{The origins of MAGE}\label{heading:where-the-theory-came-from}
+
+% Evidence: E01 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E01.md | kind: author-account
+MAGE grew out of an engineering problem I encountered while building
+DocAble, a service for making documents accessible to people with
+disabilities. I built DocAble by myself---just me and Claude, which
+produces software far faster than I can inspect. Yet DocAble
+has to satisfy legal accessibility requirements. I could
+not solve that problem by supervising the agents more closely; human
+attention was precisely the resource I did not have.
+
+% Evidence: E01 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E01.md | kind: author-account
+As I watched the collapse of my weekly Apple Watch sleep score, I realized I had
+to make the requirements and other consequential properties explicit
+enough that Claude could preserve and evaluate them
+without requiring me to inspect every step.
+% Repeated failures became reasons to improve a model or install a control that later work would inherit. Much of MAGE grew from following that constraint seriously.
+I needed to capture my engineering judgment in order to reduce how often I had to supply it.
+
+DocAble provides the book's principal worked example: a system developed over several months and used in production at Purdue. Its engineering problems motivated the methodology, and its development provides concrete examples of the models, mechanisms, and decisions the book teaches. I also reconstruct published industrial accounts to examine related practices in other organizations. DocAble provides depth about engineering decisions and their consequences; the industrial accounts provide breadth across production environments. \magevalue{chapter:software-factories} examines this evidence and its limitations, \magevalue{chapter:theory} develops the theoretical account, and \magevalue{chapter:profession} considers what may transfer beyond software. {[}appendix: appendix-handbook{]} provides eight engineering blueprints drawn from DocAble, while {[}appendix: appendix-practicing-mage{]} offers guidance for adopting, operating, and evaluating MAGE in other environments.
+
+\section{Who this book is for}\label{heading:who-this-book-is-for}
+
+This book is for software engineers who want to understand what changes
+when implementation can be delegated to capable agents. It is also for
+architects, technical leads, and engineering managers responsible for
+the environment around that work.
+% The aim is to help you recognize when engineering knowledge is repeatedly reconstructed, decide which obligations need stronger control, and choose structures suited to your own system.
+
+The book is also intended for advanced undergraduate and graduate
+students. It assumes familiarity with ordinary software-development
+practice: source control, testing, APIs, build and deployment workflows,
+and basic software architecture. No prior experience with coding agents,
+formal methods, model-based engineering, or machine learning is
+required. Concepts from those areas are introduced where the argument
+needs them.
+
+MAGE draws on established engineering disciplines without attempting to
+replace their textbooks. The machinery described here is a repertoire,
+not a required architecture. Different problems call for different
+representations and controls, and some need very little of either. Your
+task is to judge what structure is worth building, which choices can
+remain with the agents, and what evidence is sufficient to accept their
+work.
+
+```
+
+### 0.1-how-to-read-this-book.tex
+
+```latex
+
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-title: Orientation and Reference -->
+
+% <!-- chapter-title: How to Read This Book -->
+
+\chapter{How to Read This Book}
+
+This reference section of the book contains a summary of its six central claims, a diagram connecting them, and a glossary for reference.
+
+\textbf{First time here?} Read the Author’s Note and the Preface, then proceed directly to \magevalue{chapter:engineering}. You need not study the summary of claims or the glossary before beginning. The chapters introduce the ideas and terminology as you need them.
+
+\textbf{Looking for a refresher?} Use \emph{What This Book Argues} for the six central claims and their relationships, and the Glossary for definitions.
+
+The book asks how we can safely grant autonomy to commodity intelligence. \magevalue{chapter:engineering} establishes the engineering activities and judgments that this question concerns. \magevalue{chapter:problem} examines how cheap implementation changes their organization. Chapters \magevalue{chapter:modeling|num}--\magevalue{chapter:software-factories|num} develop MAGE through software engineering, explaining its mechanisms and examining the evidence. \magevalue{chapter:theory} develops the theory, \magevalue{chapter:profession} considers its broader implications, and the Conclusion asks what engineers remain responsible for when they delegate the work. \autoref{book-map} traces the progression.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/book-map-12f9a44290.pdf}
+\caption{\emph{The book's argument.} The software-engineering case leads to theory, broader implications, and responsibility.}
+\label{book-map}
+\end{figure}
+
+Experienced engineers can skim \magevalue{chapter:engineering} for the distinctions and terminology used here. Readers learning software engineering should begin there and proceed in order. Readers can also take shorter routes:
+
+\begin{itemize}
+\tightlist
+\item \textbf{Try it Monday:} \magevalue{chapter:problem} → \magevalue{chapter:one-problem-many-models} → {[}appendix: appendix-practicing-mage{]}.
+\item \textbf{Build the machinery:} Chapters \magevalue{chapter:modeling|num}--\magevalue{chapter:alignment|num} → {[}appendix: appendix-handbook{]}.
+\item \textbf{Adopt it in an organization:} \magevalue{chapter:problem} → \magevalue{sec:mage-in-the-wild} → {[}appendix: appendix-practicing-mage{]}.
+\item \textbf{The theory:} Preface → \magevalue{chapter:engineering} → \magevalue{chapter:problem} → \magevalue{chapter:theory}.
+\item \textbf{Coming from another discipline?} Preface → \magevalue{chapter:engineering} → \magevalue{chapter:problem} → \magevalue{sec:agentic-engineering-beyond-software}.
+\end{itemize}
+
+```
+
+### 0.2-what-this-book-argues.tex
+
+```latex
+
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-title: Orientation and Reference -->
+
+% <!-- chapter-title: What This Book Argues -->
+
+\chapter{What This Book Argues}
+
+\emph{This section is a compact statement of the book\textquotesingle s argument, intended for orientation and later reference. This book makes six central claims. Together they explain how commodity intelligence changes the economics of engineering, why scale remains a problem, and how MAGE responds.}
+
+MAGE is a framework for governing agentic engineering work. This book develops that framework through software engineering, its first worked domain and the source of its evidence. The six claims below are therefore stated primarily in software-engineering terms; \magevalue{chapter:theory} abstracts their mechanisms, and \magevalue{chapter:profession} asks what transfers beyond software.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Commodity intelligence changes the economics of software engineering.} General-purpose machine intelligence is becoming an ordinary engineering resource. The resulting implementation capacity is becoming abundant relative to engineering judgment. As implementation gets cheaper, engineering effort shifts toward what remains scarce: establishing requirements, specifying and designing a suitable system, representing it clearly enough to reason about it, and obtaining the evidence needed to accept it.
+\item
+  \textbf{Scale creates a reasoning problem.} Large software systems exceed the reasoning horizon of humans; agents have the same problem. Software engineering has always answered scale with abstraction. Commodity intelligence does not remove that need. It makes the representations that guide the work more important.
+\item
+  \textbf{Purposeful models can reduce the cost of engineering reasoning.} Engineering models capture the knowledge and intent needed for decisions, including relationships among requirements, designs, and evidence. Software engineers have always used such abstractions to reason about architecture and other system properties. As commodity intelligence lowers the cost of deriving, maintaining, and using such representations, more engineering knowledge can be carried forward rather than held implicit or reconstructed from implementation.
+\item
+  \textbf{Enforcing obligations makes autonomous implementation governable.} When agents perform more of the implementation, deciding what the system must do becomes increasingly separate from writing the code that does it. Important engineering decisions therefore cannot live only in instructions to an agent or in a person\textquotesingle s head. Engineers can enforce these obligations through checks and controls that constrain work, distinguishing choices an agent is free to make from decisions engineers have already made. Engineers can then give agents substantial freedom in how they build the system while retaining control over the properties that matter.
+\item
+  \textbf{Governance conversion turns recurring judgment into durable engineering structure.} When a failure exposes missing knowledge or an unenforced obligation, encode the lesson into a model, procedure, or mechanism that future work can inherit. Durable structure becomes engineering capital when later work keeps benefiting from it. Reusable engineering machinery can also reduce the cost of establishing further obligations.
+\item
+  \textbf{Engineering work will reorganize around what remains scarce.} As implementation becomes cheaper, engineering effort will move toward representation, evidence, governance, coordination, and judgment. Agents may perform increasing portions of that work as well. The enduring boundary will not be a particular task or level of abstraction, but responsibility for deciding what matters, what evidence is sufficient, which obligations should be enforced, and what tradeoffs remain acceptable.
+\end{enumerate}
+
+In operation, MAGE has two principles and a conversion loop. \textit{Modeling} makes consequential knowledge and intent explicit, while \textit{Alignment} makes selected obligations enforceable. As engineering work progresses, we may discover missing requirements as well as inadequate representations or controls. Governance conversion turns recurring human judgment into explicit engineering structure that future work can inherit. \autoref{mage-method} connects these responses to the economic change, the reasoning problem, and the predicted reorganization of engineering work.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/mage-method-5b47654b89.pdf}
+\caption{\emph{The six claims of MAGE.} When engineers find themselves making the same judgment repeatedly, they can build it into a model or a control. Later work inherits that judgment, which can lower the cost of meeting the same obligation again.}
+\label{mage-method}
+\end{figure}
+
+```
+# Chapter 2 continuity edits: archived original passages
+
+Source HEAD: `20830a30da1505420fe6a7f472efc429b90f95ab`. Worktree: `/tmp/mage-ch2-continuity`.
+
+## book/latex/sources/part2/00-part-intro.tex:5
+
+Reason: Continue from Chapter 1 instead of repeating its economic premise; preserve existing citations.
+
+```latex
+The organization of engineering work depends partly on what work is difficult or expensive. When a constraint moves, engineering reorganizes~\citep{amdahl1967,goldratt1984}. Coding agents reduce the cost of software implementation and can participate in the decisions surrounding it. How can engineers delegate more of this work while retaining informed control over the resulting systems?
+```
+
+## book/latex/sources/part2/00-part-intro.tex:7
+
+Reason: Shorten the roadmap while preserving useful section references.
+
+```latex
+We begin with an analogy for coding agents in \cref{chapter:2.1-the-printer}, then examine the engineering decisions that remain when implementation is delegated in \cref{chapter:2.2-the-engineering-object}. \cref{chapter:2.3-mage-by-example} introduces DocAble, the book's principal worked example. \cref{chapter:2.4-the-agentic-substrate} examines the capabilities and limitations of contemporary agents, and \cref{chapter:2.5-the-new-engineering-problem} identifies the two engineering problems that motivate MAGE.
+```
+
+## book/latex/sources/part2/00-part-intro.tex:17
+
+Reason: Orient the chapter toward the affirmative engineering opportunity.
+
+```latex
+Engineering effort concentrates around what limits reliable production. Commodity intelligence makes implementation abundant relative to engineering judgment. Engineers can delegate more realization work, but remain responsible for retaining sufficient control over the resulting system.
+```
+
+## book/latex/sources/part2/2.1-the-printer.tex:9
+
+Reason: Remove the superseded office-supply and printer setup. Retain the approved prototyping-to-production argument and agent inference distinction.
+
+```latex
+% <!-- point: agents-made-implementation-cheap-not-reliable | Coding agents make software implementation cheap enough to change the engineering problem, creating the question of what engineers should do with the new productive capacity. | terms: code-fabricator -->
+
+Coding agents make software implementation cheap enough to change the engineering problem. Describe a change and an agent can often implement it quickly. The opportunity is substantial, but what should we do with this new capacity?
+
+% <!-- index-def: printer-metaphor -->
+
+% <!-- point: the-3d-printer-is-open-ended | A printer can produce many kinds of artifacts, subject to the capabilities and limitations of its machinery. | terms: printer-metaphor -->
+
+% <!-- point: open-ended-capacity-must-be-engineered | People make broad productive capacity useful by developing forms and ways of working. | terms: printer-metaphor, commodity-intelligence -->
+
+For an analogy, let us begin with office supplies. A stapler joins sheets of paper and a hole punch makes holes in them. Their purposes and limitations are in their names. A printer leaves more for us to decide. The same 2D printer can produce a newspaper, a poster, or a map, each with its own conventions for layout and legibility. A 3D printer can turn a description of a shape into a mounting bracket, a protective enclosure, or an adapter, each with different requirements for strength, clearance, and fit. As people discover what the machinery can usefully make, they develop templates, reusable designs, and production practices that give the next person a place to start.
+
+% <!-- point: agent-inference-needs-engineered-boundaries | Software agents supply broad productive capacity and can infer implementation decisions that incomplete instructions leave unspecified. | terms: printer-metaphor, commodity-intelligence -->
+
+Software agents are printers, not staplers. Like printers, agents supply broad productive capacity. Like printers, agents can follow instructions. But agents can infer much more from an incomplete description than a physical printer can: an algorithm, a data structure, or a decomposition may never have been specified, and yet an agent can choose them and produce an implementation. That inferential capacity is precisely what makes the machinery powerful.
+
+% <!-- point: delegating-judgment-is-an-opportunity-not-a-requirement | Delegation can leave useful judgment to the agent, but the engineer decides which decisions to make explicit and which to delegate. -->
+
+Working with agents therefore means delegating judgment as well as implementation. The engineering challenge is deciding how much judgment to delegate. In \magevalue{chapter:engineering}, we saw how inexpensive realization allows engineers to investigate questions through experimentation. Coding agents offer software engineers something akin to a remarkably capable 3D printer. We can realize an idea, examine the result, and refine our understanding of what we want. Agents can also help us decide which alternatives to investigate. Should we continue using these tools as our prototypes mature into production systems, and throughout the subsequent development and maintenance of those systems?
+
+```
+
+## book/latex/sources/part2/2.3-mage-by-example.tex:14
+
+Reason: Introduce the requirements example directly; the Preface already supplies origins, evidence scope, and appendix navigation.
+
+```latex
+The engineering methodology described in this book emerged from six months of developing and studying a production document-accessibility system called \href{\%7B\%7Bproduct_url\%7D\%7D}{DocAble}. I directed the development, but coding agents wrote every line of its implementation. My role was to exercise engineering judgment, direct the agents, and develop the models and controls governing their work. The following chapters teach MAGE through engineering principles and worked examples, many drawn from DocAble. \magevalue{chapter:software-factories} examines the system and its development in detail. {[}appendix: appendix-handbook{]} provides engineering blueprints for constructing the machinery, while {[}appendix: appendix-practicing-mage{]} offers guidance for adopting and practicing MAGE. For now, a few facts about DocAble are in order.
+```
+
+## book/latex/sources/part2/2.5-the-new-engineering-problem.tex:11
+
+Reason: Ground Representation and Enforcement in disciplinary antecedents; the preceding section and subsequent inset supply the details.
+
+```latex
+Representation and Enforcement are longstanding engineering problems: engineers need to preserve the knowledge on which their decisions depend and ensure that the resulting work respects established obligations. Commodity intelligence changes their importance, economics, and feasible solutions. The properties discussed in \magevalue{sec:reasoning-horizon} explain some of the demands of agentic work. Bounded working state makes it costly to recover and maintain system knowledge across tasks, while probabilistic judgment makes an agent's own assessment insufficient evidence that important obligations have been met.
+```
+
+## book/latex/sources/part2/2.5-the-new-engineering-problem.tex:41
+
+Reason: Match revised Figure 2.5 column order and direction of argument.
+
+```latex
+\caption{\emph{From agentic machinery to MAGE.} Finite working state motivates Modeling; probabilistic autonomous work motivates Alignment. These properties of contemporary agents motivate the two principles, whose engineering value extends beyond compensating for limitations of the agents themselves.}
+```
+
+## book/build_book.py:620
+
+Reason: Update only the Chapter 2 question in the shared opener registry.
+
+```python
+    2: "What engineering problems arise when software implementation becomes cheap?",
+```

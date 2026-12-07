@@ -1,34 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="686.4" height="233.2" viewBox="0 0 686.4 233.2" role="img" aria-labelledby="title desc">
-<title id="title">From agentic machinery to MAGE</title>
-<desc id="desc">Two rows connect motivating properties to engineering problems and MAGE responses: finite working state to the Representation Problem and Modeling; probabilistic agentic work to the Enforcement Problem and Alignment.</desc>
-<!-- Authored paired SVG/TikZ scene: compact peer geometry must preserve the half-width or summary slot. -->
-<defs><marker id="arrow" markerWidth="13.2" markerHeight="13.2" refX="11.44" refY="6.6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L11.44,6.6 L0,13.2 Z" fill="black"/></marker></defs>
-<rect width="686.4" height="233.2" fill="white"/>
-<style>text{font-family:"Source Sans 3",Arial,sans-serif;fill:black}</style>
-<g fill="black">
-<rect x="0.88" y="64.68" width="200.64" height="68.2" rx="5.5" fill="white" stroke="black" stroke-width="1.43"/>
-<text x="101.2" y="92.84" text-anchor="middle" font-size="22.0" font-weight="400">Finite working</text>
-<text x="101.2" y="119.24" text-anchor="middle" font-size="22.0" font-weight="400">state</text>
-<rect x="250.8" y="64.68" width="227.92" height="68.2" rx="5.5" fill="white" stroke="black" stroke-width="1.43"/>
-<text x="364.76" y="92.84" text-anchor="middle" font-size="22.0" font-weight="400">Representation</text>
-<text x="364.76" y="119.24" text-anchor="middle" font-size="22.0" font-weight="400">Problem</text>
-<rect x="527.12" y="64.68" width="158.4" height="68.2" rx="5.5" fill="white" stroke="black" stroke-width="1.43"/>
-<text x="606.32" y="106.04" text-anchor="middle" font-size="22.0" font-weight="400">Modeling</text>
-<rect x="0.88" y="163.68" width="200.64" height="68.2" rx="5.5" fill="white" stroke="black" stroke-width="1.43"/>
-<text x="101.2" y="191.84" text-anchor="middle" font-size="22.0" font-weight="400">Probabilistic</text>
-<text x="101.2" y="218.24" text-anchor="middle" font-size="22.0" font-weight="400">agentic work</text>
-<rect x="250.8" y="163.68" width="227.92" height="68.2" rx="5.5" fill="white" stroke="black" stroke-width="1.43"/>
-<text x="364.76" y="191.84" text-anchor="middle" font-size="22.0" font-weight="400">Enforcement</text>
-<text x="364.76" y="218.24" text-anchor="middle" font-size="22.0" font-weight="400">Problem</text>
-<rect x="527.12" y="163.68" width="158.4" height="68.2" rx="5.5" fill="white" stroke="black" stroke-width="1.43"/>
-<text x="606.32" y="205.04" text-anchor="middle" font-size="22.0" font-weight="400">Alignment</text>
-<text x="101.2" y="20.46" text-anchor="middle" font-size="22" font-weight="700">MOTIVATING</text>
-<text x="101.2" y="46.86" text-anchor="middle" font-size="22" font-weight="700">PROPERTY</text>
-<text x="364.76" y="33.66" text-anchor="middle" font-size="22" font-weight="700">PROBLEM</text>
-<text x="606.32" y="33.66" text-anchor="middle" font-size="22" font-weight="700">RESPONSE</text>
-<path d="M201.52,98.78 L250.8,98.78" fill="none" stroke="black" stroke-width="1.43" marker-end="url(#arrow)"/>
-<path d="M478.72,98.78 L527.12,98.78" fill="none" stroke="black" stroke-width="1.43" marker-end="url(#arrow)"/>
-<path d="M201.52,197.78 L250.8,197.78" fill="none" stroke="black" stroke-width="1.43" marker-end="url(#arrow)"/>
-<path d="M478.72,197.78 L527.12,197.78" fill="none" stroke="black" stroke-width="1.43" marker-end="url(#arrow)"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="260" viewBox="0 0 410 130" role="img" aria-labelledby="title desc">
+<title id="title">Substrate To Method</title>
+<desc id="desc">Two established engineering problems become particularly important with contemporary agents: finite working state heightens the Representation Problem, addressed by Modeling; fallible autonomous judgment heightens the Enforcement Problem, addressed by Alignment.</desc>
+<!-- Bespoke nested teaching layout; paired TikZ geometry preserves the compact book footprint. -->
+<defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="5" refY="2.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="black"/></marker></defs>
+<text x="60" y="11.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">ESTABLISHED</text>
+<text x="60" y="23.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">ENGINEERING</text>
+<text x="60" y="35.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">PROBLEM</text>
+<text x="222" y="11.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">PARTICULARLY IMPORTANT</text>
+<text x="222" y="23.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">WITH CONTEMPORARY</text>
+<text x="222" y="35.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">AGENTS</text>
+<text x="367" y="11.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">MAGE</text>
+<text x="367" y="23.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">RESPONSE</text>
+<rect x="1" y="49" width="118" height="35" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="60.0" y="63.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">Representation</text>
+<text x="60.0" y="75.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">Problem</text>
+<rect x="142" y="49" width="160" height="35" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="222.0" y="63.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">Finite working</text>
+<text x="222.0" y="75.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">state</text>
+<rect x="325" y="49" width="84" height="35" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="367.0" y="69.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">Modeling</text>
+<path d="M119,66.5 L142,66.5" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M302,66.5 L325,66.5" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="1" y="94" width="118" height="35" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="60.0" y="108.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">Enforcement</text>
+<text x="60.0" y="120.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">Problem</text>
+<rect x="142" y="94" width="160" height="35" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="222.0" y="108.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">Fallible autonomous</text>
+<text x="222.0" y="120.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">judgment</text>
+<rect x="325" y="94" width="84" height="35" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="367.0" y="114.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">Alignment</text>
+<path d="M119,111.5 L142,111.5" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M302,111.5 L325,111.5" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
 </svg>

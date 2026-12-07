@@ -1,50 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="200" height="467" viewBox="0 0 200 467" role="img" aria-labelledby="title desc">
-<title id="title">The book argument</title>
-<desc id="desc">The Preface leads to Chapter 1 Engineering and Chapter 2 The New Engineering Problem. Chapters 3 through 6, Modeling, Alignment, MAGE in Motion, and DocAble Among Other Software Factories, form the software-engineering case. Chapters 7 The Theory and 8 The Profession lead to the Conclusion. The appendices are separate reference destinations.</desc>
-<defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="black"/></marker></defs>
-<rect x="16" y="132" width="182" height="167" rx="4" fill="rgb(235,235,235)" stroke="black" stroke-width=".65"/>
-<text x="7" y="218.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="700" font-style="normal" transform="rotate(-90 7 215.0)">SOFTWARE-ENGINEERING CASE</text>
-<rect x="22" y="1" width="170" height="35" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="107" y="13.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">Preface</text>
-<text x="107" y="21.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">How do we safely grant autonomy</text>
-<text x="107" y="33.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">to commodity intelligence?</text>
-<rect x="22" y="49" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="107" y="63.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">1  Engineering</text>
-<path d="M107,36 L107,49" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
-<rect x="22" y="84" width="170" height="32" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="107" y="97.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">2  The New Engineering</text>
-<text x="107" y="109.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">Problem</text>
-<path d="M107,71 L107,84" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
-<rect x="22" y="145" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="107" y="159.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">3  Modeling</text>
-<path d="M107,116 L107,145" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
-<rect x="22" y="180" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="107" y="194.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">4  Alignment</text>
-<path d="M107,167 L107,180" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
-<rect x="22" y="215" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="107" y="229.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">5  MAGE in Motion</text>
-<path d="M107,202 L107,215" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
-<rect x="22" y="250" width="170" height="38" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="107" y="266.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">6  DocAble Among Other</text>
-<text x="107" y="278.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">Software Factories</text>
-<path d="M107,237 L107,250" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
-<rect x="22" y="315" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="107" y="329.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">7  The Theory</text>
-<path d="M107,288 L107,315" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
-<rect x="22" y="350" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="107" y="364.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">8  The Profession</text>
-<path d="M107,337 L107,350" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
-<rect x="22" y="385" width="170" height="30" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="107" y="397.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">Conclusion</text>
-<text x="107" y="410.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">What cannot be delegated?</text>
-<path d="M107,372 L107,385" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
-<path d="M107,415 L107,423 L60,423 L60,429" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="3 2"/>
-<path d="M107,423 L153,423 L153,429" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="3 2"/>
-<rect x="18" y="429" width="84" height="36" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="60.0" y="438.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Appendix A</text>
-<text x="60.0" y="450.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Engineering</text>
-<text x="60.0" y="462.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Blueprints</text>
-<rect x="111" y="429" width="84" height="36" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
-<text x="153.0" y="444.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Appendix B</text>
-<text x="153.0" y="456.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Practicing MAGE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="934" viewBox="0 0 200 467" role="img" aria-labelledby="title desc">
+<title id="title">Book Map</title>
+<desc id="desc">The book moves from engineering foundations through a software-engineering case in Chapters 2–6, then economic theory and professional implications. Chapters 3–5 teach the methodology. Appendices A and B are practical companions to the argument.</desc>
+<!-- Bespoke nested teaching layout; paired TikZ geometry preserves the compact book footprint. -->
+<defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="5" refY="2.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="black"/></marker></defs>
+<rect x="16" y="90" width="182" height="183" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="7" y="184.47" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="700" font-style="normal" transform="rotate(-90 7 181.5)">SOFTWARE-ENGINEERING CASE</text>
+<rect x="22" y="1" width="170" height="37" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="13.234" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">Preface</text>
+<text x="107" y="25.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">How should we engineer when</text>
+<text x="107" y="35.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">intelligence is abundant?</text>
+<rect x="22" y="50" width="170" height="30" rx="3" fill="rgb(235,235,235)" stroke="black" stroke-width=".65"/>
+<text x="107" y="63.234" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">1  Engineering</text>
+<text x="107" y="76.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Disciplinary foundations</text>
+<path d="M107,38 L107,50" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M107,80 L107,101" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="101" width="170" height="42" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="114.234" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">2  The New Engineering</text>
+<text x="107" y="126.234" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">Problem</text>
+<text x="107" y="138.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Opportunity and challenge</text>
+<path d="M107,143 L107,154" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="154" width="170" height="64" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="168.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">The methodology</text>
+<text x="107" y="183.234" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">3  Modeling</text>
+<text x="107" y="196.234" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">4  Alignment</text>
+<text x="107" y="209.234" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">5  MAGE in Motion</text>
+<path d="M107,218 L107,229" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="229" width="170" height="32" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="243.234" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">6  Software Factories</text>
+<text x="107" y="256.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Practice and evidence</text>
+<path d="M107,261 L107,284" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="284" width="170" height="32" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="298.234" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">7  The Theory</text>
+<text x="107" y="311.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Economic explanation</text>
+<rect x="22" y="328" width="170" height="32" rx="3" fill="rgb(235,235,235)" stroke="black" stroke-width=".65"/>
+<text x="107" y="342.234" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">8  The Profession</text>
+<text x="107" y="355.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Implications for engineering</text>
+<path d="M107,316 L107,328" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M107,360 L107,372" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="372" width="170" height="32" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="386.234" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">Conclusion</text>
+<text x="107" y="399.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">What cannot be delegated?</text>
+<text x="107" y="422.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="700" font-style="normal">PRACTICAL COMPANIONS</text>
+<rect x="18" y="430" width="84" height="36" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="60.0" y="440.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Appendix A</text>
+<text x="60.0" y="451.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Engineering</text>
+<text x="60.0" y="462.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Blueprints</text>
+<rect x="111" y="430" width="84" height="36" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="153.0" y="440.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Appendix B</text>
+<text x="153.0" y="451.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Practicing</text>
+<text x="153.0" y="462.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">MAGE</text>
 </svg>

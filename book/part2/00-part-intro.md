@@ -2,9 +2,9 @@
 
 <!-- part-foreshadows: abundant-implementation, govern-the-environment -->
 
-The organization of engineering work depends partly on what work is difficult or expensive. When a constraint moves, engineering reorganizes [cite: amdahl1967;goldratt1984]. Coding agents reduce the cost of software implementation and can participate in the decisions surrounding it. How can engineers delegate more of this work while retaining informed control over the resulting systems?
+{{chapter:engineering}} examined how engineers organize their work according to what they can learn, when they can learn it, and the cost of realizing and revising their decisions. Coding agents change the cost of software implementation, with consequences for how we organize engineering work [cite: amdahl1967;goldratt1984]. They can also participate in the reasoning involved in engineering decisions.
 
-We begin with an analogy for coding agents in [ref:chapter:2.1-the-printer], then examine the engineering decisions that remain when implementation is delegated in [ref:chapter:2.2-the-engineering-object]. [ref:chapter:2.3-mage-by-example] introduces DocAble, the book’s principal worked example. [ref:chapter:2.4-the-agentic-substrate] examines the capabilities and limitations of contemporary agents, and [ref:chapter:2.5-the-new-engineering-problem] identifies the two engineering problems that motivate MAGE.
+We consider where to use agents ([ref:chapter:2.1-the-printer]) and what delegation asks of the engineer ([ref:chapter:2.2-the-engineering-object]), then introduce DocAble as a worked example ([ref:chapter:2.3-mage-by-example]). We examine the properties of contemporary agents ([ref:chapter:2.4-the-agentic-substrate]) and develop MAGE’s response to the engineering problems they make particularly important ([ref:chapter:2.5-the-new-engineering-problem]).
 
 <!-- principlebox -->
 
@@ -12,4 +12,4 @@ We begin with an analogy for coding agents in [ref:chapter:2.1-the-printer], the
 
 > ### Key Ideas {#founding-premise}
 >
-> Engineering effort concentrates around what limits reliable production. Commodity intelligence makes implementation abundant relative to engineering judgment. Engineers can delegate more realization work, but remain responsible for retaining sufficient control over the resulting system.
+> Commodity intelligence makes software implementation abundant relative to engineering judgment. Inexpensive realization creates opportunities throughout engineering, from discovering requirements to developing and maintaining production systems. Exploiting those opportunities requires engineering arrangements that preserve consequential knowledge and obligations across delegated work.

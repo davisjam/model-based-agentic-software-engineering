@@ -37,7 +37,7 @@
           },
           {
             "file": "book/web/docs/2.1-the-printer.md",
-            "occ": 2
+            "occ": 1
           },
           {
             "file": "book/web/docs/2.2-the-engineering-object.md",
@@ -49,7 +49,7 @@
           },
           {
             "file": "book/web/docs/2.5-the-new-engineering-problem.md",
-            "occ": 7
+            "occ": 6
           },
           {
             "file": "book/web/docs/3.1-context-is-the-first-modeling-problem.md",
@@ -905,11 +905,11 @@
           },
           {
             "file": "book/web/docs/0.1-how-to-read-this-book.md",
-            "occ": 10
+            "occ": 12
           },
           {
             "file": "book/web/docs/0.2-what-this-book-argues.md",
-            "occ": 32
+            "occ": 37
           },
           {
             "file": "book/web/docs/0.3-authors-note.md",
@@ -921,7 +921,7 @@
           },
           {
             "file": "book/web/docs/0.5-preface.md",
-            "occ": 32
+            "occ": 40
           },
           {
             "file": "book/web/docs/1.1-engineering-a-product.md",
@@ -953,7 +953,7 @@
           },
           {
             "file": "book/web/docs/2.1-the-printer.md",
-            "occ": 11
+            "occ": 9
           },
           {
             "file": "book/web/docs/2.2-the-engineering-object.md",
@@ -961,7 +961,7 @@
           },
           {
             "file": "book/web/docs/2.3-mage-by-example.md",
-            "occ": 10
+            "occ": 8
           },
           {
             "file": "book/web/docs/2.4-the-agentic-substrate.md",
@@ -969,7 +969,7 @@
           },
           {
             "file": "book/web/docs/2.5-the-new-engineering-problem.md",
-            "occ": 22
+            "occ": 26
           },
           {
             "file": "book/web/docs/3.1-context-is-the-first-modeling-problem.md",
@@ -1197,7 +1197,7 @@
           },
           {
             "file": "book/web/docs/figures.md",
-            "occ": 170
+            "occ": 175
           },
           {
             "file": "book/web/docs/index.md",
@@ -1205,7 +1205,7 @@
           },
           {
             "file": "book/web/docs/list-of-figures.md",
-            "occ": 35
+            "occ": 36
           },
           {
             "file": "book/web/docs/part-1-intro.md",
@@ -1251,7 +1251,7 @@
         "website-landing": [
           {
             "file": "index.html",
-            "occ": 51
+            "occ": 53
           }
         ],
         "website-catalogue": [
@@ -1283,7 +1283,7 @@
           },
           {
             "file": "book-models/models-view.html",
-            "occ": 101
+            "occ": 102
           },
           {
             "file": "catalogue-figure.html",
@@ -2231,7 +2231,7 @@
         "book-web": [
           {
             "file": "book/web/docs/2.1-the-printer.md",
-            "occ": 10
+            "occ": 7
           },
           {
             "file": "book/web/docs/2.2-the-engineering-object.md",
@@ -2359,7 +2359,7 @@
         "book-web": [
           {
             "file": "book/web/docs/0.1-how-to-read-this-book.md",
-            "occ": 2
+            "occ": 1
           },
           {
             "file": "book/web/docs/0.2-what-this-book-argues.md",
@@ -2375,7 +2375,7 @@
           },
           {
             "file": "book/web/docs/0.5-preface.md",
-            "occ": 2
+            "occ": 7
           },
           {
             "file": "book/web/docs/1.1-engineering-a-product.md",
@@ -2543,7 +2543,7 @@
           },
           {
             "file": "book-models/models-view.html",
-            "occ": 7
+            "occ": 6
           },
           {
             "file": "development-workflow.html",

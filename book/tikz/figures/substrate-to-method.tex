@@ -1,25 +1,32 @@
-\begin{tikzpicture}[x=1bp,y=-1bp,font=\fontsize{10}{12}\selectfont,
-edge/.style={-{Stealth[length=4.2bp,width=3.6bp]},line width=.65bp},
-compactbox/.style={draw=black,line width=.65bp,rounded corners=2.5bp,fill=white,align=center,inner sep=0pt},
-compactlabel/.style={align=center,inner sep=0pt}]
-\path[use as bounding box] (0,0) rectangle (312,106);
-\draw[draw=black,line width=.65bp,rounded corners=2.5bp,fill=white] (0.4,29.4) rectangle (91.60000000000001,60.4);
-\node[inner sep=0pt,outer sep=0pt,align=center,font=\fontsize{10}{12}\selectfont] (finite) at (46.0,44.9) {Finite working\\state};
-\draw[draw=black,line width=.65bp,rounded corners=2.5bp,fill=white] (114,29.4) rectangle (217.6,60.4);
-\node[inner sep=0pt,outer sep=0pt,align=center,font=\fontsize{10}{12}\selectfont] (representation) at (165.8,44.9) {Representation\\Problem};
-\draw[draw=black,line width=.65bp,rounded corners=2.5bp,fill=white] (239.6,29.4) rectangle (311.6,60.4);
-\node[inner sep=0pt,outer sep=0pt,align=center,font=\fontsize{10}{12}\selectfont] (modeling) at (275.6,44.9) {Modeling};
-\draw[draw=black,line width=.65bp,rounded corners=2.5bp,fill=white] (0.4,74.4) rectangle (91.60000000000001,105.4);
-\node[inner sep=0pt,outer sep=0pt,align=center,font=\fontsize{10}{12}\selectfont] (probabilistic) at (46.0,89.9) {Probabilistic\\agentic work};
-\draw[draw=black,line width=.65bp,rounded corners=2.5bp,fill=white] (114,74.4) rectangle (217.6,105.4);
-\node[inner sep=0pt,outer sep=0pt,align=center,font=\fontsize{10}{12}\selectfont] (enforcement) at (165.8,89.9) {Enforcement\\Problem};
-\draw[draw=black,line width=.65bp,rounded corners=2.5bp,fill=white] (239.6,74.4) rectangle (311.6,105.4);
-\node[inner sep=0pt,outer sep=0pt,align=center,font=\fontsize{10}{12}\selectfont] (alignment) at (275.6,89.9) {Alignment};
-\node[inner sep=0pt,outer sep=0pt,align=center,font=\bookfigurefont\bfseries\fontsize{10}{12}\selectfont] at (46,12) {MOTIVATING\\PROPERTY};
-\node[inner sep=0pt,outer sep=0pt,align=center,font=\bookfigurefont\bfseries\fontsize{10}{12}\selectfont] at (165.8,12) {PROBLEM};
-\node[inner sep=0pt,outer sep=0pt,align=center,font=\bookfigurefont\bfseries\fontsize{10}{12}\selectfont] at (275.6,12) {RESPONSE};
-\draw[edge] (91.6,44.9) -- (114,44.9);
-\draw[edge] (217.6,44.9) -- (239.6,44.9);
-\draw[edge] (91.6,89.9) -- (114,89.9);
-\draw[edge] (217.6,89.9) -- (239.6,89.9);
+% Paired native/SVG geometry, frontmatter revision 2026-12-07.
+\begin{tikzpicture}[x=1bp,y=-1bp,>=Latex]
+\path[use as bounding box] (0,0) rectangle (410,130);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (60,8) {ESTABLISHED};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (60,20) {ENGINEERING};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (60,32) {PROBLEM};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (222,8) {PARTICULARLY IMPORTANT};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (222,20) {WITH CONTEMPORARY};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (222,32) {AGENTS};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (367,8) {MAGE};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (367,20) {RESPONSE};
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (1,49) rectangle (119,84);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont] at (60.0,60.5) {Representation};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont] at (60.0,72.5) {Problem};
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (142,49) rectangle (302,84);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont] at (222.0,60.5) {Finite working};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont] at (222.0,72.5) {state};
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (325,49) rectangle (409,84);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont] at (367.0,66.5) {Modeling};
+\draw[-{Latex[length=5bp,width=5bp]},line width=.7bp] (119,66.5) -- (142,66.5);
+\draw[-{Latex[length=5bp,width=5bp]},line width=.7bp] (302,66.5) -- (325,66.5);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (1,94) rectangle (119,129);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont] at (60.0,105.5) {Enforcement};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont] at (60.0,117.5) {Problem};
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (142,94) rectangle (302,129);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont] at (222.0,105.5) {Fallible autonomous};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont] at (222.0,117.5) {judgment};
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (325,94) rectangle (409,129);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont] at (367.0,111.5) {Alignment};
+\draw[-{Latex[length=5bp,width=5bp]},line width=.7bp] (119,111.5) -- (142,111.5);
+\draw[-{Latex[length=5bp,width=5bp]},line width=.7bp] (302,111.5) -- (325,111.5);
 \end{tikzpicture}

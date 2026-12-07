@@ -779,14 +779,14 @@
     {
       "source": "book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex",
       "projection": "book/frontmatter/0.1-how-to-read-this-book.md",
-      "source_hash": "92f35f2106fa45fcd336cee37a35acdde3966159282992131202d06e6c241d1e",
-      "projection_hash": "2b9376312dd1fa6d96d456b8589624b5496919ff4a88fe05af6253b4012903c5"
+      "source_hash": "5d18fbd178e13709315f21ff0af39d8bb1afa5ce2bc2e79d145b90276c2ae31e",
+      "projection_hash": "4df6d08ba8ae85733f8a08d12279d0ea6bd34a2255acec43b61179c42c1d97d1"
     },
     {
       "source": "book/latex/sources/frontmatter/0.2-what-this-book-argues.tex",
       "projection": "book/frontmatter/0.2-what-this-book-argues.md",
-      "source_hash": "d324232e713ff63064c72b3271d39a5aee9d281eb44d0675d261f82fa5c1a6a0",
-      "projection_hash": "0e27ad78e036fbcc60a5fab768b100e5a6d5a18a39c0c2c15401fdcc52399162"
+      "source_hash": "03efdc489035413dede7160d9db71f2d396aaf4e7ed9f5d39ccf2dfe4efc24d1",
+      "projection_hash": "cd04d9600788d73306634feb3b1862caf766fdf7df6505e5f8c811d27688692c"
     },
     {
       "source": "book/latex/sources/frontmatter/0.3-authors-note.tex",
@@ -803,8 +803,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.5-preface.tex",
       "projection": "book/frontmatter/0.5-preface.md",
-      "source_hash": "a17f619cad9f074fc5b2baa97d89bcdb96a28497566b449c06116f78e9a91f01",
-      "projection_hash": "4501dc8da99324d915d8fde1fcbe401350441b2a3e9bb7bff0558e800c2f9273"
+      "source_hash": "4db2e0c7436e1435c8761d9e88fe7450b708b2d71017361ee7bae21ef333e7b8",
+      "projection_hash": "ccc82f7e39b9dc509ea8426e8fa8a226bfa93cf796d3eb8132a9924adb9f14cc"
     },
     {
       "source": "book/latex/sources/part1/00-part-intro.tex",
@@ -857,14 +857,14 @@
     {
       "source": "book/latex/sources/part2/00-part-intro.tex",
       "projection": "book/part2/00-part-intro.md",
-      "source_hash": "7cb9df61a352f11252c3cf4eb1e0749db33e00fed9fcceea5b8d3430f31218d8",
-      "projection_hash": "b98ef86fdb0c8de9d543772ef10e70db5e5e5b8f881255b43a976e256e34254a"
+      "source_hash": "d3d63ee4c253a26c4b96b56b8edce4a579838bd9bccc08aff0b55bf07605b04a",
+      "projection_hash": "65ddd93e6f7efc84e7050d2747c6a794e1b45b057a2ed017ea7cce25772f4e27"
     },
     {
       "source": "book/latex/sources/part2/2.1-the-printer.tex",
       "projection": "book/part2/2.1-the-printer.md",
-      "source_hash": "35865f465801c0763571f71ce6b76f30fbc6433047419c740aa3929a37a07960",
-      "projection_hash": "f18f614e87131b31f9385c2c6c6bea03de91f551de3b4076a13288eb922628fe"
+      "source_hash": "fd8372c8c9a910583e615d1a56ceff300866a7d239ce5661f0098cf73a100a40",
+      "projection_hash": "e71aa82136d7c7074b41148a42c0c623c73abcb417acff886f7646a3c4715f76"
     },
     {
       "source": "book/latex/sources/part2/2.2-the-engineering-object.tex",
@@ -875,8 +875,8 @@
     {
       "source": "book/latex/sources/part2/2.3-mage-by-example.tex",
       "projection": "book/part2/2.3-mage-by-example.md",
-      "source_hash": "9d3f72bb48c8dc8cea704c1c03359534712f8694f1a0d483e261b9a7c6ecca99",
-      "projection_hash": "ff7f8070749f39e62544e73e281d8958601fb4bf1897b7afaeaaef7a2e60af32"
+      "source_hash": "0d6e890375fc469658dcd46fb3b607bf2add4f5e9902e52e6f989fa29bf44f1e",
+      "projection_hash": "6a1808505f7da69127ce9671fe513d4fbcf92a901bab28e93801dbab59789e19"
     },
     {
       "source": "book/latex/sources/part2/2.4-the-agentic-substrate.tex",
@@ -887,8 +887,8 @@
     {
       "source": "book/latex/sources/part2/2.5-the-new-engineering-problem.tex",
       "projection": "book/part2/2.5-the-new-engineering-problem.md",
-      "source_hash": "7a976e7d33a3f8779e54fdcbb0875cc57e5ff79279016de0eef1f8ff44b3d7b0",
-      "projection_hash": "34f2f2a60fdf25ee54f8e71f4f832bac24d7d8220e6b76eef267cb868b2d2962"
+      "source_hash": "8784f6d2befbc3318497164118ce4b11bc31d561864e9893d3eb4b02e2d7e910",
+      "projection_hash": "aec6c900a37a2daadf304c14bf301e162889191421666dd43512fc6c51ba19ff"
     },
     {
       "source": "book/latex/sources/part3/00-part-intro.tex",

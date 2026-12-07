@@ -1,463 +1,54 @@
 {
   "source": "book/assets/substrate-to-method.svg",
-  "chapter": "1.5-the-new-engineering-problem",
-  "claim": "*From agentic machinery to MAGE.* Finite working state motivates Modeling; probabilistic autonomous work motivates Alignment. These properties of contemporary agents motivate the two principles, whose engineering value extends beyond compensating for limitations of the agents themselves.",
-  "caption": "*From agentic machinery to MAGE.* Finite working state motivates Modeling; probabilistic autonomous work motivates Alignment. These properties of contemporary agents motivate the two principles, whose engineering value extends beyond compensating for limitations of the agents themselves.",
-  "topology": {
-    "description": "Author-requested compact two-row, three-column synthesis. Retains the two motivations and MAGE responses; removes chapter pointers, explanatory subtitles, the interposable-seams qualification and the navigation footer. The arrows show primary motivations, not exclusive dependencies.",
-    "native_draw_commands": [
-      "\\draw[edge] (91.6,44.9) -- (114,44.9);",
-      "\\draw[edge] (217.6,44.9) -- (239.6,44.9);",
-      "\\draw[edge] (91.6,89.9) -- (114,89.9);",
-      "\\draw[edge] (217.6,89.9) -- (239.6,89.9);"
-    ]
-  },
+  "candidate": "book/tikz/figures/substrate-to-method.tex",
+  "source_sha256": "dc2958c3fcab80110058e5b3bdff465909c5c92a256613165d567805b98045e7",
+  "candidate_sha256": "7de0a3a005ed1ffdc772f6111bf553ef1aab5272c9429182c764d0954faec249",
+  "decision": "refined",
+  "revision_date": "2026-12-07",
+  "reviewed_visually": true,
+  "claim": "Representation and enforcement are established engineering problems that become particularly important with contemporary agents and motivate Modeling and Alignment.",
+  "topology": "Two parallel rows read from established engineering problem through the contemporary-agent property to the MAGE response. The first two columns are reordered. Long headings wrap at the original 10pt type size.",
   "required_terms": [
-    "Finite working state",
-    "Representation Problem",
-    "Modeling",
-    "Probabilistic agentic work",
-    "Enforcement Problem",
-    "Alignment",
-    "MOTIVATING PROPERTY",
+    "ESTABLISHED",
+    "ENGINEERING",
     "PROBLEM",
-    "RESPONSE"
+    "PARTICULARLY IMPORTANT",
+    "WITH CONTEMPORARY",
+    "AGENTS",
+    "MAGE",
+    "RESPONSE",
+    "Representation",
+    "Problem",
+    "Finite working",
+    "state",
+    "Modeling",
+    "Enforcement",
+    "Problem",
+    "Fallible autonomous",
+    "judgment",
+    "Alignment"
   ],
-  "bw_encoding": "All ordinary boxes are white with black text and thin black outlines. No decorative shading.",
-  "redesign": "Author-requested compact two-row, three-column synthesis. Retains the two motivations and MAGE responses; removes chapter pointers, explanatory subtitles, the interposable-seams qualification and the navigation footer. The arrows show primary motivations, not exclusive dependencies.",
-  "typography": "Source Sans 3 figure profile; 10 pt principal labels and 10 pt column headings. The three column headings are bold. All six box labels use regular type. Web artwork uses 21\u201322 px labels at its declared natural width. No shrink-to-fit.",
-  "routing": "Straight horizontal left-to-right arrows; peer boxes in each row share top/bottom edges and equal height.",
-  "questions": [],
-  "alt": "Two rows connect motivating properties to engineering problems and MAGE responses: finite working state to the Representation Problem and Modeling; probabilistic agentic work to the Enforcement Problem and Alignment.",
-  "review": {
-    "reference": "Author-requested simplified comparison, current local prose and two paired editable realizations.",
-    "checks": [
-      "peer structure",
-      "arrow meaning",
-      "removed repetitive labels",
-      "no outcome guarantees",
-      "native and web typography",
-      "print and web footprint"
-    ],
-    "outcome": "Author-requested compact two-row, three-column synthesis. Retains the two motivations and MAGE responses; removes chapter pointers, explanatory subtitles, the interposable-seams qualification and the navigation footer. The arrows show primary motivations, not exclusive dependencies.",
-    "strict_compile": "zero warnings/errors, overfull boxes or missing glyphs",
-    "native_dimensions_cm": [
-      11.2174,
-      3.7386
-    ]
-  },
-  "fidelity_review": {
-    "source": "book/assets/substrate-to-method.svg",
-    "candidate": "book/tikz/figures/substrate-to-method.tex",
-    "source_sha256": "0d9c61c81579d97a3bf45f4c8c544c34045a668ef6074a82c3fbfa9e05da70d1",
-    "candidate_sha256": "18cea4707270c0a9f33d893a3d3a07c81aaf67a0ebcaea2d5a60dbd0bb2123be",
-    "decision": "refined",
-    "revision_date": "2026-11-10",
-    "review": "Author-requested compact two-row, three-column synthesis. Retains the two motivations and MAGE responses; removes chapter pointers, explanatory subtitles, the interposable-seams qualification and the navigation footer. The arrows show primary motivations, not exclusive dependencies.",
-    "checks": "Author specification plus native-size PDF and bundled-font SVG proof; retained peer branches, relations, semantic typography and equal visual weight.",
-    "dimensions_cm": [
-      11.2174,
-      3.7386
-    ],
-    "strict_compile_diagnostics": [],
-    "validation": {
-      "source_sha256": "549d3f5dc226b2bbcd95227511b452b0a45ee2a37eaef0765db04f60cea09708",
-      "candidate_sha256": "71910b617b65890c3b06364f707bd969a9a9be2c46cc8c858436d4b6ff34c55f",
-      "proof_sha256": "1e46918d052d1e29c56fb563cb52569e640986a4e7bff04d48c3e179dcc9ec81",
-      "width_bp": 317.9739990234375,
-      "height_bp": 105.97599792480469,
-      "fonts": [
-        "SourceSans3-Bold",
-        "SourceSans3-Regular"
-      ],
-      "font_sizes_pt": [
-        10.0
-      ],
-      "semantic_typography_checks": 9,
-      "geometry_findings": 0,
-      "typography_findings": 0,
-      "unapproved_compile_diagnostics": 0,
-      "monochrome_pixels": true,
-      "page": 2,
-      "reviewed_peer_groups": 2,
-      "svg_sensors": {
-        "overflow": 0,
-        "label_collision": 0,
-        "text_occlusion": 0,
-        "text_intrusion": 0,
-        "font_band_full_width_assumption": 13,
-        "font_band_at_declared_web_width": 0
-      },
-      "date": "2026-11-10",
-      "status": "passed",
-      "proof": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof.pdf",
-      "proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof-2.png",
-      "svg_proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/substrate-to-method-svg.png",
-      "geometry_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/geometry-audit.json",
-      "typography_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/typography-audit.json",
-      "validation_scope": "Two revised compact Chapter 1 figures only; not a whole-pool verdict.",
-      "reviewed_visually": true,
-      "shared_tikz_style_sha256": "e2dcd64b2cd8fcd0d5a903d737387957215615b19af2bdbe67653a7ee9363b6a",
-      "declared_web_width_px": 686.4,
-      "declared_web_label_sizes_px": [
-        22.0
-      ],
-      "web_font_band_note": "The audit-only shared sensor assumes a 1000px full-width figure and reports 13 TOO_BIG labels. At the declared natural web width the same sensor reports zero findings. No exemption or sensor change was added."
-    },
-    "revision_note": "Only the three column headings are bold. All six box labels use regular type."
-  },
-  "style_review": {
-    "source": "book/assets/substrate-to-method.svg",
-    "candidate": "book/tikz/figures/substrate-to-method.tex",
-    "source_sha256": "0d9c61c81579d97a3bf45f4c8c544c34045a668ef6074a82c3fbfa9e05da70d1",
-    "candidate_sha256": "18cea4707270c0a9f33d893a3d3a07c81aaf67a0ebcaea2d5a60dbd0bb2123be",
-    "decision": "refined",
-    "revision_date": "2026-11-10",
-    "receipt": "book/tikz/receipts/substrate-to-method.json",
-    "status": "reviewed",
-    "guidelines": "book/tikz/README.md#publisher-grayscale-drawing-guidelines",
-    "guidelines_sha256": "b550647e84038a0dec6c6143e732b0bf52b2c7dfa7a46ce352e8be48ecb4ba48",
-    "fill": "All ordinary boxes are white with black text and thin black outlines. No decorative shading.",
-    "bold": "Source Sans 3 figure profile; 10 pt principal labels and 10 pt column headings. The three column headings are bold. All six box labels use regular type. Web artwork uses 21\u201322 px labels at its declared natural width. No shrink-to-fit.",
-    "routing": "Straight horizontal left-to-right arrows; peer boxes in each row share top/bottom edges and equal height.",
-    "shape": "Modestly rounded ordinary concept boxes; no decorative pictograms.",
-    "visual_review": "Native final-size PDF and bundled-font Chromium web proof inspected for routing, fits, semantic weight and label legibility.",
-    "validation": {
-      "source_sha256": "549d3f5dc226b2bbcd95227511b452b0a45ee2a37eaef0765db04f60cea09708",
-      "candidate_sha256": "71910b617b65890c3b06364f707bd969a9a9be2c46cc8c858436d4b6ff34c55f",
-      "proof_sha256": "1e46918d052d1e29c56fb563cb52569e640986a4e7bff04d48c3e179dcc9ec81",
-      "width_bp": 317.9739990234375,
-      "height_bp": 105.97599792480469,
-      "fonts": [
-        "SourceSans3-Bold",
-        "SourceSans3-Regular"
-      ],
-      "font_sizes_pt": [
-        10.0
-      ],
-      "semantic_typography_checks": 9,
-      "geometry_findings": 0,
-      "typography_findings": 0,
-      "unapproved_compile_diagnostics": 0,
-      "monochrome_pixels": true,
-      "page": 2,
-      "reviewed_peer_groups": 2,
-      "svg_sensors": {
-        "overflow": 0,
-        "label_collision": 0,
-        "text_occlusion": 0,
-        "text_intrusion": 0,
-        "font_band_full_width_assumption": 13,
-        "font_band_at_declared_web_width": 0
-      },
-      "date": "2026-11-10",
-      "status": "passed",
-      "proof": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof.pdf",
-      "proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof-2.png",
-      "svg_proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/substrate-to-method-svg.png",
-      "geometry_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/geometry-audit.json",
-      "typography_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/typography-audit.json",
-      "validation_scope": "Two revised compact Chapter 1 figures only; not a whole-pool verdict.",
-      "reviewed_visually": true,
-      "shared_tikz_style_sha256": "e2dcd64b2cd8fcd0d5a903d737387957215615b19af2bdbe67653a7ee9363b6a",
-      "declared_web_width_px": 686.4,
-      "declared_web_label_sizes_px": [
-        22.0
-      ],
-      "web_font_band_note": "The audit-only shared sensor assumes a 1000px full-width figure and reports 13 TOO_BIG labels. At the declared natural web width the same sensor reports zero findings. No exemption or sensor change was added."
-    },
-    "book_references": [],
-    "revision_note": "Only the three column headings are bold. All six box labels use regular type."
-  },
-  "typography_review": {
-    "source": "book/assets/substrate-to-method.svg",
-    "candidate": "book/tikz/figures/substrate-to-method.tex",
-    "source_sha256": "0d9c61c81579d97a3bf45f4c8c544c34045a668ef6074a82c3fbfa9e05da70d1",
-    "candidate_sha256": "18cea4707270c0a9f33d893a3d3a07c81aaf67a0ebcaea2d5a60dbd0bb2123be",
-    "decision": "refined",
-    "revision_date": "2026-11-10",
-    "checks": [
-      {
-        "text": "Finite working state",
-        "bold": false
-      },
-      {
-        "text": "Representation Problem",
-        "bold": false
-      },
-      {
-        "text": "Modeling",
-        "bold": false
-      },
-      {
-        "text": "Probabilistic agentic work",
-        "bold": false
-      },
-      {
-        "text": "Enforcement Problem",
-        "bold": false
-      },
-      {
-        "text": "Alignment",
-        "bold": false
-      },
-      {
-        "text": "MOTIVATING PROPERTY",
-        "bold": true
-      },
-      {
-        "text": "PROBLEM",
-        "bold": true
-      },
-      {
-        "text": "RESPONSE",
-        "bold": true
-      }
-    ],
-    "reason": "Source Sans 3 figure profile; 10 pt principal labels and 10 pt column headings. The three column headings are bold. All six box labels use regular type. Web artwork uses 21\u201322 px labels at its declared natural width. No shrink-to-fit.",
-    "evidence": [
-      {
-        "candidate_text": "Finite working state",
-        "candidate_style": "regular",
-        "semantic_role": "Named category or process/comparison explanation."
-      },
-      {
-        "candidate_text": "Representation Problem",
-        "candidate_style": "regular",
-        "semantic_role": "Named category or process/comparison explanation."
-      },
-      {
-        "candidate_text": "Modeling",
-        "candidate_style": "regular",
-        "semantic_role": "Named category or process/comparison explanation."
-      },
-      {
-        "candidate_text": "Probabilistic agentic work",
-        "candidate_style": "regular",
-        "semantic_role": "Named category or process/comparison explanation."
-      },
-      {
-        "candidate_text": "Enforcement Problem",
-        "candidate_style": "regular",
-        "semantic_role": "Named category or process/comparison explanation."
-      },
-      {
-        "candidate_text": "Alignment",
-        "candidate_style": "regular",
-        "semantic_role": "Named category or process/comparison explanation."
-      },
-      {
-        "candidate_text": "MOTIVATING PROPERTY",
-        "candidate_style": "bold",
-        "semantic_role": "Named category or process/comparison explanation."
-      },
-      {
-        "candidate_text": "PROBLEM",
-        "candidate_style": "bold",
-        "semantic_role": "Named category or process/comparison explanation."
-      },
-      {
-        "candidate_text": "RESPONSE",
-        "candidate_style": "bold",
-        "semantic_role": "Named category or process/comparison explanation."
-      }
-    ],
-    "validation": {
-      "source_sha256": "549d3f5dc226b2bbcd95227511b452b0a45ee2a37eaef0765db04f60cea09708",
-      "candidate_sha256": "71910b617b65890c3b06364f707bd969a9a9be2c46cc8c858436d4b6ff34c55f",
-      "proof_sha256": "1e46918d052d1e29c56fb563cb52569e640986a4e7bff04d48c3e179dcc9ec81",
-      "width_bp": 317.9739990234375,
-      "height_bp": 105.97599792480469,
-      "fonts": [
-        "SourceSans3-Bold",
-        "SourceSans3-Regular"
-      ],
-      "font_sizes_pt": [
-        10.0
-      ],
-      "semantic_typography_checks": 9,
-      "geometry_findings": 0,
-      "typography_findings": 0,
-      "unapproved_compile_diagnostics": 0,
-      "monochrome_pixels": true,
-      "page": 2,
-      "reviewed_peer_groups": 2,
-      "svg_sensors": {
-        "overflow": 0,
-        "label_collision": 0,
-        "text_occlusion": 0,
-        "text_intrusion": 0,
-        "font_band_full_width_assumption": 13,
-        "font_band_at_declared_web_width": 0
-      },
-      "date": "2026-11-10",
-      "status": "passed",
-      "proof": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof.pdf",
-      "proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof-2.png",
-      "svg_proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/substrate-to-method-svg.png",
-      "geometry_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/geometry-audit.json",
-      "typography_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/typography-audit.json",
-      "validation_scope": "Two revised compact Chapter 1 figures only; not a whole-pool verdict.",
-      "reviewed_visually": true,
-      "shared_tikz_style_sha256": "e2dcd64b2cd8fcd0d5a903d737387957215615b19af2bdbe67653a7ee9363b6a",
-      "declared_web_width_px": 686.4,
-      "declared_web_label_sizes_px": [
-        22.0
-      ],
-      "web_font_band_note": "The audit-only shared sensor assumes a 1000px full-width figure and reports 13 TOO_BIG labels. At the declared natural web width the same sensor reports zero findings. No exemption or sensor change was added."
-    },
-    "revision_note": "Only the three column headings are bold. All six box labels use regular type."
-  },
-  "layout_review": {
-    "source": "book/assets/substrate-to-method.svg",
-    "candidate": "book/tikz/figures/substrate-to-method.tex",
-    "source_sha256": "0d9c61c81579d97a3bf45f4c8c544c34045a668ef6074a82c3fbfa9e05da70d1",
-    "candidate_sha256": "18cea4707270c0a9f33d893a3d3a07c81aaf67a0ebcaea2d5a60dbd0bb2123be",
-    "decision": "refined",
-    "revision_date": "2026-11-10",
-    "reason": "Author-requested compact two-row, three-column synthesis. Retains the two motivations and MAGE responses; removes chapter pointers, explanatory subtitles, the interposable-seams qualification and the navigation footer. The arrows show primary motivations, not exclusive dependencies.",
-    "reviewed_visually": true,
-    "baseline_candidate_sha256": "be4bafc48391489e0abf1e3e1531bb261c66d377ff5cd6b09ef5679de908c3a5",
-    "contracts": {
-      "peer_groups": [
-        {
-          "name": "substrate-to-method aligned peer group 1",
-          "labels": [
-            "Finite working state",
-            "Representation Problem",
-            "Modeling"
-          ],
-          "align": [
-            "top",
-            "bottom"
-          ],
-          "equal_height": true,
-          "tolerance_pt": 1
-        },
-        {
-          "name": "substrate-to-method aligned peer group 2",
-          "labels": [
-            "Probabilistic agentic work",
-            "Enforcement Problem",
-            "Alignment"
-          ],
-          "align": [
-            "top",
-            "bottom"
-          ],
-          "equal_height": true,
-          "tolerance_pt": 1
-        }
-      ]
-    },
-    "validation": {
-      "source_sha256": "549d3f5dc226b2bbcd95227511b452b0a45ee2a37eaef0765db04f60cea09708",
-      "candidate_sha256": "71910b617b65890c3b06364f707bd969a9a9be2c46cc8c858436d4b6ff34c55f",
-      "proof_sha256": "1e46918d052d1e29c56fb563cb52569e640986a4e7bff04d48c3e179dcc9ec81",
-      "width_bp": 317.9739990234375,
-      "height_bp": 105.97599792480469,
-      "fonts": [
-        "SourceSans3-Bold",
-        "SourceSans3-Regular"
-      ],
-      "font_sizes_pt": [
-        10.0
-      ],
-      "semantic_typography_checks": 9,
-      "geometry_findings": 0,
-      "typography_findings": 0,
-      "unapproved_compile_diagnostics": 0,
-      "monochrome_pixels": true,
-      "page": 2,
-      "reviewed_peer_groups": 2,
-      "svg_sensors": {
-        "overflow": 0,
-        "label_collision": 0,
-        "text_occlusion": 0,
-        "text_intrusion": 0,
-        "font_band_full_width_assumption": 13,
-        "font_band_at_declared_web_width": 0
-      },
-      "date": "2026-11-10",
-      "status": "passed",
-      "proof": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof.pdf",
-      "proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof-2.png",
-      "svg_proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/substrate-to-method-svg.png",
-      "geometry_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/geometry-audit.json",
-      "typography_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/typography-audit.json",
-      "validation_scope": "Two revised compact Chapter 1 figures only; not a whole-pool verdict.",
-      "reviewed_visually": true,
-      "shared_tikz_style_sha256": "e2dcd64b2cd8fcd0d5a903d737387957215615b19af2bdbe67653a7ee9363b6a",
-      "declared_web_width_px": 686.4,
-      "declared_web_label_sizes_px": [
-        22.0
-      ],
-      "web_font_band_note": "The audit-only shared sensor assumes a 1000px full-width figure and reports 13 TOO_BIG labels. At the declared natural web width the same sensor reports zero findings. No exemption or sensor change was added."
-    },
-    "page_layout": {
-      "decision": "refined",
-      "reason": "Author-requested compact two-row, three-column synthesis. Retains the two motivations and MAGE responses; removes chapter pointers, explanatory subtitles, the interposable-seams qualification and the navigation footer. The arrows show primary motivations, not exclusive dependencies.",
-      "before_sha256": "be4bafc48391489e0abf1e3e1531bb261c66d377ff5cd6b09ef5679de908c3a5",
-      "after_sha256": "71910b617b65890c3b06364f707bd969a9a9be2c46cc8c858436d4b6ff34c55f",
-      "after_dimensions_bp": [
-        317.9739990234375,
-        105.97599792480469
-      ],
-      "after_font_sizes_pt": [
-        10.0
-      ],
-      "reviewed_visually": true
-    },
-    "revision_note": "Only the three column headings are bold. All six box labels use regular type."
-  },
+  "bw_encoding": "White boxes, black type and connectors; no color-dependent information.",
+  "alt": "Two established engineering problems become particularly important with contemporary agents: finite working state heightens the Representation Problem, addressed by Modeling; fallible autonomous judgment heightens the Enforcement Problem, addressed by Alignment.",
   "validation": {
-    "source_sha256": "549d3f5dc226b2bbcd95227511b452b0a45ee2a37eaef0765db04f60cea09708",
-    "candidate_sha256": "71910b617b65890c3b06364f707bd969a9a9be2c46cc8c858436d4b6ff34c55f",
-    "proof_sha256": "1e46918d052d1e29c56fb563cb52569e640986a4e7bff04d48c3e179dcc9ec81",
-    "width_bp": 317.9739990234375,
-    "height_bp": 105.97599792480469,
-    "fonts": [
-      "SourceSans3-Bold",
-      "SourceSans3-Regular"
-    ],
-    "font_sizes_pt": [
-      10.0
-    ],
-    "semantic_typography_checks": 9,
+    "date": "2026-12-07",
+    "proof": "book/data/local-evidence/frontmatter-figures-20261207/proof.pdf",
+    "proof_sha256": "32f7e0f3d20797852edaa868c5b4e1f820988127615f9f6dfa38bdf7d172864a",
+    "page": 3,
+    "width_bp": 411.995,
+    "height_bp": 131.998,
+    "geometry_audit": "book/data/local-evidence/frontmatter-figures-20261207/geometry-audit.json",
+    "geometry_audit_sha256": "1c80c92435e7a48810580906ce74a577708cadb09a36175a9f807c947787c5c8",
     "geometry_findings": 0,
-    "typography_findings": 0,
     "unapproved_compile_diagnostics": 0,
+    "text_parity_checks": 18,
     "monochrome_pixels": true,
-    "page": 2,
-    "reviewed_peer_groups": 2,
-    "svg_sensors": {
-      "overflow": 0,
-      "label_collision": 0,
-      "text_occlusion": 0,
-      "text_intrusion": 0,
-      "font_band_full_width_assumption": 13,
-      "font_band_at_declared_web_width": 0
-    },
-    "date": "2026-11-10",
+    "svg_proof": "book/data/local-evidence/frontmatter-figures-20261207/substrate-to-method-svg-browser.png",
+    "svg_proof_sha256": "85e974cd0fc8005cc0ac2d0d696b1fcabbacef7b6de5d607e06dcba2522c3bfe",
     "status": "passed",
-    "proof": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof.pdf",
-    "proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/proof-2.png",
-    "svg_proof_png": "/private/tmp/mage-ch1-followup-20261110/compact-figures/substrate-to-method-svg.png",
-    "geometry_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/geometry-audit.json",
-    "typography_audit": "/private/tmp/mage-ch1-followup-20261110/compact-figures/typography-audit.json",
-    "validation_scope": "Two revised compact Chapter 1 figures only; not a whole-pool verdict.",
-    "reviewed_visually": true,
-    "shared_tikz_style_sha256": "e2dcd64b2cd8fcd0d5a903d737387957215615b19af2bdbe67653a7ee9363b6a",
-    "declared_web_width_px": 686.4,
-    "declared_web_label_sizes_px": [
-      22.0
-    ],
-    "web_font_band_note": "The audit-only shared sensor assumes a 1000px full-width figure and reports 13 TOO_BIG labels. At the declared natural web width the same sensor reports zero findings. No exemption or sensor change was added."
+    "validation_scope": "Three isolated native figures and paired SVG browser screenshots, not whole-book or page-placement validation. LuaLaTeX TeX Live2025 with repository figure style and bundled fonts; Chromium screenshots load those same fonts.",
+    "visual_review": "Authored410×130bp to fit three-line headings without reducing10pt type. Source Sans3 quoted correctly in SVG. Inspected native and browser-rendered SVG; headings and all six labels fit."
   },
-  "drafting_provenance": {
-    "scene": "/private/tmp/mage-ch1-followup-20261110/compact-figures/scene.json",
-    "generator": "/private/tmp/mage-ch1-followup-20261110/compact-figures/generate.py",
-    "role": "Draft provenance; not a new runtime build dependency."
-  },
-  "revision_note": "Only the three column headings are bold. All six box labels use regular type."
+  "previous_receipt_archive": "book/data/local-evidence/frontmatter-figures-20261207/before/substrate-to-method.json",
+  "questions": []
 }
