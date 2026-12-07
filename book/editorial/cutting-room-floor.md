@@ -44047,3 +44047,28 @@ Original revision: `2dddbfc6d1bde0c67bd0574f3a54cacedfcae203`. These complete or
 0015:
 0016: The profession cannot define itself by a stable residue of tasks left to humans; those tasks will continue to move as capabilities improve. Better machines may eventually construct models, evaluate evidence, propose controls, and exercise consequential judgment. The educational challenge is to develop people who can take responsibility for the engineered whole, even when much of the work through which earlier generations learned is delegated. What matters is whether people and institutions retain sufficient understanding, control, and authority to remain answerable for the resulting systems.
 ```
+
+---
+
+# §1.1 — Engineers and Engineering Processes
+
+Source: `book/latex/sources/part1/1.1-engineering-a-product.tex`
+Source revision: `4b960148d654f4dfd8e8cf62c5223ecbc8ce11ed`; original lines 2–5, 21, and 30.
+Date: 2026-12-07
+Reason: User-approved reorganization from engineers through activities to processes; substantive replaced prose retained here.
+
+## Former title
+
+Engineering Activities and Engineering Processes
+
+## Former opening
+
+The three responsibilities described above are the means by which engineers establish and sustain informed control over a product. Engineers may organize these activities in different ways, and they may distribute the work among people and machines.
+
+## Former figure introduction
+
+\autoref{engineering-activities} organizes the activities through which engineers develop a product, establish its suitability for use, and accumulate the knowledge needed for subsequent work. These activities continue throughout the product's life, including operation, maintenance, and eventual retirement~\citep{iso15288-2023}.
+
+## Former post-figure paragraph
+
+These dependencies do not require engineers to finish all requirements before making any design decisions. A prototype can reveal a missing requirement. Detailed design can establish that a proposed architecture is infeasible. A field observation can invalidate an assumption that years of laboratory testing left unchallenged. Each discovery has a destination: the decision whose adequacy the new evidence calls into question~\citep{parnas1986rational}.

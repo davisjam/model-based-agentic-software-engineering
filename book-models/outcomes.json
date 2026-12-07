@@ -30,10 +30,10 @@
     "outcomes_with_elaborative_units": 8,
     "elaborative_links": 11,
     "units_serving_as_elaborative": 10,
-    "sections_total": 214,
+    "sections_total": 216,
     "sections_primary_of_an_outcome": 9,
     "modules": 9,
-    "lessons": 40
+    "lessons": 41
   },
   "taxonomy": {
     "know": [
@@ -117,6 +117,11 @@
         "title": "Engineering",
         "own_outcomes": [],
         "lessons": [
+          {
+            "lesson": "1.1-engineering-a-product",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
           {
             "lesson": "1.2-requirements",
             "own_outcomes": [],
