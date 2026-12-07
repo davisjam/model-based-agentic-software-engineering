@@ -25,7 +25,7 @@ token shipped literally as `{mage:5.1}`, because the resolver only ran over read
 Two renderings:
 - On any page that declares `readings:`, append a **Readings** section (Before class / Optional).
 - A `<!-- READING-GUIDE -->` marker (on the Calendar) is replaced with an auto-generated
-  Module | Core reading | Additional reading table, aggregated from every module's front matter — so an
+  Module | Readings table, aggregated from every module's front matter — so an
   adopter can see what to assign from the book without readings competing with lectures as the backbone.
 """
 from __future__ import annotations
@@ -191,16 +191,16 @@ def _reading_guide(files) -> str:
         fm = front_matter(f.abs_src_path)
         title = str(fm.get("title") or f.src_uri)
         readings = fm.get("readings") or {}
-        # Core = before-class readings plus every grouped reading (flattened); additional = optional.
-        core_items = list(readings.get("before") or [])
-        for g in readings.get("groups") or []:
-            core_items += g.get("items") or []
-        core = " · ".join(_strip_links(_render_reading(r)) for r in core_items) or "—"
-        add = " · ".join(_strip_links(_render_reading(r)) for r in readings.get("optional") or []) or "—"
-        rows.append(f"| {title} | {core} | {add} |")
+        # Preserve every source without imposing priority tiers on reading choices.
+        items = list(readings.get("before") or [])
+        for group in readings.get("groups") or []:
+            items += group.get("items") or []
+        items += readings.get("optional") or []
+        choices = " · ".join(_strip_links(_render_reading(r)) for r in items) or "—"
+        rows.append(f"| {title} | {choices} |")
     if not rows:
         return "_No readings assigned yet._"
-    return "| Module | Core reading | Additional reading |\n|---|---|---|\n" + "\n".join(rows)
+    return "| Module | Readings |\n|---|---|\n" + "\n".join(rows)
 
 
 def on_page_markdown(markdown: str, *, page, config, files):

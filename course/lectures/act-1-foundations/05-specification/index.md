@@ -2,6 +2,11 @@
 title: Specification
 readings:
   groups:
+    - heading: Engineering foundations
+      items:
+        - cite: davis2026mage
+          locator: "§§1.2–1.3"
+          annotation: "{mage:1.2} and {mage:1.3} distinguish the need for a system from the behavior an acceptable realization must exhibit. A specification constrains consequential choices while leaving other choices to the implementer. Examine one proposed requirement in your project: what behavior would let another team evaluate it without adopting your implementation design?"
     - heading: Foundations
       items:
         - cite: zave1997darkcorners

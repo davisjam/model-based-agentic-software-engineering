@@ -2,6 +2,11 @@
 title: Design
 readings:
   groups:
+    - heading: Engineering foundations
+      items:
+        - cite: davis2026mage
+          locator: "§§1.4 and 1.6"
+          annotation: "{mage:1.4} examines the relationship among architecture, design, and realization; {mage:1.6} explains why the reasons for consequential choices remain useful after implementation. A design is more than a description of the code that results. Choose one design alternative and explain what information would lead you to reconsider it."
     - heading: Modularity and decomposition
       items:
         - cite: meyer1997oosc

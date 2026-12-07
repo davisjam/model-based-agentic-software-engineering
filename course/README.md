@@ -94,10 +94,12 @@ materials:
     src: slides/1-2-SEProcessesAndMethodologies.pptx
     pdf: slides/1-2-SEProcessesAndMethodologies.pdf   # optional rendered PDF
 readings:
-  before:
-    - "[MAGE — Part 1: The new engineering problem](https://.../book/)"
-  optional:
-    - "Boehm, *A Spiral Model of Software Development and Enhancement*"
+  groups:
+    - heading: Engineering activities and process
+      items:
+        - cite: davis2026mage
+          locator: '§1.1'
+          annotation: '{mage:1.1} distinguishes engineering activities from the process that organizes them. Requirements, realization, and evaluation may recur as evidence changes. Compare that distinction with the process used in your project.'
 ---
 
 **Premise.** *A one-sentence thesis for the module, in italics.*
@@ -128,8 +130,7 @@ schema made concrete; the schema is the source of truth. Change a rule there, no
   PowerPoint via `soffice --convert-to pdf`.) Committed `.pptx` are validated at commit time — OOXML
   schema (OpenXmlValidator) + OPC part coverage via `tools/pptx_validate.py` — so a deck PowerPoint
   would report as *needing repair* is refused by the pre-commit hook.
-- **Readings** (`readings:`) — readings are a **property of the module** they support (`before` /
-  `optional`), not a parallel hierarchy. The hook renders a **Readings** section on the page.
+- **Readings** (`readings:`) — readings are a **property of the module** they support (`readings.groups`, organized by subject), not a parallel hierarchy. The hook renders a **Readings** section on the page.
 - **Sessions** (`sessions:`) — most modules occupy one class session and omit this key. A module that
   spans several sessions declares their titles as a block list — the exact strings the calendar's
   `{module:…}` tokens use — so each session token links to the one module page:
@@ -163,7 +164,7 @@ schema made concrete; the schema is the source of truth. Change a rule there, no
 ### The Reading Guide
 
 The Calendar carries a `<!-- READING-GUIDE -->` marker that the readings hook replaces with an
-**auto-generated** `Module | Core reading | Additional reading` table, aggregated from every module's
+**auto-generated** reading table, aggregated from every module's
 `readings:` front matter — the "what do I assign from the book" overview for adopters. It stays in sync
 automatically; you never hand-maintain it.
 

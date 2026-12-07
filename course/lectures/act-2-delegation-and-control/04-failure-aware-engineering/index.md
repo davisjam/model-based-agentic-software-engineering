@@ -107,11 +107,11 @@ Traverse the Validation model retrospectively (**claim → scope → mechanism �
 
 Failure also provides evidence about the measurements chosen before it occurred. If an important property failed while its indicators remained healthy, then the measurement system failed to expose something consequential. Measures such as failure frequency, recovery time, recurrence, and corrective-action completion answer different questions; none directly measures learning or engineering judgment. Treat the metrics themselves as hypotheses: did they make the consequential state of the system visible soon enough to act?
 
-If work was delegated to agents, the Master Equation offers another diagnostic model:
+If work was delegated to agents, the encoding–realization decomposition offers another diagnostic model:
 
-> **p<sub>R</sub> = P(E | R) · P(I | E, R) · P(L | I, E, R)**
+> **p<sub>R</sub> = P(E ∩ F | R) = P(E | R) · P(F | E, R)**
 
-The equation describes the probability that delegation succeeds. A failure tells us that it did not. Diagnosis can then ask whether consequential intent was inadequately encoded, interpreted, or realized, or whether the surrounding engineering process failed to expose the discrepancy.
+Here *E* means adequate encoding of engineering intent in representation *R*, and *F* means fulfillment of the encoded obligations. Diagnosis asks whether consequential intent was omitted or poorly expressed, whether interpretation or implementation failed, or whether evaluation failed to expose the discrepancy. A product failure may also reveal that faithfully realizing the stated intent was insufficient for the intended use. These are different reasons to revise the work or its governing environment.
 
 ## What should change?
 

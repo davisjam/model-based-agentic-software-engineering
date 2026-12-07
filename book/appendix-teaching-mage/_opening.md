@@ -1,0 +1,3 @@
+<!-- GENERATED from book/latex/sources/appendix-teaching-mage/_opening.tex; edit the LaTeX source, then run tools/mage_latex.py sync. -->
+
+A course using MAGE should give students opportunities to make engineering decisions and establish evidence for them. This appendix explains how I organize such opportunities around the book and a semester-long project. It draws on the course materials accompanying MAGE and our account of teaching software engineering in the age of delegation [cite: davis2026delegationeducation]. The online materials supply the lectures, laboratories, assignments, and assessment procedures; here we examine the educational reasoning behind them.

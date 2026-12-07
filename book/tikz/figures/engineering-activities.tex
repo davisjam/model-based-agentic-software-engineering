@@ -17,6 +17,13 @@ edge/.style={-Stealth,line width=.55pt}]
 \node[draw,rounded corners=2pt,fill=black!8,text width=2cm,align=center,minimum height=6.57cm] (eval) at (8.5,-3) {\textbf{Evaluation}\\and evidence\\[8pt]\small Assess decisions\\and products};
 \foreach \name in {purpose,requirements,specification,architecture,design,realization,use}
  {\draw[edge] (6.7,0 |- \name.east)--(eval.west |- \name.east);}
-\draw[edge] (eval.south)--(8.5,-6.8)--(-2.25,-6.8)--(-2.25,0)--(purpose.west);
-\node[fill=white,font=\itshape\fontsize{9}{11}\selectfont] at (3,-6.8) {Discoveries can reopen decisions.};
+% Engineering produces knowledge as well as a product; both inform later work.
+\node[draw,rounded corners=2pt,fill=black!8,minimum width=11.175cm,
+ minimum height=.95cm,align=center] (knowledge) at (3.9125,-7.5)
+ {\textbf{Engineering knowledge}\\[2pt]
+ \fontsize{9}{11}\selectfont Findings \quad Decisions and rationale \quad Evidence};
+\draw[edge] (eval.south)--(eval.south |- knowledge.north);
+\draw[edge] (knowledge.west)--(-2.25,-7.5)--(-2.25,0)--(purpose.west);
+\node[font=\itshape\fontsize{9}{11}\selectfont] at (3,-6.55)
+ {Knowledge informs subsequent work; discoveries can reopen decisions.};
 \end{tikzpicture}

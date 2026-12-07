@@ -1000,8 +1000,8 @@ def print_contents(records, selected, external_pages=None, end_entries=()):
             title = f"Chapter {record['part']}: {record['part_title']}"
         elif number:
             title = f"{number} {title}"
-        section = bool(number or re.match(r'^[AB]\.\d', title))
-        group = opener or record['slug'] in ('appendix-handbook', 'appendix-practicing-mage')
+        section = bool(number or re.match(r'^[A-Z]\.\d', title))
+        group = opener or record['slug'] in {spec['slug'] for spec in bb._PUBLISHED_APPENDICES}
         entries.append((title, 'chapter:' + record['slug'], section, group))
     for title, label, indent, grouped in entries + list(end_entries):
         if label == f"chapter:part-{bb._CHAPTER_LABELS['one-problem-many-models']}-intro" and any(r.get('is_part_page') and r['part'] == 1 for r in records):

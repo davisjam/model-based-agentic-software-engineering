@@ -5,7 +5,7 @@ readings:
     - heading: The changing engineering profession
       items:
         - cite: davis2026mage
-          locator: 'chap. 7'
+          locator: 'chap. 8'
           annotation: "This chapter examines how inexpensive implementation changes the organization of engineering work, the role of engineering models, and the responsibilities of the engineer. As you read, consider how your understanding of software engineering has changed during this semester and what capabilities you should continue to develop as you enter the profession."
     - heading: Putting these ideas into practice
       items:

@@ -779,8 +779,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex",
       "projection": "book/frontmatter/0.1-how-to-read-this-book.md",
-      "source_hash": "5d18fbd178e13709315f21ff0af39d8bb1afa5ce2bc2e79d145b90276c2ae31e",
-      "projection_hash": "4df6d08ba8ae85733f8a08d12279d0ea6bd34a2255acec43b61179c42c1d97d1"
+      "source_hash": "5d82cfe16a8e9c6b218a48e8623f3e57ab7b49cdabeb0fbccf8b287127024918",
+      "projection_hash": "98a5cc31219f111d6e303d610c464c0522a1d54a420facbb9743d38dcb81acfb"
     },
     {
       "source": "book/latex/sources/frontmatter/0.2-what-this-book-argues.tex",
@@ -803,20 +803,20 @@
     {
       "source": "book/latex/sources/frontmatter/0.5-preface.tex",
       "projection": "book/frontmatter/0.5-preface.md",
-      "source_hash": "4db2e0c7436e1435c8761d9e88fe7450b708b2d71017361ee7bae21ef333e7b8",
-      "projection_hash": "ccc82f7e39b9dc509ea8426e8fa8a226bfa93cf796d3eb8132a9924adb9f14cc"
+      "source_hash": "f6f02d3f8628697e4c075549a018a02ff147f989b08ddef91ee00084e89a5aa0",
+      "projection_hash": "d2fa51a9b459d50b09a8b6f4b65fd44818b6c3ec930f2ad7b30b1dd1efbc7b16"
     },
     {
       "source": "book/latex/sources/part1/00-part-intro.tex",
       "projection": "book/part1/00-part-intro.md",
-      "source_hash": "88945f72f801f2037d15e3f4137fb03434e99b5e92afd90d77ea444df3fefb26",
-      "projection_hash": "26ba3cc2f2344a14137c77edbb080de4da93bd5c7ceb9273ed6257e644ace243"
+      "source_hash": "62ca15de00e12422b3eb1feabc0b29637d374879add625ac11a687a5112b3461",
+      "projection_hash": "1ff60ee8a36cfa777be05d9b265f65802f54affe2df4e2dc0d743483202be553"
     },
     {
       "source": "book/latex/sources/part1/1.1-engineering-a-product.tex",
       "projection": "book/part1/1.1-engineering-a-product.md",
-      "source_hash": "9242e7b2f3dc5b3a0dcf75d186677edda1e60ea14cc6d003b514b47cabf451e6",
-      "projection_hash": "4ba2c930a63c413a85edf546235690e33bc06d452fc2c48e1a42f946e726ea20"
+      "source_hash": "9f126d81e7a0d352c74e83f9caaa2e3df3d52d97284b52f49659342b303a46f5",
+      "projection_hash": "4177fb2d22d2af4bd3afad58f75ff3514937542862e6a68a84ee1c966013097e"
     },
     {
       "source": "book/latex/sources/part1/1.2-requirements.tex",
@@ -845,14 +845,14 @@
     {
       "source": "book/latex/sources/part1/1.6-traceability.tex",
       "projection": "book/part1/1.6-traceability.md",
-      "source_hash": "9381148468c9055d3ed2c5ffd086fc9d74b0843a9efa8adc8f0313511b7fdbfa",
-      "projection_hash": "b1fa6bd62988433164379d9c67904f59db5cc2ee131bc8b1fab455dc53a008d9"
+      "source_hash": "53ecea7cf443468bff4280b4df38c40c9b970d54d70d432bd4a5596c0a259e69",
+      "projection_hash": "4d00acd74bad93faa4a366090fb242492cb7ce10d7ee90d8e25bf82bb7e1cb88"
     },
     {
       "source": "book/latex/sources/part1/1.7-summary.tex",
       "projection": "book/part1/1.7-summary.md",
-      "source_hash": "99932db2a0732782ffce2a52e574006f8a96039e79e16b2f191e470fa574b937",
-      "projection_hash": "26afaadc76414dae464122136b13f7de1d52aecba24776a8702be68743ec5bdc"
+      "source_hash": "76bbb5692789ccaeac4ab7186bb0b17e8d4370c83d0f39a96e21084bd0a92367",
+      "projection_hash": "244d23f4bc0491ee9c0705c40400d72d63054fd8297f06862bb004281986a029"
     },
     {
       "source": "book/latex/sources/part2/00-part-intro.tex",
@@ -1091,8 +1091,8 @@
     {
       "source": "book/latex/sources/part8/00-part-intro.tex",
       "projection": "book/part8/00-part-intro.md",
-      "source_hash": "db538097dbc69c85d5e9a8fc46ea627f9109e150e81b31593b21f8ae909da349",
-      "projection_hash": "f3ef7d71c1f1bebeda2cc1c520f28501480df2d65714ff877c0d6f80df915ab0"
+      "source_hash": "dbed64f368d7e1de7d708602269f58c4a626875038d5d77c93d79971e64186a7",
+      "projection_hash": "68242addcf80da06332bf0f753b80c357b45cda0ab325daabaf740b5549f80da"
     },
     {
       "source": "book/latex/sources/part8/8.1-reorganization-of-se.tex",
@@ -1115,14 +1115,56 @@
     {
       "source": "book/latex/sources/part8/8.4-the-engineer.tex",
       "projection": "book/part8/8.4-the-engineer.md",
-      "source_hash": "fbd40edbaf15ade8346b444d977ad69282ad3b03a24c35f50c96cc4031579942",
-      "projection_hash": "71be6b215b10e11a2bbe4a1aa98bd9253581a603991851ec2b0568868750bd3f"
+      "source_hash": "e284ffa20f4878600620fbd3c4a93ffcba74bfeef11b7422e02ff2f29ae76bed",
+      "projection_hash": "174174ec57514f8be1a021519e164aa8cd4abda1c7e2425eae1327be5b683a85"
     },
     {
       "source": "book/latex/sources/part8/8.5-what-cannot-be-delegated.tex",
       "projection": "book/part8/8.5-what-cannot-be-delegated.md",
       "source_hash": "b35df137cba783c633bbdd58a19ed024a8e4d9b5660a8f930cbb5a107c7a9d14",
       "projection_hash": "a8978987c587de3d880043b68b7807a9c57f3b20844cae1dc5ff9cbe06f39501"
+    },
+    {
+      "source": "book/latex/sources/appendix-teaching-mage/_opening.tex",
+      "projection": "book/appendix-teaching-mage/_opening.md",
+      "publication_status": "published",
+      "source_hash": "e71a40c44432d5055ce59d9690d2849e054a2a9e0ff0ddc3432546382d76f06a",
+      "projection_hash": "772fb7f44806566af2ad3bdee9d61c6122420497127c2502554eedefc096cb97"
+    },
+    {
+      "source": "book/latex/sources/appendix-teaching-mage/assessing-competence.tex",
+      "projection": "book/appendix-teaching-mage/assessing-competence.md",
+      "publication_status": "published",
+      "source_hash": "0b6fe12f89b9eff2d76f6269539e8fb0663263659d903663e50c6a82617402b3",
+      "projection_hash": "c6546e35ff563ef9dce2b92c8b37b857fe87e1e2bd9cfd57ed12a98b12b43e63"
+    },
+    {
+      "source": "book/latex/sources/appendix-teaching-mage/organizing-a-course.tex",
+      "projection": "book/appendix-teaching-mage/organizing-a-course.md",
+      "publication_status": "published",
+      "source_hash": "eeb43e1b5b368019aec0ac88d19d362983308d1490063b741be2320ca0c7b9f1",
+      "projection_hash": "1d310f6f150672c36475cd31b0aeacbdad4b68526cbea87b95dedaa8179a3c41"
+    },
+    {
+      "source": "book/latex/sources/appendix-teaching-mage/regulation-grounded-projects.tex",
+      "projection": "book/appendix-teaching-mage/regulation-grounded-projects.md",
+      "publication_status": "published",
+      "source_hash": "ed8a5e2a375b652ec1d458d092930a826cb688148e337e0a0ac07ef5546051ec",
+      "projection_hash": "6f27cbe7655ea5d04ff7458adb6816fd74dddfde2bacd855d95815c11433457b"
+    },
+    {
+      "source": "book/latex/sources/appendix-teaching-mage/teaching-engineering.tex",
+      "projection": "book/appendix-teaching-mage/teaching-engineering.md",
+      "publication_status": "published",
+      "source_hash": "c3794d42f1d0616f135062791ca8cfa5b0582028f7d1435eaf33e420e2d4a8b6",
+      "projection_hash": "7d922067a1d1f74d766f9f08810e5efd63e97411f38c79143864666a4b9894d1"
+    },
+    {
+      "source": "book/latex/sources/appendix-teaching-mage/teaching-materials.tex",
+      "projection": "book/appendix-teaching-mage/teaching-materials.md",
+      "publication_status": "published",
+      "source_hash": "45f978478f1792bf2b0a88330922a9c35ee0f6e8ff94732ef5ec2c68e3e77175",
+      "projection_hash": "eb8270419b143b02198ec98c6423fa063659a13264994160f04b7bfc6604f398"
     }
   ],
   "engine_hash": "036a9418568f9c37a9475b0310ece1411f23ed2f65432be0c910ff3dd627b091",

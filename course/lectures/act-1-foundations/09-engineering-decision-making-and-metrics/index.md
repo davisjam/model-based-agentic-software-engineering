@@ -2,6 +2,11 @@
 title: Engineering Decision-Making and Metrics
 readings:
   groups:
+    - heading: Engineering foundations
+      items:
+        - cite: davis2026mage
+          locator: "§§1.1–1.2 and 1.5–1.6"
+          annotation: "{mage:1.1}, {mage:1.2}, {mage:1.5}, and {mage:1.6} relate engineering decisions to consequences, evidence, and recorded rationale. A measurement becomes useful when it bears on a decision about the system. Identify a decision in your project, the observation that could change it, and the relationship you would need to preserve between that observation and the requirement it concerns."
     - heading: Decision-making theory
       items:
         - cite: salado2026

@@ -14,6 +14,8 @@ status: ready
 
 The lecture curriculum is organized into three acts, corresponding to major stages of the semester project. Act I develops the foundations students need to define and specify what they will build, and concludes as teams complete the requirements and specification stage of the project. Acts II and III follow the project from building and governing the system to operating, evolving, and reasoning about software in the world.
 
+Chapter 1 of MAGE provides a starting point for students taking their first software engineering course; students with that background can use it to recover the shared vocabulary. Chapters 2–5 develop the methodology used in Act II, and the later chapters support its application to production, evaluation, and professional responsibility. This sequence organizes instruction, not a prescribed order of engineering work: the concurrent project repeatedly returns students to requirements, models, realization, and evidence.
+
 Each unit includes slides and associated readings.
 
 The lectures are accompanied by **[The Software Engineering Handbook: A Judgment and Decision-Making Approach](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/software-engineering-handbook.pdf)**, a concise written treatment of the engineering ideas developed in the course.
@@ -44,7 +46,7 @@ Units are published as their teaching materials are completed.
 - **[Modeling: Purposeful Reduction · Degrees of Semantic Commitment](act-2-delegation-and-control/02-modeling/index.md)** (2 lectures)
 - **[Alignment: From Guidance to Authority](act-2-delegation-and-control/03-alignment/index.md)**
 - **[Failure-Aware Engineering](act-2-delegation-and-control/04-failure-aware-engineering/index.md)**
-- **[Building Software with Agents](act-2-delegation-and-control/05-building-with-agents/index.md)** (2 lectures)
+- **[Building Software with Agents](act-2-delegation-and-control/05-building-with-agents/index.md)** (3 lectures)
 
 ## Act III — Engineering Software Systems
 
@@ -60,4 +62,4 @@ Seven units across nine lectures, developed through one running example: a small
 - **[Operations & SRE](act-3-software-in-the-world/06-operations-and-sre/index.md)**
 - **[Course in Review: Engineering Controlled Change](act-3-software-in-the-world/07-engineering-controlled-change/index.md)**
 
-*The first two units carry full landers; the remaining descriptions are starter copy.*
+Each unit provides a topic lander, annotated readings, and lecture materials.

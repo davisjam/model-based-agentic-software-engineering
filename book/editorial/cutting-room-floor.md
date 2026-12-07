@@ -42158,3 +42158,969 @@ Reason: Update only the Chapter 2 question in the shared opener registry.
 ```python
     2: "What engineering problems arise when software implementation becomes cheap?",
 ```
+
+# Teach with MAGE editorial cut archive
+
+Base revision: `20830a30da1505420fe6a7f472efc429b90f95ab`. Source worktree: `/tmp/mage-teach-refresh`.
+
+The unified diff below preserves all removed and replaced wording with original paths and line numbers. Substantive replacements cover the project introduction, milestone responsibility, and the earlier three-factor encoding/interpretation/realization treatment. External readings, detailed assignments, and assessment mechanics remain.
+
+```diff
+diff --git a/course/README.md b/course/README.md
+index d3c11418a..07d5f5a6e 100644
+--- a/course/README.md
++++ b/course/README.md
+@@ -89,20 +89,22 @@ Materials and Readings sections from front matter, so keep it filled in:
+ ---
+ title: Process                   # nav label = the topic (no "week")
+ status: ready                    # placeholder | draft | ready
+ materials:
+   - title: Lecture slides
+     src: slides/1-2-SEProcessesAndMethodologies.pptx
+     pdf: slides/1-2-SEProcessesAndMethodologies.pdf   # optional rendered PDF
+ readings:
+-  before:
+-    - "[MAGE — Part 1: The new engineering problem](https://.../book/)"
+-  optional:
+-    - "Boehm, *A Spiral Model of Software Development and Enhancement*"
++  groups:
++    - heading: Engineering activities and process
++      items:
++        - cite: davis2026mage
++          locator: '§1.1'
++          annotation: '{mage:1.1} distinguishes engineering activities from the process that organizes them. Requirements, realization, and evaluation may recur as evidence changes. Compare that distinction with the process used in your project.'
+ ---
+
+ **Premise.** *A one-sentence thesis for the module, in italics.*
+
+ A short framing paragraph: what the module is about and why the choice it studies is an engineering choice.
+
+ ## A model for <the choice this module studies>
+
+@@ -123,18 +125,17 @@ schema made concrete; the schema is the source of truth. Change a rule there, no
+ - **Materials** (`materials:`) — teaching materials are a **mix of formats** (PowerPoint, Typst, Markdown);
+   the site never renders a deck into a page. Each entry has an editable-source `src` (offered as a download)
+   and an optional rendered `pdf`. Files live in the module's `slides/` subfolder. A referenced file that
+   isn't committed yet renders as *"(coming soon)"* — it never breaks the strict build, and the link appears
+   once you add the file. (Rendering source → PDF is optional: Typst via the book's `typst compile`;
+   PowerPoint via `soffice --convert-to pdf`.) Committed `.pptx` are validated at commit time — OOXML
+   schema (OpenXmlValidator) + OPC part coverage via `tools/pptx_validate.py` — so a deck PowerPoint
+   would report as *needing repair* is refused by the pre-commit hook.
+-- **Readings** (`readings:`) — readings are a **property of the module** they support (`before` /
+-  `optional`), not a parallel hierarchy. The hook renders a **Readings** section on the page.
++- **Readings** (`readings:`) — readings are a **property of the module** they support (`readings.groups`, organized by subject), not a parallel hierarchy. The hook renders a **Readings** section on the page.
+ - **Sessions** (`sessions:`) — most modules occupy one class session and omit this key. A module that
+   spans several sessions declares their titles as a block list — the exact strings the calendar's
+   `{module:…}` tokens use — so each session token links to the one module page:
+
+   ```yaml
+   sessions:
+     - "Modeling: Purposeful Reduction"
+     - "Modeling: Degrees of Semantic Commitment"
+@@ -158,17 +159,17 @@ schema made concrete; the schema is the source of truth. Change a rule there, no
+   closing `## GenAI …` section on how commodity intelligence shifts that system. The shape is enforced by
+   [`module-schema.json`](module-schema.json) (see above) — the schema, not this paragraph, is the source
+   of truth. A module still in outline may carry a single compact `**Concepts.** …` line (`status:` below
+   `ready`) until its description is written.
+
+ ### The Reading Guide
+
+ The Calendar carries a `<!-- READING-GUIDE -->` marker that the readings hook replaces with an
+-**auto-generated** `Module | Core reading | Additional reading` table, aggregated from every module's
++**auto-generated** reading table, aggregated from every module's
+ `readings:` front matter — the "what do I assign from the book" overview for adopters. It stays in sync
+ automatically; you never hand-maintain it.
+
+ ## Building the course bundle
+
+ ```bash
+ python3 tools/build_course_bundle.py --term fall-2026      # → dist/mage-course-fall-2026.zip
+ python3 tools/build_course_bundle.py --dry-run             # print the plan only
+diff --git a/course/index.md b/course/index.md
+index cdd061a9c..6e547ee7e 100644
+--- a/course/index.md
++++ b/course/index.md
+@@ -11,16 +11,18 @@ status: ready
+ ---
+
+ Engineering is the discipline of exercising informed control over consequential systems and accepting responsibility for their outcomes. An engineer need not personally produce every part of a system. The engineer must understand what the system is supposed to accomplish, how it is organized, what it costs to build and change, how it behaves when deployed, where its weaknesses and uncertainties lie, and what evidence justifies confidence in it. Software engineering applies this discipline to software systems.
+
+ GenAI changes how that control is exercised. Students can now delegate substantial implementation work while remaining responsible for the resulting system. This creates an opportunity to teach the enduring foundations of software engineering through the work that remains theirs: understanding the problem, specifying obligations, making and defending architectural and design decisions, evaluating evidence, governing change, and determining whether the resulting system is fit for its purpose.
+
+ Teach with MAGE provides reusable materials for teaching software engineering from this perspective. The lectures, semester project, and assessments combine established software engineering foundations with contemporary GenAI-enabled practice. The underlying approach—MAGE (Model-Based Agentic Engineering)—is developed in full in the **[textbook](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/)**.
+
++[Appendix C, Teaching and Learning MAGE](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/appendix-teaching-mage.html) explains the pedagogical approach: the three acts of instruction, the regulation-grounded project, and assessment of students’ engineering judgment. The pages here provide the lecture materials, detailed project phases, and reference-course arrangements that an instructor can adapt.
++
+ The materials are:
+
+ * **[Lectures](lectures/index.md):** materials for teaching the major topics of an undergraduate software engineering course.
+ * **[Semester Project](project/index.md):** a substantial team project through which students practice software engineering across the lifecycle.
+ * **[Assessment](assessment/index.md):** materials for assessing both the systems students produce and their individual command of those systems, including oral exams.
+ * **[Example course](reference-course/index.md):** the Purdue Fall-2026 offering (ECE 30861 — Software Engineering) in which these materials are being taught, with its syllabus and calendar.
+
+ A supplementary **[Software Engineering Handbook](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/index.html)** provides a concise companion that develops the engineering judgment and decision-making behind these materials.
+diff --git a/course/lectures/act-1-foundations/01-engineering-and-genai/index.md b/course/lectures/act-1-foundations/01-engineering-and-genai/index.md
+index c6be087fa..285f05289 100644
+--- a/course/lectures/act-1-foundations/01-engineering-and-genai/index.md
++++ b/course/lectures/act-1-foundations/01-engineering-and-genai/index.md
+@@ -1,24 +1,29 @@
+ ---
+ title: Engineering & GenAI
+ readings:
+   groups:
++    - heading: Engineering foundations
++      items:
++        - cite: davis2026mage
++          locator: "§§1.1 and 1.7"
++          annotation: "{mage:1.1} and {mage:1.7} establish the engineering activities that remain necessary when implementation is delegated. Distinguish deciding what a system should do from producing an implementation and establishing evidence about it. Use that distinction to explain a decision for which you would retain responsibility even if an agent performed the work."
+     - heading: The new engineering problem
+       items:
+         - cite: davis2026mage
+-          locator: 'Part I, "The New Engineering Problem"'
+-          annotation: '[MAGE Part I, "The New Engineering Problem."](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/part-1-intro.html) Develops the premise that commodity intelligence changes the economics of software engineering by making implementation capacity abundant relative to engineering judgment. Introduces the resulting imbalance and asks where engineering effort moves when producing implementation is no longer the dominant constraint.'
++          locator: 'Chapter 2, "The New Engineering Problem"'
++          annotation: '[MAGE Chapter 2, "The New Engineering Problem."](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/part-2-intro.html) Develops the premise that commodity intelligence changes the economics of software engineering by making implementation capacity abundant relative to engineering judgment. Introduces the resulting imbalance and asks where engineering effort moves when producing implementation is no longer the dominant constraint.'
+         - cite: brooks1987
+           annotation: 'Brooks, ["No Silver Bullet."](https://doi.org/10.1109/MC.1987.1663532) The classic statement that software''s essential difficulty is conceptual — deciding what to build and keeping it coherent — while tools address only accidental complexity. It frames why making implementation cheaper moves the engineering bottleneck rather than removing it, the same claim GenAI now tests at scale.'
+     - heading: The MAGE argument
+       items:
+         - cite: davis2026mage
+-          locator: 'Part 0, §§0.2 and 0.3'
+-          annotation: '[MAGE Part 0, "What This Book Argues"](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/0.2-what-this-book-argues.html) and ["MAGE on One Page."](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/0.3-the-mage-method-at-a-glance.html) A compact statement of MAGE''s six claims and their relationship: scale creates an enduring reasoning problem; commodity intelligence changes its economics; Modeling makes consequential knowledge explicit; Alignment makes obligations enforceable; governance conversion turns recurring judgment into durable structure; and engineering work reorganizes around what remains scarce.'
++          locator: 'Front matter, "What This Book Argues"'
++          annotation: '[MAGE, "What This Book Argues"](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/0.2-what-this-book-argues.html) A compact statement of MAGE''s six claims and their relationship: scale creates an enduring reasoning problem; commodity intelligence changes its economics; Modeling makes consequential knowledge explicit; Alignment makes obligations enforceable; governance conversion turns recurring judgment into durable structure; and engineering work reorganizes around what remains scarce.'
+ instructor_materials: []
+ student_materials: []
+ assignments: []
+ instructor_notes: ""
+ status: ready
+ materials:
+   - title: Lecture slides — GenAI as an engineering tool
+     src: slides/1-1-GenAIAsEngineeringTool.pptx
+diff --git a/course/lectures/act-1-foundations/02-software-process/index.md b/course/lectures/act-1-foundations/02-software-process/index.md
+index a8e3ac08a..490c4efb7 100644
+--- a/course/lectures/act-1-foundations/02-software-process/index.md
++++ b/course/lectures/act-1-foundations/02-software-process/index.md
+@@ -1,12 +1,17 @@
+ ---
+ title: Process
+ readings:
+   groups:
++    - heading: Engineering foundations
++      items:
++        - cite: davis2026mage
++          locator: "§1.1"
++          annotation: "{mage:1.1} distinguishes engineering activities from the process that organizes them. Requirements, design, realization, and evaluation need not occur once or in a fixed order. Compare that distinction with the process readings: which decisions does a process organize, and what evidence would justify revisiting an earlier decision?"
+     - heading: The engineered medium
+       items:
+         - '{mage:2.1} Davis, 2026. Commodity intelligence changes the economics of software production, making implementation abundant relative to engineering judgment. The section asks what follows for engineering work once the scarce input shifts, which is the premise this unit carries into process: the medium you build in decides which arrangements of work are even sensible. Hold it against the three dimensions developed below, and ask which of certainty, changeability and decomposability cheap implementation actually improves.'
+     - heading: Process models
+       items:
+         - cite: royce1970
+           annotation: 'Royce, 1970. The paper usually cited for the waterfall diagram in fact argues against relying on it. Royce lays out the sequential arrangement, calls its straightforward implementation risky, and then adds the feedback it omits: design before analysis is complete, document the design, build the thing twice, plan and monitor testing as its own activity, and involve the customer. Read it as a report on where plan-driven arrangements broke, written by someone who had watched them break. Ask which of this unit''s three dimensions each of his remedies was trying to repair.'
+         - cite: brooks1995
+diff --git a/course/lectures/act-1-foundations/03-software-engineering-teamwork/index.md b/course/lectures/act-1-foundations/03-software-engineering-teamwork/index.md
+index 37eddeecc..61d45444e 100644
+--- a/course/lectures/act-1-foundations/03-software-engineering-teamwork/index.md
++++ b/course/lectures/act-1-foundations/03-software-engineering-teamwork/index.md
+@@ -1,12 +1,17 @@
+ ---
+ title: Teamwork
+ readings:
+   groups:
++    - heading: Engineering foundations
++      items:
++        - cite: davis2026mage
++          locator: "§§1.1 and 1.6"
++          annotation: "{mage:1.1} and {mage:1.6} connect engineering activities to the knowledge and rationale needed to coordinate them. A decision made by one person can constrain another person’s work, so agreement on responsibilities does not by itself establish agreement on the system. Identify one relationship your team needs to record so that independently performed work can fit together."
+     - heading: Teamwork
+       items:
+         - cite: brooks1995
+           locator: 'chap. 2'
+           annotation: 'Brooks, *The Mythical Man-Month*, chapter 2. The source of the claim this unit builds on, that adding people to a late project makes it later. The reasoning is what matters: perfectly partitionable work scales, work requiring communication pays a cost that grows with the square of the team, and training a new member consumes the time of someone already productive. Brooks argues from 1960s mainframe projects, so treat the mechanism as durable and the magnitudes as contingent. Ask which of his three terms an agent changes and which it leaves untouched.'
+         - cite: winters2020
+           locator: 'chap. 2, "How to Work Well on Teams"'
+           annotation: 'Winters et al., *Software Engineering at Google*, chapter 2, "How to Work Well on Teams." Software development is a team sport, and the obstacle the authors name is the instinct to hide work until it is good, which they call the genius myth. Against it they set humility, respect and trust, treated as engineering practice rather than sentiment: share early, invite review, make it safe to be wrong. Brooks prices coordination; this chapter asks what makes coordination work at all. Which of the three does your Team Contract give an actual mechanism for?'
+diff --git a/course/lectures/act-1-foundations/04-requirements/index.md b/course/lectures/act-1-foundations/04-requirements/index.md
+index ba1f3317d..a4d2e8c80 100644
+--- a/course/lectures/act-1-foundations/04-requirements/index.md
++++ b/course/lectures/act-1-foundations/04-requirements/index.md
+@@ -1,12 +1,17 @@
+ ---
+ title: Requirements
+ readings:
+   groups:
++    - heading: Engineering foundations
++      items:
++        - cite: davis2026mage
++          locator: "§§1.2 and 1.6"
++          annotation: "{mage:1.2} distinguishes a stakeholder need from a proposed implementation, while {mage:1.6} follows the connections between needs, decisions, and evidence. Requirements work therefore involves investigating why an obligation matters as well as writing it down. For your project, identify a stakeholder claim whose rationale could change the requirement you derive from it."
+     - heading: Organized textbook treatment
+       items:
+         - cite: sommerville2016
+           locator: 'chap. 4, "Requirements Engineering"'
+           annotation: 'An organized introduction to requirements engineering, including functional and nonfunctional requirements, elicitation, analysis, validation, and requirements change. (Available through O''Reilly Learning.)'
+     - heading: Stories from practice
+       items:
+         - cite: patton2008backlogmap
+diff --git a/course/lectures/act-1-foundations/05-specification/index.md b/course/lectures/act-1-foundations/05-specification/index.md
+index 0800f98b2..c9473b921 100644
+--- a/course/lectures/act-1-foundations/05-specification/index.md
++++ b/course/lectures/act-1-foundations/05-specification/index.md
+@@ -1,12 +1,17 @@
+ ---
+ title: Specification
+ readings:
+   groups:
++    - heading: Engineering foundations
++      items:
++        - cite: davis2026mage
++          locator: "§§1.2–1.3"
++          annotation: "{mage:1.2} and {mage:1.3} distinguish the need for a system from the behavior an acceptable realization must exhibit. A specification constrains consequential choices while leaving other choices to the implementer. Examine one proposed requirement in your project: what behavior would let another team evaluate it without adopting your implementation design?"
+     - heading: Foundations
+       items:
+         - cite: zave1997darkcorners
+           annotation: '["Four Dark Corners of Requirements Engineering."](https://doi.org/10.1145/237432.237434) Zave and Jackson, 1997. A classic treatment of the relationships among requirements, environmental assumptions, specifications, and implementations. **Read** §1 and the opening of §5 (through the definition of the satisfaction relation, S, K ⊢ R); **skim** §3.2 and §5–5.1. Focus on the distinction among requirements, specifications, and domain assumptions, and on why a requirement may need to be refined before an implementor can build from it.'
+     - heading: Specifications in practice
+       items:
+         - cite: alspaugh1992a7e
+           annotation: '["Software Requirements for the A-7E Aircraft."](readings/software-requirements-for-the-a7e-aircraft.pdf) Alspaugh, Faulk, Britton, Parker, Parnas, and Shore, 1992. A substantial real software requirements specification. Skim rather than reading linearly. Pay particular attention to how the document specifies externally visible behavior without unnecessarily prescribing implementation, its requirements for useful functional subsets, its treatment of expected changes, and the different representations used to make different obligations explicit.'
+diff --git a/course/lectures/act-1-foundations/06-architecture/index.md b/course/lectures/act-1-foundations/06-architecture/index.md
+index a12ddd0e2..bd815d361 100644
+--- a/course/lectures/act-1-foundations/06-architecture/index.md
++++ b/course/lectures/act-1-foundations/06-architecture/index.md
+@@ -1,12 +1,17 @@
+ ---
+ title: Architecture
+ readings:
+   groups:
++    - heading: Engineering foundations
++      items:
++        - cite: davis2026mage
++          locator: "§§1.3–1.4"
++          annotation: "{mage:1.3} and {mage:1.4} connect externally required behavior to decisions about the organization of a system. An architectural decision settles some choices and creates obligations for later design and realization. Identify which relationship in a proposed architecture protects a requirement, and which arrangement remains a design choice."
+     - heading: Architecture and risk
+       items:
+         - cite: fairbanks2010
+           annotation: 'Fairbanks, [*Just Enough Software Architecture: A Risk-Driven Approach*](https://www.georgefairbanks.com/book/), §§1.1–1.6, §§2.1–2.3, and §§15.1, 15.5–15.6. Read the opening sections for Fairbanks''s account of architecture, complexity, and risk, then jump to Chapter 15 for the connection between architectural models and analysis. Pay particular attention to the desirable traits of models and the progression from human and informal reasoning to formal architectural analysis. The central question is not how much architecture documentation to produce, but how architectural work can reduce engineering risk.'
+     - heading: Reasoning from architecture
+       items:
+         - cite: kruchten1995
+           annotation: 'Kruchten, ["The 4+1 View Model of Architecture."](https://doi.org/10.1109/52.469759) Kruchten argues that no single architectural representation is sufficient for all engineering concerns. Different views emphasize different properties of the same system, such as logical structure, processes and concurrency, development organization, and physical deployment, with scenarios tying the views together. Read the introduction, Figure 1, and the sections describing 2–3 of the views. Focus less on the specific 4+1 taxonomy than on the underlying idea: the useful representation depends on the engineering question being asked.'
+@@ -16,18 +21,18 @@ readings:
+           annotation: 'Kazman et al., [*Architecture Tradeoff Analysis Method*](https://www.sei.cmu.edu/library/atam-method-for-architecture-evaluation/). This reading develops the complementary idea that system qualities do not determine architectural choices independently. Performance, availability, security, modifiability, and other properties can impose competing pressures, so architecture evaluation requires reasoning about interactions and tradeoffs rather than checking each quality in isolation.'
+     - heading: Architecture in practice
+       items:
+         - cite: wan2023archpractice
+           annotation: '["Software Architecture in Practice: Challenges and Opportunities."](https://doi.org/10.1145/3611643.3616367) Wan et al., 2023. An empirical study of software architecture practice based on interviews with practitioners across 21 organizations. Read for the gap between architecture as a rich engineering discipline and the practical difficulties of maintaining architectural knowledge, documentation, tooling, and processes in real organizations.'
+     - heading: Architecture Meets GenAI
+       items:
+         - cite: davis2026mage
+-          locator: '§4.2, "One Problem, Many Models"'
+-          annotation: '[MAGE, §4.2 — "One Problem, Many Models."](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/4.2-one-problem-many-models.html) Davis, 2026. Read §4.2 only. Follow the DocAble case from an observed resource failure through two architectural changes. The case shows how an engineering property can expose an unwanted coupling, how changing one boundary can reopen choices elsewhere in the architecture, and how a model can support analysis before implementation. Focus especially on the distinction between choosing an architecture and constructing representations that let engineers reason about its consequences.'
++          locator: '§5.2, "One Problem, Many Models"'
++          annotation: '{mage:5.2} Davis, 2026. Read §5.2 only. Follow the DocAble case from an observed resource failure through two architectural changes. The case shows how an engineering property can expose an unwanted coupling, how changing one boundary can reopen choices elsewhere in the architecture, and how a model can support analysis before implementation. Focus especially on the distinction between choosing an architecture and constructing representations that let engineers reason about its consequences.'
+ exercises:
+   - title: Two plausible organizations for one specification
+     slug: two-organizations
+     about: >
+       You receive the specification for a sleep-advice service and sketch an architecture for it: the
+       major parts, the boundaries between them, and the interactions across those boundaries. Produce
+       TWO plausible organizations, and do not converge on one yet. Five obligations constrain the
+       sketch — advice returns within two seconds, raw sleep data is never disclosed to sharing
+diff --git a/course/lectures/act-1-foundations/07-design/index.md b/course/lectures/act-1-foundations/07-design/index.md
+index fe68c7084..c50e356f2 100644
+--- a/course/lectures/act-1-foundations/07-design/index.md
++++ b/course/lectures/act-1-foundations/07-design/index.md
+@@ -1,12 +1,17 @@
+ ---
+ title: Design
+ readings:
+   groups:
++    - heading: Engineering foundations
++      items:
++        - cite: davis2026mage
++          locator: "§§1.4 and 1.6"
++          annotation: "{mage:1.4} examines the relationship among architecture, design, and realization; {mage:1.6} explains why the reasons for consequential choices remain useful after implementation. A design is more than a description of the code that results. Choose one design alternative and explain what information would lead you to reconsider it."
+     - heading: Modularity and decomposition
+       items:
+         - cite: meyer1997oosc
+           locator: 'chap. 2, "Modularity"'
+           annotation: 'Meyer, *Object-Oriented Software Construction*, Chapter 2, "Modularity." Meyer builds criteria for judging how software should be decomposed into modules, among them decomposability, composability, understandability, continuity and protection, and ties them back to information hiding. Use the chapter as a framework for judging a design rather than a recipe for producing one. Three questions transfer straight to your project: does a decomposition let engineers reason about parts independently, does it contain the effects of expected changes, and does it keep local details from spreading?'
+     - heading: Design as an iterative process
+       items:
+         - cite: parnas1986rational
+diff --git a/course/lectures/act-1-foundations/08-validation/index.md b/course/lectures/act-1-foundations/08-validation/index.md
+index 989ffcbf5..3f77759bc 100644
+--- a/course/lectures/act-1-foundations/08-validation/index.md
++++ b/course/lectures/act-1-foundations/08-validation/index.md
+@@ -1,12 +1,17 @@
+ ---
+ title: Validation
+ readings:
+   groups:
++    - heading: Engineering foundations
++      items:
++        - cite: davis2026mage
++          locator: "§§1.2 and 1.5"
++          annotation: "{mage:1.2} and {mage:1.5} connect consequential requirements to verification and validation. Verification examines whether specified obligations hold; validation examines whether the system is suitable for its intended use. For one project claim, distinguish evidence that the implementation follows its specification from evidence that the specification addresses the stakeholder’s need."
+     - heading: Review and testing in engineering practice
+       items:
+         - cite: winters2020
+           locator: 'chaps. 9 and 11–14'
+           annotation: 'Winters et al., [*Software Engineering at Google*](https://abseil.io/resources/swe-book), Chapter 9, "Code Review," and Chapters 11–14 on testing. These chapters provide the practical foundation for the unit. Chapter 9 treats review as a way to bring another engineer''s knowledge and judgment to a change. Chapters 11–14 move from testing strategy through unit tests and test doubles to larger-scale testing. Read them as an account of how engineers obtain evidence at different scopes: what can each practice tell us, what assumptions does that evidence depend on, and what failures remain outside its reach?'
+     - heading: 'Human attention is a finite validation mechanism'
+       items:
+         - cite: warm2008vigilance
+diff --git a/course/lectures/act-1-foundations/09-engineering-decision-making-and-metrics/index.md b/course/lectures/act-1-foundations/09-engineering-decision-making-and-metrics/index.md
+index 4d990bf43..09116d120 100644
+--- a/course/lectures/act-1-foundations/09-engineering-decision-making-and-metrics/index.md
++++ b/course/lectures/act-1-foundations/09-engineering-decision-making-and-metrics/index.md
+@@ -1,12 +1,17 @@
+ ---
+ title: Engineering Decision-Making and Metrics
+ readings:
+   groups:
++    - heading: Engineering foundations
++      items:
++        - cite: davis2026mage
++          locator: "§§1.1–1.2 and 1.5–1.6"
++          annotation: "{mage:1.1}, {mage:1.2}, {mage:1.5}, and {mage:1.6} relate engineering decisions to consequences, evidence, and recorded rationale. A measurement becomes useful when it bears on a decision about the system. Identify a decision in your project, the observation that could change it, and the relationship you would need to preserve between that observation and the requirement it concerns."
+     - heading: Decision-making theory
+       items:
+         - cite: salado2026
+           locator: 'selected chapters'
+           annotation: 'Salado, *Rethink Engineering* — selected chapters. Frames engineering as choosing among alternatives under uncertainty rather than merely producing artifacts. Read it for what a defensible engineering decision must account for: alternatives, consequences, evidence, and uncertainty.'
+         - cite: harris2019surrogation
+           annotation: 'Harris and Tayler, ["Don''t Let Metrics Undermine Your Business"](https://hbr.org/2019/09/dont-let-metrics-undermine-your-business) (2019). Explains surrogation: confusing a metric with the property or objective it represents. Read it as a warning about what happens when an observable proxy becomes the thing being managed.'
+     - heading: Decision-making in practice
+diff --git a/course/lectures/act-1-foundations/index.md b/course/lectures/act-1-foundations/index.md
+index ccb06da51..4c65d2212 100644
+--- a/course/lectures/act-1-foundations/index.md
++++ b/course/lectures/act-1-foundations/index.md
+@@ -1,12 +1,19 @@
+ ---
+ title: Act I — Foundations
+ week:
+ mage_readings: []
++readings:
++  groups:
++    - heading: Engineering foundations
++      items:
++        - cite: davis2026mage
++          locator: "Chapter 1"
++          annotation: "Chapter 1 develops the engineering activities used throughout this act, beginning with {mage:1.1} and concluding with {mage:1.7}. Requirements, specification, architecture, design, and evaluation answer different questions, even when work moves repeatedly among them. Read the chapter alongside the project to identify which question you are addressing and what evidence you need to proceed."
+ objectives: []
+ instructor_materials: []
+ student_materials: []
+ assignments: []
+ instructor_notes: ""
+ status: draft
+ ---
+
+diff --git a/course/lectures/act-2-delegation-and-control/01-delegation/index.md b/course/lectures/act-2-delegation-and-control/01-delegation/index.md
+index f0101ef05..b33bf9ad3 100644
+--- a/course/lectures/act-2-delegation-and-control/01-delegation/index.md
++++ b/course/lectures/act-2-delegation-and-control/01-delegation/index.md
+@@ -65,27 +65,27 @@ Delegation is therefore a system-design problem: bound the work, equip the agent
+ These are not rigid stages. They are four questions an engineer must answer when delegating consequential work. What work should the agent perform? What does it need in order to succeed? What consequences should it be permitted to produce? What evidence will justify accepting the result?
+
+ The rest of this unit develops the engineering levers available for answering those questions. We study contemporary mechanisms — context management, tools, MCP, skills, memory, permissions, and work decomposition — for the engineering purposes they serve, rather than the details of particular products.
+
+ ![The four delegation decisions — bound, equip, authorize, verify — each with its question and principal levers.](figures/delegation-model.svg)
+
+ *Capability is designed across model, harness, and environment. Authority and evidence determine which consequences that capability may produce.*
+
+-## The Master Equation
++## Encoding and realization
+
+-The Master Equation separates places where reliable delegated realization can fail.
++The encoding–realization decomposition distinguishes adequately expressing engineering intent (*E*) from fulfilling the encoded obligations (*F*), given a representation *R*. Interpretation, planning, implementation, and correction all contribute to realization.
+
+-> **p<sub>R</sub> = P(E | R) · P(I | E, R) · P(L | I, E, R)**
++> **p<sub>R</sub> = P(E ∩ F | R) = P(E | R) · P(F | E, R)**
+
+ The Act II overview shows how all four units use this decomposition. This unit begins with the surrounding delegation problem: how should an engineer design the work, capability, authority, and evidence around a probabilistic realization?
+
+ The subsequent units examine this system from three directions. Modeling asks how consequential knowledge should be represented so that it can be encoded and interpreted reliably while leaving irrelevant realization choices free. Alignment asks which obligations should be backed by controls outside the producing reasoner's judgment. Failure-Aware Engineering then asks what observed failures reveal about the system we designed.
+
+-The equation is not a recipe for calculating a number. It identifies where reliability comes from. A stronger reasoning model cannot repair missing intent; a better representation cannot supply missing means; and high capability does not justify unlimited authority. Delegation means engineering the whole system around the reasoner.
++The equation distinguishes adequacy of encoding from fulfillment; it does not supply numerical probabilities for a particular task. An agent may infer an omitted obligation, but improving its ability to fulfill what is encoded does not by itself correct the omission. A better representation cannot supply missing means, and high capability does not justify unlimited authority. Delegation means engineering the whole system around the reasoner.
+
+ ## Where does capability live?
+
+ An agent's capability emerges from three layers:
+
+ - **The model** interprets information, reasons, and generates candidate actions or artifacts.
+ - **The agent harness** turns that reasoning into sustained action by managing context, state, tools, feedback, and continuation across steps.
+ - **The engineering environment** supplies the artifacts and systems in which the work occurs: repositories, specifications, engineering models, tests, build and deployment systems, and organizational knowledge.
+diff --git a/course/lectures/act-2-delegation-and-control/02-modeling/index.md b/course/lectures/act-2-delegation-and-control/02-modeling/index.md
+index 99a7cbd76..522447500 100644
+--- a/course/lectures/act-2-delegation-and-control/02-modeling/index.md
++++ b/course/lectures/act-2-delegation-and-control/02-modeling/index.md
+@@ -67,32 +67,31 @@ No single representation answers all three well. A dependency model makes the fi
+
+ The unit turns that decision into a discipline. For every model, ask four questions:
+
+ - **Engineering question** — what do we need to know?
+ - **Model** — what purposeful reduction makes that question tractable?
+ - **Property** — what claim should become expressible over that model?
+ - **Quality** — is the reduction adequate for the question, and does its representation make the intended interpretation sufficiently likely?
+
+-## The Master Equation
++## Encoding and realization
+
+-The Master Equation separates places where reliable delegated realization can fail.
++The encoding–realization decomposition distinguishes adequately expressing engineering intent (*E*) from fulfilling the encoded obligations (*F*), given a representation *R*. Interpretation, planning, implementation, and correction all contribute to realization.
+
+-> **p<sub>R</sub> = P(E | R) · P(I | E, R) · P(L | I, E, R)**
++> **p<sub>R</sub> = P(E ∩ F | R) = P(E | R) · P(F | E, R)**
+
+-The previous unit used the Master Equation to locate the engineering choices surrounding delegation. Modeling acts directly on its representation *R*: what must it preserve, what may it leave free, and how reliably can its intended meaning be encoded and recovered?
++The previous unit used this decomposition to locate the engineering choices surrounding delegation. Modeling acts directly on its representation *R*: what must it preserve, what may it leave free, and how reliably can its intended meaning be encoded and recovered?
+
+ | Factor | The Modeling question |
+ |---|---|
+ | *R* | What purposeful reduction makes the engineering question tractable? |
+ | *P(E \| R)* | Does the representation help us state the consequential intent correctly? |
+-| *P(I \| E, R)* | Does it make the intended meaning sufficiently likely to be recovered? |
+-| *P(L \| I, E, R)* | Given correct understanding, has enough consequential structure been preserved to support satisfactory realization while leaving irrelevant choices free? |
++| *P(F \| E, R)* | Does the representation support correct interpretation and satisfactory realization while leaving irrelevant choices free? |
+
+-Modeling acts first on *R*, the term every factor conditions on. Purposeful reduction determines what the representation preserves; semantic commitment determines how much of its meaning must be reconstructed by the interpreter. Those choices propagate through the chain. The objective is not to make every factor one, but to preserve the distinctions needed for consequential reasoning while leaving irrelevant realization choices free.
++Modeling acts first on *R*, the term every factor conditions on. Purposeful reduction determines what the representation preserves; semantic commitment determines how much of its meaning must be reconstructed by the interpreter. Those choices affect both adequacy of encoding and fulfillment. The objective is not to make every factor one, but to preserve the distinctions needed for consequential reasoning while leaving irrelevant realization choices free.
+
+ ## Use the engineering repertoire
+
+ The reduction rarely needs to be invented. Software engineering and its neighboring disciplines have accumulated model forms for recurring questions: dependency graphs for structural questions, state machines for behavioral ones, quantitative models for capacity and cost. Do not invent a representation merely because you can. Start from the repertoire and select for the question.
+
+ UML is the industry-standard starting point for software modeling, providing established structural and behavioral views for many recurring engineering questions. It is also, as Lecture 2 develops, the middle ground in semantic commitment: a normative specification and a machine-readable metamodel give the notation substantial shared meaning, while much interpretation still rests on human convention and project context. Model-based systems engineering reaches further along the same axis — SysML v2 and its semantic foundation, KerML, define model semantics explicitly enough that tools can interpret, query, and compose the model. Not every useful software model fits within these traditions, and some questions call for representations from elsewhere. But before inventing a new representation, ask whether an established form already serves the question, and how much semantic commitment the question actually requires. The assigned readings ask you to browse this breadth, not memorize it. Selecting among models is itself an engineering decision.
+
+ ## Reducing a real system
+@@ -141,19 +140,19 @@ The recovery model can be drawn as a state diagram, written as a transition tabl
+ - **Representation** — a concrete form in which a model is expressed so that humans or machines can inspect, manipulate, analyze, or consume it.
+
+ A diagram is a representation, not a synonym for a model. The distinction lets us state properties over models: the recovery model makes *publication precedes the record* expressible whatever the encoding. It also prepares Lecture 2: the same model can have several representations without making each representation an independent source of truth.
+
+ ## Representation affects interpretation
+
+ The forms are not interchangeable in engineering quality. A state machine may make a lifecycle constraint easier to recover than several paragraphs of prose. A typed, machine-readable relation may be interpreted more consistently by an agent than an informal convention. Two representations can express the same intended model and still differ in what a reader actually recovers.
+
+-The Master Equation names this problem P(I | E, R): given the representation, how likely is the reasoner to recover the intended engineering meaning? Ambiguous names, overloaded arrows, missing semantics, and poorly chosen reductions all lower that probability.
++Interpretation contributes to P(F | E, R): given an adequate encoding, can the reasoner recover its intended engineering meaning and fulfill it? Ambiguous names, overloaded arrows, missing semantics, and poorly chosen reductions can interfere with that work. The decomposition groups interpretation with realization rather than treating its probability as independently measurable.
+
+-The representation is part of the interface between engineer and agent, and delegation succeeds only if the agent interprets the model as intended. Parsimony gains a probabilistic reading too: a representation can fail by omitting a necessary distinction or by burying it among irrelevant ones. And the fourth question becomes concrete: *does the representation make the consequential interpretation sufficiently likely?* Good Modeling reduces freedom of interpretation where meaning matters while preserving freedom of realization where it does not. Alignment and Failure-Aware Engineering return to the same chain.
++The representation is part of the interface between engineer and agent, and delegation succeeds only if the agent interprets the model as intended. Parsimony gains a probabilistic reading too: a representation can fail by omitting a necessary distinction or by burying it among irrelevant ones. And the fourth question becomes concrete: *does the representation make the consequential interpretation sufficiently likely?* Good Modeling reduces freedom of interpretation where meaning matters while preserving freedom of realization where it does not. Alignment and Failure-Aware Engineering return to these questions.
+
+ ## Representations carry different amounts of meaning
+
+ A representation does more than make a model visible. It also determines how much of the model's meaning must be supplied by the person or machine interpreting it.
+
+ Consider a box labeled *Parser* with an arrow to a box labeled *Renderer*. The drawing may be useful to a team that already shares its meaning. But the marks alone do not tell us whether the arrow means *calls*, *may call*, *depends on*, *sends data to*, or *was observed calling*. The same visual syntax can therefore support several different engineering claims.
+
+ Engineering representations differ in how much of this meaning they make explicit. An informal architecture sketch may rely heavily on shared human understanding. UML supplies standardized modeling concepts and relationships for recurring software-engineering views. Structured interface and schema languages such as OpenAPI and JSON Schema make selected meanings directly machine-readable. SysML v2 and its semantic foundation, KerML, go further toward treating the model as a semantically defined engineering artifact whose elements and relationships can be interpreted, queried, composed, and analyzed by tools.
+diff --git a/course/lectures/act-2-delegation-and-control/03-alignment/index.md b/course/lectures/act-2-delegation-and-control/03-alignment/index.md
+index 225890dff..b04890bc8 100644
+--- a/course/lectures/act-2-delegation-and-control/03-alignment/index.md
++++ b/course/lectures/act-2-delegation-and-control/03-alignment/index.md
+@@ -62,35 +62,34 @@ MAGE calls this broader practice Alignment: governing delegated work against the
+ **Alignment Principle.** Connect engineering obligations to mechanisms that constrain actions, produce evidence, evaluate that evidence, and, where appropriate, control admission.
+
+ ## Guidance is not enforcement
+
+ Suppose an agent receives the instruction: do not merge unless the security tests pass. Placed in a prompt, project instructions, or a skill, this guidance may strongly influence behavior. But the reasoner can misunderstand it, forget it, or decide incorrectly that the condition has been satisfied. Connect the same condition to a merge gate and something different happens: the environment determines whether the merge proceeds.
+
+ Both are useful. Alignment asks which obligations matter enough, and can be evaluated reliably enough, that satisfying them should not depend solely on each future producer remembering and interpreting them correctly.
+
+-## The Master Equation
++## Encoding and realization
+
+-The Master Equation separates places where reliable delegated realization can fail.
++The encoding–realization decomposition distinguishes adequately expressing engineering intent (*E*) from fulfilling the encoded obligations (*F*), given a representation *R*. Interpretation, planning, implementation, and correction all contribute to realization.
+
+-> **p<sub>R</sub> = P(E | R) · P(I | E, R) · P(L | I, E, R)**
++> **p<sub>R</sub> = P(E ∩ F | R) = P(E | R) · P(F | E, R)**
+
+-Every factor is conditioned on *R*: the equation takes the obligation as given and separates only the failures that follow it. Whether the obligation is adequate at all is a question the equation cannot raise, and it is Leveson's subject.
++The equation concerns whether engineering intent is adequately encoded and fulfilled. It does not establish that the intent itself addresses the stakeholder’s need. An implementation can satisfy its specification yet remain unsuitable for use, a distinction central to Leveson’s treatment of system safety.
+
+-Modeling improves the conditions under which delegated realization succeeds. Alignment begins from the complementary fact that no factor in the Master Equation is generally one: which obligations should remain governed when realization fails?
++Modeling improves the conditions under which delegated realization succeeds. Alignment begins from the complementary fact that neither adequate encoding nor fulfillment is assured: which obligations should remain governed when realization fails?
+
+ | Factor | The Alignment question |
+ |---|---|
+ | *P(E \| R)* | Is the obligation represented clearly enough to be encoded as intended? |
+-| *P(I \| E, R)* | Which obligations should not depend solely on the producer interpreting them correctly? |
+-| *P(L \| I, E, R)* | What evidence distinguishes an acceptable realization from an unacceptable one? |
++| *P(F \| E, R)* | Which obligations need independent evaluation rather than reliance on the producer’s interpretation and implementation? |
+
+-Alignment adds a surrounding engineering question: what should the harness *H* do with that evidence? Constraints, sensors, validators, and gates can prevent, observe, evaluate, or control consequences.
++Alignment adds a surrounding engineering question: what should the harness and engineering environment do with that evidence? Constraints, sensors, validators, and gates can prevent, observe, evaluate, or control consequences.
+
+-Each factor can be improved; none can be driven to one. Alignment therefore does not try to perfect the chain. It selects obligations that must hold even when a link fails, and backs them with mechanisms that do not depend on the producing reasoner getting them right. Modeling can improve the probability of satisfactory realization. Alignment asks what an unacceptable realization is allowed to cause. The engineering question is which obligations merit that treatment and where the evidence needed to decide them exists.
++Improving either factor can make faithful production more likely. Alignment selects obligations that must remain protected when production fails, and backs them with mechanisms that do not depend on the producing reasoner getting them right. Modeling can improve the probability of satisfactory realization. Alignment asks what an unacceptable realization is allowed to cause. The engineering question is which obligations merit that treatment and where the evidence needed to decide them exists.
+
+ ## Check it where it can be decided
+
+ Once an obligation should be checked independently, the next question is where. Consider the familiar progression: edit → commit → push → merge → deploy → runtime. Different checks attach to different points. Why not run every check as early as possible? Because some properties do not yet exist in a form that can be decided.
+
+ This gives us a placement rule: check an obligation at the earliest boundary where you can actually decide it. Earlier checks usually make failures cheaper to repair, but a check cannot establish an obligation before the required evidence exists. The boundary follows the property.
+
+ Modeling asks for the reduction in which the property becomes answerable. Alignment asks for the boundary at which the obligation becomes decidable.
+diff --git a/course/lectures/act-2-delegation-and-control/04-failure-aware-engineering/index.md b/course/lectures/act-2-delegation-and-control/04-failure-aware-engineering/index.md
+index f8f47191c..850b97dec 100644
+--- a/course/lectures/act-2-delegation-and-control/04-failure-aware-engineering/index.md
++++ b/course/lectures/act-2-delegation-and-control/04-failure-aware-engineering/index.md
+@@ -102,21 +102,21 @@ Each question expands the possible source of the inadequacy, and one incident ca
+ Having identified causal factors, the next question is why the engineering process allowed them to produce a delivered failure. *Why did we build and trust a system that could behave this way?*
+
+ This moves the analysis from the failed artifact to the evidence and controls around it. Was the relevant assumption ever made explicit? What evidence supported it? Which validation activity should have challenged it? Did evidence exist but fail to reach the decision maker? Was a known obligation left unenforced?
+
+ Traverse the Validation model retrospectively (**claim → scope → mechanism → strategy → evidence strength → judgment**) and ask where it gave way. Perhaps we validated the wrong claim, or examined components when the property existed only at system scope. Sometimes nothing gave way: competent validation leaves residual uncertainty, and a failure can realize an uncertainty engineers knowingly accepted.
+
+ Failure also provides evidence about the measurements chosen before it occurred. If an important property failed while its indicators remained healthy, then the measurement system failed to expose something consequential. Measures such as failure frequency, recovery time, recurrence, and corrective-action completion answer different questions; none directly measures learning or engineering judgment. Treat the metrics themselves as hypotheses: did they make the consequential state of the system visible soon enough to act?
+
+-If work was delegated to agents, the Master Equation offers another diagnostic model:
++If work was delegated to agents, the encoding–realization decomposition offers another diagnostic model:
+
+-> **p<sub>R</sub> = P(E | R) · P(I | E, R) · P(L | I, E, R)**
++> **p<sub>R</sub> = P(E ∩ F | R) = P(E | R) · P(F | E, R)**
+
+-The equation describes the probability that delegation succeeds. A failure tells us that it did not. Diagnosis can then ask whether consequential intent was inadequately encoded, interpreted, or realized, or whether the surrounding engineering process failed to expose the discrepancy.
++Here *E* means adequate encoding of engineering intent in representation *R*, and *F* means fulfillment of the encoded obligations. Diagnosis asks whether consequential intent was omitted or poorly expressed, whether interpretation or implementation failed, or whether evaluation failed to expose the discrepancy. A product failure may also reveal that faithfully realizing the stated intent was insufficient for the intended use. These are different reasons to revise the work or its governing environment.
+
+ ## What should change?
+
+ Diagnosis identifies what our previous understanding got wrong. Learning asks what should be different next time. A lesson can change the engineer, the engineering environment, or both.
+
+ A causal account explains how a failure occurred; it does not determine which future failures should be prevented or how. Engineers must decide what class of conditions the incident represents. A correction confined to the observed execution may leave the same mechanism available elsewhere, while an overly broad rule may constrain unrelated behavior. Having identified the consequential class, engineers return to specification, architecture, and design: what alternatives could prevent, detect, or contain it, and which intervention is justified by its consequences and cost?
+
+ **Reflection changes the engineer.** Experienced engineers develop **recognition**: a situation recalls an earlier failure, a harmless-looking assumption deserves investigation, or two apparently different problems reveal the same structure. Experience alone does not produce this capability. Engineers must connect what they expected with what occurred and decide what the difference means.
+diff --git a/course/lectures/act-2-delegation-and-control/index.md b/course/lectures/act-2-delegation-and-control/index.md
+index b0d6e4c4b..876c69e33 100644
+--- a/course/lectures/act-2-delegation-and-control/index.md
++++ b/course/lectures/act-2-delegation-and-control/index.md
+@@ -12,41 +12,37 @@ status: draft
+
+
+ # Act II — Delegation and Control
+
+ *How do we delegate realization, preserve what matters, govern what is produced, and learn when reality contradicts our expectations?*
+
+ Act II turns from the structures used to reason about software to the work of realizing systems, and to the problem of retaining control over that work when an engineer does not perform it personally. We begin with capable software agents and the familiar engineering problem of delegation: bounding work, equipping a delegate, granting authority, and obtaining evidence about the result.
+
+-The rest of the Act develops a model of what happens inside that delegation. For a task *T*, reasoning model *M*, representation *R*, and surrounding harness and process *H*, we can ask about the probability that one attempt produces an acceptable realization:
++The rest of the Act examines two questions about delegated realization: have we adequately expressed what we intend to build, and does the resulting artifact fulfill those obligations? Let *E* denote adequate encoding of the intent in a representation *R*, and *F* fulfillment of the encoded obligations. Chapter 7 calls their joint occurrence **faithful production**:
+
+-> **p(T, M, R, H)**
++> **p<sub>R</sub> = P(E ∩ F | R) = P(E | R) · P(F | E, R)**
+
+-That probability hides several different engineering problems. One useful factorization is:
+-
+-> **p<sub>R</sub> = P(E | R) · P(I | E, R) · P(L | I, E, R)**
+-
+-We will call this the Master Equation for Act II. It separates reliable realization into three questions: was the consequential intent encoded correctly, was it interpreted correctly, and was that interpretation realized successfully? The task *T*, reasoning model *M*, and harness *H* describe the surrounding conditions under which this realization occurs.
++The first term concerns what we ask for; the second concerns whether the production process fulfills an adequate encoding. Interpretation remains part of realization: an agent can misunderstand a representation, plan badly, implement incorrectly, or fail to correct a defect. Grouping these activities in the second term does not assume that they succeed separately or independently. The task, foundation model, harness, and engineering environment provide the conditions under which the probabilities are considered. {mage:7.1} develops the account and distinguishes faithful production from other ways of obtaining an acceptable result.
+
+ Act II uses this decomposition to organize four engineering problems, followed by a practical synthesis:
+
+ | Unit | Engineering problem |
+ |---|---|
+ | **Delegation** | Design the work, capability, authority, and evidence around delegated realization |
+ | **Modeling** | Represent consequential knowledge so that it can be encoded and interpreted while leaving irrelevant realization choices free |
+ | **Alignment** | Give selected obligations authority independent of whether the producing reasoner gets them right |
+ | **Failure-Aware Engineering** | Use failures as evidence about what the engineering environment should change |
+ | **Building Software with Agents** | Put delegation into practice with context, tools, skills, feedback, and the engineered production system around agents |
+
+ The progression is deliberate. Delegation defines the realization problem. Modeling improves the conditions under which realization occurs. Alignment governs selected consequences when realization is unacceptable. Failure-Aware Engineering uses the resulting evidence to change the models, controls, or assumptions that future work inherits.
+
+ Act II concludes by putting these ideas into practice. A coding agent requires task-relevant context, tools, project instructions, reusable procedures, and evidence about the work it performs. These mechanisms can accumulate into a software factory: a production system that organizes how changes are made and establishes which resulting changes are acceptable. The factory connects the individual decisions of delegation to a continuing organizational capability.
+
+-The Master Equation is a conceptual model, not a claim that these probabilities can generally be measured precisely. Its factors are conditional rather than independent. In plain terms, success at each stage depends on what happened at the stages before it. As a result, what can be realized depends on what was interpreted, and what can be interpreted depends on what was encoded. The equation gives us a vocabulary for locating where reliable realization can fail and where engineering can intervene.
++The decomposition helps locate an engineering problem without promising that its probabilities are easy to measure. Improving realization does not by itself repair an omitted obligation. Conversely, a clear representation does not ensure that an implementation fulfills it. Students use these distinctions to decide whether to revise their engineering intent, its representation, or the machinery used to realize and evaluate it.
+
+ - **[Delegating to Software Agents: Old Problem, New Properties](01-delegation/index.md)** — how contemporary agentic systems work, and how to bound, equip, authorize, and verify delegated realization.
+ - **[Modeling: Purposeful Reduction · Degrees of Semantic Commitment](02-modeling/index.md)** (2 lectures) — how engineering knowledge is represented; what a representation must preserve; how models constrain realization without determining it; and how implementations and models correspond.
+ - **[Alignment: From Guidance to Authority](03-alignment/index.md)** — how selected obligations acquire authority beyond the producing reasoner's judgment, and how realizations are admitted, rejected, or constrained.
+ - **[Failure-Aware Engineering](04-failure-aware-engineering/index.md)** — what to learn when reality contradicts expectation, and how that evidence changes models, controls, the engineering environment, and the engineer.
+-- **[Building Software with Agents](05-building-with-agents/index.md)** (2 lectures) — practical agent harnesses, project instructions, MCP, skills, and feedback loops; then process design, tolerance, and agentic software factories.
++- **[Building Software with Agents](05-building-with-agents/index.md)** (3 lectures) — practical agent harnesses, project instructions, MCP, skills, and feedback loops; then process design, tolerance, and agentic software factories.
+
+ Act III applies these engineering methods to the technical concerns of software systems: execution environments, data, architecture, dependencies, performance, reliability, security, and operation.
+diff --git a/course/lectures/act-3-software-in-the-world/04-performance-and-reliability/index.md b/course/lectures/act-3-software-in-the-world/04-performance-and-reliability/index.md
+index d633e679d..a0f124a4c 100644
+--- a/course/lectures/act-3-software-in-the-world/04-performance-and-reliability/index.md
++++ b/course/lectures/act-3-software-in-the-world/04-performance-and-reliability/index.md
+@@ -20,17 +20,17 @@ readings:
+           annotation: '**Measuring one level deeper.** Ousterhout, "Always Measure One Level Deeper" (2018). An aggregate measurement identifies a symptom but often not the mechanism worth changing. Consider the DocAble case: peak memory was observed, and media residency explained it.'
+     - heading: Reliability
+       items:
+         - cite: davis2026mage
+           locator: 'chap. 4, §4.2.2 and §4.2.3'
+           annotation: '**Modeling failures and engineering reliability.** Davis, 2026, "Testing Failure Responses", "Testing the Governance Machinery", and "Choosing Mechanisms". These sections examine how failure models can guide fault injection, how engineers can evaluate recovery mechanisms, and how they can test the adequacy of their own validation machinery. Consider how the failure modes identified through FMEA could inform both the design of your system and the tests used to evaluate it.'
+         - cite: davis2026mage
+           locator: 'appendices A.8 and A.9'
+-          annotation: '**Optional further reading.** Davis, 2026, "Job Ownership and Recovery" and "Resource Models and Execution Design". More advanced, construction-oriented treatments of job recovery and of resource and execution machinery. Worth your time if you are drawn to distributed systems or infrastructure engineering.'
++          annotation: '**Recovery and resource models.** Davis, 2026, "Job Ownership and Recovery" and "Resource Models and Execution Design". More advanced, construction-oriented treatments of job recovery and of resource and execution machinery. Worth your time if you are drawn to distributed systems or infrastructure engineering.'
+         - cite: stamatelatos2002faulttree
+           locator: '§2.3, §2.4, and §§3.1–3.4'
+           annotation: '**Two directions for failure analysis.** Stamatelatos et al., [*Fault Tree Handbook with Aerospace Applications*, Version 1.1](https://www.mwftr.com/CS2/Fault%20Tree%20Handbook_NASA.pdf) (NASA, 2002). Read only §2.3 ("Inductive Methods," and within it "Failure Mode and Effect Analysis"), §2.4 ("Comparison of FTA with Inductive Methods"), and §§3.1–3.4 ("Fault Tree Analysis," with its steps, paradigm, boundaries, and top event). Those are printed pages 12–20 and 22–25; the PDF page numbers differ because of the front matter. The handbook covers both analyses, so no second source is needed. Compare the component-up and system-down questions, and consider how each analysis depends on an architecture model. The later chapters on quantitative probability calculations are not assigned.'
+         - cite: beyer2016sre
+           locator: 'chapters 21 and 22'
+           annotation: '**Overload and cascading failures.** Beyer, Jones, Petoff and Murphy (eds.), *Site Reliability Engineering: How Google Runs Production Systems* (2016), ["Handling Overload"](https://sre.google/sre-book/handling-overload/) and ["Addressing Cascading Failures"](https://sre.google/sre-book/addressing-cascading-failures/). Choose either chapter. Overload can spread across dependencies, and recovery mechanisms may amplify it. Trace how a retry policy that helps one client can reduce reliability for the assembled system. Notice where throttling, graceful degradation, and retry budgets intervene.'
+         - cite: azure_cloud_design_patterns
+           annotation: '**The reliability toolbox.** Microsoft Azure Architecture Center, [*Cloud Design Patterns*](https://learn.microsoft.com/en-us/azure/architecture/patterns/). Choose three of these patterns, preferably ones relevant to your semester project: [Bulkhead](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead), [Circuit Breaker](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker), [Health Endpoint Monitoring](https://learn.microsoft.com/en-us/azure/architecture/patterns/health-endpoint-monitoring), [Quarantine](https://learn.microsoft.com/en-us/azure/architecture/patterns/quarantine), [Rate Limiting](https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern), [Retry](https://learn.microsoft.com/en-us/azure/architecture/patterns/retry), and [Throttling](https://learn.microsoft.com/en-us/azure/architecture/patterns/throttling). For each, identify the failure or operating condition addressed, the assumptions the mechanism needs, and a way it could itself cause trouble. Would it help your architecture, or merely add complexity?'
+diff --git a/course/lectures/act-3-software-in-the-world/07-engineering-controlled-change/index.md b/course/lectures/act-3-software-in-the-world/07-engineering-controlled-change/index.md
+index f57c69e33..5262fb28b 100644
+--- a/course/lectures/act-3-software-in-the-world/07-engineering-controlled-change/index.md
++++ b/course/lectures/act-3-software-in-the-world/07-engineering-controlled-change/index.md
+@@ -1,16 +1,16 @@
+ ---
+ title: "Course in Review: Engineering Controlled Change"
+ readings:
+   groups:
+     - heading: The changing engineering profession
+       items:
+         - cite: davis2026mage
+-          locator: 'chap. 7'
++          locator: 'chap. 8'
+           annotation: "This chapter examines how inexpensive implementation changes the organization of engineering work, the role of engineering models, and the responsibilities of the engineer. As you read, consider how your understanding of software engineering has changed during this semester and what capabilities you should continue to develop as you enter the profession."
+     - heading: Putting these ideas into practice
+       items:
+         - cite: davis2026mage
+           locator: 'appendix B, "Practicing MAGE"'
+           annotation: "This appendix offers practical guidance for introducing, operating, and evaluating model-based agentic engineering practices in new and existing projects. Consider how you would approach your semester project if you were starting it again, and how you might apply these practices in the next engineering organization you join."
+     - heading: Industry perspectives on the future of software engineering
+       items:
+diff --git a/course/lectures/index.md b/course/lectures/index.md
+index 8fc35f21c..18f675dc7 100644
+--- a/course/lectures/index.md
++++ b/course/lectures/index.md
+@@ -9,16 +9,18 @@ assignments: []
+ instructor_notes: ""
+ status: ready
+ ---
+
+ # Lectures — the MAGE curriculum
+
+ The lecture curriculum is organized into three acts, corresponding to major stages of the semester project. Act I develops the foundations students need to define and specify what they will build, and concludes as teams complete the requirements and specification stage of the project. Acts II and III follow the project from building and governing the system to operating, evolving, and reasoning about software in the world.
+
++Chapter 1 of MAGE provides a starting point for students taking their first software engineering course; students with that background can use it to recover the shared vocabulary. Chapters 2–5 develop the methodology used in Act II, and the later chapters support its application to production, evaluation, and professional responsibility. This sequence organizes instruction, not a prescribed order of engineering work: the concurrent project repeatedly returns students to requirements, models, realization, and evidence.
++
+ Each unit includes slides and associated readings.
+
+ The lectures are accompanied by **[The Software Engineering Handbook: A Judgment and Decision-Making Approach](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/software-engineering-handbook.pdf)**, a concise written treatment of the engineering ideas developed in the course.
+
+ The **[example calendar](../reference-course/calendar.md)** shows how the lectures and project were coordinated in a 16-week course at Purdue.
+
+ Units are published as their teaching materials are completed.
+
+@@ -39,25 +41,25 @@ Units are published as their teaching materials are completed.
+ ## Act II — Delegation and Control
+
+ *How do we delegate realization, govern what is produced, and learn when reality contradicts our expectations?*
+
+ - **[Delegating to Software Agents: Old Problem, New Properties](act-2-delegation-and-control/01-delegation/index.md)**
+ - **[Modeling: Purposeful Reduction · Degrees of Semantic Commitment](act-2-delegation-and-control/02-modeling/index.md)** (2 lectures)
+ - **[Alignment: From Guidance to Authority](act-2-delegation-and-control/03-alignment/index.md)**
+ - **[Failure-Aware Engineering](act-2-delegation-and-control/04-failure-aware-engineering/index.md)**
+-- **[Building Software with Agents](act-2-delegation-and-control/05-building-with-agents/index.md)** (2 lectures)
++- **[Building Software with Agents](act-2-delegation-and-control/05-building-with-agents/index.md)** (3 lectures)
+
+ ## Act III — Engineering Software Systems
+
+ *What must engineers understand and control as software systems grow, operate, and evolve?*
+
+ Seven units across nine lectures, developed through one running example: a small campus room reservation service that acquires a new engineering obligation in each unit.
+
+ - **[Compute Environments & Deployment](act-3-software-in-the-world/01-compute-environments-and-deployment/index.md)**
+ - **[Data Management](act-3-software-in-the-world/02-data-management/index.md)**
+ - **[(Agentic) Technical Debt: Architecture and Dependencies](act-3-software-in-the-world/03-technical-debt-architecture-and-dependencies/index.md)**
+ - **[Performance & Reliability](act-3-software-in-the-world/04-performance-and-reliability/index.md)** (2 lectures)
+ - **[Security Engineering](act-3-software-in-the-world/05-security-engineering/index.md)** (2 lectures)
+ - **[Operations & SRE](act-3-software-in-the-world/06-operations-and-sre/index.md)**
+ - **[Course in Review: Engineering Controlled Change](act-3-software-in-the-world/07-engineering-controlled-change/index.md)**
+
+-*The first two units carry full landers; the remaining descriptions are starter copy.*
++Each unit provides a topic lander, annotated readings, and lecture materials.
+diff --git a/course/project/index.md b/course/project/index.md
+index d69c88bae..26ed8800a 100644
+--- a/course/project/index.md
++++ b/course/project/index.md
+@@ -8,51 +8,49 @@ student_materials: []
+ assignments: []
+ instructor_notes: ""
+ status: draft
+ materials:
+   - title: Project overview slides (ECE 30861)
+     src: materials/Purdue-ECE-30861-Project_Overview.pptx
+ ---
+
+-The semester project takes a team from an external obligation to a shipped software system:
++The semester project asks students to develop a software system in response to an external obligation. A semester gives us limited time to teach engineering theory and to apply it in a substantial project. Delegating some realization work makes ambitious projects worth considering, but students must still determine what should be built, justify their decisions, and establish evidence about the result.
+
+-**obligation → interpretation → specification → design → realization → validation → assurance → shipment**
++A regulation supplies an authentic starting point without supplying a product specification. Students investigate whose work it affects, what those people need to accomplish, and where software could help. They then select a feasible undertaking, establish its obligations, explore designs, and develop and evaluate the system. Evidence from implementation and use can require them to revisit the scope, specification, or design. The [candidate projects](candidate-projects.md) provide four such starting points; a project addresses selected obligations within a justified scope, rather than claiming to settle every legal or organizational question raised by its regulation.
+
+-Teams working from the same regulation form a **pod**. They share a specification, implement it independently, and **cross-test** their systems. See **[Project Assessment](../assessment/project-assessment.md)**.
++In the Purdue course, teams working from the same regulation form a **pod**. They negotiate a shared specification, implement independently, and **cross-test** their systems. An apparent agreement becomes more informative when another team tries to build or evaluate against it: disagreements can expose an implementation defect, an ambiguous obligation, or an inadequate test. See [Project Assessment](../assessment/project-assessment.md).
+
+-The project gives you experience engineering software when the problem itself is not fully specified. This is exactly the kind of problem for which software engineering is needed: there is no complete specification to implement, and coding agents alone cannot determine what should be built.
++Students develop both the product and the engineering environment used to change it. Models preserve relevant decisions; tests and other controls provide evidence and govern subsequent work. An agent can help construct this machinery as well as the product. Students decide which obligations need protection, how much evidence is sufficient, and what to revise when the machinery proves inadequate. These choices apply MAGE throughout the project without prescribing a single sequence of engineering activities.
+
+-You will work in teams of 3–5 students (default size is 4).
++## Adapting the project
+
+-Your team will begin with a recent regulation. A list of candidate regulations is provided. You will study the regulation, identify a problem that software could address, determine what the software should do, scope a feasible project, design and implement it, and establish evidence that it works as intended.
++The reusable approach combines an open engineering problem, explicit obligations, independent evaluation, and evidence that students can explain. An instructor can adjust the problem’s scope, available infrastructure, and degree of delegation to the students’ preparation. The [reference course](../reference-course/index.md) describes one implementation at Purdue; its calendar, staffing, team sizes, and submission arrangements are course choices rather than requirements of the approach.
+
+-Teams addressing the same regulation will be grouped into pods. Pods provide opportunities to compare interpretations, critique designs, and test systems developed independently from the same regulatory starting point.
+-
+-Generative AI and software agents are part of the engineering environment for this project. They substantially increase your implementation capacity, placing greater importance on the decisions that guide that capacity. Your team will translate ambiguous real-world obligations into engineering requirements, make and justify tradeoffs, choose appropriate representations and mechanisms, and determine what evidence is sufficient to support confidence in the resulting system.
++In that course, teams contain 3–5 students (default size 4). The phase descriptions below retain the concrete instructions and deliverables used there. Teams investigate a regulation, negotiate scope and shared interfaces within their pod, make their own design decisions, and defend the resulting system and evidence.
+
+ ## Project goals
+
+ The project gives students experience:
+
+ - carrying an ambiguous external obligation through the software engineering lifecycle;
+ - working in a software team;
+ - using GenAI throughout engineering work; and
+ - building and defending a working software system.
+
+ ## Phases
+
+-The project is organized into seven phases. Phases 0–2 are specified by the instructors. In Phases 3–5, your team will define its own milestones based on the project you have scoped.
++The project is organized into seven phases. Phases 0–2 are specified by the instructors. In Phases 3–5, teams negotiate milestones with their pod based on the shared scope and delivery cadence.
+
+ - **Phase 0** — Form a team and select a regulation. Communicate with us your project partner preferences (pairs of 2 or teams of 4), and indicate your regulatory preferences and LLM license capacity. As needed, you will be assigned additional partners, as well as to a pod with other teams working on the same regulation.
+ - **Phase 1** — Understand the problem in sync with your pod. Study the regulation, investigate the problem space, identify stakeholders and opportunities for software, and develop candidate project concepts with your pod.
+ - **Phase 2** — Scope and design the project in sync with your pod. Working with your pod, converge on a common problem and system scope that every team in the pod will independently implement. Establish shared requirements, interfaces, and success criteria sufficient to make the resulting systems independently testable against one another. Each team will then make its own design and implementation decisions and develop a feasible plan for the remainder of the semester.
+-- **Phase 3** — Team-defined milestone. Define and complete a meaningful engineering milestone appropriate to your project.
+-- **Phase 4** — Team-defined milestone. Define and complete the next meaningful engineering milestone, incorporating evidence and feedback from your work so far.
+-- **Phase 5** — Team-defined milestone. Define and complete your final development milestone, including appropriate automated testing and validation.
++- **Phase 3** — Milestone agreed within the pod. Define and complete a meaningful engineering milestone appropriate to your project.
++- **Phase 4** — Milestone agreed within the pod. Define and complete the next meaningful engineering milestone, incorporating evidence and feedback from your work so far.
++- **Phase 5** — Milestone agreed within the pod. Define and complete your final development milestone, including appropriate automated testing and validation.
+ - **Phase 6** — Ship and demonstrate. Deliver the completed prototype, demonstrate what it does, present evidence supporting its quality, and reflect on the engineering decisions that produced it.
+
+ ## Project schedule
+
+ The reference course schedules the project across the semester as follows:
+
+ | Week | Project milestone |
+ |---|---|
+@@ -65,17 +63,17 @@ The reference course schedules the project across the semester as follows:
+ | 8 | Phase 3 due: Milestone delivery and test run |
+ | 9 | Phase 4 begins |
+ | 10 | Phase 4 due: Milestone delivery and test run |
+ | 11 | Phase 5 begins |
+ | 13 | Phase 5 due: Milestone delivery and test run |
+ | 14 | Phase 6 begins |
+ | 16 | Phase 6 due: Final system and documentation |
+
+-Phases 3–5 are team-defined. Each team chooses milestones appropriate to its project while following the common delivery cadence.
++Teams negotiate the Phases 3–5 milestones with their pod so that independently developed systems can be cross-tested at the common delivery points.
+
+ ## Deliverables and Assessments
+
+ ### Deliverables
+
+ Teams will produce a collection of engineering artifacts appropriate to their project, including:
+
+ 1. Software artifacts
+diff --git a/course/project/phase-0.md b/course/project/phase-0.md
+index 3da3b41a3..6d8107a07 100644
+--- a/course/project/phase-0.md
++++ b/course/project/phase-0.md
+@@ -1,12 +1,19 @@
+ ---
+ title: "Phase 0"
+ week:
+ mage_readings: []
++readings:
++  groups:
++    - heading: MAGE and the project
++      items:
++        - cite: davis2026mage
++          locator: "Chapters 1, 2, and 8"
++          annotation: "Chapter 1 establishes the engineering decisions around which the project is organized; Chapter 2 explains what changes when implementation can be delegated. Chapter 8 considers the expertise and responsibility that remain with engineers. Use these chapters to distinguish the capabilities your team needs from the tasks that agents can help it perform."
+ objectives: []
+ instructor_materials: []
+ student_materials: []
+ assignments: []
+ instructor_notes: ""
+ status: ready
+ ---
+ *Starts Aug 24, 2026*
+diff --git a/course/project/phase-1.md b/course/project/phase-1.md
+index 724398990..ea4be22e8 100644
+--- a/course/project/phase-1.md
++++ b/course/project/phase-1.md
+@@ -1,12 +1,19 @@
+ ---
+ title: "Phase 1"
+ week:
+ mage_readings: []
++readings:
++  groups:
++    - heading: MAGE and the project
++      items:
++        - cite: davis2026mage
++          locator: "Chapters 1\u20133"
++          annotation: "Chapter 1 develops requirements and specification as distinct engineering activities, and Chapter 3 explains how representations help answer questions about a system. Chapter 2 supplies the context for using agents in that investigation. Compare the stakeholder need, the regulatory obligation, and the product idea before treating them as the same thing."
+ objectives: []
+ instructor_materials: []
+ student_materials: []
+ assignments: []
+ instructor_notes: ""
+ status: ready
+ ---
+ *Starts Aug 31, 2026*
+diff --git a/course/project/phase-2.md b/course/project/phase-2.md
+index 7489a1fe5..f21cdfb37 100644
+--- a/course/project/phase-2.md
++++ b/course/project/phase-2.md
+@@ -1,12 +1,19 @@
+ ---
+ title: "Phase 2"
+ week:
+ mage_readings: []
++readings:
++  groups:
++    - heading: MAGE and the project
++      items:
++        - cite: davis2026mage
++          locator: "Chapters 1, 3–5"
++          annotation: "Chapter 1 connects requirements, specification, architecture, and design; Chapter 3 helps select representations for the questions that arise. Chapter 4 examines how selected obligations become enforceable, while Chapter 5 shows engineers revising models and controls during development. Use these distinctions when agreeing on shared behavior without unnecessarily prescribing each team’s implementation."
+ objectives: []
+ instructor_materials: []
+ student_materials: []
+ assignments: []
+ instructor_notes: ""
+ status: ready
+ ---
+ *Starts Sep 14, 2026*
+@@ -119,17 +126,17 @@ The interface should expose enough of the system's consequential behavior to sup
+ All teams must deploy a network-accessible implementation of this interface beginning with Phase 3. A desktop application, mobile application, command-line tool, or other client may still be part of the team's system (and especially for prototyping), but it does not substitute for the required web service used for automated evaluation.
+
+ Do not standardize internal architecture or implementation choices merely to make testing easier. Standardize the externally observable boundary necessary for independent implementations to be evaluated against the common specification.
+
+ You may wish to use an interface-specification language such as OpenAPI to define the required service boundary precisely and make it easier for teams to generate clients, validate requests and responses, and construct automated tests.
+
+ ### Step 6 — Define Phases 3–5
+
+-Your pod will define its own milestones for Phases 3, 4, and 5.
++Teams in your pod will negotiate common milestones for Phases 3, 4, and 5.
+
+ Each milestone should represent a meaningful increment of engineering progress rather than simply an amount of implementation work.
+
+ For each phase, specify:
+
+ - What capability or engineering objective will be completed
+ - What artifacts will be produced or updated
+ - What uncertainty or risk the work addresses
+diff --git a/course/project/phase-3-5.md b/course/project/phase-3-5.md
+index 007c610da..59edf40d0 100644
+--- a/course/project/phase-3-5.md
++++ b/course/project/phase-3-5.md
+@@ -1,21 +1,28 @@
+ ---
+ title: "Phases 3–5"
+ week:
+ mage_readings: []
++readings:
++  groups:
++    - heading: MAGE and the project
++      items:
++        - cite: davis2026mage
++          locator: "Chapters 3\u20137"
++          annotation: "Chapters 3\u20135 develop models, controls, and their revision through engineering experience. Chapter 6 examines the machinery that organizes continuing implementation, and Chapter 7 considers the costs and outcomes worth measuring. Relate each milestone to the evidence it produces, the decisions that evidence changes, and the models or controls that remain useful for the next milestone."
+ objectives: []
+ instructor_materials: []
+ student_materials: []
+ assignments: []
+ instructor_notes: ""
+ status: ready
+ ---
+
+-Phases 3, 4, and 5 are the pod-defined delivery milestones. Each phase follows the same template, differing only in its start date and in the maturity of the increment delivered. The shared template is stated once below; each phase repeats it.
++Phases 3, 4, and 5 deliver the milestones that teams negotiate with their pod. Each phase follows the same template, differing only in its start date and in the maturity of the increment delivered. The shared template is stated once below; each phase repeats it.
+
+ ## Shared delivery template
+
+ **Goal:** Deliver the next meaningful increment of the system.
+
+ Select the next coherent increment of functionality from the pod's planned scope, implement it, integrate it with the existing system, and make it available in the deployed system for cross-team testing within your pod.
+
+ Your submission must include:
+diff --git a/course/project/phase-6.md b/course/project/phase-6.md
+index 030397465..857b2ef64 100644
+--- a/course/project/phase-6.md
++++ b/course/project/phase-6.md
+@@ -1,12 +1,19 @@
+ ---
+ title: "Phase 6"
+ week:
+ mage_readings: []
++readings:
++  groups:
++    - heading: MAGE and the project
++      items:
++        - cite: davis2026mage
++          locator: "Chapters 1, 4, 6–8"
++          annotation: "Chapter 1 distinguishes verification from validation, and Chapter 4 connects obligations to the mechanisms and evidence used to govern work. Chapters 6–7 examine production and evaluation, while Chapter 8 develops the engineer’s continuing responsibility. Use these perspectives to explain what the demonstrated system establishes, what supports those claims, and which decisions still require human judgment."
+ objectives: []
+ instructor_materials: []
+ student_materials: []
+ assignments: []
+ instructor_notes: ""
+ status: ready
+ ---
+ *Starts Nov 30, 2026*
+
+```
+
+# Engineering responsibilities: replaced source passages
+
+Base commit: `f2243f386395bb9771019387ee45ad3552a5ccaa`
+
+These passages are archived before local synthesis; the engineering definition remains unchanged.
+
+## book/latex/sources/part1/00-part-intro.tex:9
+
+```latex
+Engineering requires informed control over consequential systems and responsibility for their outcomes. Requirements establish what must be accomplished. Specification, architecture, and design progressively determine a product while preserving useful degrees of freedom. Verification and validation establish evidence of conformance and fitness for use. Traceability connects engineering decisions and their evidence to the obligations they serve.
+```
+
+## book/latex/sources/part1/00-part-intro.tex:12
+
+```latex
+Before considering how commodity intelligence changes engineering, we should establish what engineers do. The people who engineer a bridge need not be the people who construct it. Engineers determine what the bridge must accomplish, design a structure capable of meeting those requirements, and establish whether the resulting bridge is fit for use. They convey much of their work through drawings, specifications, calculations, and other engineering models.
+
+Software engineers have traditionally performed much of their own implementation. As we delegate more of that work to machines, distinctions familiar in other engineering disciplines become increasingly important to ours.
+```
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:32
+
+```latex
+The organization of these activities is itself an engineering choice. Systems engineering treats design processes as interdependent and iterative throughout a product's life~\citep{nasa2016systems,incose2023handbook}. Software engineers commonly call the organization of work across development and operation the \emph{software development life cycle} (SDLC). Familiar process families differ partly in how much of the product they consider at once and when they revisit commitments.
+```
+
+## book/latex/sources/part1/1.6-traceability.tex:5
+
+```latex
+Engineering work produces knowledge as well as products. Engineers learn about operating conditions, investigate alternative designs, establish obligations, and obtain evidence about the systems they build. Subsequent work depends on this knowledge. An engineer modifying a bridge, an aircraft, or a software service needs to understand not only how it was built, but why it was built that way.
+```
+
+## book/latex/sources/part1/1.7-summary.tex:5
+
+```latex
+Engineering connects a product's purpose to the decisions and evidence that justify putting it to use. Requirements establish obligations; specification, architecture, and design progressively determine the product. Verification and validation supply evidence for acceptance. Engineering records preserve what engineers learn and decide; traceability maintains the relationships needed to reconsider these decisions as the product changes.
+```
+
+## book/latex/sources/part8/00-part-intro.tex:5
+
+```latex
+\magevalue{chapter:engineering} examined what it means to engineer a product: determine what it must accomplish, investigate designs, realize decisions, and establish evidence that the result is suitable for use. Commodity intelligence changes how we can perform these activities. Agents can help investigate needs, explore alternatives, produce implementations, and construct evaluation machinery. The professional question is how to organize this capacity so that engineers can exercise informed control over the resulting systems.
+```

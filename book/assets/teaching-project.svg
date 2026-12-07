@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="606" viewBox="0 0 430 303" role="img" aria-labelledby="title desc">
+<title id="title">Regulation-grounded engineering projects</title>
+<desc id="desc">An authentic external obligation begins investigation of needs and practices, identification of engineering opportunities, and establishment of product obligations. Students develop both a product and a governed engineering environment through models, realization, evidence, evaluation, and revision. Demonstration and defense expose evidence that can revise commitments or reopen the investigation.</desc>
+<!-- Paired native/SVG coordinates preserve nested development and deliberate feedback corridors. -->
+<defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="5" refY="2.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="black"/></marker></defs>
+<rect x="88" y="1" width="270" height="36" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="223" y="15.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="700" font-style="normal">Authentic external obligation</text>
+<text x="223" y="30.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="400" font-style="normal">For example, a regulation</text>
+<rect x="88" y="51" width="270" height="44" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="223" y="67.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="700" font-style="normal">Investigate needs and practices</text>
+<text x="223" y="86.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="400" font-style="normal">Identify engineering opportunities</text>
+<rect x="88" y="109" width="270" height="40" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="223" y="125.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="700" font-style="normal">Establish product obligations</text>
+<text x="223" y="142.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="400" font-style="normal">Requirements and specification</text>
+<rect x="88" y="163" width="270" height="84" rx="3" fill="rgb(235,235,235)" stroke="black" stroke-width=".65"/>
+<text x="223" y="177.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="700" font-style="normal">Develop and govern</text>
+<rect x="98" y="186" width="103" height="29" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="149.5" y="203.965" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="700" font-style="normal">Product</text>
+<rect x="213" y="186" width="135" height="29" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="280.5" y="197.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="700" font-style="normal">Governed engineering</text>
+<text x="280.5" y="210.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="700" font-style="normal">environment</text>
+<text x="223" y="230.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="400" font-style="normal">Models · realization · evidence</text>
+<text x="223" y="243.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="400" font-style="normal">Evaluation and revision</text>
+<rect x="88" y="261" width="270" height="40" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="223" y="276.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="700" font-style="normal">Demonstration and defense</text>
+<text x="223" y="293.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="400" font-style="normal">Engineering accomplishments</text>
+<path d="M223,37 L223,51" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M223,95 L223,109" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M223,149 L223,163" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M223,247 L223,261" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M88,202 L70,202 L70,129 L88,129" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<text x="33" y="157.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="400" font-style="italic">Revise</text>
+<text x="33" y="171.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="400" font-style="italic">commitments</text>
+<path d="M358,281 L420,281 L420,73 L358,73" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<text x="388" y="156.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="400" font-style="italic">Reconsider</text>
+<text x="388" y="170.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="400" font-style="italic">the</text>
+<text x="388" y="184.465" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10.5" font-weight="400" font-style="italic">problem</text>
+</svg>

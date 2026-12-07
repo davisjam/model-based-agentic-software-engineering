@@ -2,6 +2,11 @@
 title: Process
 readings:
   groups:
+    - heading: Engineering foundations
+      items:
+        - cite: davis2026mage
+          locator: "§1.1"
+          annotation: "{mage:1.1} distinguishes engineering activities from the process that organizes them. Requirements, design, realization, and evaluation need not occur once or in a fixed order. Compare that distinction with the process readings: which decisions does a process organize, and what evidence would justify revisiting an earlier decision?"
     - heading: The engineered medium
       items:
         - '{mage:2.1} Davis, 2026. Commodity intelligence changes the economics of software production, making implementation abundant relative to engineering judgment. The section asks what follows for engineering work once the scarce input shifts, which is the premise this unit carries into process: the medium you build in decides which arrangements of work are even sensible. Hold it against the three dimensions developed below, and ask which of certainty, changeability and decomposability cheap implementation actually improves.'

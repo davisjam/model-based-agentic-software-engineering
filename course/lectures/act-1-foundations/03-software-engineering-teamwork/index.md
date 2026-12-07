@@ -2,6 +2,11 @@
 title: Teamwork
 readings:
   groups:
+    - heading: Engineering foundations
+      items:
+        - cite: davis2026mage
+          locator: "§§1.1 and 1.6"
+          annotation: "{mage:1.1} and {mage:1.6} connect engineering activities to the knowledge and rationale needed to coordinate them. A decision made by one person can constrain another person’s work, so agreement on responsibilities does not by itself establish agreement on the system. Identify one relationship your team needs to record so that independently performed work can fit together."
     - heading: Teamwork
       items:
         - cite: brooks1995

@@ -2,6 +2,13 @@
 title: "Phases 3–5"
 week:
 mage_readings: []
+readings:
+  groups:
+    - heading: MAGE and the project
+      items:
+        - cite: davis2026mage
+          locator: "Chapters 3\u20137"
+          annotation: "Chapters 3\u20135 develop models, controls, and their revision through engineering experience. Chapter 6 examines the machinery that organizes continuing implementation, and Chapter 7 considers the costs and outcomes worth measuring. Relate each milestone to the evidence it produces, the decisions that evidence changes, and the models or controls that remain useful for the next milestone."
 objectives: []
 instructor_materials: []
 student_materials: []
@@ -10,7 +17,7 @@ instructor_notes: ""
 status: ready
 ---
 
-Phases 3, 4, and 5 are the pod-defined delivery milestones. Each phase follows the same template, differing only in its start date and in the maturity of the increment delivered. The shared template is stated once below; each phase repeats it.
+Phases 3, 4, and 5 deliver the milestones that teams negotiate with their pod. Each phase follows the same template, differing only in its start date and in the maturity of the increment delivered. The shared template is stated once below; each phase repeats it.
 
 ## Shared delivery template
 

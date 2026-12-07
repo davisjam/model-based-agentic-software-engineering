@@ -2,15 +2,15 @@
   {
     "chapter": "0.1-how-to-read-this-book",
     "source": "assets/book-map.svg",
-    "caption": "*The book's argument.* The Preface and Chapter 1 establish the engineering problem. Chapters 2–5 develop and substantiate MAGE through its software-engineering case study. Chapters 6 and 7 abstract from that case to theory and broader engineering implications, and the Conclusion returns to the opening question through responsibility.",
+    "caption": "The book\u2019s argument. Established engineering foundations lead through a software-engineering case to theory and professional implications; the appendices are practical companions.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/book-map.d2",
     "receipt": "book/tikz/receipts/book-map.json",
     "generator": null,
     "data": [],
-    "conversion": "Author-approved compact native map plus two subordinate appendix reference destinations; see navigation follow-up receipt.",
-    "svg_title": "The book's argument in three movements — the engineering question, the nested software-engineering case, and the engineering argument it substantiates, from the Preface's question to the Conclusion's answer",
-    "svg_description": "A single descent through the book's argument, in three movements. The Preface poses the opening\n    question: how do we safely grant autonomy to commodity intelligence? It leads to Chapter 1, The New Engineering\n    Problem — changed economics. A subtly shaded region then nests the software-engineering case — the chapters that\n    develop the mechanisms and supply the evidence. Inside it: Chapter 2, Modeling — make knowledge and intent\n    explicit. Then Chapter 3, Alignment — enforce selected obligations. Then Chapter 4, MAGE in Motion — the mechanisms\n    put in motion on a worked problem: model, align, work, convert. Then Chapter 5, Agentic Software Factories — the\n    production system that supplies the evidence: a deep case, industrial variation, and what the factories show. The descent leaves the case region at Chapter 6, The Theory — the abstraction from\n    those factories: dynamics, economics, predictions, and scope conditions. Then Chapter 7, The Profession — how\n    software work reorganizes, agentic engineering beyond software, and the responsibility that remains the engineer's.\n    The descent ends at the Conclusion, which returns to the Preface's question and asks its converse: what cannot be\n    delegated? Responsibility. Dashed branches beneath the main argument lead to Appendix A, Engineering Blueprints, and Appendix B, Practicing MAGE; these are reference destinations rather than steps in the central sequence."
+    "conversion": "Native reading map with three practical appendix companions; paired SVG exported from the reviewed native proof.",
+    "svg_title": "Book Map",
+    "svg_description": "The book moves from engineering foundations through a software-engineering case in Chapters 2\u20136, then economic theory and professional implications. Chapters 3\u20135 teach the methodology. Appendices A, B, and C are practical companions to the argument."
   },
   {
     "chapter": "0.2-what-this-book-argues",
@@ -37,7 +37,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "MAGE's working model ontology: six model classes and their engineering questions",
-    "svg_description": "Six model classes, each a box carrying the two engineering questions it answers.\n    Structural: what exists, how related. Behavioral: what may happen, in what order. Ownership: who\n    controls, for how long. Decision: what is allowed, what choice. Measurement: how much, what envelope.\n    Provenance: what happened, what evidence. The classes may overlap. Below them, a separate axis: the\n    representation form used to encode a model — graph, registry, state machine, contract, table, or\n    quantitative relation — distinct from the class. Connected through shared identity and traceability,\n    these models form the system's explicit engineering knowledge."
+    "svg_description": "Six model classes, each a box carrying the two engineering questions it answers.\n    Structural: what exists, how related. Behavioral: what may happen, in what order. Ownership: who\n    controls, for how long. Decision: what is allowed, what choice. Measurement: how much, what envelope.\n    Provenance: what happened, what evidence. The classes may overlap. Below them, a separate axis: the\n    representation form used to encode a model \u2014 graph, registry, state machine, contract, table, or\n    quantitative relation \u2014 distinct from the class. Connected through shared identity and traceability,\n    these models form the system's explicit engineering knowledge."
   },
   {
     "chapter": "0.4-the-books-language",
@@ -77,12 +77,12 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Where the theory came from: the research provenance, one procedure read top to bottom, closing on depth and breadth",
-    "svg_description": "A single vertical chain of five stages, read from top to bottom, each a titled box joined to\n    the next by a downward arrow, closing on a depth-and-breadth split. This is where the theory came from —\n    its research provenance, in the true order the evidence produced it, which is not the order in which the\n    book later teaches the method.\n    Stage one, DocAble — one production system, observed in longitudinal depth over months.\n    Stage two, Early MAGE — the theory induced from that one case: Modeling, Alignment, governance\n    conversion, engineering capital. Stage three, independent industrial accounts — systems developed by other organizations. Stage four, comparative reconstruction — each system reconstructed in MAGE's vocabulary:\n    recurring moves, variation, limits. That comparison refines — it does not validate — the theory. Stage\n    five, MAGE theory — the account developed in Chapter 6. Beneath it a split: the originating case gives\n    DEPTH (mechanism and sequence); the industrial reconstructions give BREADTH (variation and alternatives);\n    together they converge on a stronger basis for theory. The theory stages are green (modeling); the\n    evidence and procedure stages and the spine are gray (neutral)."
+    "svg_description": "A single vertical chain of five stages, read from top to bottom, each a titled box joined to\n    the next by a downward arrow, closing on a depth-and-breadth split. This is where the theory came from \u2014\n    its research provenance, in the true order the evidence produced it, which is not the order in which the\n    book later teaches the method.\n    Stage one, DocAble \u2014 one production system, observed in longitudinal depth over months.\n    Stage two, Early MAGE \u2014 the theory induced from that one case: Modeling, Alignment, governance\n    conversion, engineering capital. Stage three, independent industrial accounts \u2014 systems developed by other organizations. Stage four, comparative reconstruction \u2014 each system reconstructed in MAGE's vocabulary:\n    recurring moves, variation, limits. That comparison refines \u2014 it does not validate \u2014 the theory. Stage\n    five, MAGE theory \u2014 the account developed in Chapter 6. Beneath it a split: the originating case gives\n    DEPTH (mechanism and sequence); the industrial reconstructions give BREADTH (variation and alternatives);\n    together they converge on a stronger basis for theory. The theory stages are green (modeling); the\n    evidence and procedure stages and the spine are gray (neutral)."
   },
   {
     "chapter": "1.2-the-engineering-object",
     "source": "assets/engineering-leverage.svg",
-    "caption": "*Where engineering leverage acts.* When engineers write most implementation directly, much of their engineering leverage acts through the code. When agents provide abundant realization capacity, more of that leverage moves into the governed engineering environment—the software analogue of the models, fabrication constraints, process instructions, and acceptance criteria surrounding a 3D printer. The environment becomes one means through which engineers retain control while delegating realization: it represents important engineering intent, constrains realization, and evaluates what the fleet produces. MAGE further contends that a governed engineering environment must become the primary means through which engineers exercise control as realization is increasingly delegated.",
+    "caption": "*Where engineering leverage acts.* When engineers write most implementation directly, much of their engineering leverage acts through the code. When agents provide abundant realization capacity, more of that leverage moves into the governed engineering environment\u2014the software analogue of the models, fabrication constraints, process instructions, and acceptance criteria surrounding a 3D printer. The environment becomes one means through which engineers retain control while delegating realization: it represents important engineering intent, constrains realization, and evaluates what the fleet produces. MAGE further contends that a governed engineering environment must become the primary means through which engineers exercise control as realization is increasingly delegated.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/engineering-leverage.d2",
     "receipt": "book/d2-pilot/engineering-leverage.receipt.yaml",
@@ -95,14 +95,14 @@
   {
     "chapter": "2.2-constructing-and-using-engineering-models",
     "source": "assets/multiple-routes-to-engineering-models.svg",
-    "caption": "*Multiple routes to engineering models.* A model may be constructed from requirements and intent, recovered from existing systems and experience, or discovered through agent exploration—the routes are alternatives, not stages. However it arrives, the model carries engineering knowledge and the selected obligations drawn from it, and it serves three uses: engineers reason and design through it, agents are directed by it, and results are evaluated and checked against it. A model recovered from an implementation describes what exists; it does not establish that the observed design is desirable, and the engineer decides which discovered properties become obligations. Modeling is not a prescribed phase before implementation: engineering continues, and further discoveries may motivate new or revised models.",
+    "caption": "*Multiple routes to engineering models.* A model may be constructed from requirements and intent, recovered from existing systems and experience, or discovered through agent exploration\u2014the routes are alternatives, not stages. However it arrives, the model carries engineering knowledge and the selected obligations drawn from it, and it serves three uses: engineers reason and design through it, agents are directed by it, and results are evaluated and checked against it. A model recovered from an implementation describes what exists; it does not establish that the observed design is desirable, and the engineer decides which discovered properties become obligations. Modeling is not a prescribed phase before implementation: engineering continues, and further discoveries may motivate new or revised models.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Multiple routes to engineering models — three routes in, three uses out, and engineering continuing past the model",
+    "svg_title": "Multiple routes to engineering models \u2014 three routes in, three uses out, and engineering continuing past the model",
     "svg_description": "Three routes arrive at modeling from above and three uses leave it below. The\n    incoming routes are requirements and intent, agent exploration and discovery, and existing systems\n    and experience. Each joins one full-width rail, so none is privileged and none is a stage before\n    another; a single arrow carries the rail into modeling. Modeling yields engineering models, which\n    hold knowledge and the selected obligations drawn from it. From the model, one rail fans out to\n    three uses: reason and design, direct agent work, and evaluate and check. Those three rejoin a\n    rail that continues downward to further engineering, because engineering does not stop at the\n    model: later discoveries may motivate new or revised models. The incoming routes are blue (source\n    material); the model and its uses are green (modeling); the continuing-engineering tail is rust."
   },
   {
@@ -115,8 +115,8 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "A running glimpse of DocAble — one object in, one object back",
-    "svg_description": "A single input-to-output panel with no internal structure. On the left, an inaccessible\n    document: a page with unlabeled images, no reading order, and no tags, marked not accessible. An arrow\n    labelled the upload leads into DocAble, drawn as one closed box — the production system at\n    scholaccess.com — with a note that this shows what it does, not yet how. An arrow labelled the file,\n    remediated leads out to the right, to an accessible document with described images, reading order, and\n    tags, carrying an evidence record in which every fix is explained. The caption reads: here is the kind\n    of production system these ideas govern — what it does, not yet how."
+    "svg_title": "A running glimpse of DocAble \u2014 one object in, one object back",
+    "svg_description": "A single input-to-output panel with no internal structure. On the left, an inaccessible\n    document: a page with unlabeled images, no reading order, and no tags, marked not accessible. An arrow\n    labelled the upload leads into DocAble, drawn as one closed box \u2014 the production system at\n    scholaccess.com \u2014 with a note that this shows what it does, not yet how. An arrow labelled the file,\n    remediated leads out to the right, to an accessible document with described images, reading order, and\n    tags, carrying an evidence record in which every fix is explained. The caption reads: here is the kind\n    of production system these ideas govern \u2014 what it does, not yet how."
   },
   {
     "chapter": "1.3-mage-by-example",
@@ -129,7 +129,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Processing one document in DocAble",
-    "svg_description": "A user submits a document (drawn as a document artifact), which creates a job that tracks\n    its processing. The work splits into chunks so several workers process it concurrently. Workers claim\n    work and call specialized services — generation, render, OCR, and document/format machinery — when\n    remediation needs those capabilities. Repaired pieces are merged and reassembled, the result is\n    validated, and the system returns both the remediated document (again a document artifact) and the\n    evidence describing consequential changes. Document artifacts are drawn with a folded corner; the job,\n    workers, and services are control boxes."
+    "svg_description": "A user submits a document (drawn as a document artifact), which creates a job that tracks\n    its processing. The work splits into chunks so several workers process it concurrently. Workers claim\n    work and call specialized services \u2014 generation, render, OCR, and document/format machinery \u2014 when\n    remediation needs those capabilities. Repaired pieces are merged and reassembled, the result is\n    validated, and the system returns both the remediated document (again a document artifact) and the\n    evidence describing consequential changes. Document artifacts are drawn with a folded corner; the job,\n    workers, and services are control boxes."
   },
   {
     "chapter": "1.4-the-agentic-substrate",
@@ -279,7 +279,7 @@
   {
     "chapter": "2.3-structural",
     "source": "assets/canonical-structural.svg",
-    "caption": "*The structural move: entities and typed relations.* Nodes are the entities a question needs; edges are the declared relations between them, and the edge label carries the meaning. Its analyses are graph operations — reachability, path, and cycle checks.",
+    "caption": "*The structural move: entities and typed relations.* Nodes are the entities a question needs; edges are the declared relations between them, and the edge label carries the meaning. Its analyses are graph operations \u2014 reachability, path, and cycle checks.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -318,7 +318,7 @@
   {
     "chapter": "2.4-behavioral",
     "source": "assets/canonical-behavioral.svg",
-    "caption": "*Behavioral modeling—job lifecycle and retries.* This example specifies an allowed job lifecycle: a job passes through Running before Succeeded, with retry and failure transitions describing other possible paths. The legend lists example properties to investigate.",
+    "caption": "*Behavioral modeling\u2014job lifecycle and retries.* This example specifies an allowed job lifecycle: a job passes through Running before Succeeded, with retry and failure transitions describing other possible paths. The legend lists example properties to investigate.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": "book/tikz/receipts/canonical-behavioral.json",
@@ -344,7 +344,7 @@
   {
     "chapter": "2.4-behavioral",
     "source": "assets/in-flight-ownership-states.svg",
-    "caption": "*Ownership under contention.* Worker A’s generation-7 claim expires and worker B acquires generation 8. A later release from A cannot clear B’s current claim. Recording the generation makes stale operations distinguishable from operations authorized by the current owner.",
+    "caption": "*Ownership under contention.* Worker A\u2019s generation-7 claim expires and worker B acquires generation 8. A later release from A cannot clear B\u2019s current claim. Recording the generation makes stale operations distinguishable from operations authorized by the current owner.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": "book/tikz/receipts/in-flight-ownership-states.json",
@@ -357,7 +357,7 @@
   {
     "chapter": "2.5-decision",
     "source": "assets/service-flow-model.svg",
-    "caption": "*DocAble’s service-flow model.* Arrows show selected permitted service invocations; asynchronous job dispatch is omitted. The web tier is the sole public entry point. Deployment configuration is generated from the full model, while runtime conformance requires separate enforcement.",
+    "caption": "*DocAble\u2019s service-flow model.* Arrows show selected permitted service invocations; asynchronous job dispatch is omitted. The web tier is the sole public entry point. Deployment configuration is generated from the full model, while runtime conformance requires separate enforcement.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": "book/tikz/receipts/service-flow-model.json",
@@ -396,7 +396,7 @@
   {
     "chapter": "2.5-decision",
     "source": "assets/entitlement-model-evolution.svg",
-    "caption": "*The admission check must preserve unlimited entitlement.* Panels (1)–(4) explain the old representation, domain change, failure, and repair; they are not one runtime pipeline. In (3), the client uses the finite-credit total and ignores a separate unlimited signal. In (4), the same uncapped entitlement produces an admitting decision and a separate display value for unlimited use.",
+    "caption": "*The admission check must preserve unlimited entitlement.* Panels (1)\u2013(4) explain the old representation, domain change, failure, and repair; they are not one runtime pipeline. In (3), the client uses the finite-credit total and ignores a separate unlimited signal. In (4), the same uncapped entitlement produces an admitting decision and a separate display value for unlimited use.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -409,7 +409,7 @@
   {
     "chapter": "2.6-system-knowledge",
     "source": "assets/modeling-substrate.svg",
-    "caption": "*Connecting models—service identity, deployment, and measurements.* An engineering question selects a path through the available representations. The highlighted traversal follows a service from its registry entry through deployment topology to performance measurements, using shared identities to connect the models. Other models remain available for different questions.",
+    "caption": "*Connecting models\u2014service identity, deployment, and measurements.* An engineering question selects a path through the available representations. The highlighted traversal follows a service from its registry entry through deployment topology to performance measurements, using shared identities to connect the models. Other models remain available for different questions.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/modeling-substrate.d2",
     "receipt": "book/d2-pilot/modeling-substrate.receipt.yaml",
@@ -430,7 +430,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Computation structure versus recorded history",
-    "svg_description": "Two reductions of the same remediation system, side by side. Left: the static computation graph — named passes joined by a typed data edge and a typed control gate, modeling what computations may compose. Right: one session's edit record — a run that emits a sequence of typed PdfEdit operations, recording what mutations did occur. A dashed link between them marks that they are not joined today; a shared computation identity would join them, and the join is added when a question needs it."
+    "svg_description": "Two reductions of the same remediation system, side by side. Left: the static computation graph \u2014 named passes joined by a typed data edge and a typed control gate, modeling what computations may compose. Right: one session's edit record \u2014 a run that emits a sequence of typed PdfEdit operations, recording what mutations did occur. A dashed link between them marks that they are not joined today; a shared computation identity would join them, and the join is added when a question needs it."
   },
   {
     "chapter": "2.6-system-knowledge",
@@ -456,7 +456,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Checked predicates over a structured model: model, invariants, checker",
-    "svg_description": "A linear pipeline. A structured model of records, edges, and states supports predicates\n    over its domain. Those predicates are invariants, each with a stable id and a declared domain, for\n    example the lease invariant leased if and only if an owner exists. A checker — a model check, a drift\n    lint, or a validator — evaluates them. A side arrow shows that a recurring failure yields a new or\n    refined invariant. This is one executable-model pattern, not the definition of executability."
+    "svg_description": "A linear pipeline. A structured model of records, edges, and states supports predicates\n    over its domain. Those predicates are invariants, each with a stable id and a declared domain, for\n    example the lease invariant leased if and only if an owner exists. A checker \u2014 a model check, a drift\n    lint, or a validator \u2014 evaluates them. A side arrow shows that a recurring failure yields a new or\n    refined invariant. This is one executable-model pattern, not the definition of executability."
   },
   {
     "chapter": "3.2-governance-mechanisms",
@@ -488,7 +488,7 @@
   {
     "chapter": "3.1-from-engineering-models-to-enforcement",
     "source": "assets/three-relations.svg",
-    "caption": "Model agreement, obligation satisfaction, and admission. Correspondence concerns agreement between an engineering model and its implementation; conformance concerns satisfaction of an independent obligation represented in the model. Acceptance is the GEE’s decision to permit the implementation to proceed, based on applicable controls and evidence that may extend beyond the model shown. Evidence for one relation does not establish the others.",
+    "caption": "Model agreement, obligation satisfaction, and admission. Correspondence concerns agreement between an engineering model and its implementation; conformance concerns satisfaction of an independent obligation represented in the model. Acceptance is the GEE\u2019s decision to permit the implementation to proceed, based on applicable controls and evidence that may extend beyond the model shown. Evidence for one relation does not establish the others.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/three-relations.d2",
     "receipt": "book/d2-pilot/three-relations.receipt.yaml",
@@ -501,7 +501,7 @@
   {
     "chapter": "3.3-where-obligations-can-be-enforced",
     "source": "assets/semantic-gap-levels.svg",
-    "caption": "*The semantic gap.* Different obligations become decidable at different boundaries. Model–implementation correspondence may be required at task completion, while rendered-page correctness requires integrated execution. Place each check at the earliest boundary where sufficient evidence is available.",
+    "caption": "*The semantic gap.* Different obligations become decidable at different boundaries. Model\u2013implementation correspondence may be required at task completion, while rendered-page correctness requires integrated execution. Place each check at the earliest boundary where sufficient evidence is available.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -509,7 +509,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "The semantic gap: two obligations, two enforcement boundaries",
-    "svg_description": "Two independent obligations use different boundaries on an illustrative sequence of three commits, build, deploy, and browser execution. An arrow from commit 3 points to model–implementation correspondence, validated at task completion. An arrow from browser execution points to rendered-page correctness, validated in an integrated execution. A bracket below the commits allows intermediate model disagreement. A separate bracket below build and deploy, excluding browser execution, states that earlier source, build, and API checks do not establish rendered-page correctness."
+    "svg_description": "Two independent obligations use different boundaries on an illustrative sequence of three commits, build, deploy, and browser execution. An arrow from commit 3 points to model\u2013implementation correspondence, validated at task completion. An arrow from browser execution points to rendered-page correctness, validated in an integrated execution. A bracket below the commits allows intermediate model disagreement. A separate bracket below build and deploy, excluding browser execution, states that earlier source, build, and API checks do not establish rendered-page correctness."
   },
   {
     "chapter": "3.2-governance-mechanisms",
@@ -549,13 +549,13 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Two protections in DocAble’s job-recovery protocol",
+    "svg_title": "Two protections in DocAble\u2019s job-recovery protocol",
     "svg_description": "DocAble job-recovery protocol with two obligations and two protections. At left, only one worker may acquire an effect claim; atomic compare-and-set restricts acquisition to the required stored state. At right, a stale release must not clear a newer claim; an explicit-state checker explores bounded interleavings. The lower boxes distinguish runtime constraint from model analysis."
   },
   {
     "chapter": "3.2-governance-mechanisms",
     "source": "assets/cost-enforcement-gradient.svg",
-    "caption": "\\emph{Margin and engineering freedom.} A quantitative model establishes a response-time tolerance of 200 ms. Alignment measures two implementations against that bound: A has 80 ms of margin, while B has 5 ms. Both conform, but their remaining headroom differs. The measurements can guide an agent’s exploration of implementation alternatives and inform the engineer’s subsequent design and governance decisions. Measured margin is evidence about available freedom, not a guarantee.",
+    "caption": "\\emph{Margin and engineering freedom.} A quantitative model establishes a response-time tolerance of 200 ms. Alignment measures two implementations against that bound: A has 80 ms of margin, while B has 5 ms. Both conform, but their remaining headroom differs. The measurements can guide an agent\u2019s exploration of implementation alternatives and inform the engineer\u2019s subsequent design and governance decisions. Measured margin is evidence about available freedom, not a guarantee.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -576,7 +576,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Governance conversion: a failure is diagnosed for what was missing, and the missing\n    piece is encoded as durable structure that future work benefits from inheriting as engineering capital",
-    "svg_description": "A failure or surprise flows down into one question — what was missing — with five possible answers: missing representation/semantics, obligation, evidence, evaluation, or consequence.\n    Each branch encodes a durable answer: a model, an invariant, a sensor, a validator, or a constraint or\n    gate. The five converge into durable engineering structure, which future work benefits from inheriting,\n    accumulating as engineering capital. The figure's point: a recurring failure is not automatically a request for another\n    gate — you diagnose what the environment lacked and encode that."
+    "svg_description": "A failure or surprise flows down into one question \u2014 what was missing \u2014 with five possible answers: missing representation/semantics, obligation, evidence, evaluation, or consequence.\n    Each branch encodes a durable answer: a model, an invariant, a sensor, a validator, or a constraint or\n    gate. The five converge into durable engineering structure, which future work benefits from inheriting,\n    accumulating as engineering capital. The figure's point: a recurring failure is not automatically a request for another\n    gate \u2014 you diagnose what the environment lacked and encode that."
   },
   {
     "chapter": "3.2-governance-mechanisms",
@@ -588,7 +588,7 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Where enforcement stops: three questions place any obligation in one of four states —\n    residual, judgment required, evaluated only, or governed",
+    "svg_title": "Where enforcement stops: three questions place any obligation in one of four states \u2014\n    residual, judgment required, evaluated only, or governed",
     "svg_description": "Three questions classify an obligation as unrepresented, requiring judgment, evaluated without enforcement, or governed. These describe current dispositions rather than equally desirable design choices."
   },
   {
@@ -607,15 +607,15 @@
   {
     "chapter": "00-part-intro",
     "source": "assets/engineer-agent-interaction.svg",
-    "caption": "*Engineer–agent interaction through Modeling and Alignment.* Engineers communicate intent and knowledge through natural language, specifications, and models; delegated realization returns evidence through review, testing, and analysis. The channels are complementary rather than sequential. Modeling makes selected engineering knowledge available to guide realization, while Alignment provides evidence for evaluating and revising it.",
+    "caption": "*Engineer\u2013agent interaction through Modeling and Alignment.* Engineers communicate intent and knowledge through natural language, specifications, and models; delegated realization returns evidence through review, testing, and analysis. The channels are complementary rather than sequential. Modeling makes selected engineering knowledge available to guide realization, while Alignment provides evidence for evaluating and revising it.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Engineer–agent interaction through Modeling and Alignment",
-    "svg_description": "Two panels over one shared implementation node. Left panel, Modeling / Communicating:\n    the engineer fans out through three parallel channels — natural language, specification, and models —\n    which converge on the agent; the agent produces the implementation. Right panel, Alignment /\n    Governing Work: the implementation yields a result, which fans out through three parallel channels —\n    review, testing, and analysis — that converge back on the engineer. The same engineer appears at both\n    upper ends; the single implementation node at the bottom is the hinge between communicating intent\n    and governing work. A constraints box on the Alignment side acts directly on the implementation, showing that Alignment can restrict work as well as evaluate its results."
+    "svg_title": "Engineer\u2013agent interaction through Modeling and Alignment",
+    "svg_description": "Two panels over one shared implementation node. Left panel, Modeling / Communicating:\n    the engineer fans out through three parallel channels \u2014 natural language, specification, and models \u2014\n    which converge on the agent; the agent produces the implementation. Right panel, Alignment /\n    Governing Work: the implementation yields a result, which fans out through three parallel channels \u2014\n    review, testing, and analysis \u2014 that converge back on the engineer. The same engineer appears at both\n    upper ends; the single implementation node at the bottom is the hinge between communicating intent\n    and governing work. A constraints box on the Alignment side acts directly on the implementation, showing that Alignment can restrict work as well as evaluate its results."
   },
   {
     "chapter": "4.1-the-dynamics-of-mage",
@@ -641,7 +641,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Incrementally extending the alignment kernel",
-    "svg_description": "Left, a numbered four-step procedure: 1 identify the kernel — model the properties that must stay protected while the system changes; 2 actively align — use the models to change the system until it satisfies the kernel; 3 extend — add the next models, subject to the constraints already established; 4 reassess and repeat — extend or revise the kernel as engineering obligations change. Right, a flat concentric diagram: the kernel M1 sits at the centre, with M2, M3, and M4 as successively larger nested rings. An annotation notes that the governed surface grows over time; another that each new model is admitted under the constraints of the models inside it; and a third that active alignment operates within the protected region."
+    "svg_description": "Left, a numbered four-step procedure: 1 identify the kernel \u2014 model the properties that must stay protected while the system changes; 2 actively align \u2014 use the models to change the system until it satisfies the kernel; 3 extend \u2014 add the next models, subject to the constraints already established; 4 reassess and repeat \u2014 extend or revise the kernel as engineering obligations change. Right, a flat concentric diagram: the kernel M1 sits at the centre, with M2, M3, and M4 as successively larger nested rings. An annotation notes that the governed surface grows over time; another that each new model is admitted under the constraints of the models inside it; and a third that active alignment operates within the protected region."
   },
   {
     "chapter": "4.1-the-dynamics-of-mage",
@@ -675,13 +675,13 @@
     "generator": "book/editorial/figure-consolidations-20261111/build_working_set_triptych.py",
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Evolution of DocAble’s document working set",
+    "svg_title": "Evolution of DocAble\u2019s document working set",
     "svg_description": "Three equal panels: whole-document execution, page-chunked execution, and skeletonized execution. Chunking partitions execution; skeletonization separates resident structure from externally stored media. Media access and the GenAI connection are distinct."
   },
   {
     "chapter": "4.2-one-problem-many-models",
     "source": "assets/interlude-graph-two-partitions.svg",
-    "caption": "*Two execution policies over the same remediation graph.* The graph contains actions—page analysis, construction of document context, and GenAI queries—and information dependencies among them. (a) A page partition groups actions by the page their artifacts occur on, so it can span several dependency levels. (b) A frontier groups actions by readiness: page analyses execute first, their results enable construction of document context, and that context enables independent GenAI queries for alt text. The work and its dependencies are unchanged; only the execution boundary changes — so the choice between (a) and (b) is a scheduling decision, not a remediation redesign.",
+    "caption": "*Two execution policies over the same remediation graph.* The graph contains actions\u2014page analysis, construction of document context, and GenAI queries\u2014and information dependencies among them. (a) A page partition groups actions by the page their artifacts occur on, so it can span several dependency levels. (b) A frontier groups actions by readiness: page analyses execute first, their results enable construction of document context, and that context enables independent GenAI queries for alt text. The work and its dependencies are unchanged; only the execution boundary changes \u2014 so the choice between (a) and (b) is a scheduling decision, not a remediation redesign.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -689,12 +689,12 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Two execution policies over one remediation graph of actions",
-    "svg_description": "One graph of actions — analyze page 1, 2, and 3; build document context; and GenAI query\n    for image 1, 2, and 3 — with information dependencies among them: each page analysis feeds the document\n    context, which feeds each GenAI query. (a) Page-oriented execution groups the actions into three page\n    columns by where their artifacts occur, so a page owns both an upstream analysis and a downstream query,\n    and the shared document-context action spans all pages. (b) Frontier execution groups the same actions by\n    when they are ready: the three page analyses run together, their results build the document context, and\n    that context makes the three GenAI queries ready at once. Same work and dependencies; different boundary."
+    "svg_description": "One graph of actions \u2014 analyze page 1, 2, and 3; build document context; and GenAI query\n    for image 1, 2, and 3 \u2014 with information dependencies among them: each page analysis feeds the document\n    context, which feeds each GenAI query. (a) Page-oriented execution groups the actions into three page\n    columns by where their artifacts occur, so a page owns both an upstream analysis and a downstream query,\n    and the shared document-context action spans all pages. (b) Frontier execution groups the same actions by\n    when they are ready: the three page analyses run together, their results build the document context, and\n    that context makes the three GenAI queries ready at once. Same work and dependencies; different boundary."
   },
   {
     "chapter": "4.2-one-problem-many-models",
     "source": "assets/interlude-analysis-before-build.svg",
-    "caption": "Analyzing dependency graphs to redesign execution. (a) Critical-path analysis identifies the longest weighted dependency chain, which sets a latency floor of 12 seconds in this illustrative graph. Two possible responses are shown. (b) Decomposing the dominant operation into independent suboperations reduces the modeled critical path to 7 seconds, excluding coordination overhead. (c) Changing the information dependencies can remove a serial constraint altogether. In DocAble’s image-description pipeline, replacing propagation of previously generated descriptions with shared rendered context allowed the image-description operations to proceed independently.",
+    "caption": "Analyzing dependency graphs to redesign execution. (a) Critical-path analysis identifies the longest weighted dependency chain, which sets a latency floor of 12 seconds in this illustrative graph. Two possible responses are shown. (b) Decomposing the dominant operation into independent suboperations reduces the modeled critical path to 7 seconds, excluding coordination overhead. (c) Changing the information dependencies can remove a serial constraint altogether. In DocAble\u2019s image-description pipeline, replacing propagation of previously generated descriptions with shared rendered context allowed the image-description operations to proceed independently.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -741,12 +741,12 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Discovering latent models",
-    "svg_description": "Weak signals from an existing codebase—primitive density, repeated shapes, component/boundary view—locate potential work. Findings are partitioned into three paths: legitimate shape is accepted or exempted; mechanical debt is handled by codemod; latent concept leads to naming a model, defining typed vocabulary and explicit relations, migrating consumers, and narrower enforcement using types, lints, and a drift guard. A stronger model substrate then feeds the next pass over the existing codebase. Only latent concept and stronger model substrate are shaded."
+    "svg_description": "Weak signals from an existing codebase\u2014primitive density, repeated shapes, component/boundary view\u2014locate potential work. Findings are partitioned into three paths: legitimate shape is accepted or exempted; mechanical debt is handled by codemod; latent concept leads to naming a model, defining typed vocabulary and explicit relations, migrating consumers, and narrower enforcement using types, lints, and a drift guard. A stronger model substrate then feeds the next pass over the existing codebase. Only latent concept and stronger model substrate are shaded."
   },
   {
     "chapter": "4.3-brownfield-engineering",
     "source": "assets/squash-zero-promote.svg",
-    "caption": "*Audit, Drain, Promote.* A new lint lands audit-only — every finding reported, no commit blocked, so it never breaks an in-flight agent. A fix wave drains it to zero, and only then is it promoted to blocking, so future violations within the mechanism's declared detection surface are refused at that boundary.",
+    "caption": "*Audit, Drain, Promote.* A new lint lands audit-only \u2014 every finding reported, no commit blocked, so it never breaks an in-flight agent. A fix wave drains it to zero, and only then is it promoted to blocking, so future violations within the mechanism's declared detection surface are refused at that boundary.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/squash-zero-promote.d2",
     "receipt": "book/d2-pilot/squash-zero-promote.receipt.yaml",
@@ -754,7 +754,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Squash, zero, promote: how a lint is worn into a legacy tree one step at a time",
-    "svg_description": "A new smell-detecting lint moves through three states, left to right. First it\n    lands audit-only: it reports every finding but blocks no commit, so it never breaks an in-flight\n    agent. Then a fix wave — an agent making behavior-preserving edits under test coverage — drains\n    the finding count to zero; this is a loop that runs under the audit-only state until nothing is\n    left. Only when the count reaches zero is the lint promoted to blocking: it now fails any commit\n    that reintroduces the smell. A one-way barrier sits after the blocking state, marking that the\n    class of smell can never return. Squash the findings, drive them to zero, then promote — and the\n    smells that leave stay gone."
+    "svg_description": "A new smell-detecting lint moves through three states, left to right. First it\n    lands audit-only: it reports every finding but blocks no commit, so it never breaks an in-flight\n    agent. Then a fix wave \u2014 an agent making behavior-preserving edits under test coverage \u2014 drains\n    the finding count to zero; this is a loop that runs under the audit-only state until nothing is\n    left. Only when the count reaches zero is the lint promoted to blocking: it now fails any commit\n    that reintroduces the smell. A one-way barrier sits after the blocking state, marking that the\n    class of smell can never return. Squash the findings, drive them to zero, then promote \u2014 and the\n    smells that leave stay gone."
   },
   {
     "chapter": "4.4-engineering-the-environment",
@@ -766,13 +766,13 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Two evidence boundaries — earliest legible, and last safe before consequence.",
+    "svg_title": "Two evidence boundaries \u2014 earliest legible, and last safe before consequence.",
     "svg_description": "A proposed increase in worker concurrency leads through execution, memory, and latency models to legal ordering, peak-memory, and latency obligations. Correctness tests, memory analysis or measurement, and performance tests supply evidence for admission. Models, obligations, and evidence form three shaded bands connected by single downward arrows on a central spine."
   },
   {
     "chapter": "5.1-software-factory",
     "source": "assets/process-design-and-tolerance.svg",
-    "caption": "*Two problems of factory engineering.* Process design determines how production proceeds around the fabricator. Tolerance identifies acceptable variation in what the factory produces; measurement establishes whether a realization remains within those bounds. The two concerns are complementary: a production system may carry engineering knowledge in the organization of production, in explicit bounds on the resulting product, or in both. [short: Two problems of factory engineering — process design organizes production around the fabricator; tolerance bounds the product and measurement establishes whether a realization falls inside those bounds]",
+    "caption": "*Two problems of factory engineering.* Process design determines how production proceeds around the fabricator. Tolerance identifies acceptable variation in what the factory produces; measurement establishes whether a realization remains within those bounds. The two concerns are complementary: a production system may carry engineering knowledge in the organization of production, in explicit bounds on the resulting product, or in both. [short: Two problems of factory engineering \u2014 process design organizes production around the fabricator; tolerance bounds the product and measurement establishes whether a realization falls inside those bounds]",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -785,7 +785,7 @@
   {
     "chapter": "5.2-inside-docables-software-factory",
     "source": "assets/build-stages-timeline.svg",
-    "caption": "*The build, in stages.* DocAble expanded from a feasibility probe through format support, institutional operation, and hardening. Each stage introduced obligations that changed the product and the environment governing its implementation. [short: DocAble’s development stages]",
+    "caption": "*The build, in stages.* DocAble expanded from a feasibility probe through format support, institutional operation, and hardening. Each stage introduced obligations that changed the product and the environment governing its implementation. [short: DocAble\u2019s development stages]",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -814,7 +814,7 @@
   {
     "chapter": "5.2-inside-docables-software-factory",
     "source": "assets/f2_work_over_time.svg",
-    "caption": "*Work Over Time.* Epics — DocAble's unit of formalized engineering intent — created and closed per week from the convention's introduction in week 12. A record of intent formalized, not of a backlog drained: creation outpaces closure by roughly three to one. The first week's 111 openings are a formalization event, not a burst of ideation; the trace is invariant to the late-era landing-mechanism change.",
+    "caption": "*Work Over Time.* Epics \u2014 DocAble's unit of formalized engineering intent \u2014 created and closed per week from the convention's introduction in week 12. A record of intent formalized, not of a backlog drained: creation outpaces closure by roughly three to one. The first week's 111 openings are a formalization event, not a burst of ideation; the trace is invariant to the late-era landing-mechanism change.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -829,7 +829,7 @@
   {
     "chapter": "5.2-inside-docables-software-factory",
     "source": "assets/f7_controls_accumulate.svg",
-    "caption": "*The Controls Accumulate.* Project-specific lint files (definition validated against this chapter's snapshot counts), gate/check scripts (independent definition), and system-model files at each week's last commit. The four-snapshot growth curve of the earlier draft, resolved into a 29-week series: flat through week 8, a sharp takeoff at weeks 9–11, then cumulative growth decoupled from weekly realization volume.",
+    "caption": "*The Controls Accumulate.* Project-specific lint files (definition validated against this chapter's snapshot counts), gate/check scripts (independent definition), and system-model files at each week's last commit. The four-snapshot growth curve of the earlier draft, resolved into a 29-week series: flat through week 8, a sharp takeoff at weeks 9\u201311, then cumulative growth decoupled from weekly realization volume.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -844,7 +844,7 @@
   {
     "chapter": "5.2-inside-docables-software-factory",
     "source": "assets/f5_f6_capital_and_support_ratio.svg",
-    "caption": "*Factory Capital and the Support Ratio, Weekly.* Source-tree lines of code by category (left) and the support-to-production ratio (right) at each week's last commit — an independent re-derivation with its own category boundaries, with the two recoverable earlier snapshot ratios overlaid as diamonds. The trajectory matters more than any single value: below parity in the prototype weeks, parity crossed around weeks 5–6, a plateau near three-to-one in the mature era.",
+    "caption": "*Factory Capital and the Support Ratio, Weekly.* Source-tree lines of code by category (left) and the support-to-production ratio (right) at each week's last commit \u2014 an independent re-derivation with its own category boundaries, with the two recoverable earlier snapshot ratios overlaid as diamonds. The trajectory matters more than any single value: below parity in the prototype weeks, parity crossed around weeks 5\u20136, a plateau near three-to-one in the mature era.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -875,7 +875,7 @@
   {
     "chapter": "5.2-inside-docables-software-factory",
     "source": "assets/f13_mature_flow_funnel.svg",
-    "caption": "*The Admission Funnel, One Mature Week.* Merge-train runs in the mature era's highest-throughput full week: 592 started, 573 landed on main through the full integration gate, 10 aborted, 192 work spaces retired. Parallel realization fanned out; admission stayed serialized through regenerated evidence. The registry logs only this stage — upstream repair iterations are not retained as events.",
+    "caption": "*The Admission Funnel, One Mature Week.* Merge-train runs in the mature era's highest-throughput full week: 592 started, 573 landed on main through the full integration gate, 10 aborted, 192 work spaces retired. Parallel realization fanned out; admission stayed serialized through regenerated evidence. The registry logs only this stage \u2014 upstream repair iterations are not retained as events.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -912,8 +912,8 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Modeled and Observed, Not Yet Binding — the measurement history that stops before the gate",
-    "svg_description": "An engineering history, not a system model. A vertical chain. A silent hang and a bare\n    timeout, which spoke only after the budget was spent, forced a measurement, then a per-chunk cost model,\n    whose evidence lets the environment report a would-be breach. The chain ends at report — and then an\n    enforcement node drawn as a ghost: a dashed box prefixed with a question mark and marked no gate yet,\n    deliberately deferred. The model reports a predicted breach but does not refuse the work. The tail model,\n    evidence, report rhymes with Chapter 3's ungated measurement. The lesson: a model can be left unbound on\n    purpose — modeled and observed, reported, not yet enforced."
+    "svg_title": "Modeled and Observed, Not Yet Binding \u2014 the measurement history that stops before the gate",
+    "svg_description": "An engineering history, not a system model. A vertical chain. A silent hang and a bare\n    timeout, which spoke only after the budget was spent, forced a measurement, then a per-chunk cost model,\n    whose evidence lets the environment report a would-be breach. The chain ends at report \u2014 and then an\n    enforcement node drawn as a ghost: a dashed box prefixed with a question mark and marked no gate yet,\n    deliberately deferred. The model reports a predicted breach but does not refuse the work. The tail model,\n    evidence, report rhymes with Chapter 3's ungated measurement. The lesson: a model can be left unbound on\n    purpose \u2014 modeled and observed, reported, not yet enforced."
   },
   {
     "chapter": "5.2-inside-docables-software-factory",
@@ -925,7 +925,7 @@
     "generator": "book/figures/delegation-staircase/generate.py",
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "The delegation staircase — five ascending steps from Co-coder to Architect; delegated work climbs, the engineered environment accumulates, and residual human burden narrows but never vanishes",
+    "svg_title": "The delegation staircase \u2014 five ascending steps from Co-coder to Architect; delegated work climbs, the engineered environment accumulates, and residual human burden narrows but never vanishes",
     "svg_description": "Three ascending staircase shelves show Co-coder with an ordinary repository; Tech lead with agent review, deterministic checks, ownership zones, and boundary rules; Architect with system models, traceability, and controls. A rising GEE-capability arrow identifies the accumulated models, checks, and controls. Aligned responsibilities progress from reading, judging, and admitting changes to directing work and resolving exceptions, then deciding system structure, consequential obligations, and strategy.",
     "native_dimensions_bp": [
       432.9779968261719,
@@ -940,7 +940,7 @@
   {
     "chapter": "5.2-inside-docables-software-factory",
     "source": "assets/f19_delegation_over_time.svg",
-    "caption": "*Weekly Commit Provenance as a Delegation Proxy.* The explicit human-or-unknown residual is about 5.5% of the window's 32,039 main commits — an upper bound on human-authored realization, since early agent commits predating the attribution convention land in the residual. Commit share is a different quantity from how much the engineer read.",
+    "caption": "*Weekly Commit Provenance as a Delegation Proxy.* The explicit human-or-unknown residual is about 5.5% of the window's 32,039 main commits \u2014 an upper bound on human-authored realization, since early agent commits predating the attribution convention land in the residual. Commit share is a different quantity from how much the engineer read.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -1074,13 +1074,13 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Seven reference engineering stacks and the common relationships among their\n    capabilities — neither a required architecture nor an adoption order",
-    "svg_description": "Seven capability boxes. Model coherence (representation stays joined to reality) sits at\n    the top and commonly relates downward to two stacks: assurance (obligations get discharged) and\n    auditable transformation (change is legible). Those two commonly relate on to observe-react (detect and\n    act), which relates on to governance conversion (useful judgment becomes capital). The arrows show relationships\n    that recurred in practice, not a floor the stacks rest on. Two further stacks — resource mediation\n    (govern contention) and context delivery (right knowledge at the point of work) — sit detached at the\n    bottom with no inbound arrow, because they are useful independently of the other stacks."
+    "svg_title": "Seven reference engineering stacks and the common relationships among their\n    capabilities \u2014 neither a required architecture nor an adoption order",
+    "svg_description": "Seven capability boxes. Model coherence (representation stays joined to reality) sits at\n    the top and commonly relates downward to two stacks: assurance (obligations get discharged) and\n    auditable transformation (change is legible). Those two commonly relate on to observe-react (detect and\n    act), which relates on to governance conversion (useful judgment becomes capital). The arrows show relationships\n    that recurred in practice, not a floor the stacks rest on. Two further stacks \u2014 resource mediation\n    (govern contention) and context delivery (right knowledge at the point of work) \u2014 sit detached at the\n    bottom with no inbound arrow, because they are useful independently of the other stacks."
   },
   {
     "chapter": "appendix-a-model-coherence-stack",
     "source": "assets/model-coherence-stack.svg",
-    "caption": "The model-coherence composition. An authored MODEL feeds two paths: consumers CONSUME it live rather than copying its facts, and where the model owns the fact it can EMIT downstream artifacts. Consumption flows into a CORRESPONDENCE check — model against world — which DERIVEs its verdict from stable identities where an independent join exists; on disagreement a GATE enforces the modeled property. Solid path: the required composition. Dashed attachment: a useful enhancement, not required for the capability.",
+    "caption": "The model-coherence composition. An authored MODEL feeds two paths: consumers CONSUME it live rather than copying its facts, and where the model owns the fact it can EMIT downstream artifacts. Consumption flows into a CORRESPONDENCE check \u2014 model against world \u2014 which DERIVEs its verdict from stable identities where an independent join exists; on disagreement a GATE enforces the modeled property. Solid path: the required composition. Dashed attachment: a useful enhancement, not required for the capability.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/model-coherence-stack.d2",
     "receipt": "book/d2-pilot/model-coherence-stack.receipt.yaml",
@@ -1093,7 +1093,7 @@
   {
     "chapter": "appendix-a-assurance-stack",
     "source": "assets/assurance-stack.svg",
-    "caption": "The assurance composition. A SPEC states the obligation; a CENSUS establishes the population it applies to; discharge fans out to the evidence each obligation deserves — TEST for examples, LINT for structure, PROVE for semantics — and all three lanes converge on COVERAGE, which joins each obligation back to its evidence so omissions show. Solid path: the required spine.",
+    "caption": "The assurance composition. A SPEC states the obligation; a CENSUS establishes the population it applies to; discharge fans out to the evidence each obligation deserves \u2014 TEST for examples, LINT for structure, PROVE for semantics \u2014 and all three lanes converge on COVERAGE, which joins each obligation back to its evidence so omissions show. Solid path: the required spine.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/assurance-stack.d2",
     "receipt": "book/d2-pilot/assurance-stack.receipt.yaml",
@@ -1101,7 +1101,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "The Assurance stack: a spec becomes a census of obligations, each discharged by\n    appropriate evidence, joined back into coverage",
-    "svg_description": "A solid load-bearing spine runs top to bottom. SPEC states the obligations. CENSUS\n    establishes what population must be discharged. The discharge move fans into three lanes — TEST for\n    examples, LINT for structure, PROVE for semantics — applied as appropriate to each obligation. The three\n    converge into COVERAGE, which joins every obligation back to its evidence so omissions become visible.\n    Every rung is load-bearing; there is no dashed enhancement in this stack. Discharge each obligation at\n    the semantic level where the property becomes legible — a placement rule folded into prose, not a node."
+    "svg_description": "A solid load-bearing spine runs top to bottom. SPEC states the obligations. CENSUS\n    establishes what population must be discharged. The discharge move fans into three lanes \u2014 TEST for\n    examples, LINT for structure, PROVE for semantics \u2014 applied as appropriate to each obligation. The three\n    converge into COVERAGE, which joins every obligation back to its evidence so omissions become visible.\n    Every rung is load-bearing; there is no dashed enhancement in this stack. Discharge each obligation at\n    the semantic level where the property becomes legible \u2014 a placement rule folded into prose, not a node."
   },
   {
     "chapter": "appendix-a-auditable-transformation-stack",
@@ -1119,7 +1119,7 @@
   {
     "chapter": "appendix-a-observe-react-stack",
     "source": "assets/observe-react-stack.svg",
-    "caption": "The observe → react composition. An operating model drives WATCH, which reads runtime state; WATCH flows to RESPOND, which recovers. That solid path is required. Two dashed attachments strengthen it where the failure class demands: BEAT adds a liveness heartbeat so a hung process reads differently from a slow one, and BLOCK adds the power to prevent unsafe progress. Solid path: the core path; dashed: enhancement. Dashed attachment: a useful enhancement, not required for the capability.",
+    "caption": "The observe \u2192 react composition. An operating model drives WATCH, which reads runtime state; WATCH flows to RESPOND, which recovers. That solid path is required. Two dashed attachments strengthen it where the failure class demands: BEAT adds a liveness heartbeat so a hung process reads differently from a slow one, and BLOCK adds the power to prevent unsafe progress. Solid path: the core path; dashed: enhancement. Dashed attachment: a useful enhancement, not required for the capability.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/observe-react-stack.d2",
     "receipt": "book/d2-pilot/observe-react-stack.receipt.yaml",
@@ -1127,7 +1127,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "The Observe-React stack: WATCH to RESPOND is the load-bearing path; heartbeats and\n    blocking are dashed enhancements",
-    "svg_description": "An operating model states expected state. The solid load-bearing path runs WATCH — which\n    observes the runtime — to RESPOND, which recovers from an observed divergence. Two enhancements attach as\n    dashed, open-arrowed strengtheners, not required for the capability. BEAT adds a liveness heartbeat\n    alongside the watch-respond path. BLOCK adds the power to prevent unsafe progress. This figure is the\n    canonical example of the shared notation: the load-bearing composition is a solid, heavy, filled-arrow\n    path; enhancements are light, dashed, open-arrow attachments that read as optional even in grayscale."
+    "svg_description": "An operating model states expected state. The solid load-bearing path runs WATCH \u2014 which\n    observes the runtime \u2014 to RESPOND, which recovers from an observed divergence. Two enhancements attach as\n    dashed, open-arrowed strengtheners, not required for the capability. BEAT adds a liveness heartbeat\n    alongside the watch-respond path. BLOCK adds the power to prevent unsafe progress. This figure is the\n    canonical example of the shared notation: the load-bearing composition is a solid, heavy, filled-arrow\n    path; enhancements are light, dashed, open-arrow attachments that read as optional even in grayscale."
   },
   {
     "chapter": "appendix-a-resource-mediation-stack",
@@ -1145,7 +1145,7 @@
   {
     "chapter": "appendix-a-governance-conversion-stack",
     "source": "assets/governance-conversion-stack.svg",
-    "caption": "The governance-conversion composition, a loop. The CONTROL MACHINERY — rules, gates, models, sensors — is inspected and queried to expose GAPS / COUPLING: where control is weak, stale, or entangled. When a failure recurs there, INTERPRET converts the failure class into a durable control, and UPDATE MACHINERY folds it in; a solid feedback edge returns to the machinery for the next iteration. The four moves form the core loop.",
+    "caption": "The governance-conversion composition, a loop. The CONTROL MACHINERY \u2014 rules, gates, models, sensors \u2014 is inspected and queried to expose GAPS / COUPLING: where control is weak, stale, or entangled. When a failure recurs there, INTERPRET converts the failure class into a durable control, and UPDATE MACHINERY folds it in; a solid feedback edge returns to the machinery for the next iteration. The four moves form the core loop.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/governance-conversion-stack.d2",
     "receipt": "book/d2-pilot/governance-conversion-stack.receipt.yaml",
@@ -1153,12 +1153,12 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "The Governance-Conversion stack: model the control machinery, find its gaps, interpret a\n    recurring failure into a durable control, update the estate, iterate",
-    "svg_description": "A solid four-move loop. CONTROL MACHINERY is the explicit model of rules, gates, models,\n    and sensors. Inspecting or querying it exposes GAP or IMPACT — where control is weak or coupled. When a\n    failure recurs, INTERPRET converts the failure class into a durable control. UPDATE ESTATE folds that\n    control back in, and a curved solid feedback returns to the control machinery for the next iteration. This\n    is a four-move loop, not six mandatory stages: rule registries, dependency graphs, and indexes are\n    possible implementations, not required steps."
+    "svg_description": "A solid four-move loop. CONTROL MACHINERY is the explicit model of rules, gates, models,\n    and sensors. Inspecting or querying it exposes GAP or IMPACT \u2014 where control is weak or coupled. When a\n    failure recurs, INTERPRET converts the failure class into a durable control. UPDATE ESTATE folds that\n    control back in, and a curved solid feedback returns to the control machinery for the next iteration. This\n    is a four-move loop, not six mandatory stages: rule registries, dependency graphs, and indexes are\n    possible implementations, not required steps."
   },
   {
     "chapter": "appendix-a-context-delivery-stack",
     "source": "assets/context-delivery-stack.svg",
-    "caption": "The context-delivery composition. Engineering knowledge — models, rules, decisions — splits into a STANDING POLICY that is always seen and a TASK SLICE retrieved as needed; both feed the actor's context, which drives the action. A dashed POINT-OF-ACTION attachment reasserts important obligations at the moment of action, and for critical decidable obligations becomes a deterministic gate rather than a reminder. Solid path: the essential composition. Dashed attachment: a useful enhancement, not required for the capability.",
+    "caption": "The context-delivery composition. Engineering knowledge \u2014 models, rules, decisions \u2014 splits into a STANDING POLICY that is always seen and a TASK SLICE retrieved as needed; both feed the actor's context, which drives the action. A dashed POINT-OF-ACTION attachment reasserts important obligations at the moment of action, and for critical decidable obligations becomes a deterministic gate rather than a reminder. Solid path: the essential composition. Dashed attachment: a useful enhancement, not required for the capability.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/context-delivery-stack.d2",
     "receipt": "book/d2-pilot/context-delivery-stack.receipt.yaml",
@@ -1166,7 +1166,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "The Context-Delivery stack: standing policy and a retrieved task slice compose into\n    actor context that reaches the action; point-of-action reinforcement is a dashed enhancement",
-    "svg_description": "Engineering knowledge — models, rules, decisions — feeds two solid load-bearing lanes.\n    STANDING POLICY supplies compact policy that is always seen. TASK SLICE retrieves task-relevant context as\n    needed. Both converge into ACTOR CONTEXT, which the actor carries into the ACTION. One enhancement attaches\n    as a dashed, open-arrowed reinforcement: POINT-OF-ACTION reminders reassert obligations where useful.\n    Context is a reasoning aid, not enforcement: critical decidable properties graduate out of briefing entirely\n    and into deterministic controls."
+    "svg_description": "Engineering knowledge \u2014 models, rules, decisions \u2014 feeds two solid load-bearing lanes.\n    STANDING POLICY supplies compact policy that is always seen. TASK SLICE retrieves task-relevant context as\n    needed. Both converge into ACTOR CONTEXT, which the actor carries into the ACTION. One enhancement attaches\n    as a dashed, open-arrowed reinforcement: POINT-OF-ACTION reminders reassert obligations where useful.\n    Context is a reasoning aid, not enforcement: critical decidable properties graduate out of briefing entirely\n    and into deterministic controls."
   },
   {
     "chapter": "appendix-a-composing-a-stack",
@@ -1179,12 +1179,12 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "From failure class to engineering stack: begin with a capability and the ways it can\n    fail, select mechanisms for the guarantees that close those failures, then keep only the load-bearing\n    composition",
-    "svg_description": "A vertical method. Begin with a CAPABILITY. Ask what makes the capability claim false,\n    which enumerates the FAILURE CLASSES. Each failure class fans out to a guarantee, and each guarantee to a\n    mechanism that provides it. The mechanisms converge into a dependency check that finds which guarantees\n    become meaningful only after another exists. That yields the LOAD-BEARING COMPOSITION — the smallest set\n    that keeps the capability claim honest — which is the ENGINEERING STACK. The transferable skill is\n    composition, not any particular mechanism."
+    "svg_description": "A vertical method. Begin with a CAPABILITY. Ask what makes the capability claim false,\n    which enumerates the FAILURE CLASSES. Each failure class fans out to a guarantee, and each guarantee to a\n    mechanism that provides it. The mechanisms converge into a dependency check that finds which guarantees\n    become meaningful only after another exists. That yields the LOAD-BEARING COMPOSITION \u2014 the smallest set\n    that keeps the capability claim honest \u2014 which is the ENGINEERING STACK. The transferable skill is\n    composition, not any particular mechanism."
   },
   {
     "chapter": "appendix-b-engineering-moves",
     "source": "assets/moves-overview-cheatsheet.svg",
-    "caption": "*Ten recurring engineering problems and the moves that address them.* The moves apply the method developed in Chapters 2–4: model knowledge people repeatedly reconstruct, enforce decidable obligations, and make recurring judgment durable when doing so is worth the cost.",
+    "caption": "*Ten recurring engineering problems and the moves that address them.* The moves apply the method developed in Chapters 2\u20134: model knowledge people repeatedly reconstruct, enforce decidable obligations, and make recurring judgment durable when doing so is worth the cost.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -1192,12 +1192,12 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Figure B.0-1: ten recurring engineering problems, each paired with the move that retires it",
-    "svg_description": "A two-column cheat sheet. The left column names a recurring engineering cost; the right\n    column names the transferable move that addresses it. Many truths disagree — make one authoritative.\n    Copies drift from authority — derive, don't copy. Model and reality diverge — check correspondence.\n    Assurance has invisible holes — derive the obligation set. Checks are too early or too late — put enforcement\n    where the property is legible. Actions evade governance — close the action surface. Rules exist but aren't\n    present at the decision — deliver knowledge where the decision occurs. Why gets lost after the change — carry\n    cause with consequence. Operators reconstruct the same procedure — externalize the judgment. Changes have\n    hidden dependents — make dependencies queryable. These are not ten additions to the method; they are recurring\n    realizations of one idea — improve the representation, enforce obligations where they are decidable, and make\n    useful judgment durable."
+    "svg_description": "A two-column cheat sheet. The left column names a recurring engineering cost; the right\n    column names the transferable move that addresses it. Many truths disagree \u2014 make one authoritative.\n    Copies drift from authority \u2014 derive, don't copy. Model and reality diverge \u2014 check correspondence.\n    Assurance has invisible holes \u2014 derive the obligation set. Checks are too early or too late \u2014 put enforcement\n    where the property is legible. Actions evade governance \u2014 close the action surface. Rules exist but aren't\n    present at the decision \u2014 deliver knowledge where the decision occurs. Why gets lost after the change \u2014 carry\n    cause with consequence. Operators reconstruct the same procedure \u2014 externalize the judgment. Changes have\n    hidden dependents \u2014 make dependencies queryable. These are not ten additions to the method; they are recurring\n    realizations of one idea \u2014 improve the representation, enforce obligations where they are decidable, and make\n    useful judgment durable."
   },
   {
     "chapter": "appendix-b-make-fact-authoritative",
     "source": "assets/c1-make-fact-authoritative.svg",
-    "caption": "*One authoritative representation.* BEFORE — copies A, B, C each feed a consumer and can drift apart, so disagreement is possible. AFTER — one authoritative representation, with A, B, C derived or queried from it, so disagreement becomes detectable or impossible.",
+    "caption": "*One authoritative representation.* BEFORE \u2014 copies A, B, C each feed a consumer and can drift apart, so disagreement is possible. AFTER \u2014 one authoritative representation, with A, B, C derived or queried from it, so disagreement becomes detectable or impossible.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/c1-make-fact-authoritative.d2",
     "receipt": "book/d2-pilot/c1-make-fact-authoritative.receipt.yaml",
@@ -1210,7 +1210,7 @@
   {
     "chapter": "appendix-b-derive-dont-copy",
     "source": "assets/c2-derive-dont-copy.svg",
-    "caption": "*Query, don't snapshot.* BAD — the model is copied into a snapshot that a check reads; the model changes, the snapshot does not. GOOD — the check queries the model directly, so the next check sees the change.",
+    "caption": "*Query, don't snapshot.* BAD \u2014 the model is copied into a snapshot that a check reads; the model changes, the snapshot does not. GOOD \u2014 the check queries the model directly, so the next check sees the change.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/c2-derive-dont-copy.d2",
     "receipt": "book/d2-pilot/c2-derive-dont-copy.receipt.yaml",
@@ -1231,7 +1231,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "C.3 Keep representation and reality in correspondence, checked in both directions",
-    "svg_description": "A model and the running system it describes, joined by two checks that run in opposite directions.\n    One check reads a modeled claim and asks whether reality still satisfies it — this catches wrong modeled facts.\n    The other check starts from reality and asks whether anything important has appeared outside the model — this\n    catches unmodeled reality. Both must run: correspondence is a two-way invariant, not a one-time claim."
+    "svg_description": "A model and the running system it describes, joined by two checks that run in opposite directions.\n    One check reads a modeled claim and asks whether reality still satisfies it \u2014 this catches wrong modeled facts.\n    The other check starts from reality and asks whether anything important has appeared outside the model \u2014 this\n    catches unmodeled reality. Both must run: correspondence is a two-way invariant, not a one-time claim."
   },
   {
     "chapter": "appendix-b-derive-the-obligation-set",
@@ -1244,7 +1244,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "C.4 Derive what must be assured: generate the obligation set from the model, then subtract existing evidence",
-    "svg_description": "A vertical flow. A model derives the set of things that must be assured — what must be tested.\n    That required set is compared against the evidence that actually exists. The comparison splits into two:\n    obligations that are covered, and obligations with no matching evidence. The gap is not measured from tests\n    written; it is the required set minus the present evidence, and each uncovered obligation becomes a finding."
+    "svg_description": "A vertical flow. A model derives the set of things that must be assured \u2014 what must be tested.\n    That required set is compared against the evidence that actually exists. The comparison splits into two:\n    obligations that are covered, and obligations with no matching evidence. The gap is not measured from tests\n    written; it is the required set minus the present evidence, and each uncovered obligation becomes a finding."
   },
   {
     "chapter": "appendix-b-put-authority-where-legible",
@@ -1257,12 +1257,12 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "C.5 Put enforcement where the property becomes legible: check at the earliest legible boundary, re-check at the last safe one",
-    "svg_description": "A timeline running from where work begins to where consequence occurs. Too early, the property is\n    not yet legible, so a check there decides nothing. At the earliest boundary that can honestly evaluate the\n    obligation, place the check. If later work can invalidate that evidence, re-establish it at the last safe\n    boundary — the last point before the point of no return. The consequence sits at the end of the line."
+    "svg_description": "A timeline running from where work begins to where consequence occurs. Too early, the property is\n    not yet legible, so a check there decides nothing. At the earliest boundary that can honestly evaluate the\n    obligation, place the check. If later work can invalidate that evidence, re-establish it at the last safe\n    boundary \u2014 the last point before the point of no return. The consequence sits at the end of the line."
   },
   {
     "chapter": "appendix-b-close-the-action-surface",
     "source": "assets/c6-close-action-surface.svg",
-    "caption": "*Open surface versus closed seam.* OPEN — an actor reaches a raw surface by many routes, including unknown ones. CLOSED — the actor passes through one seam that exposes a small set of named verbs, each able to stamp, validate, constrain, and observe. The distinction is encoded by shape, line style, and weight rather than color.",
+    "caption": "*Open surface versus closed seam.* OPEN \u2014 an actor reaches a raw surface by many routes, including unknown ones. CLOSED \u2014 the actor passes through one seam that exposes a small set of named verbs, each able to stamp, validate, constrain, and observe. The distinction is encoded by shape, line style, and weight rather than color.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/c6-close-action-surface.d2",
     "receipt": "book/d2-pilot/c6-close-action-surface.receipt.yaml",
@@ -1270,7 +1270,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "C.6 Close the action surface: replace open-ended routes with one bounded, named interface",
-    "svg_description": "On the left, an open surface: an actor reaches a consequential resource by arbitrary routes —\n    a raw surface, another raw surface, a helper, and unknown paths — drawn as scattered thin dashed arrows, so\n    governance must reason about an open-ended set of ways a change could happen. On the right, a closed surface:\n    the actor reaches the resource only through one heavy, named seam that fans into a finite set of verbs, each of\n    which can stamp provenance, validate, constrain, and observe. The two states are distinguished by shape, dash,\n    and line weight, not by colour, so the contrast survives grayscale and colour-blindness."
+    "svg_description": "On the left, an open surface: an actor reaches a consequential resource by arbitrary routes \u2014\n    a raw surface, another raw surface, a helper, and unknown paths \u2014 drawn as scattered thin dashed arrows, so\n    governance must reason about an open-ended set of ways a change could happen. On the right, a closed surface:\n    the actor reaches the resource only through one heavy, named seam that fans into a finite set of verbs, each of\n    which can stamp provenance, validate, constrain, and observe. The two states are distinguished by shape, dash,\n    and line weight, not by colour, so the contrast survives grayscale and colour-blindness."
   },
   {
     "chapter": "appendix-b-deliver-knowledge-at-decision",
@@ -1283,7 +1283,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "C.7 Deliver knowledge where the decision occurs: select the rules relevant to the work and bind them to the decision",
-    "svg_description": "A body of rules and a unit of work both feed a selection step. The rules relevant to this\n    particular work are filtered through a selection funnel and delivered into the decision, so discovery is a\n    property of the environment rather than a test of the actor's memory or search skill. The knowledge input is\n    drawn as a stacked-document shape with a dashed edge; the work input as a solid box with a solid edge; the\n    funnel is a trapezoid — the roles are legible by shape and weight, not colour."
+    "svg_description": "A body of rules and a unit of work both feed a selection step. The rules relevant to this\n    particular work are filtered through a selection funnel and delivered into the decision, so discovery is a\n    property of the environment rather than a test of the actor's memory or search skill. The knowledge input is\n    drawn as a stacked-document shape with a dashed edge; the work input as a solid box with a solid edge; the\n    funnel is a trapezoid \u2014 the roles are legible by shape and weight, not colour."
   },
   {
     "chapter": "appendix-b-carry-cause-with-consequence",
@@ -1309,7 +1309,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "C.9 Externalize recurring operational judgment: derive an operational model from the system model, then serve the operator",
-    "svg_description": "A system model carries what healthy looks like, the states a subsystem can be in, and the\n    relations among subsystems. Those feed an operational model, which splits the recurring judgment into what can\n    be generated — a procedure — and what still needs contextual reasoning — guidance. Both reach the operator.\n    Because the operational model is tied to the system model, the procedure does not drift away from the system it\n    is meant to explain."
+    "svg_description": "A system model carries what healthy looks like, the states a subsystem can be in, and the\n    relations among subsystems. Those feed an operational model, which splits the recurring judgment into what can\n    be generated \u2014 a procedure \u2014 and what still needs contextual reasoning \u2014 guidance. Both reach the operator.\n    Because the operational model is tied to the system model, the procedure does not drift away from the system it\n    is meant to explain."
   },
   {
     "chapter": "appendix-b-make-dependencies-queryable",
@@ -1322,7 +1322,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "C.10 Make hidden dependencies queryable: compute what a substrate change touches before it lands",
-    "svg_description": "A proposed change targets a substrate node. Three things depend on that node and interpret the\n    change differently: one control blocks it, another control is unaffected, and a model derives from it. Because\n    each dependent declares its assumption explicitly, the set of affected dependents — the blast radius — is a\n    query computed before the change lands, rather than a grep-and-read exercise afterward."
+    "svg_description": "A proposed change targets a substrate node. Three things depend on that node and interpret the\n    change differently: one control blocks it, another control is unaffected, and a model derives from it. Because\n    each dependent declares its assumption explicitly, the set of affected dependents \u2014 the blast radius \u2014 is a\n    query computed before the change lands, rather than a grep-and-read exercise afterward."
   },
   {
     "chapter": "appendix-models",
@@ -1334,7 +1334,7 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "The executable-model pattern — the spine every later reference figure specializes",
+    "svg_title": "The executable-model pattern \u2014 the spine every later reference figure specializes",
     "svg_description": "An engineering question selects a representation. A model box is fed from the left by\n    authored intent along a solid arrow, and from the right by derived facts along a dashed arrow. The model\n    declares or generates code, config, runtime, and artifacts, shown along a solid arrow. Those artifacts are\n    observed or re-derived back into a correspondence check, shown along a dashed arrow. The check asks whether\n    the authored and derived facts disagree. A no leaves the model advisory and report-only. A yes flows along a\n    heavy bordered enforcement arrow, crossed by a gate glyph, into a finding or gate where warranted. A shared\n    legend below fixes the vocabulary for every G figure: solid arrows are declared relations, dashed arrows are\n    derived or observed correspondence, and a heavy boundary with a gate glyph marks the only place real\n    enforcement sits. Not every model traverses every edge; a useful representation may remain advisory."
   },
   {
@@ -1347,21 +1347,21 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Structure and boundaries — authored ownership and seams joined to the observed repository tree",
+    "svg_title": "Structure and boundaries \u2014 authored ownership and seams joined to the observed repository tree",
     "svg_description": "A component catalog, the authored structure, owns a web zone and permits a seam, both shown\n    along solid arrows. The web zone reaches the worker through a sanctioned seam, a solid arrow crossed by a\n    heavy gate glyph marking the one door a boundary check guards. A second crossing, from the web zone straight\n    to a raw format library, is a forbidden direct access: a dashed arrow struck through by a red X, a crossing\n    with no sanctioned door. Beneath, the observed repository tree is reverse-mapped up into the catalog along a\n    dashed arrow, so the model answers both what directory exists and who should own it. Legend as in Figure C-1;\n    weight, dash, and glyph carry the meaning without colour."
   },
   {
     "chapter": "appendix-c-behavior-and-ownership",
     "source": "assets/appendix-g-3-behavior-ownership.svg",
-    "caption": "*Behavior plus ownership.* The lifecycle FREE → LEASED → DONE is combined with a lease that records the current owner and expiry. The ownership invariant requires exactly one valid owner while LEASED and no active owner while FREE.",
+    "caption": "*Behavior plus ownership.* The lifecycle FREE \u2192 LEASED \u2192 DONE is combined with a lease that records the current owner and expiry. The ownership invariant requires exactly one valid owner while LEASED and no active owner while FREE.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/appendix-g-3-behavior-ownership.d2",
     "receipt": "book/d2-pilot/appendix-g-3-behavior-ownership.receipt.yaml",
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Behavior plus ownership — a lifecycle with an ownership overlay that authorizes the worker",
-    "svg_description": "A behavioral state machine runs left to right: FREE, then LEASED along a solid claim arrow, then\n    DONE along a solid complete arrow. A solid expiry arrow returns LEASED to FREE. DONE is terminal: a short red\n    X marks no re-entry. Below LEASED, an ownership overlay box records lease owner and lease until, joined to the\n    state by a solid specializes arrow — the ownership overlay specializes the LEASED state; ownership is its own working class, shown here joined to behavior. From\n    the overlay, a heavy bordered authorizes-action arrow, crossed by a gate glyph, reaches the worker: this is\n    where a lease or compare-and-swap gate sits. An invariant band beneath reads LEASED implies exactly one valid\n    owner, and FREE implies no active owner. Legend as in Figure C-1; weight, dash, and glyph carry the meaning\n    without colour."
+    "svg_title": "Behavior plus ownership \u2014 a lifecycle with an ownership overlay that authorizes the worker",
+    "svg_description": "A behavioral state machine runs left to right: FREE, then LEASED along a solid claim arrow, then\n    DONE along a solid complete arrow. A solid expiry arrow returns LEASED to FREE. DONE is terminal: a short red\n    X marks no re-entry. Below LEASED, an ownership overlay box records lease owner and lease until, joined to the\n    state by a solid specializes arrow \u2014 the ownership overlay specializes the LEASED state; ownership is its own working class, shown here joined to behavior. From\n    the overlay, a heavy bordered authorizes-action arrow, crossed by a gate glyph, reaches the worker: this is\n    where a lease or compare-and-swap gate sits. An invariant band beneath reads LEASED implies exactly one valid\n    owner, and FREE implies no active owner. Legend as in Figure C-1; weight, dash, and glyph carry the meaning\n    without colour."
   },
   {
     "chapter": "appendix-c-execution-and-placement",
@@ -1373,8 +1373,8 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Stable topology, variable Host Execution Policy — the deploy graph holds; the policy varies",
-    "svg_description": "A stable engineering view runs left to right along solid arrows: web, queue, worker, storage.\n    From the worker a dashed scheduled-under arrow drops to a Host Execution Policy table, the variable overlay.\n    The table maps host profile to scheduling: elastic fans out, metered gives a bounded fan, scarce serializes.\n    No heavy boundary appears here — the figure is descriptive, and the representative rule is that load rationing\n    belongs to scheduling policy, not to the deployment topology, and no deploy edge is added per host.\n    Legend as in Figure C-1; this figure shows a representation that stays advisory, with enforcement left to Chapter 3. Weight and dash carry the meaning without colour."
+    "svg_title": "Stable topology, variable Host Execution Policy \u2014 the deploy graph holds; the policy varies",
+    "svg_description": "A stable engineering view runs left to right along solid arrows: web, queue, worker, storage.\n    From the worker a dashed scheduled-under arrow drops to a Host Execution Policy table, the variable overlay.\n    The table maps host profile to scheduling: elastic fans out, metered gives a bounded fan, scarce serializes.\n    No heavy boundary appears here \u2014 the figure is descriptive, and the representative rule is that load rationing\n    belongs to scheduling policy, not to the deployment topology, and no deploy edge is added per host.\n    Legend as in Figure C-1; this figure shows a representation that stays advisory, with enforcement left to Chapter 3. Weight and dash carry the meaning without colour."
   },
   {
     "chapter": "appendix-c-measurement",
@@ -1386,8 +1386,8 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Measurement does not imply enforcement — a number earns a gate only when evidence warrants it",
-    "svg_description": "A running system is observed along a dashed arrow into a measurement box holding latency, cost,\n    and queue depth. The measurement is compared, along a solid arrow, against a declared bound. The comparison\n    branches on whether enforcement is warranted. A no leads to a plain report-only box: the number is surfaced,\n    not enforced. A yes flows along a heavy bordered arrow, crossed by a gate glyph, into a warning or admission\n    gate — the one place enforcement sits. The lesson: represent first; add enforcement only when the evidence\n    warrants it. Legend as in Figure C-1; weight, dash, and glyph carry the meaning without colour."
+    "svg_title": "Measurement does not imply enforcement \u2014 a number earns a gate only when evidence warrants it",
+    "svg_description": "A running system is observed along a dashed arrow into a measurement box holding latency, cost,\n    and queue depth. The measurement is compared, along a solid arrow, against a declared bound. The comparison\n    branches on whether enforcement is warranted. A no leads to a plain report-only box: the number is surfaced,\n    not enforced. A yes flows along a heavy bordered arrow, crossed by a gate glyph, into a warning or admission\n    gate \u2014 the one place enforcement sits. The lesson: represent first; add enforcement only when the evidence\n    warrants it. Legend as in Figure C-1; weight, dash, and glyph carry the meaning without colour."
   },
   {
     "chapter": "appendix-c-documentation-and-provenance",
@@ -1399,8 +1399,8 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Facts before prose — the strongest documentation is generated from facts the system already knows",
-    "svg_description": "An engineering action leaves a provenance fact recording what, who, and how, along a solid arrow.\n    From that fact two solid branches descend. The left branch, validation and audit, is mechanically checkable: it\n    reaches a heavy bordered node crossed by a gate glyph, a completion gate with real enforcement. The right branch,\n    generated documentation, is solid and re-derivable; it produces a faithful human explanation. Separately, prose\n    maintained independently carries a dashed drift-risk arrow to a dashed hazard box — free prose can diverge from\n    the implementation because no machinery re-derives it. Legend as in Figure C-1; weight, dash, and glyph carry\n    the meaning without colour."
+    "svg_title": "Facts before prose \u2014 the strongest documentation is generated from facts the system already knows",
+    "svg_description": "An engineering action leaves a provenance fact recording what, who, and how, along a solid arrow.\n    From that fact two solid branches descend. The left branch, validation and audit, is mechanically checkable: it\n    reaches a heavy bordered node crossed by a gate glyph, a completion gate with real enforcement. The right branch,\n    generated documentation, is solid and re-derivable; it produces a faithful human explanation. Separately, prose\n    maintained independently carries a dashed drift-risk arrow to a dashed hazard box \u2014 free prose can diverge from\n    the implementation because no machinery re-derives it. Legend as in Figure C-1; weight, dash, and glyph carry\n    the meaning without colour."
   },
   {
     "chapter": "appendix-c-joining-views",
@@ -1412,8 +1412,8 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Composition by reference — join small views on stable identities, not one mega-model",
-    "svg_description": "A cross-model question is answered by joining small, question-specific views on stable\n    identities. A user journey, carrying goal and criticality, joins to a service or node along a dashed\n    endpoint-identity arrow. From that service, three dashed arrows fan out to sibling views: a coverage view\n    asking whether it is exercised, a test-placement view asking where it runs, and an execution-policy view\n    that plans for the host. The three sibling views then converge, along dashed arrows, on a joined view\n    labelled not a mega-model. Every join edge is dashed: these are derived correspondences across views, and no\n    fact is copied into a single stored model. No heavy boundary appears — composition is correspondence, not\n    enforcement. Legend as in Figure C-1; dash and weight carry the meaning without colour."
+    "svg_title": "Composition by reference \u2014 join small views on stable identities, not one mega-model",
+    "svg_description": "A cross-model question is answered by joining small, question-specific views on stable\n    identities. A user journey, carrying goal and criticality, joins to a service or node along a dashed\n    endpoint-identity arrow. From that service, three dashed arrows fan out to sibling views: a coverage view\n    asking whether it is exercised, a test-placement view asking where it runs, and an execution-policy view\n    that plans for the host. The three sibling views then converge, along dashed arrows, on a joined view\n    labelled not a mega-model. Every join edge is dashed: these are derived correspondences across views, and no\n    fact is copied into a single stored model. No heavy boundary appears \u2014 composition is correspondence, not\n    enforcement. Legend as in Figure C-1; dash and weight carry the meaning without colour."
   },
   {
     "chapter": "appendix-d-brownfield-progress",
@@ -1426,7 +1426,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Two independent axes of brownfield progress: representation reach crossed with enforcement reach",
-    "svg_description": "A two-by-two matrix with two independent axes. The columns are enforcement reach —\n    how much of the obligation surface is constrained, sensed, validated, or gated at a boundary —\n    running thin on the left to strong on the right. The rows are representation reach — how much of the\n    important system can be reasoned about through trustworthy externalized structure — running rich on\n    the top to thin on the bottom. The four cells name a real state rather than a maturity score. Rich\n    representation with thin enforcement: the organization understands the system, but humans still catch\n    the violations. Rich representation with strong enforcement: a rich governed surface, trustworthy\n    models and enforcement at the right boundary. Thin representation with thin enforcement: reconstruction\n    plus a human gap, little externalized structure and little enforcement, so humans carry both. Thin\n    representation with strong enforcement: direct or local alignment, where tests, sandboxes, and\n    permissions govern what they observe directly and no rich model is required. The two axes are\n    orthogonal and drawn perpendicular: modeling reach and alignment reach vary independently, so thin\n    representation with strong enforcement is a real, healthy quadrant, not a way-station toward richer\n    modeling. The cells are uniform, with no gradient toward the top-right, because the next move is the\n    highest-value gap rather than a march northeast at all costs. A green top edge marks the cells with\n    representation reach; a blue right edge marks the cells with enforcement reach."
+    "svg_description": "A two-by-two matrix with two independent axes. The columns are enforcement reach \u2014\n    how much of the obligation surface is constrained, sensed, validated, or gated at a boundary \u2014\n    running thin on the left to strong on the right. The rows are representation reach \u2014 how much of the\n    important system can be reasoned about through trustworthy externalized structure \u2014 running rich on\n    the top to thin on the bottom. The four cells name a real state rather than a maturity score. Rich\n    representation with thin enforcement: the organization understands the system, but humans still catch\n    the violations. Rich representation with strong enforcement: a rich governed surface, trustworthy\n    models and enforcement at the right boundary. Thin representation with thin enforcement: reconstruction\n    plus a human gap, little externalized structure and little enforcement, so humans carry both. Thin\n    representation with strong enforcement: direct or local alignment, where tests, sandboxes, and\n    permissions govern what they observe directly and no rich model is required. The two axes are\n    orthogonal and drawn perpendicular: modeling reach and alignment reach vary independently, so thin\n    representation with strong enforcement is a real, healthy quadrant, not a way-station toward richer\n    modeling. The cells are uniform, with no gradient toward the top-right, because the next move is the\n    highest-value gap rather than a march northeast at all costs. A green top edge marks the cells with\n    representation reach; a blue right edge marks the cells with enforcement reach."
   },
   {
     "chapter": "appendix-e-applying-the-recipe",
@@ -1439,7 +1439,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Three complementary skills acting around one governed engineering environment",
-    "svg_description": "A central box, the governed engineering environment (GEE), sits at the centre. The\n    principal loop reads first: above it, self-governance improves the environment, an arrow points down into\n    the GEE labelled \"improves\"; the GEE then hosts self-operate below it, an arrow points down into\n    self-operate labelled \"operates within\"; and a thin dashed return arrow runs up the right side from\n    self-operate back to self-governance, labelled \"evidence — reveals deficiencies,\" closing the loop so\n    that operation exposing a weakness re-enters governance. On the left, self-communicate has two edges: an\n    inward arrow into the GEE labelled \"contributes canonical documentation,\" because some explanatory\n    artifacts become durable parts of the environment, and an outward arrow down to a people node labelled\n    \"articulates the system,\" its broader function of making the system intelligible to others. The three\n    skills are complementary and their relationships to the environment differ by design."
+    "svg_description": "A central box, the governed engineering environment (GEE), sits at the centre. The\n    principal loop reads first: above it, self-governance improves the environment, an arrow points down into\n    the GEE labelled \"improves\"; the GEE then hosts self-operate below it, an arrow points down into\n    self-operate labelled \"operates within\"; and a thin dashed return arrow runs up the right side from\n    self-operate back to self-governance, labelled \"evidence \u2014 reveals deficiencies,\" closing the loop so\n    that operation exposing a weakness re-enters governance. On the left, self-communicate has two edges: an\n    inward arrow into the GEE labelled \"contributes canonical documentation,\" because some explanatory\n    artifacts become durable parts of the environment, and an outward arrow down to a people node labelled\n    \"articulates the system,\" its broader function of making the system intelligible to others. The three\n    skills are complementary and their relationships to the environment differ by design."
   },
   {
     "chapter": "appendix-f-one-product-several-surfaces",
@@ -1465,7 +1465,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Change-scoped models, degrees of freedom, and inheritance",
-    "svg_description": "A change model (ticket or issue) and longer-lived system knowledge both feed diagnosis and\n    context localization, connected by bidirectional traceability between models and code. Diagnosis establishes\n    the realization space — the choices the governing obligations leave open — within which the agent realizes the\n    change. Realization produces acceptance evidence. A recurring-lesson judgment then routes the episode either to\n    history or, through governance conversion, into durable structure that future work inherits."
+    "svg_description": "A change model (ticket or issue) and longer-lived system knowledge both feed diagnosis and\n    context localization, connected by bidirectional traceability between models and code. Diagnosis establishes\n    the realization space \u2014 the choices the governing obligations leave open \u2014 within which the agent realizes the\n    change. Realization produces acceptance evidence. A recurring-lesson judgment then routes the episode either to\n    history or, through governance conversion, into durable structure that future work inherits."
   },
   {
     "chapter": "appendix-f-operations-and-incidents",
@@ -1491,7 +1491,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Assurance across models and realization",
-    "svg_description": "An obligation becomes an assurance claim. Establishing the claim can require evidence about\n    modeled properties — architecture, behavior, data flow, access policy, invariants — about the realization —\n    implementation, tests, static analysis, runtime evidence, memory safety — or about the correspondence between\n    them, which traceability and Alignment supply. The combined evidence and argument establishes the claim."
+    "svg_description": "An obligation becomes an assurance claim. Establishing the claim can require evidence about\n    modeled properties \u2014 architecture, behavior, data flow, access policy, invariants \u2014 about the realization \u2014\n    implementation, tests, static analysis, runtime evidence, memory safety \u2014 or about the correspondence between\n    them, which traceability and Alignment supply. The combined evidence and argument establishes the claim."
   },
   {
     "chapter": "appendix-f-from-local-mage-to-the-product-gee",
@@ -1504,7 +1504,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "From local MAGE adoption to the product GEE",
-    "svg_description": "Five lifecycle surfaces — Product Discovery, Engineering and Realization, Product Management\n    and Maintenance, Operations and Incident Response, and Assurance and Compliance — are related through a band of\n    connective tissue: shared identity, relations, provenance, temporal scope, and obligations. That connective\n    tissue lets the heterogeneous models compose into connected engineering knowledge without collapsing into one\n    universal model. Autonomous reasoning works over that knowledge where semantic judgment remains necessary, and\n    Alignment carries the obligations that can responsibly be enforced; together they constitute the governed\n    engineering environment that produces the product. Experience from the product feeds back through governance\n    conversion to the connective tissue, changing the models and mechanisms future work inherits. Plain lines mark\n    relationships among representations; arrows mark flow."
+    "svg_description": "Five lifecycle surfaces \u2014 Product Discovery, Engineering and Realization, Product Management\n    and Maintenance, Operations and Incident Response, and Assurance and Compliance \u2014 are related through a band of\n    connective tissue: shared identity, relations, provenance, temporal scope, and obligations. That connective\n    tissue lets the heterogeneous models compose into connected engineering knowledge without collapsing into one\n    universal model. Autonomous reasoning works over that knowledge where semantic judgment remains necessary, and\n    Alignment carries the obligations that can responsibly be enforced; together they constitute the governed\n    engineering environment that produces the product. Experience from the product feeds back through governance\n    conversion to the connective tissue, changing the models and mechanisms future work inherits. Plain lines mark\n    relationships among representations; arrows mark flow."
   },
   {
     "chapter": "appendix-f-engineering-capital-across-time-and-space",
@@ -1522,7 +1522,7 @@
   {
     "chapter": "appendix-g-from-assistance-to-delegation",
     "source": "assets/adopting-assistance-to-delegation.svg",
-    "caption": "*From assistance to bounded delegation.* Under assistance, the worker supplies context, judgment, and acceptance directly around the agent. As work is delegated, selected responsibilities move into the environment — models carry context, evidence establishes properties, and mechanisms constrain and admit the result — and the boundary of what the agent may do on its own expands. The change is a shifting boundary, not a sequence of maturity levels.",
+    "caption": "*From assistance to bounded delegation.* Under assistance, the worker supplies context, judgment, and acceptance directly around the agent. As work is delegated, selected responsibilities move into the environment \u2014 models carry context, evidence establishes properties, and mechanisms constrain and admit the result \u2014 and the boundary of what the agent may do on its own expands. The change is a shifting boundary, not a sequence of maturity levels.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -1530,7 +1530,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "From assistance to bounded delegation: responsibilities move into the environment and the delegation boundary expands",
-    "svg_description": "Two panels. On the left, under assistance, a worker supplies context, judgment, and\n    acceptance directly to an agent, and a narrow dashed boundary marks the little the agent may do on its\n    own. A wide arrow points right: selected responsibilities move into the environment. On the right, under\n    bounded delegation, a governed environment surrounds the agent — models carry context, evidence\n    establishes properties, and mechanisms constrain and admit results — while the worker governs that\n    environment rather than each act, and a wider dashed boundary marks the expanded authority the agent may\n    exercise on its own. The change is a shifting boundary, not a sequence of maturity levels."
+    "svg_description": "Two panels. On the left, under assistance, a worker supplies context, judgment, and\n    acceptance directly to an agent, and a narrow dashed boundary marks the little the agent may do on its\n    own. A wide arrow points right: selected responsibilities move into the environment. On the right, under\n    bounded delegation, a governed environment surrounds the agent \u2014 models carry context, evidence\n    establishes properties, and mechanisms constrain and admit results \u2014 while the worker governs that\n    environment rather than each act, and a wider dashed boundary marks the expanded authority the agent may\n    exercise on its own. The change is a shifting boundary, not a sequence of maturity levels."
   },
   {
     "chapter": "appendix-g-engineering-the-environment",
@@ -1548,7 +1548,7 @@
   {
     "chapter": "appendix-g-engineering-the-environment",
     "source": "assets/adopting-figures-recap.svg",
-    "caption": "*Four figures this appendix puts to work.* Each was developed earlier in the book and is reused here at organizational scale, not reintroduced: the value of explicit engineering against feasible governability (§5.3), the governance-conversion loop (§3.4), the support-apparatus ratio, and the redistribution of engineering effort (both in Chapter 5). The appendix refers back to these rather than re-deriving them.",
+    "caption": "*Four figures this appendix puts to work.* Each was developed earlier in the book and is reused here at organizational scale, not reintroduced: the value of explicit engineering against feasible governability (\u00a75.3), the governance-conversion loop (\u00a73.4), the support-apparatus ratio, and the redistribution of engineering effort (both in Chapter 5). The appendix refers back to these rather than re-deriving them.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -1600,7 +1600,7 @@
   {
     "chapter": "appendix-field-guide",
     "source": "assets/field-guide-siemens.svg",
-    "caption": "*Siemens projected onto MAGE.* Strong evidence for rich Modeling; evidence for analysis and verification; no claim from source silence about generalized model↔code admission.",
+    "caption": "*Siemens projected onto MAGE.* Strong evidence for rich Modeling; evidence for analysis and verification; no claim from source silence about generalized model\u2194code admission.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
     "receipt": null,
@@ -1633,7 +1633,7 @@
     "generator": null,
     "data": [],
     "conversion": "PGFPlots; reconcile original historical data (do not substitute newer29week series)",
-    "svg_title": "Commits per week across the project’s history — the velocity curve",
+    "svg_title": "Commits per week across the project\u2019s history \u2014 the velocity curve",
     "svg_description": "A bar chart of commits per week over the 20-week build. Each bar is one week. The curve rises steeply as the agent fleet acquired capability, peaking through May, then dips during a hardening stretch. An inset panel reports commit size in lines of code. The shape is the argument in miniature: raw velocity is easy to buy, and the dip is where that velocity is spent making the output trustworthy rather than merely fast."
   },
   {
@@ -1646,8 +1646,8 @@
     "generator": null,
     "data": [],
     "conversion": "PGFPlots; reconcile original historical data (do not substitute newer29week series)",
-    "svg_title": "Path churn across four windows — web/ and backend/",
-    "svg_description": "A diverging bar chart of git churn on two code paths across the four\n    study windows. For each window, additions rise above a zero baseline and deletions fall\n    below it, drawn as one bar per path: web/, the Python web service and worker, in blue,\n    and backend/, the C# command-line tool and rule engine, in red. Mechanization is the\n    add-and-delete peak for both paths — backend/ alone adds 941,120 lines and deletes\n    286,378 in that window. After mechanization the deletions collapse: backend/ falls to\n    just 3,767 deleted lines at hardening, and both paths go net-additive in the later\n    windows as the built environment stabilizes the code. Absolute counts include generated\n    and vendored files, so this is a churn signal, not a count of hand-authored source."
+    "svg_title": "Path churn across four windows \u2014 web/ and backend/",
+    "svg_description": "A diverging bar chart of git churn on two code paths across the four\n    study windows. For each window, additions rise above a zero baseline and deletions fall\n    below it, drawn as one bar per path: web/, the Python web service and worker, in blue,\n    and backend/, the C# command-line tool and rule engine, in red. Mechanization is the\n    add-and-delete peak for both paths \u2014 backend/ alone adds 941,120 lines and deletes\n    286,378 in that window. After mechanization the deletions collapse: backend/ falls to\n    just 3,767 deleted lines at hardening, and both paths go net-additive in the later\n    windows as the built environment stabilizes the code. Absolute counts include generated\n    and vendored files, so this is a churn signal, not a count of hand-authored source."
   },
   {
     "chapter": "appendix-j-model-induction",
@@ -1659,7 +1659,7 @@
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
-    "svg_title": "Models can be induced from the work: the same abstraction move — repeated form to named model — runs in software, knowledge work, and CAD",
+    "svg_title": "Models can be induced from the work: the same abstraction move \u2014 repeated form to named model \u2014 runs in software, knowledge work, and CAD",
     "svg_description": "A left rail states the general move as a column of stages joined by the method that\n    carries each step: realized work; then repeated low-level forms; then, by weak detectors, retrieval,\n    and clustering, candidate regularities; then, by contextual comparison, a candidate abstraction; then, by an\n    engineering judgment that adopts and names it, an explicit model or vocabulary; then future work that reasons\n    through the concept directly. Three columns to the right instantiate the same move. In software\n    (grounded in DocAble evidence): realized code, repeated primitive forms, candidate regularities such\n    as primitive density, a candidate abstraction (a repeated semantic shape), a typed vocabulary with relations, and tools and agents\n    that reuse it. In knowledge work (a generalization, inferred): documents and records, repeated terms\n    and relations, candidate synonym clusters, a candidate abstraction (a domain distinction), a canonical term with\n    relations, and a lexicon, ontology, or schema. In mechanical CAD (a generalization, inferred):\n    drawings and assemblies, repeated geometry and constraints, a candidate pattern or component, a candidate\n    abstraction (a design regularity), a named feature or constraint model, and a reusable engineering vocabulary. The\n    agent finds repetition, compares, and proposes structure; the engineer decides which distinctions\n    matter and names the concept."
   },
   {
@@ -1689,7 +1689,7 @@
   {
     "chapter": "5.2-inside-docables-software-factory",
     "source": "assets/docable-seip-longitudinal-261109.svg",
-    "caption": "*Development activity and engineering structure over 31 weeks:* (a) reconstructed landed work commits; (b) declared models, consumers of multiple models, and registered static and dynamic verifier files; (c) recovered dispatches; (d) documented Epic completions. Shaded intervals lack retained records and do not establish zero activity. Activity and inventory counts describe the factory’s growth, not the value or correctness of its output. [short: Development activity and engineering structure]",
+    "caption": "*Development activity and engineering structure over 31 weeks:* (a) reconstructed landed work commits; (b) declared models, consumers of multiple models, and registered static and dynamic verifier files; (c) recovered dispatches; (d) documented Epic completions. Shaded intervals lack retained records and do not establish zero activity. Activity and inventory counts describe the factory\u2019s growth, not the value or correctness of its output. [short: Development activity and engineering structure]",
     "native_context": "book/latex/sources/part5/5.2-inside-docables-software-factory.tex",
     "d2_source": null,
     "receipt": "book/tikz/receipts/docable-seip-longitudinal-261109.json",
@@ -1709,7 +1709,7 @@
   {
     "chapter": "5.2-inside-docables-software-factory",
     "source": "assets/docable-seip-composition-261109.svg",
-    "caption": "*The product and its supporting apparatus:* composition at ten sampled revisions. The support ratio is apparatus divided by production: about 2.6× at week 11, 3.6× at week 21, and 3.8× at week 31. Lines between samples interpolate; the apparatus’s size establishes investment, not its return. [short: Product and supporting apparatus]",
+    "caption": "*The product and its supporting apparatus:* composition at ten sampled revisions. The support ratio is apparatus divided by production: about 2.6\u00d7 at week 11, 3.6\u00d7 at week 21, and 3.8\u00d7 at week 31. Lines between samples interpolate; the apparatus\u2019s size establishes investment, not its return. [short: Product and supporting apparatus]",
     "native_context": "book/latex/sources/part5/5.2-inside-docables-software-factory.tex",
     "d2_source": null,
     "receipt": "book/tikz/receipts/docable-seip-composition-261109.json",
@@ -1737,7 +1737,7 @@
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Substitutable reasoning, controlled mutation",
-    "svg_description": "Three equal reasoning-strategy boxes—structured pipeline, general-purpose agent, and human-directed editing—converge on a typed changeset containing target, operation, and arguments from a closed mutation vocabulary. The PDF path continues through a controlled applier that resolves targets, checks preconditions, applies supported mutations, and records outcomes; a structured document model of typed PDF objects; and a result with applied-operation provenance and independent validation. A return arrow makes the model available to all reasoning strategies for inspection. A separate dashed note says that some PDF operations still mutate directly outside the common changeset interface. Other formats have their own model implementations."
+    "svg_description": "Three equal reasoning-strategy boxes\u2014structured pipeline, general-purpose agent, and human-directed editing\u2014converge on a typed changeset containing target, operation, and arguments from a closed mutation vocabulary. The PDF path continues through a controlled applier that resolves targets, checks preconditions, applies supported mutations, and records outcomes; a structured document model of typed PDF objects; and a result with applied-operation provenance and independent validation. A return arrow makes the model available to all reasoning strategies for inspection. A separate dashed note says that some PDF operations still mutate directly outside the common changeset interface. Other formats have their own model implementations."
   },
   {
     "chapter": "5.3-evaluating-docable",
@@ -1762,7 +1762,7 @@
   {
     "chapter": "appendix-a-model-driven-deployment",
     "source": "assets/handbook-derived-iam.svg",
-    "caption": "Model-driven deployment with explicit authority boundaries. The current dependency map and environment configuration supply a grant plan; application reports each binding’s result, while cloud IAM enforces installed permissions. The typed call model remains a verified mirror checked against the map. Service-name correspondence checks a different property.",
+    "caption": "Model-driven deployment with explicit authority boundaries. The current dependency map and environment configuration supply a grant plan; application reports each binding\u2019s result, while cloud IAM enforces installed permissions. The typed call model remains a verified mirror checked against the map. Service-name correspondence checks a different property.",
     "native_context": "book/latex/sources/appendix-handbook/model-driven-deployment.tex",
     "d2_source": null,
     "receipt": "book/tikz/receipts/handbook-derived-iam.json",
@@ -1845,7 +1845,7 @@
   {
     "chapter": "appendix-a-substitutable-reasoning",
     "source": "assets/handbook-substitutable-reasoning.svg",
-    "caption": "Substitutable reasoning. Two alternative engines use a domain’s task and operation models while making different planning decisions. Model selection chooses a foundation model within an engine; controlled application and acceptance consume their own models and evidence. Type compatibility preserves the request form, not semantic quality or equivalent behavior.",
+    "caption": "Substitutable reasoning. Two alternative engines use a domain\u2019s task and operation models while making different planning decisions. Model selection chooses a foundation model within an engine; controlled application and acceptance consume their own models and evidence. Type compatibility preserves the request form, not semantic quality or equivalent behavior.",
     "native_context": "book/latex/sources/appendix-handbook/substitutable-reasoning.tex",
     "d2_source": null,
     "receipt": "book/tikz/receipts/handbook-substitutable-reasoning.json",
@@ -1922,14 +1922,14 @@
   {
     "chapter": "1.1-engineering-a-product",
     "source": "assets/engineering-activities.svg",
-    "caption": "Engineering activities and recurring evaluation. Engineering activities in a downward sequence: purpose and needs, requirements, specification, architecture, design, realization, evaluation, and product in use. A return arrow shows that discoveries reopen decisions, and a note states that evaluation accompanies the work throughout.",
+    "caption": "Engineering a product. The vertical sequence identifies logical dependencies among activities, while evaluation supplies evidence throughout the work. Findings, decisions and rationale, and evidence accumulate as engineering knowledge that informs subsequent work. Discoveries can reopen any decision; the sequence does not prescribe a development chronology.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "receipt": "book/tikz/receipts/engineering-activities.json",
     "generator": null,
     "data": [],
-    "conversion": "New author-directed conceptual figure; SVG exported from the same native TikZ geometry.",
-    "svg_title": "Engineering activities and recurring evaluation",
-    "svg_description": "Engineering activities in a downward sequence: purpose and needs, requirements, specification, architecture, design, realization, evaluation, and product in use. A return arrow shows that discoveries reopen decisions, and a note states that evaluation accompanies the work throughout.",
+    "conversion": "Native TikZ figure with paired SVG exported from its isolated PDF proof; glyph outlines preserve the identical typography.",
+    "svg_title": "Engineering a product and accumulating engineering knowledge",
+    "svg_description": "Purpose and needs, requirements, specification, architecture, design, realization, and product use have logical dependencies. Evaluation accompanies every activity. Findings, decisions and rationale, and evidence accumulate as engineering knowledge that informs subsequent work and can reopen decisions.",
     "native_source": "book/tikz/figures/engineering-activities.tex"
   },
   {
@@ -1970,5 +1970,18 @@
     "svg_title": "Traceability as explicit relationships",
     "svg_description": "Requirements A and B derive from needs and external obligations and are addressed by internal models X and Y. X links to realization elements; Y has a dashed realization link marked as a question. Evidence connects directly to claims about X and requirement B as well as to realization elements. Requirements-facing and realization-facing relationships are marked separately.",
     "native_source": "book/tikz/figures/engineering-traceability.tex"
+  },
+  {
+    "chapter": "C.3-regulation-grounded-projects",
+    "source": "assets/teaching-project.svg",
+    "caption": "Starting with an external obligation requires students to investigate engineering opportunities, justify product obligations, and develop both a product and its governed engineering environment. Evidence from development and demonstration can revise commitments or reopen their understanding of the problem.",
+    "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
+    "receipt": "book/tikz/receipts/teaching-project.json",
+    "generator": null,
+    "data": [],
+    "conversion": "Original conceptual teaching diagram, paired native TikZ and SVG coordinates. Nested engineering region and explicit feedback corridors justify manual geometry.",
+    "svg_title": "Regulation-grounded engineering projects",
+    "svg_description": "An authentic external obligation begins investigation of needs and practices, identification of engineering opportunities, and establishment of product obligations. Students develop both a product and a governed engineering environment through models, realization, evidence, evaluation, and revision. Demonstration and defense expose evidence that can revise commitments or reopen the investigation.",
+    "native_source": "book/tikz/figures/teaching-project.tex"
   }
 ]

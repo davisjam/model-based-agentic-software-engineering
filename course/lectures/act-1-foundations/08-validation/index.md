@@ -2,6 +2,11 @@
 title: Validation
 readings:
   groups:
+    - heading: Engineering foundations
+      items:
+        - cite: davis2026mage
+          locator: "§§1.2 and 1.5"
+          annotation: "{mage:1.2} and {mage:1.5} connect consequential requirements to verification and validation. Verification examines whether specified obligations hold; validation examines whether the system is suitable for its intended use. For one project claim, distinguish evidence that the implementation follows its specification from evidence that the specification addresses the stakeholder’s need."
     - heading: Review and testing in engineering practice
       items:
         - cite: winters2020

@@ -72,22 +72,21 @@ The unit turns that decision into a discipline. For every model, ask four questi
 - **Property** — what claim should become expressible over that model?
 - **Quality** — is the reduction adequate for the question, and does its representation make the intended interpretation sufficiently likely?
 
-## The Master Equation
+## Encoding and realization
 
-The Master Equation separates places where reliable delegated realization can fail.
+The encoding–realization decomposition distinguishes adequately expressing engineering intent (*E*) from fulfilling the encoded obligations (*F*), given a representation *R*. Interpretation, planning, implementation, and correction all contribute to realization.
 
-> **p<sub>R</sub> = P(E | R) · P(I | E, R) · P(L | I, E, R)**
+> **p<sub>R</sub> = P(E ∩ F | R) = P(E | R) · P(F | E, R)**
 
-The previous unit used the Master Equation to locate the engineering choices surrounding delegation. Modeling acts directly on its representation *R*: what must it preserve, what may it leave free, and how reliably can its intended meaning be encoded and recovered?
+The previous unit used this decomposition to locate the engineering choices surrounding delegation. Modeling acts directly on its representation *R*: what must it preserve, what may it leave free, and how reliably can its intended meaning be encoded and recovered?
 
 | Factor | The Modeling question |
 |---|---|
 | *R* | What purposeful reduction makes the engineering question tractable? |
 | *P(E \| R)* | Does the representation help us state the consequential intent correctly? |
-| *P(I \| E, R)* | Does it make the intended meaning sufficiently likely to be recovered? |
-| *P(L \| I, E, R)* | Given correct understanding, has enough consequential structure been preserved to support satisfactory realization while leaving irrelevant choices free? |
+| *P(F \| E, R)* | Does the representation support correct interpretation and satisfactory realization while leaving irrelevant choices free? |
 
-Modeling acts first on *R*, the term every factor conditions on. Purposeful reduction determines what the representation preserves; semantic commitment determines how much of its meaning must be reconstructed by the interpreter. Those choices propagate through the chain. The objective is not to make every factor one, but to preserve the distinctions needed for consequential reasoning while leaving irrelevant realization choices free.
+Modeling acts first on *R*, the term every factor conditions on. Purposeful reduction determines what the representation preserves; semantic commitment determines how much of its meaning must be reconstructed by the interpreter. Those choices affect both adequacy of encoding and fulfillment. The objective is not to make every factor one, but to preserve the distinctions needed for consequential reasoning while leaving irrelevant realization choices free.
 
 ## Use the engineering repertoire
 
@@ -146,9 +145,9 @@ A diagram is a representation, not a synonym for a model. The distinction lets u
 
 The forms are not interchangeable in engineering quality. A state machine may make a lifecycle constraint easier to recover than several paragraphs of prose. A typed, machine-readable relation may be interpreted more consistently by an agent than an informal convention. Two representations can express the same intended model and still differ in what a reader actually recovers.
 
-The Master Equation names this problem P(I | E, R): given the representation, how likely is the reasoner to recover the intended engineering meaning? Ambiguous names, overloaded arrows, missing semantics, and poorly chosen reductions all lower that probability.
+Interpretation contributes to P(F | E, R): given an adequate encoding, can the reasoner recover its intended engineering meaning and fulfill it? Ambiguous names, overloaded arrows, missing semantics, and poorly chosen reductions can interfere with that work. The decomposition groups interpretation with realization rather than treating its probability as independently measurable.
 
-The representation is part of the interface between engineer and agent, and delegation succeeds only if the agent interprets the model as intended. Parsimony gains a probabilistic reading too: a representation can fail by omitting a necessary distinction or by burying it among irrelevant ones. And the fourth question becomes concrete: *does the representation make the consequential interpretation sufficiently likely?* Good Modeling reduces freedom of interpretation where meaning matters while preserving freedom of realization where it does not. Alignment and Failure-Aware Engineering return to the same chain.
+The representation is part of the interface between engineer and agent, and delegation succeeds only if the agent interprets the model as intended. Parsimony gains a probabilistic reading too: a representation can fail by omitting a necessary distinction or by burying it among irrelevant ones. And the fourth question becomes concrete: *does the representation make the consequential interpretation sufficiently likely?* Good Modeling reduces freedom of interpretation where meaning matters while preserving freedom of realization where it does not. Alignment and Failure-Aware Engineering return to these questions.
 
 ## Representations carry different amounts of meaning
 

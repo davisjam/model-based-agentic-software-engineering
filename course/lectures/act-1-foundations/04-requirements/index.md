@@ -2,6 +2,11 @@
 title: Requirements
 readings:
   groups:
+    - heading: Engineering foundations
+      items:
+        - cite: davis2026mage
+          locator: "§§1.2 and 1.6"
+          annotation: "{mage:1.2} distinguishes a stakeholder need from a proposed implementation, while {mage:1.6} follows the connections between needs, decisions, and evidence. Requirements work therefore involves investigating why an obligation matters as well as writing it down. For your project, identify a stakeholder claim whose rationale could change the requirement you derive from it."
     - heading: Organized textbook treatment
       items:
         - cite: sommerville2016

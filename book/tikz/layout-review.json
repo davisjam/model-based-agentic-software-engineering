@@ -3,365 +3,59 @@
   "minimum_terminal_approach_pt": 9,
   "preferred_terminal_approach_pt": 12,
   "coverage_limits": "Filled Stealth and Latex arrowheads on straight terminal shafts into rectangular or rounded-rectangular text nodes. Curved shafts, open arrowheads and other shapes require visual review. Peer constraints are explicitly reviewed; unrelated containers are not presumed equal.",
-  "candidate_count": 149,
+  "candidate_count": 150,
   "refined_count": 69,
   "reviewed_peer_groups": 95,
   "figures": [
     {
       "source": "book/assets/book-map.svg",
       "candidate": "book/tikz/figures/book-map.tex",
-      "source_sha256": "aaec028333be524ad44cdf61478856058e8fbbf8db9d1c0cf8b260defb3a0419",
-      "baseline_candidate_sha256": "42dc83693b0be13c9750c7ec743b3d55096b66c63e756ae4af9e9c5dce41b283",
-      "candidate_sha256": "6dd3ded26aafb3aeae4d433d9e7f86b3cfc314026af52fa1c658c450a06e0fa9",
+      "source_sha256": "9e5f8c37cf72f0e498f936de92c8f056a07f1ba0e3b55269fd0082c6e923badb",
+      "candidate_sha256": "576e202d991bba02cd8e36ab1d4ab4e8ce009907954213e8e0e3aa6bf32d23a1",
       "decision": "refined",
-      "reason": "Conceptual chapter roles: Chapters 2–6 form the software-engineering case, Chapters 3–5 the methodology. Matching gray distinguishes the disciplinary framing of Chapters 1 and 8; unconnected appendices are practical companions. Compact authored size 200×467bp.",
       "reviewed_visually": true,
-      "baseline_dimensions_bp": [
-        362.00799560546875,
-        409.30499267578125
-      ],
+      "reason": "Appendix C Teaching and Learning MAGE joins Appendices A and B as an unconnected practical companion. Existing chapter geometry and type sizes remain unchanged; new row expands native height to about503bp including proof border.",
+      "validation": {
+        "date": "2026-12-07",
+        "status": "passed",
+        "proof": "book/data/local-evidence/teaching-figures-20261207/proof.pdf",
+        "proof_sha256": "1adf0a2d60da85607fec35fbdd03d310da73a45977cffcd27820c35a00d9ced4",
+        "page": 2,
+        "width_bp": 201.998,
+        "height_bp": 502.994,
+        "geometry_findings": 0,
+        "monochrome_pixels": true,
+        "unapproved_compile_diagnostics": 0,
+        "semantic_typography_checks": 30,
+        "svg_proof": "book/data/local-evidence/teaching-figures-20261207/book-map-svg-browser.png",
+        "svg_proof_sha256": "b82c61a7c1f394819c2640a8d532b580c5737096b8c7912e0df75ca59687f02b",
+        "validation_scope": "Two isolated figures only; native LuaLaTeX TeX Live 2025 with repository style and fonts, and SVG browser screenshots using the same bundled fonts. Assembled page placement is reviewed separately.",
+        "visual_review": "Inspected native PDF raster and browser SVG; all labels fit and feedback/companion grouping remains clear.",
+        "typography_audit": "book/data/local-evidence/teaching-figures-20261207/typography-audit.json",
+        "typography_audit_sha256": "e528a6c2e0064e6db9554005b8521e90d9697af54b3683551213b47096521dfc",
+        "typography_findings": 0,
+        "geometry_audit": "book/data/local-evidence/teaching-figures-20261207/geometry-audit.json",
+        "geometry_audit_sha256": "04c7dc4a96a99397bbe589c88b440632211b53b4b98a21463031a63b8c0fec91"
+      },
+      "revision_date": "2026-12-07",
+      "receipt": "book/tikz/receipts/book-map.json",
+      "previous_review": "book/data/local-evidence/teaching-figures-20261207/before/layout-review.json",
       "contracts": {},
       "page_layout": {
         "decision": "refined",
-        "reason": "Conceptual chapter roles: Chapters 2–6 form the software-engineering case, Chapters 3–5 the methodology. Matching gray distinguishes the disciplinary framing of Chapters 1 and 8; unconnected appendices are practical companions. Compact authored size 200×467bp.",
-        "after_sha256": "6dd3ded26aafb3aeae4d433d9e7f86b3cfc314026af52fa1c658c450a06e0fa9",
+        "reason": "Appendix C Teaching and Learning MAGE joins Appendices A and B as an unconnected practical companion. Existing chapter geometry and type sizes remain unchanged; new row expands native height to about503bp including proof border.",
+        "after_sha256": "576e202d991bba02cd8e36ab1d4ab4e8ce009907954213e8e0e3aa6bf32d23a1",
         "after_dimensions_bp": [
           201.998,
-          468.995
+          502.994
         ],
-        "reviewed_visually": true,
-        "validation_scope": "Isolated native figure; assembled frontmatter placement is reviewed separately."
-      },
-      "revision_history": [
-        {
-          "superseded_date": "2026-11-05",
-          "review": {
-            "source": "book/assets/book-map.svg",
-            "candidate": "book/tikz/figures/book-map.tex",
-            "source_sha256": "fa33ab525f809309b9fbec4d3b53e5291045bd783c353395c6fa37ea1e832a6e",
-            "baseline_candidate_sha256": "42dc83693b0be13c9750c7ec743b3d55096b66c63e756ae4af9e9c5dce41b283",
-            "candidate_sha256": "2f7d26bb6e3a72c5f1ab45b99574d01d6e13817cc34303cd0860f9e18a0ec96b",
-            "decision": "refined",
-            "reason": "Reduced non-text padding and spaced the vertical spine to give arrowheads clear approaches while retaining the full hierarchy. Increased the surrounding case frame padding to clear the arrow entering Chapter 2. Raise chapter labels to11pt and annotations to10pt; increase padding and rank spacing for the overview spine.",
-            "reviewed_visually": true,
-            "baseline_dimensions_bp": [
-              362.00799560546875,
-              409.30499267578125
-            ],
-            "contracts": {},
-            "validation": {
-              "proof": "latex/build/tikz/candidates.pdf",
-              "proof_sha256": "c366629433f19dc7f04474051c28ec12faea762051979b2956622ed8f20ac59f",
-              "geometry_findings": 0,
-              "checked_terminal_approaches": 633,
-              "reviewed_peer_groups": 81,
-              "semantic_typography_checks": 875,
-              "unapproved_compile_diagnostics": 0,
-              "audit_sha256": "b9786cf992f06c85ada34c4664690fcc993ab43190c43e8e2d893c7f6f9bc55e",
-              "maximum_dimensions_bp": [
-                450,
-                560
-              ],
-              "shared_tikz_style_sha256": "e5a78046a7a90d840d399785355827ac2d6a8c121b11693c494621c8e07a15ab",
-              "status": "passed",
-              "page": 1,
-              "width_bp": 362.345,
-              "height_bp": 503.79
-            },
-            "page_layout": {
-              "decision": "refined",
-              "reason": "Raise chapter labels to11pt and annotations to10pt; increase padding and rank spacing for the overview spine.",
-              "before_sha256": "17948e272f6b5d3071154963bcf4de8f6cc28d65996d6a6d1a3bfd97ba96c17f",
-              "after_sha256": "2f7d26bb6e3a72c5f1ab45b99574d01d6e13817cc34303cd0860f9e18a0ec96b",
-              "before_dimensions_bp": [
-                360.0150146484375,
-                416.65899658203125
-              ],
-              "after_dimensions_bp": [
-                362.3450012207031,
-                503.7900085449219
-              ],
-              "before_font_sizes_pt": [
-                9.0,
-                10.0
-              ],
-              "after_font_sizes_pt": [
-                10.0,
-                11.0
-              ],
-              "reviewed_visually": true
-            }
-          }
-        },
-        {
-          "superseded_date": "2026-11-05",
-          "reason": "Author removed appendix branches",
-          "review": {
-            "source": "book/assets/book-map.svg",
-            "candidate": "book/tikz/figures/book-map.tex",
-            "source_sha256": "fa33ab525f809309b9fbec4d3b53e5291045bd783c353395c6fa37ea1e832a6e",
-            "baseline_candidate_sha256": "42dc83693b0be13c9750c7ec743b3d55096b66c63e756ae4af9e9c5dce41b283",
-            "candidate_sha256": "e0e488a816536137faae76449690a4cd69bf67b5c2c87571e299139de706c522",
-            "decision": "refined",
-            "reason": "Reduced non-text padding and spaced the vertical spine to give arrowheads clear approaches while retaining the full hierarchy. Increased the surrounding case frame padding to clear the arrow entering Chapter 2. Raise chapter labels to11pt and annotations to10pt; increase padding and rank spacing for the overview spine.",
-            "reviewed_visually": true,
-            "baseline_dimensions_bp": [
-              362.00799560546875,
-              409.30499267578125
-            ],
-            "contracts": {},
-            "validation": {
-              "date": "2026-11-05",
-              "proof": "latex/build/tikz/candidates.pdf",
-              "proof_sha256": "3d55d47aa1b6f2062f779c8d7ae2c7923de2c7f1a6d694b6ecc7771a0e30b498",
-              "page": 1,
-              "width_bp": 362.345,
-              "height_bp": 503.79,
-              "unapproved_compile_diagnostics": 0,
-              "geometry_findings": 0,
-              "monochrome_pixels": true,
-              "semantic_typography_checks": 23,
-              "audit_sha256": "c8eab26c649f95dae69e3c07515211ed2eabd270cd3d5926414588764ddd6c96",
-              "typography_audit_sha256": "3b2757c983dcc086977eef58e58ed8ad036374f70f82e010c2036736afe6307e",
-              "status": "passed",
-              "visual_review": "Inspected the shaded native proof at legible size: light gray groups Chapters 2–5; chapter nodes stay white, labels and connectors remain legible."
-            },
-            "page_layout": {
-              "decision": "refined",
-              "reason": "Raise chapter labels to11pt and annotations to10pt; increase padding and rank spacing for the overview spine.",
-              "before_sha256": "17948e272f6b5d3071154963bcf4de8f6cc28d65996d6a6d1a3bfd97ba96c17f",
-              "after_sha256": "e0e488a816536137faae76449690a4cd69bf67b5c2c87571e299139de706c522",
-              "before_dimensions_bp": [
-                360.0150146484375,
-                416.65899658203125
-              ],
-              "after_dimensions_bp": [
-                362.345,
-                503.79
-              ],
-              "before_font_sizes_pt": [
-                9.0,
-                10.0
-              ],
-              "after_font_sizes_pt": [
-                10.0,
-                11.0
-              ],
-              "reviewed_visually": true
-            }
-          }
-        },
-        {
-          "superseded_date": "2026-11-20",
-          "reason": "Added appendix reference destinations",
-          "review": {
-            "source": "book/assets/book-map.svg",
-            "candidate": "book/tikz/figures/book-map.tex",
-            "source_sha256": "7348e5c194fb29c170695a0bc70838855894781cdd356d0428344ad9fe602fc8",
-            "baseline_candidate_sha256": "42dc83693b0be13c9750c7ec743b3d55096b66c63e756ae4af9e9c5dce41b283",
-            "candidate_sha256": "695ca67463d23d12794455aa3c82a83f5eb519445ffe1e9b01ff366ce50f0455",
-            "decision": "refined",
-            "reason": "Author approved black-and-white output and a compact navigation diagram on 2026-11-09: retain chapter boxes, arrows, the Chapters 2–5 enclosure, and opening/closing questions; remove descriptive subtitles. Geometry is reauthored at 10pt, without scaling.",
-            "reviewed_visually": true,
-            "baseline_dimensions_bp": [
-              362.00799560546875,
-              409.30499267578125
-            ],
-            "contracts": {},
-            "page_layout": {
-              "decision": "refined",
-              "reason": "Raise chapter labels to11pt and annotations to10pt; increase padding and rank spacing for the overview spine.",
-              "before_sha256": "17948e272f6b5d3071154963bcf4de8f6cc28d65996d6a6d1a3bfd97ba96c17f",
-              "after_sha256": "9e49edc86f2aea62d5a3292e7f21422d8c2bcb1e80d8c6aafecc2874e8f55e42",
-              "before_dimensions_bp": [
-                360.0150146484375,
-                416.65899658203125
-              ],
-              "after_dimensions_bp": [
-                253.297,
-                503.79
-              ],
-              "before_font_sizes_pt": [
-                9.0,
-                10.0
-              ],
-              "after_font_sizes_pt": [
-                10.0,
-                11.0
-              ],
-              "reviewed_visually": true
-            },
-            "revision_history": [
-              {
-                "superseded_date": "2026-11-05",
-                "review": {
-                  "source": "book/assets/book-map.svg",
-                  "candidate": "book/tikz/figures/book-map.tex",
-                  "source_sha256": "fa33ab525f809309b9fbec4d3b53e5291045bd783c353395c6fa37ea1e832a6e",
-                  "baseline_candidate_sha256": "42dc83693b0be13c9750c7ec743b3d55096b66c63e756ae4af9e9c5dce41b283",
-                  "candidate_sha256": "2f7d26bb6e3a72c5f1ab45b99574d01d6e13817cc34303cd0860f9e18a0ec96b",
-                  "decision": "refined",
-                  "reason": "Reduced non-text padding and spaced the vertical spine to give arrowheads clear approaches while retaining the full hierarchy. Increased the surrounding case frame padding to clear the arrow entering Chapter 2. Raise chapter labels to11pt and annotations to10pt; increase padding and rank spacing for the overview spine.",
-                  "reviewed_visually": true,
-                  "baseline_dimensions_bp": [
-                    362.00799560546875,
-                    409.30499267578125
-                  ],
-                  "contracts": {},
-                  "validation": {
-                    "proof": "latex/build/tikz/candidates.pdf",
-                    "proof_sha256": "c366629433f19dc7f04474051c28ec12faea762051979b2956622ed8f20ac59f",
-                    "geometry_findings": 0,
-                    "checked_terminal_approaches": 633,
-                    "reviewed_peer_groups": 81,
-                    "semantic_typography_checks": 875,
-                    "unapproved_compile_diagnostics": 0,
-                    "audit_sha256": "b9786cf992f06c85ada34c4664690fcc993ab43190c43e8e2d893c7f6f9bc55e",
-                    "maximum_dimensions_bp": [
-                      450,
-                      560
-                    ],
-                    "shared_tikz_style_sha256": "e5a78046a7a90d840d399785355827ac2d6a8c121b11693c494621c8e07a15ab",
-                    "status": "passed",
-                    "page": 1,
-                    "width_bp": 362.345,
-                    "height_bp": 503.79
-                  },
-                  "page_layout": {
-                    "decision": "refined",
-                    "reason": "Raise chapter labels to11pt and annotations to10pt; increase padding and rank spacing for the overview spine.",
-                    "before_sha256": "17948e272f6b5d3071154963bcf4de8f6cc28d65996d6a6d1a3bfd97ba96c17f",
-                    "after_sha256": "2f7d26bb6e3a72c5f1ab45b99574d01d6e13817cc34303cd0860f9e18a0ec96b",
-                    "before_dimensions_bp": [
-                      360.0150146484375,
-                      416.65899658203125
-                    ],
-                    "after_dimensions_bp": [
-                      362.3450012207031,
-                      503.7900085449219
-                    ],
-                    "before_font_sizes_pt": [
-                      9.0,
-                      10.0
-                    ],
-                    "after_font_sizes_pt": [
-                      10.0,
-                      11.0
-                    ],
-                    "reviewed_visually": true
-                  }
-                }
-              },
-              {
-                "superseded_date": "2026-11-05",
-                "reason": "Author removed appendix branches",
-                "review": {
-                  "source": "book/assets/book-map.svg",
-                  "candidate": "book/tikz/figures/book-map.tex",
-                  "source_sha256": "fa33ab525f809309b9fbec4d3b53e5291045bd783c353395c6fa37ea1e832a6e",
-                  "baseline_candidate_sha256": "42dc83693b0be13c9750c7ec743b3d55096b66c63e756ae4af9e9c5dce41b283",
-                  "candidate_sha256": "e0e488a816536137faae76449690a4cd69bf67b5c2c87571e299139de706c522",
-                  "decision": "refined",
-                  "reason": "Reduced non-text padding and spaced the vertical spine to give arrowheads clear approaches while retaining the full hierarchy. Increased the surrounding case frame padding to clear the arrow entering Chapter 2. Raise chapter labels to11pt and annotations to10pt; increase padding and rank spacing for the overview spine.",
-                  "reviewed_visually": true,
-                  "baseline_dimensions_bp": [
-                    362.00799560546875,
-                    409.30499267578125
-                  ],
-                  "contracts": {},
-                  "validation": {
-                    "date": "2026-11-05",
-                    "proof": "latex/build/tikz/candidates.pdf",
-                    "proof_sha256": "3d55d47aa1b6f2062f779c8d7ae2c7923de2c7f1a6d694b6ecc7771a0e30b498",
-                    "page": 1,
-                    "width_bp": 362.345,
-                    "height_bp": 503.79,
-                    "unapproved_compile_diagnostics": 0,
-                    "geometry_findings": 0,
-                    "monochrome_pixels": true,
-                    "semantic_typography_checks": 23,
-                    "audit_sha256": "c8eab26c649f95dae69e3c07515211ed2eabd270cd3d5926414588764ddd6c96",
-                    "typography_audit_sha256": "3b2757c983dcc086977eef58e58ed8ad036374f70f82e010c2036736afe6307e",
-                    "status": "passed",
-                    "visual_review": "Inspected the shaded native proof at legible size: light gray groups Chapters 2–5; chapter nodes stay white, labels and connectors remain legible."
-                  },
-                  "page_layout": {
-                    "decision": "refined",
-                    "reason": "Raise chapter labels to11pt and annotations to10pt; increase padding and rank spacing for the overview spine.",
-                    "before_sha256": "17948e272f6b5d3071154963bcf4de8f6cc28d65996d6a6d1a3bfd97ba96c17f",
-                    "after_sha256": "e0e488a816536137faae76449690a4cd69bf67b5c2c87571e299139de706c522",
-                    "before_dimensions_bp": [
-                      360.0150146484375,
-                      416.65899658203125
-                    ],
-                    "after_dimensions_bp": [
-                      362.345,
-                      503.79
-                    ],
-                    "before_font_sizes_pt": [
-                      9.0,
-                      10.0
-                    ],
-                    "after_font_sizes_pt": [
-                      10.0,
-                      11.0
-                    ],
-                    "reviewed_visually": true
-                  }
-                }
-              }
-            ],
-            "validation": {
-              "date": "2026-11-09",
-              "proof": "latex/build/tikz/candidates.pdf",
-              "proof_sha256": "84509075d333f94b97d16c26881301407c0fa1682f3427c03849d53c53a7eeb7",
-              "page": 1,
-              "width_bp": 192.22,
-              "height_bp": 317.967,
-              "unapproved_compile_diagnostics": 0,
-              "geometry_findings": 0,
-              "monochrome_pixels": true,
-              "semantic_typography_checks": 12,
-              "audit_sha256": "5052c26b420f01616a0d49b6e33f8187d5a67ef557abbc458d3cdfc8a3f21565",
-              "typography_audit_sha256": "534b3f7f9fb476ad288e5b25bd1ca0f1112ff7c65d9c0a6e8db8c908f7054602",
-              "status": "passed",
-              "visual_review": "Compact map at native 10pt, with legible chapter boxes, clear arrows and a shaded Chapters 2–5 enclosure; full one-page guide proof inspected."
-            }
-          }
-        },
-        {
-          "date": "2026-12-07",
-          "reason": "Frontmatter conceptual map and established-engineering context revision",
-          "previous_review": "book/data/local-evidence/frontmatter-figures-20261207/before/layout-review.json"
-        }
-      ],
-      "validation": {
-        "figure": "book-map",
-        "date": "2026-12-07",
-        "proof": "book/data/local-evidence/frontmatter-figures-20261207/proof.pdf",
-        "proof_sha256": "32f7e0f3d20797852edaa868c5b4e1f820988127615f9f6dfa38bdf7d172864a",
-        "page": 1,
-        "width_bp": 201.998,
-        "height_bp": 468.995,
-        "geometry_audit": "book/data/local-evidence/frontmatter-figures-20261207/geometry-audit.json",
-        "geometry_audit_sha256": "1c80c92435e7a48810580906ce74a577708cadb09a36175a9f807c947787c5c8",
-        "geometry_findings": 0,
-        "unapproved_compile_diagnostics": 0,
-        "text_parity_checks": 28,
-        "monochrome_pixels": true,
-        "svg_proof": "book/data/local-evidence/frontmatter-figures-20261207/book-map-svg-browser.png",
-        "svg_proof_sha256": "0ac9a4d42504bd4ddb32eae490b68cc672b6708a5f8a1302fafac54ed49ff911",
-        "status": "passed",
-        "validation_scope": "Three isolated native figures and paired SVG browser screenshots, not whole-book or page-placement validation. LuaLaTeX TeX Live2025 with repository figure style and bundled fonts; Chromium screenshots load those same fonts.",
-        "visual_review": "Authored 200×467bp. Chapter labels 9.8pt, roles9.5pt, rotated case label9pt. No appendix connectors. Inspected native and browser-rendered SVG at readable output size; no clipping, overlaps, or unclear grouping.",
-        "typography_audit": "book/data/local-evidence/frontmatter-figures-20261207/typography-audit.json",
-        "typography_audit_sha256": "5dfd1c1e148b525bd3d597f49c4f66e3e13cd0ef8ddc16860454ce37148187de",
-        "typography_findings": 0,
-        "semantic_typography_checks": 28,
-        "layout_contract_audit": "book/data/local-evidence/frontmatter-figures-20261207/contract-audit.json",
-        "layout_contract_audit_sha256": "c1aebd9b1f5a00c80b525053c61137d2113644e5b84a682304237136df9c4f3a"
-      },
-      "revision_date": "2026-12-07"
+        "after_font_sizes_pt": [
+          9,
+          9.5,
+          9.8
+        ],
+        "reviewed_visually": true
+      }
     },
     {
       "source": "book/assets/mage-method.svg",
@@ -1216,7 +910,7 @@
         "svg_proof_sha256": "85e974cd0fc8005cc0ac2d0d696b1fcabbacef7b6de5d607e06dcba2522c3bfe",
         "status": "passed",
         "validation_scope": "Three isolated native figures and paired SVG browser screenshots, not whole-book or page-placement validation. LuaLaTeX TeX Live2025 with repository figure style and bundled fonts; Chromium screenshots load those same fonts.",
-        "visual_review": "Authored410×130bp to fit three-line headings without reducing10pt type. Source Sans3 quoted correctly in SVG. Inspected native and browser-rendered SVG; headings and all six labels fit.",
+        "visual_review": "Authored410\u00d7130bp to fit three-line headings without reducing10pt type. Source Sans3 quoted correctly in SVG. Inspected native and browser-rendered SVG; headings and all six labels fit.",
         "typography_audit": "book/data/local-evidence/frontmatter-figures-20261207/typography-audit.json",
         "typography_audit_sha256": "5dfd1c1e148b525bd3d597f49c4f66e3e13cd0ef8ddc16860454ce37148187de",
         "typography_findings": 0,
@@ -1548,7 +1242,7 @@
       "baseline_candidate_sha256": "cf9df3963225b8ef5ad9da45833fb9ffe4b537798e9ddb76e82b690b61b6b10b",
       "candidate_sha256": "2eb4bcf9d585d77f9610bb46ad37fbb40cc7ab89a06bea7102b199b0f5beb365",
       "decision": "refined",
-      "reason": "Author-requested Figure2.5 compact layout: 315×228bp at authored10pt, five retained stages with every representation/property/analysis example, a separate interpretation step, and the external feedback loop. Only the final Selected obligations → Alignment (Chapter3) footer is removed; the adjacent prose/caption supplies that transition. Smaller padding and10bp interstage gaps replace the tall layout. Original SVG is synchronized with the already-approved five-stage native semantics, replacing its superseded choose-representation/forms split and alternative-branches topology. Pending author review; placement and approval handled by root.",
+      "reason": "Author-requested Figure2.5 compact layout: 315\u00d7228bp at authored10pt, five retained stages with every representation/property/analysis example, a separate interpretation step, and the external feedback loop. Only the final Selected obligations \u2192 Alignment (Chapter3) footer is removed; the adjacent prose/caption supplies that transition. Smaller padding and10bp interstage gaps replace the tall layout. Original SVG is synchronized with the already-approved five-stage native semantics, replacing its superseded choose-representation/forms split and alternative-branches topology. Pending author review; placement and approval handled by root.",
       "reviewed_visually": true,
       "baseline_dimensions_bp": [
         396.1809997558594,
@@ -1574,7 +1268,7 @@
       },
       "page_layout": {
         "decision": "refined",
-        "reason": "Author-requested Figure2.5 compact layout: 315×228bp at authored10pt, five retained stages with every representation/property/analysis example, a separate interpretation step, and the external feedback loop. Only the final Selected obligations → Alignment (Chapter3) footer is removed; the adjacent prose/caption supplies that transition. Smaller padding and10bp interstage gaps replace the tall layout. Original SVG is synchronized with the already-approved five-stage native semantics, replacing its superseded choose-representation/forms split and alternative-branches topology. Pending author review; placement and approval handled by root.",
+        "reason": "Author-requested Figure2.5 compact layout: 315\u00d7228bp at authored10pt, five retained stages with every representation/property/analysis example, a separate interpretation step, and the external feedback loop. Only the final Selected obligations \u2192 Alignment (Chapter3) footer is removed; the adjacent prose/caption supplies that transition. Smaller padding and10bp interstage gaps replace the tall layout. Original SVG is synchronized with the already-approved five-stage native semantics, replacing its superseded choose-representation/forms split and alternative-branches topology. Pending author review; placement and approval handled by root.",
         "after_sha256": "2eb4bcf9d585d77f9610bb46ad37fbb40cc7ab89a06bea7102b199b0f5beb365",
         "after_dimensions_bp": [
           314.996,
@@ -1689,7 +1383,7 @@
         },
         {
           "date": "2026-11-12",
-          "reason": "Author-requested Figure2.5 compact layout: 315×228bp at authored10pt, five retained stages with every representation/property/analysis example, a separate interpretation step, and the external feedback loop. Only the final Selected obligations → Alignment (Chapter3) footer is removed; the adjacent prose/caption supplies that transition. Smaller padding and10bp interstage gaps replace the tall layout. Original SVG is synchronized with the already-approved five-stage native semantics, replacing its superseded choose-representation/forms split and alternative-branches topology. Pending author review; placement and approval handled by root.",
+          "reason": "Author-requested Figure2.5 compact layout: 315\u00d7228bp at authored10pt, five retained stages with every representation/property/analysis example, a separate interpretation step, and the external feedback loop. Only the final Selected obligations \u2192 Alignment (Chapter3) footer is removed; the adjacent prose/caption supplies that transition. Smaller padding and10bp interstage gaps replace the tall layout. Original SVG is synchronized with the already-approved five-stage native semantics, replacing its superseded choose-representation/forms split and alternative-branches topology. Pending author review; placement and approval handled by root.",
           "previous_source_sha256": "7b67cdb78da9e361e027bbf718c7843500061857e9cd11c45508de915427844e",
           "previous_candidate_sha256": "38c325476a50e13b537961b32a459af617502803e6acfc80fe2bd7592b041a9b",
           "archive": "book/editorial/figure-2-5-compact-20261112/before/layout-review.json"
@@ -1930,7 +1624,7 @@
       },
       "page_layout": {
         "decision": "refined",
-        "reason": "The Question asks whether Web can bypass API. The Analysis tests Database reachability after removing API, as in the worked example in §2.3.1.",
+        "reason": "The Question asks whether Web can bypass API. The Analysis tests Database reachability after removing API, as in the worked example in \u00a72.3.1.",
         "after_sha256": "b204e0b403bb2accff2bb8bc752a3636bcb81a1386a0a2385a48d6a229cf7a17",
         "reviewed_visually": true,
         "after_dimensions_bp": [
@@ -2021,7 +1715,7 @@
             },
             "page_layout": {
               "decision": "refined",
-              "reason": "Replace both component forks with the explicit read-through WEB–API–CACHE–DATABASE chain, using the page height for relation labels and a separate forbidden bypass.",
+              "reason": "Replace both component forks with the explicit read-through WEB\u2013API\u2013CACHE\u2013DATABASE chain, using the page height for relation labels and a separate forbidden bypass.",
               "reviewed_visually": true
             }
           }
@@ -2114,7 +1808,7 @@
             },
             "page_layout": {
               "decision": "refined",
-              "reason": "The Question asks whether Web can bypass API. The Analysis tests Database reachability after removing API, as in the worked example in §2.3.1.",
+              "reason": "The Question asks whether Web can bypass API. The Analysis tests Database reachability after removing API, as in the worked example in \u00a72.3.1.",
               "after_sha256": "b204e0b403bb2accff2bb8bc752a3636bcb81a1386a0a2385a48d6a229cf7a17",
               "reviewed_visually": true,
               "after_dimensions_bp": [
@@ -3270,7 +2964,7 @@
         },
         {
           "date": "2026-11-17",
-          "reason": "Unowned → Owned(A,7) → Reclaimable → Owned(B,8). A callout at Owned(B,8) rejects release(A,7) and preserves the current (B,8) claim. The valid release(B,8) returns to Unowned. No rejected A7-to-B8 transition is shown.",
+          "reason": "Unowned \u2192 Owned(A,7) \u2192 Reclaimable \u2192 Owned(B,8). A callout at Owned(B,8) rejects release(A,7) and preserves the current (B,8) claim. The valid release(B,8) returns to Unowned. No rejected A7-to-B8 transition is shown.",
           "previous_review": {
             "validation": {
               "date": "2026-11-11",
@@ -3310,7 +3004,7 @@
         }
       ],
       "semantic_revision_20261117": {
-        "description": "Unowned → Owned(A,7) → Reclaimable → Owned(B,8). A callout at Owned(B,8) rejects release(A,7) and preserves the current (B,8) claim. The valid release(B,8) returns to Unowned. No rejected A7-to-B8 transition is shown.",
+        "description": "Unowned \u2192 Owned(A,7) \u2192 Reclaimable \u2192 Owned(B,8). A callout at Owned(B,8) rejects release(A,7) and preserves the current (B,8) claim. The valid release(B,8) returns to Unowned. No rejected A7-to-B8 transition is shown.",
         "proof": "book/latex/build/style-figure-proof.pdf",
         "proof_sha256": "2a5c38b751abbc23b840116af45fde154328b4df4332670732e6f370ef702fbb",
         "page": 3,
@@ -3527,7 +3221,7 @@
             },
             "page_layout": {
               "decision": "refined",
-              "reason": "Author-approved comparison compacted for side-by-side chapter placement: reduce horizontal and vertical edge lengths while retaining 10.2pt labels and all observed/declared relationships. Use the tagged book’s accessible aligned-column mechanism beside the introductory paragraph; the qualification resumes full width. Author-requested illustrative comparison using web, report service and renderer. Remove internal headline and redundant caption text. Observed web-to-renderer is a solid arrow marked with a nearby cross; the declared permission graph omits that edge entirely. Both panels include web-to-report-service; only declared policy shows report-service-to-renderer, as in the supplied reference.",
+              "reason": "Author-approved comparison compacted for side-by-side chapter placement: reduce horizontal and vertical edge lengths while retaining 10.2pt labels and all observed/declared relationships. Use the tagged book\u2019s accessible aligned-column mechanism beside the introductory paragraph; the qualification resumes full width. Author-requested illustrative comparison using web, report service and renderer. Remove internal headline and redundant caption text. Observed web-to-renderer is a solid arrow marked with a nearby cross; the declared permission graph omits that edge entirely. Both panels include web-to-report-service; only declared policy shows report-service-to-renderer, as in the supplied reference.",
               "reviewed_visually": true,
               "full_width_required": false,
               "placement": "introductory paragraph left, native figure and unchanged caption right; following paragraph full width",
@@ -3707,7 +3401,7 @@
       },
       "page_layout": {
         "decision": "refined",
-        "reason": "Lengthen the four-panel plate to show actual producer-to-result paths and separate decision/display outputs. Retain native 9.5–10.5pt prose sizes; all arrows have the required terminal clearance.",
+        "reason": "Lengthen the four-panel plate to show actual producer-to-result paths and separate decision/display outputs. Retain native 9.5\u201310.5pt prose sizes; all arrows have the required terminal clearance.",
         "before_sha256": "d99081d82a8a4762b08a595c4cfa3216a04b52ada5103276c18bc61df44f6a59",
         "after_sha256": "d819a1d37dc16e1526ea628046455a1ae585933660b8ecb0edd28e3f8656ca9c",
         "after_dimensions_bp": [
@@ -3750,12 +3444,12 @@
         "author_approval": "pending"
       },
       "previous_review_archive": "book/editorial/cutting-room-floor/20261112-modeling-substrate/review-rows.json",
-      "reason": "Author-requested service-performance traversal. Seven representations remain around a shared-identity ellipse. A heavy numbered path goes Service registry → hub → Deployment topology → hub → Measurements. Separate outward and return curves at deployment preserve the explicit shared-identity join; no deployment-to-measurement bypass exists. Thin spokes retain the four other available representations. Selected-path model names are bold; the performance question is italic. Omit the prior footer and the reference bottom legend as requested. All labels use 10pt house type.",
+      "reason": "Author-requested service-performance traversal. Seven representations remain around a shared-identity ellipse. A heavy numbered path goes Service registry \u2192 hub \u2192 Deployment topology \u2192 hub \u2192 Measurements. Separate outward and return curves at deployment preserve the explicit shared-identity join; no deployment-to-measurement bypass exists. Thin spokes retain the four other available representations. Selected-path model names are bold; the performance question is italic. Omit the prior footer and the reference bottom legend as requested. All labels use 10pt house type.",
       "reviewed_visually": true,
       "contracts": {},
       "page_layout": {
         "decision": "review candidate",
-        "reason": "Author-requested service-performance traversal. Seven representations remain around a shared-identity ellipse. A heavy numbered path goes Service registry → hub → Deployment topology → hub → Measurements. Separate outward and return curves at deployment preserve the explicit shared-identity join; no deployment-to-measurement bypass exists. Thin spokes retain the four other available representations. Selected-path model names are bold; the performance question is italic. Omit the prior footer and the reference bottom legend as requested. All labels use 10pt house type.",
+        "reason": "Author-requested service-performance traversal. Seven representations remain around a shared-identity ellipse. A heavy numbered path goes Service registry \u2192 hub \u2192 Deployment topology \u2192 hub \u2192 Measurements. Separate outward and return curves at deployment preserve the explicit shared-identity join; no deployment-to-measurement bypass exists. Thin spokes retain the four other available representations. Selected-path model names are bold; the performance question is italic. Omit the prior footer and the reference bottom legend as requested. All labels use 10pt house type.",
         "reviewed_visually": true
       }
     },
@@ -3766,7 +3460,7 @@
       "baseline_candidate_sha256": "b0a482bd2dc1a1d771b40cac04531dfb5e076f80b06b064c542b955ef2d12c47",
       "candidate_sha256": "6c56c587c6161ec6707ec35bbec40e05e77b713c0b7b426790f1ac02c055d265",
       "decision": "refined",
-      "reason": "Restore the original SVG’s two short panel labels in the native drawing and remove the redundant two-line closing prose, exactly as requested.",
+      "reason": "Restore the original SVG\u2019s two short panel labels in the native drawing and remove the redundant two-line closing prose, exactly as requested.",
       "reviewed_visually": true,
       "baseline_dimensions_bp": [
         403.5950012207031,
@@ -3959,7 +3653,7 @@
       },
       "previous_review": "book/editorial/figure-redraws-20261113/derive-generate-trace-superseded/layout-review.json",
       "contracts": {},
-      "visual_review": "Inspected native print and SVG rendered proofs at 2× and verified font faces. No text overlaps or clipping. Light implementation bands explain generated/maintained portions and do not appear on the derivation implementation. Identical graph/table model icons separate model content from authority relation. Footer repetition and embedded caption/number removed. Both sources preserve the same labels, partitioning, and curve directions.",
+      "visual_review": "Inspected native print and SVG rendered proofs at 2\u00d7 and verified font faces. No text overlaps or clipping. Light implementation bands explain generated/maintained portions and do not appear on the derivation implementation. Identical graph/table model icons separate model content from authority relation. Footer repetition and embedded caption/number removed. Both sources preserve the same labels, partitioning, and curve directions.",
       "page_layout": {
         "after_dimensions_bp": [
           449.972,
@@ -4052,7 +3746,7 @@
       "candidate_sha256": "80560be3766dcc967720147d9cccac7103b16281d669fb5ce9cc26cffbfead1e",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Compress vertical padding and inter-row gaps while preserving all labels, the four-column comparison, and authored 10–11pt type. Join the two scope annotations into single lines. Reduce drawing height from about 272bp to about 180bp so drawing and existing caption occupy at most one-third of a letter page. No content or caption deletion.",
+      "reason": "Compress vertical padding and inter-row gaps while preserving all labels, the four-column comparison, and authored 10\u201311pt type. Join the two scope annotations into single lines. Reduce drawing height from about 272bp to about 180bp so drawing and existing caption occupy at most one-third of a letter page. No content or caption deletion.",
       "validation": {
         "date": "2026-11-13",
         "proof": "latex/build/tikz/compact-branches-20261113/candidates.pdf",
@@ -4090,7 +3784,7 @@
           }
         ]
       },
-      "visual_review": "Compress vertical padding and inter-row gaps while preserving all labels, the four-column comparison, and authored 10–11pt type. Join the two scope annotations into single lines. Reduce drawing height from about 272bp to about 180bp so drawing and existing caption occupy at most one-third of a letter page. No content or caption deletion. Inspected rendered proof: clear labels and no overlaps."
+      "visual_review": "Compress vertical padding and inter-row gaps while preserving all labels, the four-column comparison, and authored 10\u201311pt type. Join the two scope annotations into single lines. Reduce drawing height from about 272bp to about 180bp so drawing and existing caption occupy at most one-third of a letter page. No content or caption deletion. Inspected rendered proof: clear labels and no overlaps."
     },
     {
       "source": "book/assets/three-relations.svg",
@@ -4180,7 +3874,7 @@
         "geometry_findings": 0,
         "svg_proof": "book/_design/drafts/ch3-compact-figures-20261124/semantic-gap-levels-svg.png"
       },
-      "visual_review": "Native and SVG proofs inspected. The author requested closer fidelity to the reference after the simplified rendering. Two obligation boxes sit above compact, explicitly named task-completion and integrated-execution boundaries and a six-event timeline. Short vertical arrows connect the checking events through those boundaries. Obligation titles are 12.5–13pt, timeline labels 11pt, and annotations 10pt. Narrower boxes and shorter gaps retain the reference hierarchy without adding height. X and Y are removed. The earlier-check brace excludes browser execution. No embedded title or caption.",
+      "visual_review": "Native and SVG proofs inspected. The author requested closer fidelity to the reference after the simplified rendering. Two obligation boxes sit above compact, explicitly named task-completion and integrated-execution boundaries and a six-event timeline. Short vertical arrows connect the checking events through those boundaries. Obligation titles are 12.5\u201313pt, timeline labels 11pt, and annotations 10pt. Narrower boxes and shorter gaps retain the reference hierarchy without adding height. X and Y are removed. The earlier-check brace excludes browser execution. No embedded title or caption.",
       "author_review": {
         "approved_date": "2026-11-13",
         "reason": "Author approved the closer reference rendering with two named boundaries, larger labels, tighter spacing, and no X/Y prefixes.",
@@ -4339,7 +4033,7 @@
               "geometry_findings": 0,
               "semantic_typography_checks": 14,
               "status": "passed",
-              "visual_review": "Native proof inspected: all three decision-input arrows are solid; footer deleted; text and role shading retained. Box padding and vertical gaps are compacted to about 378 by 354bp, with 9–10pt type.",
+              "visual_review": "Native proof inspected: all three decision-input arrows are solid; footer deleted; text and role shading retained. Box padding and vertical gaps are compacted to about 378 by 354bp, with 9\u201310pt type.",
               "scope": "Verified current native proof; author approved for publication."
             }
           }
@@ -5031,7 +4725,7 @@
           "previous": {
             "source_sha256": "d7a68818b3a2575c2a3ea2e8403e4ac8372229d09faa91aa63248ad4b12ad748",
             "candidate_sha256": "f5287474ed912abdcdd37d95a3b78ba1ff1425d4347d5cf59b8d5e18f54fb142",
-            "reason": "Review candidate addressing author feedback: distinguish numbered actions 1–4 from models M_A–M_D; restore light, progressively darker inward shading; bring each number next to its action and place the compact action list to the left of the bullseye. Remove the poorly arranged bottom annotation because its protected-region and admission claims are already explained in the unchanged caption and adjacent kernel discussion. Preserve every existing step phrase, nested-circle meaning and 10pt prose. The ellipsis is removed. A separate contextual proof uses the actual section prose and caption in the house template, with the figure beside prose at 56.5% of the text width; final chapter integration remains untested.",
+            "reason": "Review candidate addressing author feedback: distinguish numbered actions 1\u20134 from models M_A\u2013M_D; restore light, progressively darker inward shading; bring each number next to its action and place the compact action list to the left of the bullseye. Remove the poorly arranged bottom annotation because its protected-region and admission claims are already explained in the unchanged caption and adjacent kernel discussion. Preserve every existing step phrase, nested-circle meaning and 10pt prose. The ellipsis is removed. A separate contextual proof uses the actual section prose and caption in the house template, with the figure beside prose at 56.5% of the text width; final chapter integration remains untested.",
             "contracts": {},
             "validation": {
               "date": "2026-11-11",
@@ -5088,7 +4782,7 @@
             },
             "page_layout": {
               "decision": "review candidate",
-              "reason": "Review candidate addressing author feedback: distinguish numbered actions 1–4 from models M_A–M_D; restore light, progressively darker inward shading; bring each number next to its action and place the compact action list to the left of the bullseye. Remove the poorly arranged bottom annotation because its protected-region and admission claims are already explained in the unchanged caption and adjacent kernel discussion. Preserve every existing step phrase, nested-circle meaning and 10pt prose. The ellipsis is removed. A separate contextual proof uses the actual section prose and caption in the house template, with the figure beside prose at 56.5% of the text width; final chapter integration remains untested.",
+              "reason": "Review candidate addressing author feedback: distinguish numbered actions 1\u20134 from models M_A\u2013M_D; restore light, progressively darker inward shading; bring each number next to its action and place the compact action list to the left of the bullseye. Remove the poorly arranged bottom annotation because its protected-region and admission claims are already explained in the unchanged caption and adjacent kernel discussion. Preserve every existing step phrase, nested-circle meaning and 10pt prose. The ellipsis is removed. A separate contextual proof uses the actual section prose and caption in the house template, with the figure beside prose at 56.5% of the text width; final chapter integration remains untested.",
               "native_dimensions_bp": [
                 252.573,
                 212.506
@@ -5227,9 +4921,9 @@
                 {
                   "name": "page-worker peers",
                   "labels": [
-                    "Pages 1–10 worker",
-                    "Pages 11–20 worker",
-                    "Pages 21–30 worker"
+                    "Pages 1\u201310 worker",
+                    "Pages 11\u201320 worker",
+                    "Pages 21\u201330 worker"
                   ],
                   "align": [
                     "left",
@@ -5337,8 +5031,8 @@
               "geometry_audit_sha256": "75a0020edd79c16b41b1c1e6ec45f48cce378429fa5b0df4f032ddb4beed5d95",
               "typography_audit_sha256": "5b3625eef150bfa9b8027cb627a5011864bac19e721fa7d906f04dcd1a478bf0",
               "source_geometry_checks": [
-                "three equal142×546bp panels",
-                "three equal108×62bp page workers"
+                "three equal142\u00d7546bp panels",
+                "three equal108\u00d762bp page workers"
               ],
               "status": "passed"
             },
@@ -5395,8 +5089,8 @@
               "geometry_findings": 0,
               "status": "passed",
               "source_geometry_checks": [
-                "three equal142×430bp panels",
-                "three equal108×45bp page workers"
+                "three equal142\u00d7430bp panels",
+                "three equal108\u00d745bp page workers"
               ],
               "proof_sha256": "49660aa71104877005307191ffe74523e86ba4c59210f3dfdb60c03aacd20979",
               "inspection": "Visually inspected compact layout; fonts, labels, connections, and peer alignment retained."
@@ -5813,7 +5507,7 @@
       },
       "previous_review": "book/editorial/figure-redraws-20261113/discovering-models-migration-superseded/layout-review.json",
       "contracts": {},
-      "visual_review": "Native and SVG proofs inspected at print size and2×. Three partition branches have equal container widths and aligned rows; the latent concept is central. Light gray encodes only recovered model concept and stronger substrate. The loop occupies the right perimeter without crossing nodes or the small key. Whole-word labels retain9–10pt size. No internal figure heading/caption or unused connector exists.",
+      "visual_review": "Native and SVG proofs inspected at print size and2\u00d7. Three partition branches have equal container widths and aligned rows; the latent concept is central. Light gray encodes only recovered model concept and stronger substrate. The loop occupies the right perimeter without crossing nodes or the small key. Whole-word labels retain9\u201310pt size. No internal figure heading/caption or unused connector exists.",
       "page_layout": {
         "after_dimensions_bp": [
           449.97198486328125,
@@ -5880,7 +5574,7 @@
         },
         {
           "date": "2026-11-24",
-          "reason": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from344.08bp to262bp with unchanged9–10pt labels.",
+          "reason": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from344.08bp to262bp with unchanged9\u201310pt labels.",
           "previous": {
             "source_sha256": "5caa0fd2f3b9db6daae956f59d433a86d874cc2e6768c41bd8df9bb2f6df6224",
             "candidate_sha256": "ddfa535923433229760ac718963d62056bc293a2521b371016025aa506e19c10",
@@ -5904,7 +5598,7 @@
           "previous": {
             "source_sha256": "7ef06d61b037294505350a07cfaea1de77a70d0675dc5ebfadd306f7ec60ed30",
             "candidate_sha256": "ed466f739c203b60a9209796cfc0ea398ebc5d88c1acfd00f5bae37c1bef7c69",
-            "reason": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from 344.08bp to 262bp with unchanged 9–10pt labels.",
+            "reason": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from 344.08bp to 262bp with unchanged 9\u201310pt labels.",
             "validation": {
               "date": "2026-11-24",
               "proof": "book/_design/drafts/ch4-refinement-20261124/figures/discovering-models-migration.pdf",
@@ -6119,7 +5813,7 @@
       "baseline_candidate_sha256": "2512b4bc19460c5c99b2ac5eea5b7bfe78c172ffde6014b6e6a79caab432cebd",
       "candidate_sha256": "d66e73899666fd61657c222e06a879b4128cd23c10604f357135af4a58561a16",
       "decision": "refined",
-      "reason": "Author approved Figure5.2 with removal of the retrospective footer. Remove that line in both native and original SVG, crop the unused SVG footer space, and preserve the approved bare uppercase headings, July–October final row, all other wording, fonts, rows, and timeline topology. Publication approval is recorded separately by the integrating agent.",
+      "reason": "Author approved Figure5.2 with removal of the retrospective footer. Remove that line in both native and original SVG, crop the unused SVG footer space, and preserve the approved bare uppercase headings, July\u2013October final row, all other wording, fonts, rows, and timeline topology. Publication approval is recorded separately by the integrating agent.",
       "reviewed_visually": true,
       "baseline_dimensions_bp": [
         390.25799560546875,
@@ -6149,7 +5843,7 @@
       },
       "page_layout": {
         "decision": "refined",
-        "reason": "Author approved Figure5.2 with removal of the retrospective footer. Remove that line in both native and original SVG, crop the unused SVG footer space, and preserve the approved bare uppercase headings, July–October final row, all other wording, fonts, rows, and timeline topology. Publication approval is recorded separately by the integrating agent.",
+        "reason": "Author approved Figure5.2 with removal of the retrospective footer. Remove that line in both native and original SVG, crop the unused SVG footer space, and preserve the approved bare uppercase headings, July\u2013October final row, all other wording, fonts, rows, and timeline topology. Publication approval is recorded separately by the integrating agent.",
         "after_sha256": "d66e73899666fd61657c222e06a879b4128cd23c10604f357135af4a58561a16",
         "after_dimensions_bp": [
           394.922,
@@ -6163,7 +5857,7 @@
       "revision_history": [
         {
           "date": "2026-11-11",
-          "reason": "Author-requested Figure5.2 revision: replace boxed column headings with bare ALL-CAPS STAGE / DATES, PRESSURE, and CONSEQUENCE above one horizontal rule; extend the final row from July–September to July–October. All other words, row positions, emphasis, and timeline topology are unchanged. SVG is hand-authored with no generator; its visible date and accessible description are updated. Pending author review.",
+          "reason": "Author-requested Figure5.2 revision: replace boxed column headings with bare ALL-CAPS STAGE / DATES, PRESSURE, and CONSEQUENCE above one horizontal rule; extend the final row from July\u2013September to July\u2013October. All other words, row positions, emphasis, and timeline topology are unchanged. SVG is hand-authored with no generator; its visible date and accessible description are updated. Pending author review.",
           "previous": {
             "source": "book/assets/build-stages-timeline.svg",
             "candidate": "book/tikz/figures/build-stages-timeline.tex",
@@ -6223,7 +5917,7 @@
         },
         {
           "date": "2026-11-11",
-          "reason": "Author approved Figure5.2 with removal of the retrospective footer. Remove that line in both native and original SVG, crop the unused SVG footer space, and preserve the approved bare uppercase headings, July–October final row, all other wording, fonts, rows, and timeline topology. Publication approval is recorded separately by the integrating agent.",
+          "reason": "Author approved Figure5.2 with removal of the retrospective footer. Remove that line in both native and original SVG, crop the unused SVG footer space, and preserve the approved bare uppercase headings, July\u2013October final row, all other wording, fonts, rows, and timeline topology. Publication approval is recorded separately by the integrating agent.",
           "previous": {
             "source": "book/assets/build-stages-timeline.svg",
             "candidate": "book/tikz/figures/build-stages-timeline.tex",
@@ -6231,7 +5925,7 @@
             "baseline_candidate_sha256": "2512b4bc19460c5c99b2ac5eea5b7bfe78c172ffde6014b6e6a79caab432cebd",
             "candidate_sha256": "7cfe102b4e0b7744a823b902d06d028234736a87af80c6cd54c4d78893bdf224",
             "decision": "refined",
-            "reason": "Author-requested Figure5.2 revision: replace boxed column headings with bare ALL-CAPS STAGE / DATES, PRESSURE, and CONSEQUENCE above one horizontal rule; extend the final row from July–September to July–October. All other words, row positions, emphasis, and timeline topology are unchanged. SVG is hand-authored with no generator; its visible date and accessible description are updated. Pending author review.",
+            "reason": "Author-requested Figure5.2 revision: replace boxed column headings with bare ALL-CAPS STAGE / DATES, PRESSURE, and CONSEQUENCE above one horizontal rule; extend the final row from July\u2013September to July\u2013October. All other words, row positions, emphasis, and timeline topology are unchanged. SVG is hand-authored with no generator; its visible date and accessible description are updated. Pending author review.",
             "reviewed_visually": true,
             "baseline_dimensions_bp": [
               390.25799560546875,
@@ -6261,7 +5955,7 @@
             },
             "page_layout": {
               "decision": "refined",
-              "reason": "Author-requested Figure5.2 revision: replace boxed column headings with bare ALL-CAPS STAGE / DATES, PRESSURE, and CONSEQUENCE above one horizontal rule; extend the final row from July–September to July–October. All other words, row positions, emphasis, and timeline topology are unchanged. SVG is hand-authored with no generator; its visible date and accessible description are updated. Pending author review.",
+              "reason": "Author-requested Figure5.2 revision: replace boxed column headings with bare ALL-CAPS STAGE / DATES, PRESSURE, and CONSEQUENCE above one horizontal rule; extend the final row from July\u2013September to July\u2013October. All other words, row positions, emphasis, and timeline topology are unchanged. SVG is hand-authored with no generator; its visible date and accessible description are updated. Pending author review.",
               "after_sha256": "7cfe102b4e0b7744a823b902d06d028234736a87af80c6cd54c4d78893bdf224",
               "after_dimensions_bp": [
                 394.922,
@@ -7103,7 +6797,7 @@
         ],
         "terminal_exceptions": []
       },
-      "visual_review": "Native and SVG proofs inspected at print size and2×. The route requiring reconstruction is shown on the left; the already-decidable route bypasses Modeling on the right. Both enter a common Alignment stage before the vertical test/gate/result sequence. The side annotation explains the frontier without decorative arrows. Removed old parallel-rank contracts, which encoded the topology being corrected, and checked new left/right alignment and equal dimensions of Sensors and Validators and Gate. No clipped or overlapping text.",
+      "visual_review": "Native and SVG proofs inspected at print size and2\u00d7. The route requiring reconstruction is shown on the left; the already-decidable route bypasses Modeling on the right. Both enter a common Alignment stage before the vertical test/gate/result sequence. The side annotation explains the frontier without decorative arrows. Removed old parallel-rank contracts, which encoded the topology being corrected, and checked new left/right alignment and equal dimensions of Sensors and Validators and Gate. No clipped or overlapping text.",
       "page_layout": {
         "after_dimensions_bp": [
           409.973,
@@ -7858,7 +7552,7 @@
             "name": "parallel rank 2",
             "labels": [
               "B.2 copies drift from authority",
-              "DERIVE; DON’T COPY"
+              "DERIVE; DON\u2019T COPY"
             ],
             "align": [
               "top",
@@ -7922,7 +7616,7 @@
           {
             "name": "parallel rank 7",
             "labels": [
-              "B.7 rules exist but aren’t present",
+              "B.7 rules exist but aren\u2019t present",
               "DELIVER KNOWLEDGE AT DECISION"
             ],
             "align": [
@@ -8659,7 +8353,7 @@
           {
             "name": "parallel rank 1",
             "labels": [
-              "advisory · report-only informs the engineer",
+              "advisory \u00b7 report-only informs the engineer",
               "finding / gate CHECKED where warranted"
             ],
             "align": [
@@ -9355,8 +9049,8 @@
           {
             "name": "parallel rank 1",
             "labels": [
-              "CHANGE MODEL ticket / issue observation · intent",
-              "SYSTEM KNOWLEDGE architecture · behavior · ownership contracts · dependencies"
+              "CHANGE MODEL ticket / issue observation \u00b7 intent",
+              "SYSTEM KNOWLEDGE architecture \u00b7 behavior \u00b7 ownership contracts \u00b7 dependencies"
             ],
             "align": [
               "top",
@@ -9369,7 +9063,7 @@
             "name": "parallel rank 2",
             "labels": [
               "history",
-              "DURABLE STRUCTURE model · test · constraint validator · architecture · design"
+              "DURABLE STRUCTURE model \u00b7 test \u00b7 constraint validator \u00b7 architecture \u00b7 design"
             ],
             "align": [
               "top",
@@ -9456,7 +9150,7 @@
             "name": "parallel rank 2",
             "labels": [
               "UPDATED MODEL",
-              "DURABLE MECHANISM invariant · validator · test constraint · policy · gate"
+              "DURABLE MECHANISM invariant \u00b7 validator \u00b7 test constraint \u00b7 policy \u00b7 gate"
             ],
             "align": [
               "top",
@@ -9527,8 +9221,8 @@
           {
             "name": "parallel rank 1",
             "labels": [
-              "MODEL EVIDENCE architecture · behavior data flow · access policy invariants",
-              "REALIZATION EVIDENCE implementation · tests static analysis · runtime evidence memory safety"
+              "MODEL EVIDENCE architecture \u00b7 behavior data flow \u00b7 access policy invariants",
+              "REALIZATION EVIDENCE implementation \u00b7 tests static analysis \u00b7 runtime evidence memory safety"
             ],
             "align": [
               "top",
@@ -9626,8 +9320,8 @@
           {
             "name": "parallel rank 3",
             "labels": [
-              "AUTONOMOUS REASONING reconstruction · synthesis novel judgment · open choices",
-              "ALIGNMENT constraints · validators permissions · gates"
+              "AUTONOMOUS REASONING reconstruction \u00b7 synthesis novel judgment \u00b7 open choices",
+              "ALIGNMENT constraints \u00b7 validators permissions \u00b7 gates"
             ],
             "align": [
               "top",
@@ -10357,7 +10051,7 @@
             "name": "parallel rank 1",
             "labels": [
               "realized work",
-              "realized code repos · diffs · PRs",
+              "realized code repos \u00b7 diffs \u00b7 PRs",
               "documents records / notes conversations",
               "drawings assemblies geometry"
             ],
@@ -10372,7 +10066,7 @@
             "name": "parallel rank 2",
             "labels": [
               "repeated low-level forms",
-              "primitive forms dict.Put raw argv · loops",
+              "primitive forms dict.Put raw argv \u00b7 loops",
               "terms / relations phrases entity patterns",
               "geometry constraints parameter bundles"
             ],
@@ -10417,7 +10111,7 @@
             "name": "parallel rank 5",
             "labels": [
               "explicit model / vocabulary",
-              "typed vocabulary and relations PdfModel · JobId",
+              "typed vocabulary and relations PdfModel \u00b7 JobId",
               "canonical term and relations the agreed name",
               "named feature constraint model interface"
             ],
@@ -10433,7 +10127,7 @@
             "labels": [
               "future work uses the concept",
               "tools search / check agents reuse",
-              "lexicon · ontology · schema",
+              "lexicon \u00b7 ontology \u00b7 schema",
               "reusable engineering vocabulary"
             ],
             "align": [
@@ -11013,7 +10707,7 @@
           }
         ]
       },
-      "visual_review": "Both native and live-text SVG proofs inspected at print size and 2×. Three left-hand row labels organize the workflow, context-selection mechanisms, and resource container. The admission gate is a diamond before implementation, admitting the discovery-evidence initial commit. Gate text remains at 9–10 pt without scaling; the taller diamond fits in otherwise empty space. The refined-context box was widened slightly to retain label padding. No caption or figure number is embedded. The gate explicitly precedes implementation, as specified by the author’s bootstrap workflow.",
+      "visual_review": "Both native and live-text SVG proofs inspected at print size and 2\u00d7. Three left-hand row labels organize the workflow, context-selection mechanisms, and resource container. The admission gate is a diamond before implementation, admitting the discovery-evidence initial commit. Gate text remains at 9\u201310 pt without scaling; the taller diamond fits in otherwise empty space. The refined-context box was widened slightly to retain label padding. No caption or figure number is embedded. The gate explicitly precedes implementation, as specified by the author\u2019s bootstrap workflow.",
       "page_layout": {
         "after_dimensions_bp": [
           445.047,
@@ -11036,13 +10730,13 @@
       "candidate_sha256": "df5280208a6fca17887a4f01e124a5277c5348fa19fe3a55cd4abc78f4d16fd9",
       "baseline_candidate_sha256": null,
       "decision": "refined",
-      "reason": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only.",
+      "reason": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32\u201339 remain unreviewed. The final week contains December 3\u20136 only.",
       "reviewed_visually": true,
       "contracts": {},
       "revision_history": [
         {
           "date": "2026-11-11",
-          "reason": "Author-requested Figure5.3 clarification: both shaded periods now say No records; Multi-model becomes Consumers of ≥2 models. The four-item legend uses one column so the longer label fits at the existing 10pt size. The evidence-ledger definition confirms distinct registered consumers of at least two models. All coordinates, data, line styles, and panel geometry are unchanged. Pending author review.",
+          "reason": "Author-requested Figure5.3 clarification: both shaded periods now say No records; Multi-model becomes Consumers of \u22652 models. The four-item legend uses one column so the longer label fits at the existing 10pt size. The evidence-ledger definition confirms distinct registered consumers of at least two models. All coordinates, data, line styles, and panel geometry are unchanged. Pending author review.",
           "previous": {
             "source": "book/assets/docable-seip-longitudinal-261109.svg",
             "candidate": "book/tikz/figures/docable-seip-longitudinal-261109.tex",
@@ -11071,7 +10765,7 @@
       ],
       "page_layout": {
         "decision": "refined",
-        "reason": "Author-requested Figure5.3 clarification: both shaded periods now say No records; Multi-model becomes Consumers of ≥2 models. The four-item legend uses one column so the longer label fits at the existing 10pt size. The evidence-ledger definition confirms distinct registered consumers of at least two models. All coordinates, data, line styles, and panel geometry are unchanged. Pending author review.",
+        "reason": "Author-requested Figure5.3 clarification: both shaded periods now say No records; Multi-model becomes Consumers of \u22652 models. The four-item legend uses one column so the longer label fits at the existing 10pt size. The evidence-ledger definition confirms distinct registered consumers of at least two models. All coordinates, data, line styles, and panel geometry are unchanged. Pending author review.",
         "after_sha256": "02fa9340bc2d58880ff9a8a0b595aeb624e13cababe3cfb40b7343b5f161966b",
         "after_dimensions_bp": [
           393.323,
@@ -11156,7 +10850,7 @@
       "candidate_sha256": "77c948b5433f11442e1016ced8c8fad6ad8038aa53e98773f7fee2eb6134868e",
       "baseline_candidate_sha256": null,
       "decision": "refined",
-      "reason": "Improve the four-panel comparison at printed size without changing the data or estimands. Increase paired-bar thickness and border weight; give Human bars black hatching and DocAble bars dark solid fill. Prefix every comparison value with H or D so zero-length bars remain attributable. Panel (d) has a strong zero divider, signed gain labels and nonzero loss counts, with explicit Losses ← 0 → Gains directions. Preserve undefined XLSX reduction, unequal checker denominators, semantic counts 20/41/1, the ±1 parity band, and document–criterion rather than unique-defect counts. Retain all four panels and original/native comparison versions.",
+      "reason": "Improve the four-panel comparison at printed size without changing the data or estimands. Increase paired-bar thickness and border weight; give Human bars black hatching and DocAble bars dark solid fill. Prefix every comparison value with H or D so zero-length bars remain attributable. Panel (d) has a strong zero divider, signed gain labels and nonzero loss counts, with explicit Losses \u2190 0 \u2192 Gains directions. Preserve undefined XLSX reduction, unequal checker denominators, semantic counts 20/41/1, the \u00b11 parity band, and document\u2013criterion rather than unique-defect counts. Retain all four panels and original/native comparison versions.",
       "reviewed_visually": true,
       "contracts": {},
       "validation": {
@@ -11214,7 +10908,7 @@
       ],
       "page_layout": {
         "decision": "review candidate",
-        "reason": "Improve the four-panel comparison at printed size without changing the data or estimands. Increase paired-bar thickness and border weight; give Human bars black hatching and DocAble bars dark solid fill. Prefix every comparison value with H or D so zero-length bars remain attributable. Panel (d) has a strong zero divider, signed gain labels and nonzero loss counts, with explicit Losses ← 0 → Gains directions. Preserve undefined XLSX reduction, unequal checker denominators, semantic counts 20/41/1, the ±1 parity band, and document–criterion rather than unique-defect counts. Retain all four panels and original/native comparison versions.",
+        "reason": "Improve the four-panel comparison at printed size without changing the data or estimands. Increase paired-bar thickness and border weight; give Human bars black hatching and DocAble bars dark solid fill. Prefix every comparison value with H or D so zero-length bars remain attributable. Panel (d) has a strong zero divider, signed gain labels and nonzero loss counts, with explicit Losses \u2190 0 \u2192 Gains directions. Preserve undefined XLSX reduction, unequal checker denominators, semantic counts 20/41/1, the \u00b11 parity band, and document\u2013criterion rather than unique-defect counts. Retain all four panels and original/native comparison versions.",
         "reviewed_visually": true
       }
     },
@@ -11224,7 +10918,7 @@
       "source_sha256": "bd2fa0afda20e3f7eddd79b53b9d98cf116efb4e68dfb9fa171630f4ec5fa9c5",
       "candidate_sha256": "81910fc3436068a29ce9c20823db5edb6b4082acbba507c233d8c3e59359b5c5",
       "decision": "new",
-      "reason": "Three peer alternatives converge on a compact vertical PDF editing path. Explicit source geometry maintains 9.5–10.5 pt type and generous arrow approaches without scaling.",
+      "reason": "Three peer alternatives converge on a compact vertical PDF editing path. Explicit source geometry maintains 9.5\u201310.5 pt type and generous arrow approaches without scaling.",
       "reviewed_visually": true,
       "baseline_dimensions_bp": null,
       "contracts": {
@@ -11343,7 +11037,7 @@
           "Tests and model checks",
           "6",
           "Later work inherits the control",
-          "Constraint · sensor · gate"
+          "Constraint \u00b7 sensor \u00b7 gate"
         ],
         "bw_encoding": "Small light-gray circles mark the six stages. The explanatory text has no outer containers.",
         "redesign": "No stack of large empty boxes: a narrow spine keeps the method readable at 11 pt and reserves the caption for its claim.",
@@ -11631,14 +11325,14 @@
               "candidate_style": "bold"
             },
             {
-              "source_text": "Constraint · sensor · gate",
+              "source_text": "Constraint \u00b7 sensor \u00b7 gate",
               "source_style": {
                 "font-size": "10.5",
                 "font-weight": "400",
                 "font-style": "normal"
               },
               "semantic_role": "contents or supporting activity",
-              "candidate_text": "Constraint · sensor · gate",
+              "candidate_text": "Constraint \u00b7 sensor \u00b7 gate",
               "candidate_style": "regular"
             }
           ],
@@ -11729,7 +11423,7 @@
               "italic": false
             },
             {
-              "text": "Constraint · sensor · gate",
+              "text": "Constraint \u00b7 sensor \u00b7 gate",
               "bold": false,
               "italic": false
             }
@@ -11939,7 +11633,7 @@
         },
         {
           "date": "2026-12-06",
-          "reason": "Review synchronized with chapter renumbering: headings now §5.1–§5.4.",
+          "reason": "Review synchronized with chapter renumbering: headings now \u00a75.1\u2013\u00a75.4.",
           "previous": {
             "source_sha256": "df9dc852fdb4daa8aafc2f0edf800355290b995edb4554d5140f9645269d752b",
             "candidate_sha256": "7facbe391aa4d0c112c74eeb1c1fa2b3c90d8fe9b7b11e444b9b4c72434f829f",
@@ -12060,7 +11754,7 @@
             "candidate_sha256": "4101e73790c7bdd494fe0f08538523c4f2cf79fee33ff618364a09a51b39b7fd",
             "decision": "new",
             "reviewed_visually": true,
-            "reason": "Three parallel uses share an engineering model. Model analysis terminates in model evidence; implementation and derived checks feed implementation evaluation and a distinct evidence result. A separate semantic-commitment strip explicitly applies to all three uses, avoiding a maturity ladder. Readable10pt text and short bullet labels replace the reference image’s miniature paragraphs.",
+            "reason": "Three parallel uses share an engineering model. Model analysis terminates in model evidence; implementation and derived checks feed implementation evaluation and a distinct evidence result. A separate semantic-commitment strip explicitly applies to all three uses, avoiding a maturity ladder. Readable10pt text and short bullet labels replace the reference image\u2019s miniature paragraphs.",
             "validation": {
               "date": "2026-11-24",
               "proof": "book/_design/drafts/ch3-mechanization-20261124/proof.pdf",
@@ -12108,12 +11802,28 @@
     {
       "source": "book/assets/engineering-activities.svg",
       "candidate": "book/tikz/figures/engineering-activities.tex",
-      "source_sha256": "c685693acbb45d46dac1ea538fd883d080133640476a2139df4ebc787c7ef0e7",
-      "candidate_sha256": "2e4726ed2f6de4bd0e539eb522b9b642b439cfa38d2ddd4e89811e2c84ca946e",
-      "decision": "new",
+      "source_sha256": "19be0437641ba8b0c7f76b1755dca29833436129e66e466616528931756bba33",
+      "candidate_sha256": "11b1cd9656ef1ad3dd11f20b92fd98ca7e8661e50c3aec7de7e97b5ad26b00ff",
+      "decision": "revised",
       "reviewed_visually": true,
-      "reason": "Purpose, requirements, specification, architecture, design, realization, and product use form a sequence of engineering activities. Evaluation and evidence accompany every activity in a parallel band. Discoveries can reopen earlier decisions.",
-      "contracts": {}
+      "reason": "Seven activities retain their logical dependencies and parallel evaluation links. Evaluation feeds a new engineering-knowledge band; its return link reopens work. The diagram does not prescribe a phase chronology.",
+      "contracts": {},
+      "validation": {
+        "date": "2026-12-07",
+        "status": "passed",
+        "proof": "book/data/local-evidence/engineering-activities-20261207/proof.pdf",
+        "proof_sha256": "03b645edfd4edd4055f92efefa03888827a70e9ae1046c753627da4e9215b3ed",
+        "page": 1,
+        "width_bp": 341.186,
+        "height_bp": 237.976,
+        "minimum_prose_font_pt": 8.97,
+        "geometry_findings": 0,
+        "typography_findings": 0,
+        "semantic_typography_checks": 7,
+        "monochrome_pixels": true,
+        "reviewed_visually": true,
+        "scope": "Isolated native LuaLaTeX proof and SVG browser rendering; assembled publication placement remains an integration check."
+      }
     },
     {
       "source": "book/assets/engineering-determination.svg",
@@ -12203,6 +11913,53 @@
       "contracts": {
         "peer_groups": [],
         "terminal_exceptions": []
+      }
+    },
+    {
+      "source": "book/assets/teaching-project.svg",
+      "candidate": "book/tikz/figures/teaching-project.tex",
+      "source_sha256": "9da3abcb3252f73fc30417b1404418af4b1b7336dc1ad59c4064a0458b806f83",
+      "candidate_sha256": "b77e671884845fa58f3d2a89f6868c62018f676ce09fc62b71af3477a90a6266",
+      "decision": "new",
+      "reviewed_visually": true,
+      "reason": "A regulation-grounded project begins upstream of a supplied specification. Nested Product and Governed engineering environment boxes show the shared engineering undertaking; two feedback paths make reconsideration explicit.",
+      "validation": {
+        "date": "2026-12-07",
+        "status": "passed",
+        "proof": "book/data/local-evidence/teaching-figures-20261207/proof.pdf",
+        "proof_sha256": "1adf0a2d60da85607fec35fbdd03d310da73a45977cffcd27820c35a00d9ced4",
+        "page": 1,
+        "width_bp": 431.995,
+        "height_bp": 304.996,
+        "geometry_findings": 0,
+        "monochrome_pixels": true,
+        "unapproved_compile_diagnostics": 0,
+        "semantic_typography_checks": 19,
+        "svg_proof": "book/data/local-evidence/teaching-figures-20261207/teaching-project-svg-browser.png",
+        "svg_proof_sha256": "6bcf2fa41a037060b304deb984e98693f271696cf0180c2015b32f3604015746",
+        "validation_scope": "Two isolated figures only; native LuaLaTeX TeX Live 2025 with repository style and fonts, and SVG browser screenshots using the same bundled fonts. Assembled page placement is reviewed separately.",
+        "visual_review": "Inspected native PDF raster and browser SVG; all labels fit and feedback/companion grouping remains clear.",
+        "typography_audit": "book/data/local-evidence/teaching-figures-20261207/typography-audit.json",
+        "typography_audit_sha256": "e528a6c2e0064e6db9554005b8521e90d9697af54b3683551213b47096521dfc",
+        "typography_findings": 0,
+        "geometry_audit": "book/data/local-evidence/teaching-figures-20261207/geometry-audit.json",
+        "geometry_audit_sha256": "04c7dc4a96a99397bbe589c88b440632211b53b4b98a21463031a63b8c0fec91"
+      },
+      "revision_date": "2026-12-07",
+      "receipt": "book/tikz/receipts/teaching-project.json",
+      "contracts": {},
+      "page_layout": {
+        "decision": "new",
+        "reason": "A regulation-grounded project begins upstream of a supplied specification. Nested Product and Governed engineering environment boxes show the shared engineering undertaking; two feedback paths make reconsideration explicit.",
+        "after_sha256": "b77e671884845fa58f3d2a89f6868c62018f676ce09fc62b71af3477a90a6266",
+        "after_dimensions_bp": [
+          431.995,
+          304.996
+        ],
+        "after_font_sizes_pt": [
+          10.5
+        ],
+        "reviewed_visually": true
       }
     }
   ],

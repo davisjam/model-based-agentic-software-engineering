@@ -1,0 +1,25 @@
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+% Teaching sources: course/lectures/act-1-foundations/index.md; course/lectures/act-2-delegation-and-control/index.md;
+% course/lectures/act-3-software-in-the-world/index.md; course/project/phase-{0,1,2,3-5,6}.md.
+
+The course has three acts: \emph{Foundations}, \emph{Delegation and Control}, and \emph{Engineering Software Systems}. Students begin with the engineering questions developed in \magevalue{chapter:engineering}. They need to understand requirements, specification, design, and evidence before they can judge how delegation changes their work. The second act develops Modeling and Alignment; the third applies these ideas to the concerns encountered when operating and changing a software system. The semester project proceeds alongside all three acts.
+
+\begin{longtable}{@{}p{.17\linewidth}p{.15\linewidth}p{.29\linewidth}p{.30\linewidth}@{}}
+\caption[Course organization and concurrent project]{The three acts connect engineering foundations, governed delegation, and software-system concerns to an ongoing project. Readings recur as the project raises new questions.}\label{teaching-course-organization}\\
+\toprule
+\textbf{Act} & \textbf{Book readings} & \textbf{Learning objectives} & \textbf{Concurrent project} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Act} & \textbf{Book readings} & \textbf{Learning objectives} & \textbf{Concurrent project} \\
+\midrule
+\endhead
+Foundations & Chapters \magevalue{chapter:engineering|num}--\magevalue{chapter:problem|num} & Investigate needs; distinguish requirements and specification; compare designs and evaluation methods. & Investigate a regulation and stakeholders, compare product concepts, and establish scope and initial design. \\
+Delegation and Control & Chapters \magevalue{chapter:problem|num}--\magevalue{chapter:one-problem-many-models|num}; factory examples in \magevalue{chapter:software-factories|num} & Construct and use engineering models; enforce selected obligations; direct and evaluate agentic work. & Deliver initial increments; develop checks and evaluate independently implemented services. \\
+Engineering Software Systems & Revisit Chapters \magevalue{chapter:modeling|num}--\magevalue{chapter:software-factories|num}; measurement and responsibility in \magevalue{chapter:theory|num}--\magevalue{chapter:profession|num} & Reason about deployment, data, architecture, performance, reliability, security, and operation. & Evolve a deployed system, revise its models and controls, and demonstrate accomplishments with evidence. \\
+\bottomrule
+\end{longtable}
+
+In the third act, a small campus room-reservation service provides a common classroom example. As the course introduces deployment, persistence, dependencies, load, security, and operation, students examine how each concern changes the engineering problem. Returning to one service makes the relationships visible: a decision about persistence affects failure recovery; a deployment choice affects observability and testing. Students then consider the corresponding questions in their own, larger projects.
+
+This is a sequence of instruction, not a prescribed sequence of engineering activities. Students begin investigating their projects before they know the whole methodology, and revisit requirements and design as implementations and evaluations reveal more. An instructor working with experienced engineers can abbreviate the foundations and begin the discussion of delegation with \magevalue{chapter:problem}, followed by selected material from Chapters \magevalue{chapter:modeling|num}--\magevalue{chapter:one-problem-many-models|num}. Even then, it is worth establishing a shared understanding of requirements, modeled obligations, and evidence. Disagreement about these concepts can otherwise hide beneath apparent agreement about tools and processes.

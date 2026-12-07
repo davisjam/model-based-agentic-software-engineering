@@ -2,6 +2,13 @@
 title: "Phase 0"
 week:
 mage_readings: []
+readings:
+  groups:
+    - heading: MAGE and the project
+      items:
+        - cite: davis2026mage
+          locator: "Chapters 1, 2, and 8"
+          annotation: "Chapter 1 establishes the engineering decisions around which the project is organized; Chapter 2 explains what changes when implementation can be delegated. Chapter 8 considers the expertise and responsibility that remain with engineers. Use these chapters to distinguish the capabilities your team needs from the tasks that agents can help it perform."
 objectives: []
 instructor_materials: []
 student_materials: []

@@ -4,9 +4,9 @@
   "pdf_default": "paired",
   "approved_monochrome": {
     "book/assets/book-map.svg": {
-      "approved_date": "2026-11-20",
-      "reason": "Author requested two subordinate appendix reference destinations below the main argument: Appendix A Engineering Blueprints and Appendix B Practicing MAGE. Existing chapter order, chapter geometry, shaded Chapters 2\u20135 group, opening/closing questions, and 10pt print type remain. Dashed connectors have no arrowheads and do not extend the central argument sequence.",
-      "candidate_sha256": "193d646c67e5696d3fd235e8235714b019571fb4dd5ab3c6914d081c16b6a454"
+      "approved_date": "2026-12-07",
+      "reason": "Extend the existing monochrome reading map with Appendix C as a practical teaching companion; preserve the main argument and typography.",
+      "candidate_sha256": "576e202d991bba02cd8e36ab1d4ab4e8ce009907954213e8e0e3aa6bf32d23a1"
     },
     "book/assets/mage-method.svg": {
       "approved_date": "2026-11-09",
@@ -434,7 +434,7 @@
     "book/assets/engineering-activities.svg": {
       "approved_date": "2026-12-06",
       "reason": "Author requested these new foundations teaching figures in monochrome. Native proof passes geometry and semantic typography review.",
-      "candidate_sha256": "bad0221de5112300ddf4efbdfd18a130dd57fcf16c8b45b90c2643836d6d908b"
+      "candidate_sha256": "11b1cd9656ef1ad3dd11f20b92fd98ca7e8661e50c3aec7de7e97b5ad26b00ff"
     },
     "book/assets/engineering-determination.svg": {
       "approved_date": "2026-12-06",
@@ -455,6 +455,11 @@
       "approved_date": "2026-12-06",
       "reason": "Existing approved monochrome navigation convention extended to eight author-directed chapters; current-station emphasis and labels visually reviewed.",
       "candidate_sha256": "a82a5c5ac8a205b097b0a5539ab65883453bfeaec989fac4ec41051a6f04717d"
+    },
+    "book/assets/teaching-project.svg": {
+      "approved_date": "2026-12-07",
+      "reason": "Author-requested monochrome teaching figure shows regulation-grounded project work and reconsideration of earlier decisions.",
+      "candidate_sha256": "b77e671884845fa58f3d2a89f6868c62018f676ce09fc62b71af3477a90a6266"
     }
   }
 }

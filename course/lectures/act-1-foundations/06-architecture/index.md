@@ -2,6 +2,11 @@
 title: Architecture
 readings:
   groups:
+    - heading: Engineering foundations
+      items:
+        - cite: davis2026mage
+          locator: "§§1.3–1.4"
+          annotation: "{mage:1.3} and {mage:1.4} connect externally required behavior to decisions about the organization of a system. An architectural decision settles some choices and creates obligations for later design and realization. Identify which relationship in a proposed architecture protects a requirement, and which arrangement remains a design choice."
     - heading: Architecture and risk
       items:
         - cite: fairbanks2010
@@ -21,8 +26,8 @@ readings:
     - heading: Architecture Meets GenAI
       items:
         - cite: davis2026mage
-          locator: '§4.2, "One Problem, Many Models"'
-          annotation: '[MAGE, §4.2 — "One Problem, Many Models."](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/4.2-one-problem-many-models.html) Davis, 2026. Read §4.2 only. Follow the DocAble case from an observed resource failure through two architectural changes. The case shows how an engineering property can expose an unwanted coupling, how changing one boundary can reopen choices elsewhere in the architecture, and how a model can support analysis before implementation. Focus especially on the distinction between choosing an architecture and constructing representations that let engineers reason about its consequences.'
+          locator: '§5.2, "One Problem, Many Models"'
+          annotation: '{mage:5.2} Davis, 2026. Read §5.2 only. Follow the DocAble case from an observed resource failure through two architectural changes. The case shows how an engineering property can expose an unwanted coupling, how changing one boundary can reopen choices elsewhere in the architecture, and how a model can support analysis before implementation. Focus especially on the distinction between choosing an architecture and constructing representations that let engineers reason about its consequences.'
 exercises:
   - title: Two plausible organizations for one specification
     slug: two-organizations

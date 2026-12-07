@@ -434,6 +434,14 @@ The chapters of MAGE serve different purposes and should not be edited toward a 
 
 **Length and claims.** Keep the appendix concise enough for consultation without making it cryptic. Suggested page reductions guide editing, not a fixed quota. Remove repeated motivation, repeated metric definitions, and generic qualifications; preserve assumptions and limits that change a practical decision. Distinguish a configured check from its execution, an acknowledgment from repair, and reduced waiting or concurrency from reduced total work. Examples must not turn a proposed migration, test definition, or local practice into an observed universal result.
 
+### Appendix C — Teaching and Learning MAGE
+
+**Purpose and reader outcome.** Appendix C explains a pedagogical approach to teaching engineering with MAGE. A limited semester must support both learning principles and applying them to substantial problems; inexpensive implementation permits instructors to reconsider the ambition and scope of student projects. Develop regulation-grounded project-based learning as one application of this opportunity, drawing on the existing course and its published account. Do not make unsupported claims about historical courses, novelty, or superior learning outcomes.
+
+**Division of material.** Keep the appendix a concise explanation of educational aims, the existing three-act course structure, authentic project obligations, and evidence of student competence. The Teach with MAGE website supplies reusable instructional materials; the Purdue course instance supplies schedules, pods, milestones, grading, and other operational choices. Recover and connect existing materials before proposing new ones. Preserve the distinction between a sequence of instruction and the iterative engineering activities students undertake.
+
+**Evidence and style.** Use cohesive textbook prose, a compact course-to-book table, and a project figure with visible feedback. Explain how students justify scope, develop a product and its engineering environment, and defend their decisions and evidence. Use course experience as an account of practice, not proof of comparative effectiveness. Keep administrative details and full rubrics online. The appendix should remain useful to instructors who choose different course arrangements.
+
 ### Editorial Rule: Preserve Productive Development
 
 Across all chapters, distinguish unproductive repetition from deliberate exposition. A topic sentence may restate an established idea to introduce a new consequence. A segue may recall an earlier distinction to connect two arguments. A worked example may repeat a principle while showing how it operates in a different setting. A mathematical explanation may present the same relationship verbally, symbolically, and numerically to support understanding. These are not redundancies merely because their vocabulary overlaps.

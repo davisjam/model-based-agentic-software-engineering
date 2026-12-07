@@ -2,6 +2,13 @@
 title: Act I — Foundations
 week:
 mage_readings: []
+readings:
+  groups:
+    - heading: Engineering foundations
+      items:
+        - cite: davis2026mage
+          locator: "Chapter 1"
+          annotation: "Chapter 1 develops the engineering activities used throughout this act, beginning with {mage:1.1} and concluding with {mage:1.7}. Requirements, specification, architecture, design, and evaluation answer different questions, even when work moves repeatedly among them. Read the chapter alongside the project to identify which question you are addressing and what evidence you need to proceed."
 objectives: []
 instructor_materials: []
 student_materials: []

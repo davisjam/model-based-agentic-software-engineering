@@ -70,17 +70,17 @@ The rest of this unit develops the engineering levers available for answering th
 
 *Capability is designed across model, harness, and environment. Authority and evidence determine which consequences that capability may produce.*
 
-## The Master Equation
+## Encoding and realization
 
-The Master Equation separates places where reliable delegated realization can fail.
+The encoding–realization decomposition distinguishes adequately expressing engineering intent (*E*) from fulfilling the encoded obligations (*F*), given a representation *R*. Interpretation, planning, implementation, and correction all contribute to realization.
 
-> **p<sub>R</sub> = P(E | R) · P(I | E, R) · P(L | I, E, R)**
+> **p<sub>R</sub> = P(E ∩ F | R) = P(E | R) · P(F | E, R)**
 
 The Act II overview shows how all four units use this decomposition. This unit begins with the surrounding delegation problem: how should an engineer design the work, capability, authority, and evidence around a probabilistic realization?
 
 The subsequent units examine this system from three directions. Modeling asks how consequential knowledge should be represented so that it can be encoded and interpreted reliably while leaving irrelevant realization choices free. Alignment asks which obligations should be backed by controls outside the producing reasoner's judgment. Failure-Aware Engineering then asks what observed failures reveal about the system we designed.
 
-The equation is not a recipe for calculating a number. It identifies where reliability comes from. A stronger reasoning model cannot repair missing intent; a better representation cannot supply missing means; and high capability does not justify unlimited authority. Delegation means engineering the whole system around the reasoner.
+The equation distinguishes adequacy of encoding from fulfillment; it does not supply numerical probabilities for a particular task. An agent may infer an omitted obligation, but improving its ability to fulfill what is encoded does not by itself correct the omission. A better representation cannot supply missing means, and high capability does not justify unlimited authority. Delegation means engineering the whole system around the reasoner.
 
 ## Where does capability live?
 

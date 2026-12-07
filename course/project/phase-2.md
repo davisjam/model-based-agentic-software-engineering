@@ -2,6 +2,13 @@
 title: "Phase 2"
 week:
 mage_readings: []
+readings:
+  groups:
+    - heading: MAGE and the project
+      items:
+        - cite: davis2026mage
+          locator: "Chapters 1, 3–5"
+          annotation: "Chapter 1 connects requirements, specification, architecture, and design; Chapter 3 helps select representations for the questions that arise. Chapter 4 examines how selected obligations become enforceable, while Chapter 5 shows engineers revising models and controls during development. Use these distinctions when agreeing on shared behavior without unnecessarily prescribing each team’s implementation."
 objectives: []
 instructor_materials: []
 student_materials: []
@@ -124,7 +131,7 @@ You may wish to use an interface-specification language such as OpenAPI to defin
 
 ### Step 6 — Define Phases 3–5
 
-Your pod will define its own milestones for Phases 3, 4, and 5.
+Teams in your pod will negotiate common milestones for Phases 3, 4, and 5.
 
 Each milestone should represent a meaningful increment of engineering progress rather than simply an amount of implementation work.
 

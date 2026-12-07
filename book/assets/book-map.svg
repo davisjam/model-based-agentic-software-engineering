@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="934" viewBox="0 0 200 467" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="1002" viewBox="0 0 200 501" role="img" aria-labelledby="title desc">
 <title id="title">Book Map</title>
-<desc id="desc">The book moves from engineering foundations through a software-engineering case in Chapters 2–6, then economic theory and professional implications. Chapters 3–5 teach the methodology. Appendices A and B are practical companions to the argument.</desc>
+<desc id="desc">The book moves from engineering foundations through a software-engineering case in Chapters 2–6, then economic theory and professional implications. Chapters 3–5 teach the methodology. Appendices A, B, and C are practical companions to the argument.</desc>
 <!-- Bespoke nested teaching layout; paired TikZ geometry preserves the compact book footprint. -->
 <defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="5" refY="2.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="black"/></marker></defs>
 <rect x="16" y="90" width="182" height="183" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
@@ -49,4 +49,7 @@
 <text x="153.0" y="440.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Appendix B</text>
 <text x="153.0" y="451.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Practicing</text>
 <text x="153.0" y="462.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">MAGE</text>
+<rect x="18" y="474" width="177" height="26" rx="3" fill="white" stroke="black" stroke-width=".65"/>
+<text x="106.5" y="484.635" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="700">Appendix C</text>
+<text x="106.5" y="496.135" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400">Teaching and Learning MAGE</text>
 </svg>

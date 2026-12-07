@@ -4782,11 +4782,22 @@ _PUBLISHED_APPENDICES = (
             ("measuring-mage", "Measuring MAGE"),
         ),
     },
+    {
+        "letter": "C", "title": "Teaching and Learning MAGE",
+        "slug": "appendix-teaching-mage", "directory": "appendix-teaching-mage",
+        "pages": (
+            ("teaching-engineering", "Teaching Engineering in the Age of Delegation"),
+            ("organizing-a-course", "Organizing a Course Around MAGE"),
+            ("regulation-grounded-projects", "Project-Based Learning Grounded in Regulation"),
+            ("assessing-competence", "Assessing Engineering Competence"),
+            ("teaching-materials", "Accompanying Teaching Materials"),
+        ),
+    },
 )
 
 
 def _build_appendix_chapters_v2(next_part: int, for_print: bool = False) -> list[dict]:
-    """Build the two selected hand-authored appendices, identically for web/PDF.
+    """Build the selected hand-authored appendices, identically for web/PDF.
 
     Missing selected content is an error: silently filtering a section would change
     numbering and could falsely make a broken publication selection look complete.

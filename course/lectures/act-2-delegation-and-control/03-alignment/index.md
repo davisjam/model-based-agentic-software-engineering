@@ -67,25 +67,24 @@ Suppose an agent receives the instruction: do not merge unless the security test
 
 Both are useful. Alignment asks which obligations matter enough, and can be evaluated reliably enough, that satisfying them should not depend solely on each future producer remembering and interpreting them correctly.
 
-## The Master Equation
+## Encoding and realization
 
-The Master Equation separates places where reliable delegated realization can fail.
+The encoding–realization decomposition distinguishes adequately expressing engineering intent (*E*) from fulfilling the encoded obligations (*F*), given a representation *R*. Interpretation, planning, implementation, and correction all contribute to realization.
 
-> **p<sub>R</sub> = P(E | R) · P(I | E, R) · P(L | I, E, R)**
+> **p<sub>R</sub> = P(E ∩ F | R) = P(E | R) · P(F | E, R)**
 
-Every factor is conditioned on *R*: the equation takes the obligation as given and separates only the failures that follow it. Whether the obligation is adequate at all is a question the equation cannot raise, and it is Leveson's subject.
+The equation concerns whether engineering intent is adequately encoded and fulfilled. It does not establish that the intent itself addresses the stakeholder’s need. An implementation can satisfy its specification yet remain unsuitable for use, a distinction central to Leveson’s treatment of system safety.
 
-Modeling improves the conditions under which delegated realization succeeds. Alignment begins from the complementary fact that no factor in the Master Equation is generally one: which obligations should remain governed when realization fails?
+Modeling improves the conditions under which delegated realization succeeds. Alignment begins from the complementary fact that neither adequate encoding nor fulfillment is assured: which obligations should remain governed when realization fails?
 
 | Factor | The Alignment question |
 |---|---|
 | *P(E \| R)* | Is the obligation represented clearly enough to be encoded as intended? |
-| *P(I \| E, R)* | Which obligations should not depend solely on the producer interpreting them correctly? |
-| *P(L \| I, E, R)* | What evidence distinguishes an acceptable realization from an unacceptable one? |
+| *P(F \| E, R)* | Which obligations need independent evaluation rather than reliance on the producer’s interpretation and implementation? |
 
-Alignment adds a surrounding engineering question: what should the harness *H* do with that evidence? Constraints, sensors, validators, and gates can prevent, observe, evaluate, or control consequences.
+Alignment adds a surrounding engineering question: what should the harness and engineering environment do with that evidence? Constraints, sensors, validators, and gates can prevent, observe, evaluate, or control consequences.
 
-Each factor can be improved; none can be driven to one. Alignment therefore does not try to perfect the chain. It selects obligations that must hold even when a link fails, and backs them with mechanisms that do not depend on the producing reasoner getting them right. Modeling can improve the probability of satisfactory realization. Alignment asks what an unacceptable realization is allowed to cause. The engineering question is which obligations merit that treatment and where the evidence needed to decide them exists.
+Improving either factor can make faithful production more likely. Alignment selects obligations that must remain protected when production fails, and backs them with mechanisms that do not depend on the producing reasoner getting them right. Modeling can improve the probability of satisfactory realization. Alignment asks what an unacceptable realization is allowed to cause. The engineering question is which obligations merit that treatment and where the evidence needed to decide them exists.
 
 ## Check it where it can be decided
 
