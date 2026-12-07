@@ -43307,3 +43307,743 @@ The same questions arise beyond software, although the representations and evide
 ```tex
 % <!-- point: the-problem-is-larger-than-software | The engineering questions extend beyond software, while useful representations, credible evidence, and the appropriate balance of delegation and governance depend on the domain. The following chapters develop the mechanisms, practice, evidence, theory, and wider implications. -->
 ```
+
+
+## Chapter 8 redux — reading guide (2026-12-07)
+
+Source: `book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex`, line 16 at `2dddbfc6d1bde0c67bd0574f3a54cacedfcae203`. Revised the description of the Conclusion to distinguish its broader autonomy question from §8.5.
+
+> The Conclusion asks what cannot be delegated.
+
+
+# Chapter 8 redux — cutting room floor
+
+Original revision: `2dddbfc6d1bde0c67bd0574f3a54cacedfcae203`. These complete original source files preserve every substantive removal with exact original line numbers. The Conclusion is unchanged.
+
+## book/latex/sources/part8/00-part-intro.tex
+
+```text
+0001: % Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+0002:
+0003: % <!-- part-foreshadows: seat-moves, govern-the-environment, mage-becomes-practical -->
+0004:
+0005: \magevalue{chapter:engineering} established three recurring engineering responsibilities: determine what a product should accomplish and how; direct its realization and establish its suitability for use; and preserve what the work teaches for subsequent engineering. Commodity intelligence changes how we can fulfill these responsibilities. Agents can help investigate needs, explore alternatives, produce implementations, and construct evaluation machinery. They can also help preserve decisions and evidence in forms that later work can use. The professional question is how to organize this capacity so that engineers can exercise informed control over the resulting systems.
+0006:
+0007: The change also raises questions about engineering methods and professional expertise. Which established practices become more valuable, and which need reconsideration? Similar questions arise in other disciplines, where engineers have long separated design from realization but face different constraints on what can be delegated. The boundary of delegation is not simply a matter of what an agent can perform; it also depends on the evidence available and the authority required to accept the result.
+0008:
+0009: \cref{chapter:8.1-reorganization-of-se} examines the reorganization of software work, and \cref{chapter:8.2-software-rejoins-engineering} places MAGE in relation to established engineering methods. \cref{chapter:8.3-agentic-engineering-beyond-software} considers its application beyond software. We then turn to the engineer's expertise, education, and authority (\cref{chapter:8.4-the-engineer}), before considering what people and institutions must retain to remain answerable for the resulting systems (\cref{chapter:8.5-what-cannot-be-delegated}).
+0010:
+0011: % <!-- principlebox -->
+0012:
+0013: % <!-- box-family: canonical -->
+0014:
+0015: \begin{quote}
+0016: \mbox{}%
+0017: \subsection{Key Ideas}\label{heading:the-synthesis}
+0018:
+0019: As agents perform more implementation work, engineers must reconsider where their expertise is most valuable. Their responsibility for the resulting systems remains, even as the work they perform directly changes.
+0020:
+0021: These questions extend beyond software. Other engineering disciplines already rely on models, evidence, and delegated realization, but differ in what can be represented, checked, and controlled. MAGE offers a way to examine how autonomous agents might fit into those practices.
+0022: \end{quote}
+```
+
+## book/latex/sources/part8/8.1-reorganization-of-se.tex
+
+```text
+0001: % mage-auto-heading: was-implementation-ever-the-bottleneck
+0002: % mage-auto-heading: agents-entered-an-implementation-centered-discipline
+0003: % mage-auto-heading: the-old-dream-with-a-new-substrate
+0004: % mage-auto-heading: where-engineering-effort-moves
+0005: % mage-auto-heading: engineering-the-production-system
+0006: % Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+0007:
+0008: % <!-- part-title: The Profession -->
+0009:
+0010: % <!-- chapter-title: The Reorganization of Software Work -->
+0011:
+0012: \chapter{The Reorganization of Software Work}
+0013:
+0014: \textbf{In software, MAGE is software engineering under changed economics.} The analysis in \magevalue{chapter:theory} leaves a practical question: how should the profession reorganize its work when implementation and routine analysis become cheaper? Answering it requires looking beyond the time engineers spend writing code to the larger process in which implementation, design, verification, and operation interact.
+0015:
+0016: \section{Was Implementation Ever the Bottleneck?}\label{heading:was-implementation-ever-the-bottleneck}
+0017:
+0018: A reasonable objection begins with a fact: software engineers do not spend most of their workweek typing code. Studies of professional developers suggest that coding new features occupies perhaps 10--15 percent of their time. The rest goes toward debugging, design, review, testing, communication, and other activities. If GenAI merely makes coding faster, its effect on engineering productivity will be limited. Faster implementation may simply move the bottleneck downstream.
+0019:
+0020: But implementation is also how software engineers learn about their designs. Implementation exposes missing abstractions; debugging changes what we believe about behavior; tests expose underspecified obligations; refactoring discovers structure; deployment reveals couplings that static design did not anticipate. Making implementation cheaper can change how we perform all of these activities.
+0021:
+0022: % <!-- box-family: inset -->
+0023: % <!-- inset-domain: SOFTWARE ENGINEERING RESEARCH -->
+0024: % mage-box-prefix: Inset —
+0025: % <!-- print-keep-with-next: 20 -->
+0026: \begin{bookbox}{inset}{Measuring Software Engineering Work}
+0027: \label{inset-measuring-software-engineering-work}
+0028: Butler et al. argue that GenAI's potential contribution to software engineering productivity is limited if it primarily accelerates coding, because engineers spend relatively little time writing code~\citep{butler2026eightmyths}. The empirical premise is well established. Meyer et al., drawing on 5,971 responses from professional developers, documented the broad mixture of activities that make up software work~\citep{meyer2021goodday}. Kumar et al. distinguished sixteen activities in a Microsoft sample, reporting approximately 12 percent of the workweek in communication and meetings, 11 percent in coding new features, 9 percent in debugging, 6 percent in architecture and design, and 5 percent in pull-request and code review~\citep{kumar2025timewarp}. Doubling the speed of an activity that occupies 11 percent of the workweek would save little time if everything else remained unchanged.
+0029:
+0030: But these activities are interdependent. Ralph's Sensemaking--Coevolution--Implementation theory describes software development as repeated movement among understanding the context, revising the problem and design together, and constructing, debugging, and deploying the artifact~\citep{ralph2015sci}. A subsequent study involving more than 1,300 developers and four longitudinal cases strongly supported this account~\citep{ralph2016processtheory}. Reeves made an earlier, stronger argument that implementation itself constitutes software design~\citep{reeves1992whatissoftwaredesign}. The cost of implementation influences how readily engineers can explore designs, test hypotheses, and revise their understanding of the system.
+0031:
+0032: I therefore think it is a fallacy to treat the observed allocation of engineering effort as a fixed property of software development. It is instead a consequence of how software development has been organized under particular economic and technological conditions. The fraction of time spent implementing tells us little about how strongly the cost of implementation constrains the rest of engineering work.
+0033: \end{bookbox}
+0034:
+0035: MAGE therefore uses \textbf{implementation capacity} in an economic rather than time-sheet sense. A cost is imposed by every design hypothesis that has to be realized before the team can learn from it, even if the eventual keystrokes occupy only a small fraction of the calendar. Reduce that cost sufficiently and more alternatives become affordable, feedback arrives sooner, and intelligence can participate in more of the surrounding loop. Modern coding agents already reach beyond source generation into repository inspection, debugging, test construction, refactoring, tool execution, and multi-step changes.
+0036:
+0037: This makes the disagreement empirically testable. If assistance accelerates only code writing while the surrounding work stays unchanged, the fixed-slice argument largely holds. If governed agents can assume meaningful portions of debugging, testing, refactoring, integration, migration, and operation without proportionate growth in human review, a fixed coding-time slice is no longer the right model of attainable leverage. The relevant boundary is the work delegated and the supervision it requires. MAGE asks how to cross that boundary without losing engineering control.
+0038:
+0039: \section{Agents Entered an Implementation-Centered Discipline}\label{heading:agents-entered-an-implementation-centered-discipline}
+0040:
+0041: % <!-- point: agents-inherited-the-implementation-centered-object | The first agentic-SE research inherited the engineering object in front of it — a repository and a task — and asked how to make a stronger reasoner perform it. -->
+0042:
+0043: The first generation of agentic software-engineering research inherited the engineering object already in front of it: a repository and a software-development task. The central question was how to make an increasingly capable reasoner perform that task more effectively.
+0044:
+0045: % <!-- point: repocoder-sweagent-autocoderover-share-an-orientation | Retrieval, purpose-built interfaces, program analysis, and specification inference differ, but they share an orientation: improve the machinery an agent uses to act on the software artifact. -->
+0046:
+0047: The progression is instructive. Early agentic software-engineering research improved agents\textquotesingle{} ability to work with existing software artifacts. Repository retrieval made relevant code and documentation available during implementation~\citep{zhang2023repocoder}. Purpose-built interfaces improved an agent\textquotesingle s ability to navigate repositories, edit files, and execute tests~\citep{yang2024sweagent}. Program analysis helped agents locate and reason about changes by exploiting program structure rather than treating a project as a collection of files~\citep{zhang2024autocoderover}. More recent work has also attempted to infer specifications from existing artifacts~\citep{ruan2025specrover}. These developments improve how agents understand and modify software, and establish important foundations for autonomous implementation. They share an orientation: improving the machinery an agent uses to act on the software artifact.
+0048:
+0049: % <!-- point: agent-governance-research-is-another-antecedent | Agent-governance research translates obligations into controls across design-time, runtime, and assurance layers, evaluates actions against path-dependent policies, and integrates enforcement into an agent's operating environment; MAGE's governance-conversion process adds how implementation reveals missing obligations. | terms: governance-conversion, alignment-principle -->
+0050:
+0051: Research on agent governance provides another important antecedent. Existing methods translate organizational and regulatory obligations into technical controls and assign those controls across design-time, runtime, and assurance layers~\citep{koch2026governance}. Other frameworks evaluate a proposed action against policies that depend on the agent\textquotesingle s execution history~\citep{kaptein2026runtime}. Governance-by-construction systems demonstrate how policy enforcement can be integrated into an agent\textquotesingle s operating environment~\citep{shlomov2026construction}. These approaches develop architectures and methods for governing agentic systems. MAGE\textquotesingle s governance-conversion process additionally accounts for how failures encountered during implementation reveal missing obligations or controls, and how engineers preserve those lessons for subsequent work.
+0052:
+0053: % <!-- point: mage-accepts-machinery-and-changes-the-object | MAGE accepts that machinery and enlarges the engineering object: what durable environment should be engineered around autonomous implementation. -->
+0054:
+0055: MAGE accepts that machinery and enlarges the engineering object. The question is no longer only how an agent should navigate a repository, retrieve context, use tools, or construct a patch. It is what durable environment should be engineered around autonomous implementation: which system properties deserve explicit representation; which obligations deserve enforcement; what evidence work must produce; how representations remain in correspondence with the implementation; and how recurring judgment becomes machinery inherited by later work.
+0056:
+0057: % <!-- point: the-difference-is-level-not-opposition | Retrieval, code search, interfaces, tests, and tools belong inside a governed engineering environment — pieces of a larger engineered substrate, not accessories to a coding agent. -->
+0058:
+0059: The difference is one of level, not opposition. Repository retrieval, structured code search, agent-computer interfaces, tests, and tool use all belong inside a governed engineering environment. MAGE\textquotesingle s claim is that they are pieces of a larger engineered substrate rather than accessories to a coding agent.
+0060:
+0061: \section{The Old Dream, with a New Substrate}\label{heading:the-old-dream-with-a-new-substrate}
+0062:
+0063: % <!-- point: the-old-dream-with-a-new-substrate | The intelligent-programming-partner dream is decades old; commodity intelligence finally lets us run much of it at production scale, where its next-order problems become visible. -->
+0064:
+0065: The ambition predates today\textquotesingle s coding agents. In the 1980s, Charles Rich and Richard Waters\textquotesingle s Programmer\textquotesingle s Apprentice envisioned an AI system not merely as a programming tool but as an agent in the software process. The engineer would share programming knowledge with the Apprentice and delegate work across implementation, design, requirements, verification, explanation, and documentation~\citep{rich-waters}. Its internal representations made programming concepts explicit so that routine questions could be answered from represented knowledge rather than reconstructed from first principles.
+0066:
+0067: The project realized important pieces of that vision, but under different constraints. Its intelligence depended heavily on programming knowledge deliberately encoded into specialized representations; Rich and Waters themselves observed that the economics failed when too much knowledge had to be supplied for each problem. Commodity intelligence changes that premise. A general-purpose reasoner can now arrive with substantial prior competence, enter an unfamiliar repository, use tools, interpret natural-language intent, and construct substantial implementations without the engineering organization first encoding everything it might need to know.
+0068:
+0069: Earlier systems could demonstrate pieces of that vision; today\textquotesingle s systems realize enough of it to expose the next-order engineering problems: keeping representations trustworthy, deciding which obligations deserve enforcement, producing evidence at agentic velocity, and converting recurring judgment into machinery that later work inherits.
+0070:
+0071: \section{Where Engineering Effort Moves}\label{heading:where-engineering-effort-moves}
+0072:
+0073: % <!-- point: allocation-changes-even-where-the-eventual-organization-is-uncertain | As implementation becomes cheaper the allocation of engineering work changes, while the profession’s eventual organization remains uncertain. Human effort may move toward intent, abstraction, evidence, tradeoffs, and acceptance. -->
+0074:
+0075: % <!-- index-def: engineers-seat -->
+0076:
+0077: As commodity intelligence assumes more implementation and routine engineering work, human effort shifts toward directing that work and governing its results. \autoref{where-effort-moves} illustrates two related changes: delegation transfers work to agents, while governance conversion preserves recurring engineering judgment in durable structure. The latter calls for Modeling to represent consequential knowledge and obligations, and Alignment to establish evidence, constraints, and controls. These are broad directions rather than a fixed allocation of effort; their relative importance depends on which capabilities improve and what investments become economical.
+0078:
+0079: Requirements establish what a product must accomplish; specifications determine properties of acceptable realizations while leaving some choices open. Cheaper experimentation lets engineers and agents investigate more alternatives before making those commitments. It also makes it easier to reopen a decision when new evidence challenges it. The engineering work therefore includes deciding which obligations remain settled, which questions need further investigation, and which acceptable choices agents can make for themselves.
+0080:
+0081: Architecture gives that delegation structure. The relationships an engineer once kept in mind while writing code must now remain available across changes made by successive agents. Models can express those relationships, while controls preserve selected obligations and obtain evidence about the changes. The engineer can then direct substantial implementation without determining every detail. The organizational question is which work can be delegated under acceptable conditions, and where doing so creates new demands on requirements discovery, evaluation, or integration.
+0082:
+0083: \begin{figure}[htbp]
+0084: \centering
+0085: \includegraphics[width=\linewidth]{book/latex/assets/where-effort-moves-ff35e2dbed.pdf}
+0086: \caption{\emph{Where Engineering Effort Moves.} As agents assume work across the lifecycle, the engineer increasingly works through the surrounding engineering environment: specifying intent, choosing consequential abstractions, evaluating evidence, resolving tradeoffs, and adapting the environment itself.}
+0087: \label{where-effort-moves}
+0088: \end{figure}
+0089:
+0090: % <!-- point: where-displaced-effort-settles-depends-on-what-becomes-cheaper | Where displaced effort settles depends on which parts of the production system become cheaper and more reliable, and the theory of Chapter 6 names the quantities those improvements act on. -->
+0091:
+0092: Where that displaced effort settles depends on which parts of the production system become cheaper and more reliable. \magevalue{chapter:theory} supplies the distinctions. Faithful production through a representation \(R\) depends on whether it encodes the consequential obligations (\(E\)), expressed as \(P(E \mid R)\), and whether the agent fulfills them (\(F\)), expressed as \(P(F \mid E,R)\). Interpretation contributes to the second term. Governance separately concerns which unacceptable results the mechanisms detect, reject, or prevent. Cost includes realization attempts and the work required to keep representations and controls useful as the software changes. The engineer chooses the representation and the Alignment strategy together against those quantities.
+0093:
+0094: % <!-- point: four-trajectories-are-the-independent-variables-behind-the-uncertainty | Technological progress can move those terms independently: reasoners, representation machinery, realization machinery, and governance machinery can each improve at their own rate, and they are the independent variables that prevent a single confident forecast. -->
+0095:
+0096: Technological progress can move these terms independently. Reasoners can improve. So can the machinery for constructing and maintaining representations, the machinery for realizing them, and the machinery for detecting and refusing unacceptable results. These four trajectories can advance independently. \autoref{effort-trajectories} sketches how each would redirect engineering effort. A technical advance could change several terms at once, and representation machinery changes probabilities and costs alike.
+0097:
+0098: {\footnotesize
+0099: \begin{longtable}[]{@{}
+0100:   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+0101:   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+0102:   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+0103: \caption[How technological progress can redirect engineering effort]{\emph{Possible movements of engineering effort.} Improvements in different parts of the production system act on different terms of the \magevalue{chapter:theory} engineering problem. The trajectories can proceed independently and in combination, so the rows describe the pressures each would create rather than a forecast of a single future process.}\label{effort-trajectories}\tabularnewline
+0104: \toprule\noalign{}
+0105: \begin{minipage}[b]{\linewidth}\raggedright
+0106: Technological trajectory and terms affected
+0107: \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+0108: What becomes economical
+0109: \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+0110: Engineering effort moves toward
+0111: \end{minipage} \\
+0112: \midrule\noalign{}
+0113: \endfirsthead
+0114: \toprule\noalign{}
+0115: \begin{minipage}[b]{\linewidth}\raggedright
+0116: Technological trajectory and terms affected
+0117: \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+0118: What becomes economical
+0119: \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+0120: Engineering effort moves toward
+0121: \end{minipage} \\
+0122: \midrule\noalign{}
+0123: \endhead
+0124: \bottomrule\noalign{}
+0125: \endlastfoot
+0126: Reasoners improve: \(P(F \mid E,R)\uparrow\) & Reasoning successfully from less complete representations, and leaving more legitimate choices unresolved until realization & Choosing consequential distinctions, bounding degrees of freedom, and judging results rather than specifying every realization choice \\
+0127: Representation machinery improves: \(P(E \mid R)\uparrow\), \(P(F \mid E,R)\uparrow\), lower upkeep & Constructing, maintaining, reconciling, and querying explicit representations & Choosing abstractions, validating representations, and maintaining correspondence among them and with the system \\
+0128: Realization machinery improves: \(P(F \mid E,R)\uparrow\), lower realization cost & Reliably transforming sufficiently complete representations into implementations, potentially deterministically & Specifying and validating what should be realized rather than supervising how it is implemented \\
+0129: Governance machinery improves: less escaped failure, lower upkeep & Detecting, rejecting, or preventing unacceptable realizations independently of the producing reasoner & Choosing which obligations require enforcement, placing controls, and judging residual risk \\
+0130: \end{longtable}
+0131: }
+0132:
+0133: These trajectories can proceed independently or in combination. Each changes where engineering effort is most valuable:
+0134:
+0135: % <!-- point: better-reasoners-move-effort-toward-choosing-distinctions-not-away-from-encoding-them | Better reasoners leave more legitimate freedom unresolved; even perfect realization does not establish that the encoding captures the right obligations, so capability does not retire engineering responsibility. -->
+0136: % <!-- point: cheap-representation-machinery-makes-externalizing-consequential-knowledge-economical | If explicit representations become cheap to construct, maintain, and reconcile, engineers can profitably externalize more consequential knowledge — choosing, creating, maintaining, and connecting the representations through which humans and machines reason about the system. -->
+0137: % <!-- point: representation-engineering-broader-than-context-engineering | Retrieval selects information for a reasoner; representation engineering chooses the form in which the engineering question is expressed. The distinction concerns access and representation, which can be combined. -->
+0138: % <!-- point: cheap-reliable-realization-moves-effort-upstream | If realization from a sufficiently complete representation becomes cheap and reliable, engineering effort moves further upstream, toward specifying and validating what should be realized rather than supervising how it is implemented. -->
+0139: % <!-- point: cabot-is-one-plausible-equilibrium-not-the-prediction | Model-driven engineering is one plausible destination, reached when representation and realization machinery improve together; MAGE includes that equilibrium without predicting it, and the opposite combination would make separately maintained models less attractive. -->
+0140: % <!-- point: cheap-controls-let-engineering-tolerate-freedom-without-granting-it-authority | If strong controls become cheap, engineers can tolerate more freedom in realization without granting that freedom equal authority over consequences; effort then moves toward choosing which obligations deserve enforcement, placing the controls, and judging the residual risk. -->
+0141:
+0142: \begin{enumerate}
+0143: \item
+0144:   \textbf{Better reasoners.} As agents become more capable, engineers can leave more legitimate realization choices unresolved. The engineer states the consequential distinctions and lets the agent choose among acceptable implementations. As \magevalue{chapter:theory} showed, if the probability of adequate encoding stays fixed while conditional realization approaches certainty, faithful production approaches that encoding probability. Better agents may infer omitted intent, but reliable realization does not establish that the obligations were right. Engineering effort therefore moves toward deciding which distinctions matter and which freedoms to preserve.
+0145: \item
+0146:   \textbf{Better representation machinery.} Cheaper construction, maintenance, and reconciliation make explicit representations economical for more engineering questions. Retrieval and representation engineering remain different: retrieval selects information for a reasoner, while representation engineering changes the form in which the question is expressed. An agent may reconstruct dependencies from source or work over a dependency model that makes those relationships explicit. Program comprehension and architecture recovery offer established techniques for obtaining such views~\citep{chikofsky1990taxonomy, ducasse2009architecture, cornelissen2009dynamic}. Engineers must decide whether to maintain a representation, derive it when needed, or reason directly over implementation. Recovery can improve realization without establishing that the recovered behavior is what the system ought to do.
+0147: \item
+0148:   \textbf{Better realization machinery.} When a sufficiently complete representation can be transformed into an implementation cheaply and reliably, engineering effort moves toward specifying and validating that representation. Deterministic generation becomes attractive where little consequential freedom remains. Model-driven engineering is one possible destination. Cabot\textquotesingle s vibe-driven model-based engineering proposes a contemporary route in which AI helps construct models and deterministic generators realize them~\citep{cabot2026vibe}. MAGE includes this arrangement without requiring it.
+0149: \item
+0150:   \textbf{Better governance machinery.} Cheaper, more reliable validators, monitors, and admission checks make independent enforcement economical for more obligations. Engineers can permit greater freedom in realization while requiring evidence that consequential properties hold. The engineering work moves toward choosing which obligations deserve enforcement, placing the mechanisms that govern them, and judging residual risk. Stronger controls do not automatically imply more model-driven development; an organization can become more governed without making models the primary source of implementation.
+0151: \end{enumerate}
+0152:
+0153: % <!-- point: combinations-land-differently-for-different-properties-of-one-system | Real environments combine the trajectories, often differently for different properties of the same system, so the unit of analysis is usually the engineering question or obligation rather than the development methodology. -->
+0154: Real engineering environments will combine these trajectories, often differently for different properties of the same system. A system might maintain an authoritative state model where invalid transitions are consequential, derive architectural views when needed, allow agents substantial implementation freedom, and enforce security and dependency obligations at admission. The appropriate unit of analysis is therefore usually the engineering question or obligation, not the development methodology.
+0155:
+0156: Much of this book has concerned the problems I encountered when delegating implementation to agents. You might therefore conclude that MAGE is primarily a defensive methodology, intended to compensate for the shortcomings of contemporary agents. But those shortcomings are a moving target. As agents improve, some of the machinery I constructed for DocAble may become unnecessary. The more important opportunity is to change the level of abstraction at which we engineer. If agents can reliably realize our engineering models, and we can establish that the resulting implementations satisfy our obligations, we can increasingly engineer at the level of those models rather than at the level of code. Better agents bring this opportunity closer.
+0157:
+0158: % <!-- point: more-modeling-need-not-mean-more-permanently-maintained-models | More modeling need not mean more permanently maintained models: construction cost can be repaid through repeated reuse or one consequential answer; cheap machine reasoning expands the one-off questions for which a purposeful reduction pays. -->
+0159: More Modeling need not mean more permanently maintained models. Agents may construct a dependency graph, state abstraction, or quantitative model for one consequential question and discard it afterward. A representation can repay its construction cost through repeated reuse or by answering a sufficiently important question once.
+0160:
+0161: % <!-- point: recurring-judgment-becomes-engineering-capital-under-any-trajectory | Recurring judgment remains an opportunity for governance conversion; conversion and ratcheteering let later work inherit it while keeping the resulting structure open to correction. -->
+0162: Whichever trajectory dominates, recurring judgment remains an opportunity for governance conversion. The question is whether later work should inherit that judgment through the engineering environment or whether it should be supplied again by a person or agent. The answer is not always mechanization: guidance, expert review, and probabilistic evaluation remain appropriate where the obligation or its economics warrant them.
+0163:
+0164: \section{Engineering the Production System}\label{heading:engineering-the-production-system}
+0165:
+0166: % <!-- point: two-places-engineering-attention-can-go | Chapter 5 distinguished two places engineering attention can go as realization becomes abundant: operating agentic machinery, and engineering the production system around it so selected knowledge, evidence, and controls persist across acts of realization. -->
+0167:
+0168: \magevalue{chapter:software-factories} distinguished two places engineering attention can go as realization becomes abundant. Engineers can spend increasing effort operating agentic machinery: supplying work and context, coordinating agents, inspecting output, and resolving exceptions. They can also engineer the production system around that machinery so that selected knowledge, evidence, and controls persist across acts of realization.
+0169:
+0170: Engineering organizations preserve decisions, rationales, and evidence so that subsequent work need not reconstruct them. Agents can help recover and maintain this knowledge, making more extensive representations economical; they can also construct machinery that uses it. DevOps offers a close precedent for this second step. Infrastructure as Code and Policy as Code moved knowledge that once lived in operating practice into executable artifacts. MAGE generalizes the move without insisting on code as the form: an engineering decision might become a type, model, schema, validator, permission, workflow, or documented review obligation. Engineers must decide which knowledge to preserve and how later work should use it.
+0171:
+0172: Code review provides one example of how this changes engineering practice. At low change volume, an experienced engineer can treat the diff as the principal reasoning surface: inspect the implementation, reconstruct the surrounding architecture, examine the tests, and decide whether the change belongs. That strategy becomes increasingly costly as implementation grows abundant. Earlier empirical work found that larger changes taxed human review and reduced useful feedback~\citep{bosu2015useful}. Greiler\textquotesingle s SCOPE proposal responds to agentic development by moving detailed implementation review into the developer--agent loop and making team review risk-proportional~\citep{greiler2026scope}. MAGE additionally changes the surfaces available to the reviewer. When the environment holds explicit models of structure, behavior, ownership, execution, measurement, and provenance, those models become review surfaces in their own right.
+0173:
+0174: The reviewer can then concentrate on four questions:
+0175:
+0176: \begin{itemize}
+0177: \tightlist
+0178: \item
+0179:   \textbf{Is the intended change desirable?}
+0180: \item
+0181:   \textbf{Do the models capture the relevant concern?}
+0182: \item
+0183:   \textbf{Is the evidence sufficient?} Do the checks that ran actually bound the risk this change carries?
+0184: \item
+0185:   \textbf{Should the tradeoff be accepted?}
+0186: \end{itemize}
+0187:
+0188: Implementation becomes one evidentiary surface among several, rather than the origin from which every system property must be reconstructed. The reviewer still examines implementation details when they are necessary to evaluate the risk. The models supply an index into the engineering significance of a change. In the terms of \magevalue{chapter:theory}, these representations can reduce the cost of evaluating a realization without necessarily improving the probability that the agent produces an acceptable one.
+0189:
+0190: % <!-- point: not-a-new-lifecycle-phase-but-a-new-means-of-exercising-it | This is not a new lifecycle phase: requirements, design, validation, operation, and maintenance remain, but engineers increasingly exercise those responsibilities through the production system in which agents work. -->
+0191:
+0192: This is not a new lifecycle phase. Requirements, design, validation, operation, and maintenance remain. What changes is that engineers increasingly exercise those responsibilities through the production system in which agents work. The next section places that arrangement within the longer history of engineering through explicit representations and controls.
+```
+
+## book/latex/sources/part8/8.2-software-rejoins-engineering.tex
+
+```text
+0001: % mage-auto-heading: engineering-through-representations
+0002: % mage-auto-heading: why-software-often-modeled-differently
+0003: % mage-auto-heading: model-based-engineering-at-smaller-scales
+0004: % mage-auto-heading: model-first-engineering-as-one-point-in-the-methodological-spectrum
+0005: % Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+0006:
+0007: % <!-- part-title: The Profession -->
+0008:
+0009: % <!-- chapter-title: Back to Models, but Not Back to Waterfall -->
+0010:
+0011: \chapter{Back to Models, but Not Back to Waterfall}
+0012:
+0013: \magevalue{chapter:engineering} distinguished engineering activities from the processes through which we organize them. Engineers can make decisions through prior analysis, experimentation, or feedback from successive realizations. The appropriate process depends partly on the costs of realization, representation, evaluation, and revision.
+0014:
+0015: Software engineering developed its characteristic practices under a particular balance of these costs. Commodity intelligence changes that balance. We can now reconsider engineering practices that were previously impractical, including more extensive use of explicit models. The question is when those representations help us engineer, rather than whether their use commits us to a particular sequence of activities.
+0016:
+0017: \section{Engineering Through Representations}\label{heading:engineering-through-representations}
+0018:
+0019: % <!-- index-def: universal-language -->
+0020:
+0021: Which engineering representations are worth constructing, and when? Physical fabrication often makes analysis before action valuable. Software's inexpensive execution and revision create a different balance.
+0022:
+0023:
+0024:
+0025: % <!-- point: software-makes-the-same-move-through-its-own-traditions | Requirements engineering, architecture, type systems and intermediate representations, formal methods, and model-driven approaches are software's own manifestations of one engineering move: represent the property at a level where it can be reasoned about. -->
+0026:
+0027: Software engineers have developed representations suited to their medium: requirements, architectural descriptions, types, intermediate representations, and formal specifications. Model-driven and model-based approaches make selected representations primary engineering artifacts. These traditions differ substantially, but each makes particular engineering questions easier to answer.
+0028:
+0029: Salado treats engineering as disciplined decision-making under uncertainty and competing objectives~\citep{salado2026}. A model earns its place when it helps an engineer make such a decision.
+0030:
+0031: \section{Why Software Often Modeled Differently}\label{heading:why-software-often-modeled-differently}
+0032:
+0033: \textbf{Software realization was extraordinarily cheap; detailed design and implementation labor were not.} Once source code existed, another compilation, execution, or copy of the program could usually be produced at negligible marginal cost. Producing, understanding, debugging, and changing that source consumed skilled engineering labor. The source was already a precise, executable representation through which engineers reasoned about the system.
+0034:
+0035: % <!-- point: code-carried-representation-and-realization-at-once | Software design and implementation have historically been tightly coupled: the artifact handed to the compiler is itself the product of an iterative design process, so code served as realization, executable specification, and the primary surface for further reasoning. -->
+0036:
+0037: That blurred a distinction the older disciplines could make more cleanly. A structural engineer reasons through a design before concrete is poured; a semiconductor designer simulates a circuit before fabrication. In software, the artifact handed to the cheap realizing mechanism, the compiler, is itself the product of an iterative design process. Reeves made the strongest version of this argument by calling source code the final software design~\citep{reeves1992whatissoftwaredesign}. MAGE does not require that full claim. It requires only the narrower one: \textbf{software design and implementation have historically been tightly coupled, and code has served simultaneously as realization, executable specification, and a primary surface for further reasoning.}
+0038:
+0039: Code\textquotesingle s malleability then works against the engineer as a system evolves. Architecture, intent, constraints, and operational knowledge can stay implicit in an artifact whose structure keeps changing, and the system stays executable long after the knowledge needed to govern it has become hard to recover. The disciplines named in the previous section exist partly to hold that knowledge where continual change cannot quietly erase it.
+0040:
+0041: Those secondary models faced an unusual economic test. The implementation was already precise, executable, and immediately available, while an architectural, behavioral, or process model imposed an additional correspondence burden. A model could be useful when authored and misleading after the implementation moved beyond the relation it claimed. Many projects therefore kept such representations thin unless their communication, reasoning, or assurance value repaid that standing synchronization cost.
+0042:
+0043: % <!-- point: commodity-intelligence-moves-the-price-ratio | Commodity intelligence lowers the labor of realizing software and parts of the labor of deriving, updating, reconciling, and checking additional representations, so implementation and live modeling become cheaper together and model-mediated software engineering reaches surfaces the synchronization tax once excluded. -->
+0044:
+0045: Commodity intelligence changes both sides of that ledger. It lowers the skilled labor required to realize and revise software, and parts of the labor required to derive, update, reconcile, and check additional representations. \textbf{Implementation and live modeling can become cheaper together}, making model-mediated software engineering economical where the cost of maintaining additional representations once exceeded their value. The construction and carrying costs examined in \magevalue{sec:scope-conditions} still determine where that investment pays.
+0046:
+0047: % <!-- point: the-separation-is-not-absolute | Deployed software determines realized behavior; models can express intent, constrain implementation, or supply executable abstractions without displacing implementation as an engineering artifact. -->
+0048:
+0049: The deployed implementation determines what the software actually does. Models may describe intended behavior, constrain implementation, or supply executable abstractions. Some properties are therefore most naturally reasoned about through implementation itself. What changes is that code need no longer bear the whole burden of being the realization, the repository of system knowledge, and the surface over which engineering reasoning occurs.
+0050:
+0051: \section{Model-Based Engineering at Smaller Scales}\label{heading:model-based-engineering-at-smaller-scales}
+0052:
+0053: Model-based engineering has long required investment in modeling languages, editors, analyses, simulation, transformations, and verification tools. Domain-specific modeling makes the economic relationship explicit: a vocabulary and its associated machinery can reduce repeated engineering work, but their construction and maintenance must be justified by the problems they serve and the opportunities for reuse~\citep{schmidt2006model,kelly2008domain,kautz2018mbse}.
+0054:
+0055:
+0056:
+0057: Commodity intelligence may change the scale at which such investments become economical. If agents reduce the effort required to construct and maintain a representation and its consumers, a project, subsystem, or individual engineering problem may justify machinery that previously required broader reuse to repay its cost. An organization with established model-based engineering practices may instead use agents to extend its existing assets. Lower construction costs expand the engineering choices available; engineers must still judge which investments are worthwhile and whether the resulting machinery supplies dependable evidence.
+0058:
+0059: \section{Model-First Engineering as One Point in the Methodological Spectrum}\label{heading:model-first-engineering-as-one-point-in-the-methodological-spectrum}
+0060:
+0061: If engineers can economically introduce modeling machinery for individual engineering problems, when should they construct the models themselves? At one end of the spectrum, \emph{model-first} engineering develops representations of the intended system before realization, using them to guide design, analysis, and implementation. At the other, \emph{model-last} engineering begins with a working implementation and develops models afterward, to understand its behavior, recover its architecture, or establish properties that have become consequential. These are two possible arrangements of the engineering work, not mutually exclusive commitments.
+0062:
+0063: The Siemens account in \autoref{chapter:6.4-other-agentic-software-factories} illustrates a model-first arrangement in an established systems-engineering environment. Agents work through SysML v2 models and engineering simulations to explore candidate designs and evaluate them against requirements~\citep{liu2024agentstudio}. The models are already part of the organization\textquotesingle s engineering practice; agents can use them rather than reconstructing the system from realized artifacts. Siemens thus provides a concrete example of agents entering a production process organized around engineering representations.
+0064:
+0065: % Evidence: E01 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E01.md | kind: author-account
+0066: % Evidence: E25 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E25.md | kind: author-account
+0067: % Evidence: E26 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E26.md | kind: dated-case-evidence
+0068: Consider the advantages Siemens enjoys from decades of investment in model-based engineering~\citep{mathieu2020amesim}. Its agents enter an environment already equipped with engineering representations, analyses, simulations, and tools for working with them. But consider also what I have described in this book. I now have a model-based engineering environment of my own, suited to the particular problems of DocAble. I built it alongside the product, without a dedicated tooling team, in a matter of months rather than decades. As a result, I can enjoy many of the same benefits. I can explore alternative designs through models, investigate the consequences of proposed changes before implementing them, and delegate substantial implementation work with confidence that the obligations I have modeled and made enforceable will continue to govern that work. This may be one of the more important consequences of commodity intelligence for engineering practice: engineers need not confine themselves to the modeling languages and tools already available to them. They can increasingly afford to construct their own.
+0069:
+0070: Several other factories in \magevalue{chapter:software-factories} start from existing software. Cloudflare, Shopify, and GitLab introduce agents into established software-development environments organized around source repositories, tests, and operational controls~\citep{reimann2026codex, moreno2026river, gitlab2026customize}. The software already exists, and agents must work through or recover the engineering knowledge embedded in it. These implementation-centered starting points can support model-last work, although the accounts do not establish that models followed implementation or describe a uniform methodology for constructing and maintaining them.
+0071:
+0072: % Evidence: E25 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E25.md | kind: author-account
+0073: % Evidence: E26 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E26.md | kind: dated-case-evidence
+0074: DocAble's episodes in \magevalue{chapter:one-problem-many-models} show why a project need not occupy a fixed point on this spectrum. I constructed some models to guide proposed changes and others to investigate problems exposed by implementation. Test-driven development offers a familiar combination: expected behavior is specified before implementation, while tests and implementation evolve together; Agile methods likewise make learning through successive results part of the process~\citep{beck2003tdd,agile-principles2001}. As the costs of modeling and realization change, engineers can reconsider which decisions to investigate through each, while preserving the obligations already established.
+0075:
+0076: % <!-- point: mage-includes-model-first-organization-without-privileging-it | Degrees of Freedom and Tolerance help engineers decide which choices to settle through models and which to leave to realization; the balance depends on the engineering question and the costs and benefits of available representations. | terms: degrees-of-freedom, tolerance -->
+0077:
+0078: MAGE uses the concepts of Degrees of Freedom and Tolerance to help engineers decide which choices to settle through models and which to leave to realization. Where models determine the realization sufficiently completely, deterministic generation may be preferable. Where consequential choices remain open, engineers can preserve the obligations and tolerances that matter while leaving agents to choose among acceptable implementations. Those degrees of freedom are acceptable alternatives deliberately left open. Choices whose consequences remain unknown still require investigation; they have not become free merely because the model leaves them unspecified. The appropriate balance depends on the engineering question and the costs and benefits of the available representations, potentially differing even among components or properties of the same system.
+```
+
+## book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex
+
+```text
+0001: % mage-auto-heading: what-must-transfer
+0002: % mage-auto-heading: model-based-engineering-and-digital-twins
+0003: % mage-auto-heading: professional-knowledge-and-scientific-work
+0004: % mage-auto-heading: where-the-generalization-fails
+0005: % mage-auto-heading: a-research-prediction
+0006: % Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+0007:
+0008: % <!-- part-title: The Profession -->
+0009:
+0010: % <!-- chapter-title: Agentic Engineering Beyond Software -->
+0011:
+0012: \chapter{Agentic Engineering Beyond Software}
+0013:
+0014: % <!-- point: mage-composes-two-inheritances-around-delegated-realization | MAGE combines engineering through representations, evidence, and control with AI techniques that extend reasoners through external representations, memory, and tools. -->
+0015: MAGE combines two established lines of work around delegated realization. Engineering disciplines developed ways to represent systems, justify consequential claims, and control realization. AI developed ways to extend reasoners through external representations, memory, and tools. \autoref{established-traditions-new-composition} shows how these contributions meet in an agentic production system. Neither tradition is specific to software production.
+0016:
+0017: \begin{figure}[htbp]
+0018: \centering
+0019: \includegraphics[width=\linewidth]{book/latex/assets/established-traditions-new-composition-bd6313723f.pdf}
+0020: \caption{\emph{Established traditions, new composition.} MAGE draws on two long-running traditions. Engineering disciplines developed explicit models, constrained representations, verification, and external control; AI repeatedly extended reasoners through knowledge representation, planning state, memory, structured reasoning, tools, and surrounding machinery. MAGE brings these inheritances together around autonomous engineering work: Modeling makes engineering knowledge explicit, Alignment enforces selected obligations independently, and both meet in the Governed Engineering Environment. Governance conversion preserves recurring engineering judgment in reusable structure within that environment.}
+0021: \label{established-traditions-new-composition}
+0022: \end{figure}
+0023:
+0024: % <!-- point: what-mage-claims-is-new | MAGE's contribution concerns engineering the surrounding environment when autonomous implementation becomes a primary productive substrate; the broader proposal extends that question to consequential work in other domains. -->
+0025: Much recent agentic software engineering asks how increasingly capable agents can perform work within the software-engineering environment they inherit. MAGE asks how that environment itself should be redesigned when autonomous implementation becomes a primary productive substrate. Its contribution lies in making purposeful models, Alignment machinery, and the governed engineering environment objects of engineering, with recurring judgments preserved in structures that subsequent work inherits. The broader question is whether the same approach can govern delegated design, analysis, and decisions outside software.
+0026:
+0027: \magevalue{chapter:engineering} compared engineering questions whose answers require different kinds of evidence. Players discover preferences through play; a prototype reveals whether a mechanical assembly fits; stress testing exercises only some of an operating system's possible interleavings. The same distinctions matter here. Transfer depends on the cost of realization and experimentation, the observability and evaluability of consequential properties, the cost and reversibility of revision, and the adequacy of the resulting evidence.
+0028:
+0029: Software often offers favorable conditions: inexpensive execution and revision, together with version control, tests, static analysis, permissions, deployment controls, and telemetry. These support the \textbf{controlled change} central to software engineering~\citep{davis2026sehandbook}. A bridge may benefit from cheaper design exploration while remaining expensive to build or alter. A game and an operating system may be equally easy to execute yet differ sharply in what an execution establishes. The evidence in this book comes primarily from software; applying MAGE elsewhere requires examining these properties of the particular work.
+0030:
+0031: \section{What Must Transfer}\label{heading:what-must-transfer}
+0032:
+0033: The first requirement is representability: a purposeful reduction must preserve the distinctions relevant to a consequential decision. Beyond software, the represented object might be a proposed design, the state of a business, the alternatives in a decision, or the evidence supporting a claim. A structural model can preserve the quantities needed to reason about a bridge; a decision model can preserve alternatives, objectives, assumptions, uncertainties, and predicted consequences needed to reason about a business choice. The form must make the domain's question easier to answer.
+0034:
+0035: Representation alone is insufficient. MAGE also depends on correspondence: some credible account of why the representation describes what it claims to describe. Drawings and physical models can be reconciled with measurements, inspections, and the realized artifact. In knowledge work, a representation may claim to describe the relevant state of the world, the evidence available when a decision was made, or the consequences expected to follow from it. Those claims can be checked against source data, independent evidence, and eventually observed outcomes. A model that has drifted from its object can make reasoning easier while making its conclusions worse.
+0036:
+0037: A third condition is governability. At least some consequential actions, outputs, or transitions must be susceptible to checks or controls outside the producing agent. Work may be constrained, routed, admitted, rejected, escalated for human judgment, or subjected to additional evidence requirements. An engineering design might require certification; a financial commitment might require human approval above a threshold. The important distinction is between asking the producing agent to remember an obligation and engineering an environment in which the obligation has an independent path to consequence.
+0038:
+0039: A fourth condition is economy. Models, controls, and correspondence mechanisms cost something to build and maintain. Their value lies in avoiding costs elsewhere: repeated reconstruction, repeated judgment, review, error, delay, or risk. The balance will differ by domain and by task frequency. A representation worth maintaining for work performed ten thousand times may not be worth constructing for a singular judgment.
+0040:
+0041: % <!-- point: unit-of-transfer-is-the-surface | Transfer depends on the properties, evidence, actions, and economics of an engineering surface rather than on a profession as a whole. -->
+0042: The conditions need not hold equally across a domain. Strong Modeling may be useful even where few consequential judgments admit independent enforcement. MAGE therefore transfers by engineering surface rather than by profession: the relevant question is which properties can be represented, which claims can be supported by evidence, which actions can be governed, and at what cost. The forms that serve those functions are domain-specific.
+0043:
+0044: \section{Model-Based Engineering and Digital Twins}\label{heading:model-based-engineering-and-digital-twins}
+0045:
+0046: Controlled change is a useful test of what transfers to physical engineering. Software can often be revised repeatedly while tests, permissions, and deployment controls preserve selected obligations. Model-Based Systems Engineering already uses models to support requirements, design, analysis, verification, and validation across a system's lifecycle~\citep{incose2023handbook}. The opportunity for agents is therefore broader than producing an initial design: they could help engineers evaluate and govern changes to a system already in service. Whether that work can be delegated depends on how far the representations and controls reach into the actual change.
+0047:
+0048: The possibility raised in \autoref{8.2-software-rejoins-engineering:heading:model-based-engineering-at-smaller-scales} also matters here: agents may change the scale at which such engineering environments become economical. Smaller organizations could then construct project-specific models and analyses without first developing a comprehensive modeling infrastructure.
+0049:
+0050: Digital twins can support that work by maintaining computational representations in correspondence with physical systems. Observations of the physical system inform the representation, which supports analysis of the system across its lifecycle~\citep{grieves2017digitaltwin}. An agent could use such a twin to investigate observed behavior, evaluate a proposed operating change, or identify the measurements needed to distinguish competing explanations. The value comes from the connection between the represented state and independent observations of the system.
+0051:
+0052: A maintained twin does not by itself supply the rest of a governed change process. Engineers need a representation of the proposed change, analyses capable of evaluating the consequential properties it might affect, and a way to realize the approved change. They also need evidence that the resulting system corresponds to what was approved and controls over who or what may authorize the intervention. A twin may describe current behavior accurately while omitting a failure mode introduced by a proposed modification. Its predictions may be useful without being sufficient evidence for authorizing that modification. Gaps in these capabilities limit the work that agents can responsibly carry through the twin.
+0053:
+0054: Where those gaps can be closed, agents could help adapt physical systems through maintained representations and independent evidence. A digital twin can make a revision easier to reason about and govern; it does not make concrete, steel, machinery, or physical deployment cheap to change. Slow or irreversible realization raises the value of analysis before action and changes the economics of experimentation.
+0055:
+0056: The engineering medium determines what must be preserved in that transfer. Mechanical design must account for material behavior and fabrication tolerances; electrical design adds physical behavior and timing to the obligations that simulation and manufacture must preserve. Civil infrastructure may remain in service for decades and be costly to alter. In each case, the requirements, useful representations, evidence, and enforceable boundaries must be chosen for that medium. Software evidence motivates investigation of these arrangements; it does not establish their effectiveness. Conventional engineering shows the transfer most clearly when the outcome is an artifact. The harder test is whether the same control structure survives when the outcome is a decision or action instead.
+0057:
+0058: \section{Professional Knowledge and Scientific Work}\label{heading:professional-knowledge-and-scientific-work}
+0059:
+0060: In professional knowledge work, acceptance may authorize a consequential decision rather than release an artifact to a separate user. An accounting entry changes a financial record, a legal filing advances a claim, and a scientific analysis supports a conclusion that others may rely on. The transfer criteria ask what can be represented, how it connects to evidence, and where an independent mechanism can govern the action. Accounting, law, and science expose different answers.
+0061:
+0062: % <!-- point: accounting-environment-already-engineered | Double-entry makes balancing checkable; reconciliation, source records, and allocated authority support correspondence and govern selected actions while classification, estimates, and materiality require further judgment. -->
+0063: Accounting supplies relatively structured representations and controls. Double-entry bookkeeping makes one obligation explicit: the debits and credits recorded for a transaction must balance. Arithmetic can expose a violation, but balanced entries can still omit a transaction or classify it incorrectly. Ledgers, charts of accounts, reconciliations, and audit trails support correspondence with economic activity; approval limits, segregation of duties, and closing controls govern selected actions. An agent can work through these representations while checks operate independently of its reasoning. Materiality, ambiguous classification, and the reasonableness of an estimate still require evidence and professional judgment beyond whether the books balance.
+0064:
+0065: % <!-- point: law-representation-without-determinization | Legal representations organize facts and authorities without resolving contested interpretation; procedural controls can govern filings while substantive conclusions remain matters of justified judgment. -->
+0066: Legal analysis has structured evidence but more contested interpretation. Parties, claims, facts, authorities, procedural requirements, and relationships among precedents can be represented explicitly. Agents can trace propositions to authority and identify missing evidence or conflicting authorities. Deadlines can be monitored, and submissions missing required components can be blocked. Two lawyers working from the same represented facts and authorities may nevertheless responsibly reach different conclusions. Modeling makes their disagreement easier to examine; procedural conformance does not settle credibility, strategy, or the weight of competing interpretations.
+0067:
+0068: % <!-- point: science-tests-the-theory | Scientific representations and procedural checks make inquiry examinable without establishing explanatory merit; reproducibility does not by itself establish discovery, and inquiry may revise its measurement models and assumptions. -->
+0069: Scientific work adds the possibility that inquiry must revise the models through which its evidence is interpreted. Hypotheses, experimental designs, datasets, provenance, measurement models, and analysis plans can be represented and inherited. An environment can record preregistration, require departures from a plan to be disclosed, check data integrity, and refuse admission to a computational result until its steps reproduce. But a reproducible calculation can rest on a poor measurement model, and a surprising observation may justify changing the analysis or designing another experiment. These controls establish conditions under which a result was produced. They do not establish that an explanation is compelling or that a discovery has been made.
+0070:
+0071: The comparison separates procedural governability from substantive acceptance. Accounting often supplies precise invariants, but completeness and classification still depend on correspondence with economic activity. Law can preserve facts and authorities while leaving their interpretation contested. Science can govern provenance and reproduction while permitting its representations to be challenged. In each case, recurring checks may justify durable machinery; infrequent or unsettled judgments may call for representations and review whose costs are justified by the particular decision. The relevant balance is between the assurance the environment can establish and the judgment needed to accept what follows from it.
+0072:
+0073: \section{Where the Generalization Fails}\label{heading:where-the-generalization-fails}
+0074:
+0075: % <!-- point: failure-traits-named | Transfer is limited by tacit or embodied knowledge, reflexive effects, context-dependent obligations, missing intervention boundaries or evidence, and poor economics of maintaining representations. -->
+0076: The transfer conditions also identify where MAGE may be difficult or inappropriate. Some knowledge is tacit or embodied: the surgeon's feel for tissue, the negotiator's read of a room, the mechanic's ear for a failing bearing. If a representation omits what trained perception contributes, a check over it cannot establish the whole judgment. Other obligations around the work may still be governable.
+0077:
+0078: Some work changes its object by representing it. A disclosed negotiating position, a published trading model, or a community under observation may alter the behavior being described. Correspondence must account for that response. A representation that assumes the object remains unchanged can mislead even if it accurately described the earlier situation.
+0079:
+0080: Some consequential obligations depend on context or disputed evidence. A clinical decision or a use-of-force judgment may turn on distinctions a proposed rule does not preserve. Mechanizing that rule would enforce a proxy for the obligation. Similarly, applying an agreed decision rule does not resolve disagreement about what the evidence warrants. The engineer must identify those gaps before treating compliance as sufficient.
+0081:
+0082: Independent Alignment also needs somewhere to act. If consequence follows immediately from the producing reasoner's action, with no constraint, approval boundary, or opportunity to obtain independent evidence, the environment has little means to intervene. Highly novel work presents an economic limit instead: existing models may be inadequate and recurrence uncertain, so constructing and maintaining durable structure may not repay its cost.
+0083:
+0084: These limits can leave useful room for representation even when independent enforcement remains weak. Modeling can help even where strong Alignment cannot.
+0085:
+0086: \section{A Research Prediction}\label{heading:a-research-prediction}
+0087:
+0088: The generalization makes two testable claims. The first concerns performance: holding agent capability roughly fixed, consequential work should become cheaper, more reliable, or require less human reconstruction when the environment supplies trustworthy task-relevant representations and independently governs obligations that would otherwise be repeatedly inferred. The effect should grow with task scale and recurrence, and shrink as representation, correspondence, or enforcement becomes expensive or unreliable.
+0089:
+0090: The second, more ambitious claim concerns convergence. Independently developed systems for governing consequential agentic work should acquire similar structures despite producing different outcomes: purposeful representations connected to their subjects, independently produced evidence, allocated authority, and mechanisms that preserve recurring judgment for later work. Comparative studies should examine whether these structures emerge, as well as whether introducing them improves performance. Similar architecture alone would not establish economic benefit, and success in one domain would not establish general transfer.
+0091:
+0092: The failure conditions must bound both comparisons. The broader claim should fail if software's unusually symbolic realization substrate turns out to be essential rather than merely favorable. These hypotheses have been developed here from software engineering; testing them elsewhere is future work.
+```
+
+## book/latex/sources/part8/8.4-the-engineer.tex
+
+```text
+0001: % mage-auto-heading: authority-follows-competence-and-responsibility
+0002: % mage-auto-heading: professional-authority
+0003: % mage-auto-heading: the-judgment-frontier
+0004: % mage-auto-heading: sign-off-moves-toward-models-and-evidence
+0005: % mage-auto-heading: from-full-stack-to-full-system-engineering
+0006: % mage-auto-heading: what-should-we-teach
+0007: % mage-auto-heading: is-there-software-engineering-knowledge-you-cannot-just-figure-out-for-yourself
+0008: % mage-auto-heading: shift-the-emphasis
+0009: % mage-auto-heading: change-what-students-demonstrate
+0010: % mage-auto-heading: the-entry-rung-problem
+0011: % Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+0012:
+0013: % <!-- part-title: The Profession -->
+0014:
+0015: % <!-- chapter-title: The Engineer -->
+0016:
+0017: \chapter{The Engineer}
+0018:
+0019: If agents can increasingly implement changes, maintain models, run analyses, and propose engineering moves, what remains the engineer\textquotesingle s work?
+0020:
+0021: The answer is decidedly not whatever tasks machines happen to perform poorly today. A profession cannot define its purpose by the temporary limitations of its tools. Commodity intelligence expands what engineers can delegate, but it does not settle who should exercise consequential authority or bear responsibility for the resulting systems. These questions become more pressing as agents acquire not only implementation skills but also capabilities traditionally associated with engineering judgment.
+0022:
+0023: What, then, must engineers know to exercise that authority responsibly? How does their work change when they direct and evaluate implementation rather than produce it? And how will future engineers acquire the judgment that earlier generations developed through practice?
+0024:
+0025: \section{Competence, Authority, and the Judgment Frontier}\label{heading:authority-follows-competence-and-responsibility}
+0026:
+0027: % <!-- point: agent-carries-repertoire-engineer-judges-application | Agents can contribute technical judgment; engineers need evaluative competence to exercise authority responsibly. -->
+0028:
+0029: \magevalue{chapter:engineering} distinguished engineering judgment from the authority to act on it. Agents can increasingly contribute to that judgment by recognizing a modeling opportunity, constructing a state machine, proposing an invariant, or suggesting that recurring inspection become machinery. Their competence can help engineers investigate a decision, but it does not confer authority to accept its consequences. Engineers must be able to evaluate the proposed abstraction, obligation, and tradeoff, including the evidence on which the agent's recommendation rests. As more technical work becomes delegable, that evaluative competence becomes a larger part of exercising authority responsibly.
+0030:
+0031: \autoref{authorship-division} illustrates the distinction between performing engineering work and judging its significance.
+0032:
+0033: {\footnotesize
+0034: \begin{longtable}[]{@{}
+0035:   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}
+0036:   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
+0037: \caption[Delegated work and retained judgment]{\emph{Delegated work and retained judgment.} Agents may propose engineering moves; engineers remain answerable for their significance, intended meaning, and consequences.}\label{authorship-division}\tabularnewline
+0038: \toprule\noalign{}
+0039: \begin{minipage}[b]{\linewidth}\raggedright
+0040: Self-Governance carries
+0041: \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+0042: The engineer remains answerable for
+0043: \end{minipage} \\
+0044: \midrule\noalign{}
+0045: \endfirsthead
+0046: \toprule\noalign{}
+0047: \begin{minipage}[b]{\linewidth}\raggedright
+0048: Self-Governance carries
+0049: \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+0050: The engineer remains answerable for
+0051: \end{minipage} \\
+0052: \midrule\noalign{}
+0053: \endhead
+0054: \bottomrule\noalign{}
+0055: \endlastfoot
+0056: recognizing a modeling opportunity & determining its significance \\
+0057: proposing a representation & establishing what it means \\
+0058: extracting candidate concepts & choosing the consequential abstraction \\
+0059: finding an inconsistency & adjudicating the intent behind it \\
+0060: formalizing a known property & deciding what property should hold \\
+0061: proposing a governance mechanism & deciding what it should enforce \\
+0062: identifying a recurring failure & determining acceptable risk and tradeoff \\
+0063: \end{longtable}
+0064: }
+0065:
+0066: % <!-- point: authorship-allocation-should-be-explicit-and-governed | How the authorship responsibilities are allocated across roles should be explicit and governed. -->
+0067:
+0068: Organizations may distribute these responsibilities across engineers, platform teams, review boards, or other accountable roles. The allocation should be explicit and governed.
+0069:
+0070: What today's agents need may not be what tomorrow's agents need. As agents improve, they may need less help decomposing problems, choosing architectures, constructing models, or implementing solutions. \autoref{specified-region} distinguished engineering obligations from the scaffolding an agent needs to satisfy them. At the limit, an agent may require only a specification of the desired system and its acceptance conditions. This possibility recalls Sutton's \emph{The Bitter Lesson}, which argues that, in building AI systems, general methods that exploit increasing computation have repeatedly displaced approaches built around human-supplied domain knowledge~\citep{sutton2019bitterlesson}. By analogy, a similar development may occur in agentic software engineering. Some of the machinery described in this book helps today's agents reason through implementation. Better agents may eventually perform that work without the same scaffolding. \textbf{We should not mistake a temporary need to guide implementation for a permanent requirement of engineering.}
+0071:
+0072: What remains is the problem of specification in its fullest sense. \textbf{Precision in meaning is an engineering skill}, requiring engineers to identify consequential properties, distinguish acceptable from unacceptable outcomes, and judge the appropriate tradeoffs and evidence. Agents may help formulate specifications as well as implement them. But their ability to satisfy a specification does not establish that it expresses the right intentions.
+0073:
+0074: \subsection{Professional authority}\label{heading:professional-authority}
+0075:
+0076: % <!-- point: authority-follows-competence-and-responsibility | Engineering authority follows competence and responsibility; an AI produces artifacts but cannot assume professional responsibility. -->
+0077:
+0078: Being able to build something does not give you the right to build it. Societies entrust engineers with consequential decisions because engineers are expected to understand the systems they certify and to stand behind them. The institutional details differ across domains, but the principle holds: the authority to make consequential engineering decisions requires both sufficient control over the system and responsibility for the decisions made. Engineers can carry legal, professional, and sometimes personal liability for the decisions they sign. An AI system can generate an artifact or assemble evidence. It cannot assume the professional responsibility attached to an engineer\textquotesingle s judgment.
+0079:
+0080: % <!-- point: licensure-makes-answerability-institutionally-explicit | Professional licensure and responsible charge make engineering answerability institutionally explicit. -->
+0081:
+0082: Other engineering professions make answerability institutionally explicit through professional licensure. In U.S. professional-engineering practice, the concept of responsible charge attaches authority to the engineer exercising direct control and supervision over consequential engineering work; licensed engineers are also subject to enforceable ethical and legal duties directed toward public health, safety, and welfare.\magefootnote{nspe}{On responsible charge --- direct control and supervision by the engineer exercising professional judgment --- see National Society of Professional Engineers (NSPE) Position Statement No. 10-1778 (rev. May 2024);~\citep{nspe-responsible-charge} on the statutory duties and practice exemptions that bound where licensed authority is required, NSPE Position Statement No. 09-0173 (rev. November 2023)~\citep{nspe-licensure-exemptions}.}
+0083:
+0084: % <!-- point: oversight-is-part-of-legitimate-engineering-authority | Being able to understand and challenge agentic decisions is part of the basis on which engineering authority is legitimately exercised. -->
+0085:
+0086: % <!-- point: withholding-authority-can-be-a-legitimate-outcome | Withholding authority from a system that cannot be meaningfully overseen is itself a legitimate engineering outcome. -->
+0087:
+0088: The ability to understand and challenge agentic decisions is therefore part of the basis on which consequential engineering authority can legitimately be exercised. The converse matters too. If engineers cannot retain sufficient control over a system making consequential decisions to exercise that authority responsibly, withholding the authority is itself a legitimate---and sometimes necessary---engineering outcome.
+0089:
+0090: % <!-- point: production-system-competence-shapes-authority | Agentic production adds the production system to the competence authority requires: domain understanding that cannot evaluate the production system, and orchestration expertise that cannot judge the software's obligations, are each insufficient to accept the work. -->
+0091:
+0092: Agentic production also changes what the competence behind that authority must cover: the production system itself becomes something the engineer must be able to evaluate. Someone who understands the application domain but cannot evaluate the production system may be poorly equipped to authorize its outputs. Conversely, expertise in agent orchestration alone does not establish competence to judge whether the resulting software satisfies its obligations. Authority to accept the work requires both: enough command of the production system to know what its evidence establishes, and enough command of the domain to know what that evidence must show. This raises a broader question: how much engineering competence must remain with people as machines become capable of exercising it?
+0093:
+0094: % <!-- box-family: inset -->
+0095:
+0096: % <!-- inset-domain: ENGINEERING PRACTICE -->
+0097:
+0098: % <!-- inset-size: small -->
+0099:
+0100: % mage-box-prefix: Inset —
+0101:
+0102: \begin{bookbox}{inset}{Engineering at the frontier of authority}
+0103: \label{inset-frontier-authority}
+0104: Engineers advising those with authority to proceed must make their expertise count. They remain responsible for making the engineering case legible: what is understood, what can be assured, what remains uncertain, and what risk a decision would accept.
+0105:
+0106: Engineering history shows what happens when technical knowledge and decision authority become disconnected. Before the Challenger launch, Morton Thiokol engineers recommended against launching at the expected temperatures, but management reversed the recommendation; the Rogers Commission later reconstructed the disagreement and the decision process~\citep{rogers1986}. Before Columbia\textquotesingle s loss, engineers raised concerns about the foam strike and sought additional imagery, but their uncertainties did not reach decision-makers with sufficient force~\citep{caib2003}. Volkswagen\textquotesingle s emissions scandal illustrates a different failure: engineers participated in implementing software that concealed regulatory violations, and the subsequent legal record established individual accountability~\citep{doj-vw-liang}. The disclosures of Frances Haugen and Arturo Béjar concerning harms on Facebook\textquotesingle s platforms illustrate another form of the problem: internal measurements and warnings can exist without producing an adequate organizational response~\citep{senate-haugen2021, senate-bejar2023}.
+0107:
+0108: These cases suggest a simple professional test. When consequential harm occurs, the engineering record should show what engineers knew, what they did not know, what they warned about, and who chose to proceed. This is not merely defensive documentation. Making knowledge, uncertainty, disagreement, and evidence explicit is part of how engineering informs consequential decisions and makes those decisions answerable.
+0109:
+0110: The distinction matters increasingly as software agents become capable of consequential action. Retaining engineering control does not require engineers to make every decision an agent makes. It requires them to establish the relevant bounds: what authority has been delegated, what properties are assured within it, what evidence supports those claims, what departures can be detected, and where the limits of that assurance lie.
+0111:
+0112: Sometimes the available evidence will not establish the desired bound. Engineers are not always the final decision-makers. Executives, military commanders, regulators, political leaders, and societies may have legitimate reasons to proceed despite engineering uncertainty: the consequences of inaction may themselves be severe, and competitive or geopolitical pressures may make accepting substantial risk rational. Engineering\textquotesingle s responsibility is to preserve the distinction. A decision to accept an inadequately bounded risk does not make the risk bounded. The record should make clear what engineering could establish, what it could not, and who possessed the authority to proceed anyway.
+0113:
+0114: That answerability matters after the decision as well. Society needs identifiable people and institutions from whom an account can be demanded and to whom consequences can attach. Professional licenses can be revoked, certifications withdrawn, organizations sanctioned, and individuals held legally responsible. A machine cannot become the terminus of that chain of responsibility. Delegating a decision to a machine does not delegate the responsibility that justified the human or institutional authority to make it.
+0115:
+0116: Better engineering environments can expand the domain over which engineers responsibly delegate action. At this frontier, their value is measured by what people and institutions can understand, constrain, assure, and govern---and by whether they can answer for the consequences.
+0117: \end{bookbox}
+0118:
+0119: \subsection{The judgment frontier}\label{heading:the-judgment-frontier}
+0120:
+0121: % <!-- point: engineers-entrusted-with-consequential-work | One social purpose of the engineer is answerability for work too consequential for ordinary individuals; GenAI can push that boundary down. -->
+0122:
+0123: One social purpose of the engineer is to be entrusted with, and answerable for, technical work too complex or consequential for ordinary individuals to undertake for themselves~\citep{bugliarello-social-function}. A small bridge across the ditch in my parents\textquotesingle{} yard allowed the neighborhood kids to visit more easily, but a few boards crossing a span of three feet did not call for a structural engineer. The Golden Gate Bridge did. Large engineering organizations extend the same principle internally: a chief engineer may be answerable for a system assembled through layers of engineers and specialists, below which lie tasks simple enough that engineering expertise is no longer needed either to perform the work or to establish that it was done correctly. GenAI can push that boundary downward. If machine intelligence can reliably perform more of the work, fewer human engineers may be needed to build the same system. Nothing about engineering requires preserving jobs that no longer require engineering judgment.
+0124:
+0125: % <!-- point: technical-capability-is-not-social-authority | Technical capability is not social authority: the frontier is what society will let machines judge on our behalf. -->
+0126:
+0127: But there is another boundary: the judgment frontier. \magevalue{chapter:theory} showed that some obligations cannot yet be reduced to mechanical checks. A capable reasoner must still decide whether the evidence is enough, whether a tradeoff is acceptable, or whether something is simply right for its purpose. Better GenAI will move this frontier too. We may entrust machine intelligence with judgments that in 2026 we reserve for experienced engineers, including increasingly contextual and qualitative ones. Yet technical capability and social authority are different things. Society may accept an engineering organization with far fewer human engineers before it accepts one with none: no human professional entrusted with the work, no human being who can be called to account for its judgments, and only machine intelligence standing behind the result.\magefootnote{judgment-frontier}{Contemporary calls for greater social control over advanced AI have argued that decisions about powerful systems should not be left solely to the organizations developing them, but should reflect broader social judgment~\citep{fli-pause-open-letter}. Frank Herbert imagined an extreme version of such a choice in Dune: after the Butlerian Jihad, its fictional society prohibits "thinking machines" and deliberately preserves human capacities to perform work that machines might otherwise perform~\citep{herbert-dune}. Herbert\textquotesingle s answer is extreme, but the underlying question is real: societies must decide not only what machine intelligence can do, but what roles they are willing to surrender to it and what human capacity they wish to preserve.} The frontier is therefore not only what machines can judge. It is what society is willing to let them judge on our behalf.
+0128:
+0129: % <!-- point: resilience-machine-only-capacity-has-no-fallback | Engineering capacity existing only through machine intelligence becomes critical infrastructure with no independent fallback. -->
+0130:
+0131: What happens if the machines we depend on are no longer available to us? Resilience gives another reason to preserve the human side of the judgment frontier. A society whose engineering capacity exists only through machine intelligence has made that intelligence critical infrastructure. If the foundation models become unavailable, untrustworthy, compromised, or controlled by someone else, the society has no independent engineering capacity to fall back on. Some human engineering competence may therefore remain valuable even when it is no longer the cheapest way to produce engineering work.
+0132:
+0133: Other industries recognize the value of reserve capacity. The COVID-19 pandemic exposed vulnerabilities in lean, just-in-time supply chains~\citep{nasem-supply-chain-resilience}. Pharmaceutical manufacturing regulations require qualified personnel, while federal requirements and FDA guidance address supply continuity and redundancy~\citep{cfr-211-25,fdc-506c-redundancy,fda-device-supply-chain-guidance}. These measures do not require redundant workers to remain idle, but they illustrate an engineering principle. A critical productive capability should not be evaluated only by how efficiently it operates under ordinary conditions; its dependencies, qualified capacity, and ability to continue under disruption matter too. The judgment frontier is therefore partly about trust and accountability, but also about preserving the ability to act without the machine.
+0134:
+0135: % <!-- point: resilience-favors-diversity-of-machine-intelligence | Resilience also favors diversity in where machine intelligence resides; local foundation models can provide reserve capacity. -->
+0136:
+0137: Resilience need not mean preserving only human reserve capacity. It may also favor diversity in where machine intelligence resides. If consequential engineering increasingly depends on foundation models available only through a small number of remote providers, access to those providers becomes part of the engineering infrastructure on which individuals, firms, and societies depend. Smaller local or on-device foundation models could provide another layer of reserve capacity: perhaps less capable than frontier systems, but inexpensive, independently operable, and sufficient when paired with strong representations, tools, and evidence. Whether that capability becomes technically or economically competitive is uncertain. The engineering principle is not. A resilient system should be wary of concentrating an essential productive capability behind a dependency it cannot itself control.
+0138:
+0139: \section{Sign-Off Moves Toward Models and Evidence}\label{heading:sign-off-moves-toward-models-and-evidence}
+0140:
+0141: % <!-- point: review-becomes-technical-acceptance-of-models-and-evidence | In the observed factory, human review already became technical acceptance of representations and evidence rather than authorship of the implementation. -->
+0142:
+0143: % <!-- point: implementation-inspection-cannot-remain-primary-assurance | The observed factory demonstrates one arrangement for technical acceptance; whether it generalizes beyond the case remains to be established. -->
+0144:
+0145: In the factory \magevalue{chapter:software-factories} examined, the fleet constructed most of the implementation, maintained selected engineering representations, ran validators, and assembled evidence for the claims the design was supposed to satisfy. In its highest-throughput week, the admission gate landed nearly six hundred changes on regenerated evidence, while I read none of the diffs. My review looked less like authorship of the implementation and more like technical acceptance: inspecting representations, challenging assumptions, examining evidence, requesting deeper analysis where necessary, and deciding whether the result was fit to accept. Whether this arrangement generalizes beyond the case remains to be established.
+0146:
+0147: % <!-- point: models-and-evidence-are-intermediate-review-surfaces | Models provide intermediate review surfaces and evidence supports their claims; neither is sufficient alone. -->
+0148:
+0149: What, then, am I signing off on? A model makes a claim about the system. Independent evidence helps us judge whether that claim holds. Neither is sufficient alone.
+0150:
+0151: Sign-off spans several claims. Are the requirements adequate for the intended use? Do the specification and design address them? Does the realization satisfy the resulting obligations, and does the evidence support those conclusions under the relevant conditions? Traceability makes these relationships inspectable and exposes unresolved ones; it does not answer the questions by itself. Accepting residual uncertainty remains a consequential decision requiring appropriate competence and authority.
+0152:
+0153: % <!-- point: models-evidence-governance-engineer-relationship | Models state claims, evidence justifies them, governance sets required evidence and authority, and the engineer stays answerable. -->
+0154:
+0155: % <!-- inline-quote -->
+0156:
+0157: \begin{quote}
+0158: \textbf{Models} state selected claims about the system and the properties that matter. \textbf{Evidence} says why we should believe those claims. \textbf{Governance} says what evidence is required and what decisions that evidence can authorize. \textbf{The engineer} remains answerable for whether those are the right claims, representations, tradeoffs, and standards of evidence.
+0159: \end{quote}
+0160:
+0161: % <!-- point: early-evidence-supervisory-engineering-work | A longitudinal study reports a shift in perceived effort toward verification and describes supervisory engineering work; MAGE proposes models and evidence as better surfaces for that supervision. -->
+0162:
+0163: Early evidence describes a related change in engineers\textquotesingle{} experience. In questionnaires administered six months apart, Vella and Blincoe found that most respondents reported spending less time writing code, with the relative balance of work shifting toward verification. Their qualitative accounts describe \emph{supervisory engineering work}: directing, evaluating, and correcting AI output. Perceived productivity remained positive. Ratings of flow and cognitive-load benefits declined in the matched cohort, but those declines were not statistically significant~\citep{vella2026impact}. These are reports of experience, not measurements of output. MAGE\textquotesingle s proposal is to give that supervision better reasoning surfaces through explicit models and evidence.
+0164:
+0165: Let me raise a concern about where this leaves the engineer. Is supervising agents necessarily a higher-skilled activity, or merely a more tedious one? There is nothing inherently satisfying about inspecting work one could have done oneself, finding mistakes, and asking for another attempt. Nor does spending less time writing code automatically mean spending more time exercising engineering judgment.
+0166:
+0167: As implementation becomes cheaper, organizations have a choice. They can ask their engineers to \textbf{shift left}, toward requirements, specification, design, and the consequential decisions that shape a system. Or they can ask them to \textbf{shift right}, toward endless reviews of agent-generated work. The former offers an opportunity to exercise engineering judgment over larger systems; the latter risks turning engineers into full-time inspectors of machine output. I suspect that sustained professional satisfaction will depend on which direction organizations choose. MAGE offers a way to make the first path practical: improve the engineering environment so that recurring mistakes no longer require repeated human intervention.
+0168:
+0169: % <!-- point: the-trouble-is-the-requirements | Requirements remain the engineering problem: cheaper realization leaves engineers to decide what the resulting system must satisfy. -->
+0170:
+0171: The trouble is the requirements. In software engineering, it always has been~\citep{brooks1987}. Agents promise to help us discover what matters more quickly, and that is good news: one expensive part of engineering has become dramatically cheaper. But the engineer must still decide what the resulting system should satisfy. Capable agents can leave many realization choices open; engineering judgment determines which properties must survive that freedom.
+0172:
+0173: \section{From Full-Stack to Full-System Engineering}\label{heading:from-full-stack-to-full-system-engineering}
+0174:
+0175: % <!-- point: commodity-intelligence-eases-full-stack-breadth | Commodity intelligence can make full-stack breadth across implementation layers easier to obtain. -->
+0176:
+0177: Software has used full-stack engineer to describe someone able to work across multiple implementation layers: interface, application logic, data, infrastructure, and deployment. Commodity intelligence may make that breadth easier to obtain. An engineer assisted by capable agents can increasingly construct and modify artifacts across layers without personally possessing the implementation fluency that each layer once demanded.
+0178:
+0179: % <!-- point: engineer-must-reason-across-full-system-and-lifecycle | MAGE requires reasoning across the full system and its lifecycle, not merely the implementation stack. -->
+0180:
+0181: MAGE suggests a broader requirement. Retaining engineering control can require reasoning across the full system and its lifecycle, beyond the layers of the implementation stack. A representation chosen during design determines what later implementation can express; an architectural boundary determines what can be validated independently; operational evidence can reveal that an earlier abstraction was wrong; a recurring failure may justify changing the model, mechanism, or environment inherited by every subsequent change. These are not separate concerns merely because organizations have historically assigned them to separate roles.
+0182:
+0183: % <!-- point: docable-required-breadth-across-interacting-domains | Building DocAble required breadth across regulatory, product, document-format, architectural, validation, and operational concerns. -->
+0184:
+0185: % Evidence: E53 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E53.md | kind: author-account
+0186: Building DocAble made this breadth concrete for me. The work crossed regulatory obligations (the ADA, WCAG) and product judgment about usability, user expectations, and the limits of existing accessibility tools. It required knowledge of document formats and their representations (PDF, Office, LibreOffice, LaTeX, Typst), alongside accessibility semantics such as reading order, alternative text, tables, and structure. Those concerns shaped the architecture and structured models through which documents could be changed safely, the boundaries placed on agent behavior, and the validation needed to separate plausible output from conforming output. The same system also had to meet the memory, performance, deployment, and operational demands of a cloud service.
+0187:
+0188: % <!-- point: cheap-implementation-enables-judgment-developing-amplification | Cheap implementation compresses the modeling cycle, so implementation and connection amplification develop engineering judgment rather than deskilling the engineer. -->
+0189:
+0190: % Evidence: E53 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E53.md | kind: author-account
+0191: There is also a personal side to this change. Many software engineers enjoy programming. I do too. There is satisfaction in finding a clean abstraction, writing a good algorithm, or making a difficult implementation work. Delegating implementation means giving up some of that experience, and I would not dismiss the loss. But I have found a different source of satisfaction in its place. I can spend less time deciding what to name a variable or working through routine implementation details, and more time asking what the system should do, exploring alternative designs, and discovering why something that seemed reasonable does not work. The agents make it possible to try ideas that I might previously have abandoned because implementing them would take too long. That part is amazing.
+0192:
+0193: % Evidence: E53 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E53.md | kind: author-account
+0194: This is the implementation amplification described in \magevalue{chapter:one-problem-many-models}: I can form a hypothesis, model it, implement it, measure what happens, discover where my understanding was wrong, and repeat the cycle many times in the time a conventional implementation might once have taken. That compressed exploration also produces connection amplification. Consequences that conventional development might have separated by days or weeks arrive close enough together for their relationships to become visible.
+0195:
+0196: I have found that this process develops the engineer as well as the system. Repeatedly choosing representations, confronting predictions with evidence, and deciding what knowledge should become durable machinery cultivates engineering judgment. Abundant implementation can deskill an engineer who merely consumes its output; used this way, it can instead become a powerful medium for learning. The resulting judgment is increasingly a form of systems thinking: following consequential properties across requirements, architecture, implementation, validation, and operation, and recognizing when decisions in one part of the system affect another. The engineer need not master every technology or personally perform every activity, but must understand enough to recognize and intervene when those relationships threaten consequential properties.
+0197:
+0198: % <!-- point: trajectory-from-full-stack-to-full-system | The professional trajectory runs from full-stack toward full-system engineering, the scarcer competence. -->
+0199:
+0200: The professional trajectory may therefore be from full-stack toward full-system engineering. Full-stack breadth crosses implementation layers. Full-system breadth crosses domains, abstractions, and lifecycle boundaries. As agents make implementation expertise cheaper to apply, the latter may become the scarcer and more consequential form of engineering competence.
+0201:
+0202: \section{What Should We Teach?}\label{heading:what-should-we-teach}
+0203:
+0204: % <!-- point: education-should-shift-toward-representations-and-evidence | A shift toward judging systems, representations, evidence, and tradeoffs raises questions about which educational competencies to preserve or change. -->
+0205:
+0206: If the engineer\textquotesingle s work shifts toward judging systems, representations, evidence, and consequential tradeoffs, what should software engineering education preserve, and what should it change? This book is not an education study, so the argument that follows is a professional hypothesis rather than a curricular finding.
+0207:
+0208: \magevalue{chapter:engineering} establishes the foundations: requirements judgment, specification, architecture, design evaluation, verification, validation, and the assessment of evidence. Students need these even when they delegate much of the work. Chapters \magevalue{chapter:modeling|num}--\magevalue{chapter:software-factories|num} develop an additional competence: constructing representations and machinery through which delegated work preserves consequential decisions. An exercise can teach both by asking students to justify a requirement, compare designs against it, and then establish how subsequent changes will be evaluated. They must explain what matters and what evidence is sufficient, as well as construct a means of obtaining that evidence. My Handbook develops the software-engineering foundations in greater detail~\citep{davis2026sehandbook}.
+0209:
+0210: \subsection{Is there software engineering knowledge you cannot just figure out for yourself?}\label{heading:is-there-software-engineering-knowledge-you-cannot-just-figure-out-for-yourself}
+0211:
+0212: % <!-- point: does-se-have-durable-knowledge-or-only-adaptability | Perhaps software engineering is adaptability, not durable technical knowledge. -->
+0213:
+0214: The question for software engineering education is whether there is important software engineering knowledge that practitioners cannot reasonably be expected to figure out for themselves, or whether software engineering is distinct among the engineering disciplines in being predicated on adaptability more than specific expertise. Perhaps software changes so quickly that what matters most is the ability to learn whatever comes next. In that case, we should stop pretending that software engineering has a durable body of technical knowledge. We should abandon software engineering as a discipline and retreat toward a liberal-arts education in critical reasoning, analysis, synthesis, and communication, supplemented by enough practical experience to learn the technologies of the moment.
+0215:
+0216: % <!-- point: mature-disciplines-accumulate-non-rediscoverable-knowledge | Mature engineering disciplines accumulate knowledge practitioners cannot rediscover alone. -->
+0217:
+0218: That conclusion would make software engineering unusual among mature engineering disciplines. No one would seriously propose that mechanical engineers are simply clever people who can acquire the necessary engineering knowledge through curiosity and experience on the job. Something closer to that proposition may have been plausible 200 years ago, when much of mechanical engineering could be learned through machinery, craft, and apprenticeship. It is not plausible when an engineer must reason about fluid mechanics, heat transfer, materials, dynamics, and control. Engineering accumulated bodies of knowledge that practitioners cannot reasonably be expected to rediscover for themselves. Formal education is one way we transmit that accumulated expertise.
+0219:
+0220: % <!-- point: the-skeptical-case-is-stronger-in-software | Much software-engineering wisdom is learnable through experience alone. -->
+0221:
+0222: The skeptical case is stronger in software. Consider some of the principles routinely presented as software-engineering wisdom: Don\textquotesingle t Repeat Yourself. Separate concerns. Hide implementation details. Prefer small interfaces. SOLID. Refactor duplicated or poorly structured code. Test your work. Talk to users before building the wrong thing. These are useful ideas, but it would be absurd to claim that someone needs a four-year university education to understand them. Much of the familiar literature of software practice is deliberately accessible to working programmers, and much of its advice can be learned through experience---sometimes painfully, but effectively. A capable programmer can encounter a tangled dependency, suffer its consequences, learn why modularity matters, and carry that lesson to the next system without ever taking a university course called Software Engineering.
+0223:
+0224: % <!-- point: many-professionals-succeed-without-formal-se-education | Many successful professionals learned software outside formal education. -->
+0225:
+0226: The profession itself makes the challenge harder to dismiss. Many successful software professionals entered the field without formal education in software engineering or computer science, and even developers with university degrees commonly report learning programming through other routes. The 2024 Stack Overflow Developer Survey reflects this mixture: 66 percent of respondents reported holding a bachelor\textquotesingle s or master\textquotesingle s degree, while 49 percent reported learning to code at school and 82 percent reported using online resources to learn~\citep{stackoverflow2024survey}. If people can become successful software professionals this way, perhaps adaptability and experience really are the expertise. Perhaps there is no software-engineering equivalent of fluid mechanics.
+0227:
+0228: % <!-- point: alignment-principle-intuition-is-discoverable-through-practice | The Alignment Principle's basic intuition is discoverable through practice. -->
+0229:
+0230: I concede some of this ground. Parts of software engineering can be learned through practice. MAGE\textquotesingle s Alignment Principle is a useful example. If a property matters, do not rely only on someone---or something---remembering to respect it. Check it, constrain it, or otherwise make violations harder to admit. Experienced software practitioners have been turning recurring mistakes into tests, linters, schemas, permissions, review rules, and automation for decades. MAGE systematizes that move and extends it to probabilistic implementors, but its basic intuition does not require a university education to discover.
+0231:
+0232: % <!-- point: concession-stops-at-the-foundations-of-computing | The concession does not extend to computing's accumulated foundations. -->
+0233:
+0234: But that concession does not extend to the foundations of computing. Beneath changing software technologies lies accumulated knowledge about how information can be represented, manipulated, transformed, constrained, and reasoned about---and about what guarantees can and cannot be established over those processes. Data structures expose the consequences of choosing one representation over another. Algorithms establish how information can be transformed and at what cost. Programming languages and type systems make selected distinctions explicit and constrain permissible operations. Operating systems expose problems of concurrency, isolation, resource management, and failure. Databases and distributed systems make persistence, consistency, coordination, and partial failure unavoidable. Security asks what can be trusted when other actors may actively work against the system. Specifications, architectural models, and formal methods provide still other representations through which engineers can state and reason about consequential properties.
+0235:
+0236: % <!-- point: expertise-is-understanding-abstractions-guarantees-and-limits | Expertise means understanding abstractions, their guarantees, and their limits. -->
+0237:
+0238: The important expertise is understanding more than the existence of these subjects or techniques: the abstractions they provide, the questions those abstractions make tractable, the conclusions that follow, and where those conclusions stop. An asymptotic bound says something precise about computational growth without saying whether a system will meet its latency target. A type system can exclude a class of invalid programs without establishing that a program does what its users need. A test can provide evidence about executions without proving the absence of untested behavior. A formal specification can support strong guarantees about the properties it states while saying nothing about an important property that was omitted. An architectural view can make a dependency visible while abstracting away behavior that matters for another engineering question. These limits are not defects. They are consequences of abstraction, and understanding them is part of engineering expertise.
+0239:
+0240: % <!-- point: mage-rests-on-the-foundations-rather-than-replacing-them | MAGE rests on these foundations rather than replacing them. -->
+0241:
+0242: MAGE rests on these foundations rather than replacing them. Its Modeling Principle particularly depends on the representational part of this knowledge: what information a representation preserves, what it leaves out, how it corresponds to the realized system, and what claims it can legitimately support. Commodity intelligence changes who performs more of the implementation; it does not repeal the bodies of knowledge needed to understand what that implementation means, how it behaves, or what can be established about it.
+0243:
+0244: \subsection{Shift the emphasis}\label{heading:shift-the-emphasis}
+0245:
+0246: % <!-- point: curriculum-remains-substantially-recognizable | Programming, software engineering, and computing foundations remain essential, including enough implementation fluency to recognize inadequate abstractions. -->
+0247:
+0248: The curriculum therefore remains substantially recognizable. Programming, software engineering, and the computing foundations on which they depend remain essential. Engineers need enough implementation fluency to understand the systems they build, evaluate generated work, and recognize when the governing abstractions are inadequate.
+0249:
+0250: % <!-- point: shift-emphasis-to-abstractions-specification-validation | Shift educational emphasis toward abstractions, specification, validation, modeling, and formal methods. -->
+0251:
+0252: What changes is the allocation of attention. Less educational effort may need to go toward producing routine implementation by hand, and more toward selecting abstractions, specifying properties, measuring systems, validating claims, reasoning about quality attributes, and governing autonomous work. Modeling, specification, architecture, measurement, programming languages, and formal methods deserve more room because these fields teach durable ways to choose abstractions, state properties precisely, make invalid states harder to express, and separate a claim from the evidence that establishes it. Students should also learn to distinguish improving a reasoner\textquotesingle s context from improving the representation of the engineering problem itself. This does not require every engineer to become a language theorist, systems modeler, or verification specialist. It does suggest that the typical software engineer should have a deeper understanding of these subjects than is common today.
+0253:
+0254: % <!-- point: coordination-becomes-a-technical-concern-at-individual-scale | Coordination becomes a technical concern at individual scale under agentic implementation capacity. -->
+0255:
+0256: Coordination deserves greater emphasis as well. Working with agents can resemble teamwork: an engineer conveys intent informally, discusses alternatives, and delegates tasks, often productively during exploration and prototyping. For consequential work, however, the limits of that analogy become apparent: unlike a human teammate, an agent cannot be relied upon to recognize unstated obligations, exercise accountable judgment, or reliably report when it has misunderstood an instruction. An engineer directing several autonomous workstreams must decompose a larger objective, identify dependencies and integration points, sequence work where necessary, monitor progress and risk, and reconcile independently produced results. These are familiar project-management competencies, but agentic capacity changes the scale at which they become technical concerns: an individual engineer may command enough parallel implementation capacity to face coordination problems that previously arose mainly at team scale. This does not make every software engineer a project manager. It makes decomposition, dependency management, sequencing, and integration part of the technical problem of converting abundant implementation capacity into coherent engineering progress.
+0257:
+0258: % <!-- box-family: inset -->
+0259:
+0260: % <!-- inset-domain: ENGINEERING EDUCATION -->
+0261:
+0262: % mage-box-prefix: Inset —
+0263:
+0264: % <!-- print-keep-with-next: 20 -->
+0265: \begin{bookbox}{inset}{A software-engineering curriculum for the agentic era}
+0266: \label{inset-se-handbook-curriculum}
+0267: The curricular argument in this section is developed more concretely in \href{https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/index.html}{The Software Engineering Handbook: A Judgment and Decision-Making Approach}. The Handbook is intended as a companion to MAGE, but it starts from a different question. MAGE asks how software engineering changes when implementation can increasingly be delegated. The Handbook asks what software engineers need to know and what decisions they need to be able to make. Its subjects are deliberately traditional: process, teamwork, engineering knowledge, requirements, specification, architecture, design, validation, and research and development. Teaching materials for both MAGE and the Handbook---including lecture slides, notes, and assigned readings---are available on the accompanying \href{https://davisjam.github.io/model-based-agentic-software-engineering/teach/}{course website}.
+0268:
+0269: Like MAGE, the Handbook treats software engineering as a discipline of engineering judgment rather than a recipe for producing implementation. Each subject is organized around the decisions it supports: what must be known, what should be made explicit, what should be fixed and what should remain open, which alternatives deserve consideration, what evidence bears on the choice, and when there is enough information to decide. Commodity intelligence does not make this curriculum obsolete. It makes the judgment underneath it more important.
+0270: \end{bookbox}
+0271:
+0272: \subsection{Change what students demonstrate}\label{heading:change-what-students-demonstrate}
+0273:
+0274: % <!-- point: program-objectives-change-little-practice-changes | Purdue student outcomes illustrate enduring engineering capabilities; how students demonstrate those capabilities must change. -->
+0275:
+0276: Program objectives may need to change less than daily engineering work does. Consider ECE@Purdue's desired student outcomes: the ability to formulate and solve complex engineering problems and design solutions that meet specified needs; to recognize professional responsibilities and make informed judgments; to function effectively on a team; and to conduct experiments, interpret data, and use engineering judgment to draw conclusions~\citep{purdue-ece-student-outcomes}. These are enduring engineering capabilities, independent of the tools used to exercise them. For the same reason that the definition of engineer is relatively stable, so too are these objectives. Most engineering programs need not change what they claim an engineer should become, but they must transform how students demonstrate having achieved those capabilities.
+0277:
+0278: % <!-- point: assessment-distinguishes-performed-from-directed-work | Assessment must distinguish work students performed from work they directed and evaluated: a successful implementation can show the arrangement worked without showing the student understood it, and the two outcomes require different evidence. -->
+0279:
+0280: Assessment must distinguish between work students performed themselves and work they directed and evaluated. A successful implementation can demonstrate that a production arrangement worked without establishing that the student understood its assumptions, recognized consequential decisions, or could intervene when the arrangement failed. Both direct technical work and the competent direction of delegated work are legitimate educational outcomes, but they require different evidence.
+0281:
+0282: % <!-- point: capstone-should-carry-the-engineering-case | A capstone should carry the engineering case, not only a working artifact. -->
+0283:
+0284: Engineering programs typically conclude with a capstone design project, in which students integrate what they have learned to develop a substantial system.\magefootnote{abet-capstone}{Existing accreditation already asks for a culminating design experience that integrates standards and multiple constraints and builds on earlier coursework, with software-specific criteria adding requirements analysis, security, verification and validation, and processes for complex software systems~\citep{abet-eac-criteria}. Computing-accredited programs likewise require a major integrative project~\citep{abet-cac-criteria}. The open question is not whether students should integrate their knowledge but what should count as evidence that they have --- which is why the capstone should carry the engineering case, not only the demo.} Such projects should demonstrate more than a working artifact. Ask students to bring the \textbf{engineering case}. The artifact should be one component of that case, alongside requirements, models, tradeoffs, measurements, validation evidence, and an explicit argument for acceptance. Students should also demonstrate that they can organize substantial work: decompose an objective, manage dependencies and integration, coordinate parallel realization, and adapt the plan as engineering evidence arrives. This extends the integrative purpose of the capstone by asking students to show how they exercised informed control over the system. They should be able to explain which evidence supports its consequential properties, recognize the assumptions and tradeoffs behind that evidence, and justify accepting the result. {[}appendix: appendix-teaching-mage{]} develops one way to teach and assess these capabilities through a project grounded in external obligations, with accompanying instructional materials available online.
+0285:
+0286: % <!-- point: teach-durable-principles-beneath-the-agent-interface | Teach the durable principles beneath the fast-changing agent interface, not the interface itself. -->
+0287:
+0288: Do not build a curriculum around today's tools. GenAI technologies will continue to improve, but I do not think their fundamental relationship to engineering will change: engineers must still decide what matters and what evidence justifies accepting the result. Prompt conventions, harness architectures, model APIs, and context-management techniques matter in practice and students should use them, but they change too quickly to define the intellectual core. Teach the principles beneath them---finite reasoning and abstraction, representation and fidelity, action boundaries and authority, independent evidence, security, measurement, and the design of environments in which uncertain components can be used safely---and let students encounter current agents throughout the curriculum.
+0289:
+0290: \section{The Entry-Rung Problem}\label{heading:the-entry-rung-problem}
+0291:
+0292: % <!-- point: genai-erodes-the-implementation-apprenticeship | Delegating routine implementation may reduce entry-level opportunities to contribute while developing expertise. -->
+0293:
+0294: How will newly trained engineers enter the profession and become useful members of an engineering organization? Historically, junior software engineers have contributed by writing code. Through implementation work, they encountered larger systems, learned why designs failed, and gradually acquired the judgment needed to take responsibility for more of the system. What happens to the apprentice when the machine does the apprentice's work? If routine implementation requires fewer people, organizations may have fewer entry-level tasks through which new engineers can contribute while developing their expertise.
+0295:
+0296: % <!-- point: entry-rung-problem-acquiring-judgment-without-implementation-work | The entry-rung problem: how to acquire engineering judgment when routine implementation is abundant. -->
+0297:
+0298: Once engineers have entered the profession, how will they acquire the experience needed to take responsibility for larger systems? Requirements discovery, modeling, security, systems reasoning, validation, and engineering judgment are difficult to learn without substantial experience applying them to real systems. Yet these are precisely the capabilities that become more valuable when implementation is abundant. Practitioners whose expertise is concentrated in implementation therefore need opportunities to develop competence in architecture, assurance, modeling, and system responsibility. The deeper problem is how the profession develops engineering judgment when the work that previously provided much of its practical apprenticeship is increasingly delegated.
+```
+
+## book/latex/sources/part8/8.5-what-cannot-be-delegated.tex
+
+```text
+0001:
+0002: % Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+0003:
+0004: % <!-- part-title: The Profession -->
+0005:
+0006: % <!-- chapter-title: What Must Not Be Delegated? -->
+0007:
+0008: \chapter{What Must Not Be Delegated?}
+0009:
+0010: Making implementation cheaper does not make software engineering easy; it changes where the difficulty lies. This chapter has followed that change from software work to engineering traditions, beyond software to other consequential professions, and finally to the engineer’s own expertise and authority. Across these settings, the same distinction persists. Work can be delegated, and authority to make particular decisions can be granted to people or mechanisms. Responsibility for the resulting engineering arrangement remains with those who authorize and govern it.
+0011:
+0012: This returns us to the definition of engineering with which \magevalue{chapter:engineering} began. Producing the artifact is only part of the work. Someone must remain answerable for the requirements, the consequential decisions, and the evidence that justifies accepting the result for its intended purpose. Delegation changes how that work is performed; it does not remove the need for justified confidence.
+0013:
+0014: % <!-- point: profession-reorganizes-around-responsibility-for-the-whole | Education must develop people who can take responsibility for the engineered whole even when much of the work through which earlier generations learned is delegated. -->
+0015:
+0016: The profession cannot define itself by a stable residue of tasks left to humans; those tasks will continue to move as capabilities improve. Better machines may eventually construct models, evaluate evidence, propose controls, and exercise consequential judgment. The educational challenge is to develop people who can take responsibility for the engineered whole, even when much of the work through which earlier generations learned is delegated. What matters is whether people and institutions retain sufficient understanding, control, and authority to remain answerable for the resulting systems.
+```

@@ -1031,37 +1031,57 @@
     "svg_description": "Columns run from low to high mechanizability. Rows run from low to high value of making an obligation explicit. Low value suggests leaving judgment informal or mechanizing selectively. High value suggests investing in explicit judgment or in enforcement."
   },
   {
-    "chapter": "7.1-reorganization-of-se",
+    "chapter": "8.1-reorganization-of-se",
     "source": "assets/where-effort-moves.svg",
-    "caption": "*Where Engineering Effort Moves.* As the fleet assumes work across the lifecycle, the engineer increasingly works through the surrounding engineering environment: specifying intent, choosing consequential abstractions, evaluating evidence, resolving tradeoffs, and adapting the environment itself.",
+    "caption": "*Where Engineering Effort Moves.* The engineering responsibilities established in Chapter 1 remain. Delegation redistributes the work through which they are fulfilled, while governance conversion preserves selected engineering knowledge and judgment in the environment through which subsequent work proceeds.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": null,
-    "receipt": null,
+    "receipt": "book/tikz/receipts/where-effort-moves.json",
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Where engineering effort moves",
-    "svg_description": "Delegation shifts implementation and routine work to agents, while engineers retain judgment. Governance conversion turns recurring judgment into models, controls and evidence in the governed engineering environment."
+    "svg_description": "Engineering responsibilities remain: determine the product, direct and evaluate realization, and preserve engineering knowledge. Delegation shifts work across investigation, design, implementation, evaluation, and remediation. Governance conversion preserves judgment in reusable engineering knowledge, tools, and processes.",
+    "native_dimensions_bp": [
+      445.995,
+      341.996
+    ],
+    "authored_font_sizes_pt": [
+      9.0,
+      9.25,
+      10.0,
+      10.5,
+      11.0,
+      11.2,
+      11.5,
+      12.2,
+      13.0,
+      14.0
+    ]
   },
   {
-    "chapter": "7.2-software-rejoins-engineering",
+    "chapter": "8.3-agentic-engineering-beyond-software",
     "source": "assets/established-traditions-new-composition.svg",
-    "caption": "*Established traditions, new composition.* MAGE draws on two long-running traditions. Engineering disciplines developed explicit models, constrained representations, verification, and external control; AI repeatedly extended reasoners through knowledge representation, planning state, memory, structured reasoning, tools, and surrounding machinery. MAGE brings these inheritances together around autonomous software work: Modeling makes engineering knowledge explicit, Alignment enforces selected obligations independently, and both meet in the Governed Engineering Environment. Governance conversion carries recurring judgment into durable engineering capital within that environment.",
+    "caption": "*Established traditions, new composition.* MAGE draws on two long-running traditions. Engineering disciplines developed explicit models, constrained representations, verification, and external control; AI repeatedly extended reasoners through knowledge representation, planning state, memory, structured reasoning, tools, and surrounding machinery. MAGE brings these inheritances together around autonomous engineering work: Modeling makes engineering knowledge explicit, Alignment enforces selected obligations independently, and both meet in the Governed Engineering Environment. Governance conversion preserves recurring engineering judgment in reusable structure within that environment.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "d2_source": "book/d2-pilot/established-traditions-new-composition.d2",
-    "receipt": "book/d2-pilot/established-traditions-new-composition.receipt.yaml",
+    "receipt": "book/tikz/receipts/established-traditions-new-composition.json",
     "generator": null,
     "data": [],
     "conversion": "TikZ diagram; inspect SVG and chapter/receipt",
     "svg_title": "Established traditions, new composition",
     "svg_description": "Engineering and AI traditions feed MAGE. Modeling makes knowledge explicit and Alignment enforces selected obligations. Both contribute to a governed engineering environment that contains engineering capital. Subsequent work inherits that capital, with trustworthy autonomy as the intended outcome.",
     "native_dimensions_bp": [
-      399.9570007324219,
-      351.4620056152344
+      445.995,
+      301.497
     ],
     "authored_font_sizes_pt": [
       9.0,
-      10.0
+      9.5,
+      10.0,
+      11.0,
+      12.0,
+      13.0
     ]
   },
   {

@@ -4047,9 +4047,9 @@
           "points": []
         },
         {
-          "section_id": "agents-entered-an-implementation-centered-discipline",
+          "section_id": "agentic-software-engineering-began-with-implementation",
           "level": 2,
-          "heading_text": "Agents Entered an Implementation-Centered Discipline",
+          "heading_text": "Agentic Software Engineering Began with Implementation",
           "topic_sentence": "The first generation of agentic software-engineering research inherited the engineering object already in front of it: a repository and a software-development task.",
           "id_source": "derived",
           "block_index": 11,
@@ -4100,7 +4100,7 @@
           "section_id": "where-engineering-effort-moves",
           "level": 2,
           "heading_text": "Where Engineering Effort Moves",
-          "topic_sentence": "As commodity intelligence assumes more implementation and routine engineering work, human effort shifts toward directing that work and governing its results.",
+          "topic_sentence": "Engineers must determine what a product should accomplish and how, direct its realization and establish its suitability for use, and preserve what they learn and decide for subsequent engineering.",
           "id_source": "derived",
           "block_index": 27,
           "points": [
@@ -4112,57 +4112,57 @@
             {
               "slug": "where-displaced-effort-settles-depends-on-what-becomes-cheaper",
               "text": "Where displaced effort settles depends on which parts of the production system become cheaper and more reliable, and the theory of Chapter 6 names the quantities those improvements act on.",
-              "block_index": 34
+              "block_index": 37
             },
             {
               "slug": "four-trajectories-are-the-independent-variables-behind-the-uncertainty",
               "text": "Technological progress can move those terms independently: reasoners, representation machinery, realization machinery, and governance machinery can each improve at their own rate, and they are the independent variables that prevent a single confident forecast.",
-              "block_index": 36
+              "block_index": 39
             },
             {
               "slug": "better-reasoners-move-effort-toward-choosing-distinctions-not-away-from-encoding-them",
               "text": "Better reasoners leave more legitimate freedom unresolved; even perfect realization does not establish that the encoding captures the right obligations, so capability does not retire engineering responsibility.",
-              "block_index": 40
+              "block_index": 43
             },
             {
               "slug": "cheap-representation-machinery-makes-externalizing-consequential-knowledge-economical",
               "text": "If explicit representations become cheap to construct, maintain, and reconcile, engineers can profitably externalize more consequential knowledge — choosing, creating, maintaining, and connecting the representations through which humans and machines reason about the system.",
-              "block_index": 41
+              "block_index": 44
             },
             {
               "slug": "representation-engineering-broader-than-context-engineering",
               "text": "Retrieval selects information for a reasoner; representation engineering chooses the form in which the engineering question is expressed. The distinction concerns access and representation, which can be combined.",
-              "block_index": 42
+              "block_index": 45
             },
             {
               "slug": "cheap-reliable-realization-moves-effort-upstream",
               "text": "If realization from a sufficiently complete representation becomes cheap and reliable, engineering effort moves further upstream, toward specifying and validating what should be realized rather than supervising how it is implemented.",
-              "block_index": 43
+              "block_index": 46
             },
             {
               "slug": "cabot-is-one-plausible-equilibrium-not-the-prediction",
               "text": "Model-driven engineering is one plausible destination, reached when representation and realization machinery improve together; MAGE includes that equilibrium without predicting it, and the opposite combination would make separately maintained models less attractive.",
-              "block_index": 44
+              "block_index": 47
             },
             {
               "slug": "cheap-controls-let-engineering-tolerate-freedom-without-granting-it-authority",
               "text": "If strong controls become cheap, engineers can tolerate more freedom in realization without granting that freedom equal authority over consequences; effort then moves toward choosing which obligations deserve enforcement, placing the controls, and judging the residual risk.",
-              "block_index": 45
+              "block_index": 48
             },
             {
               "slug": "combinations-land-differently-for-different-properties-of-one-system",
               "text": "Real environments combine the trajectories, often differently for different properties of the same system, so the unit of analysis is usually the engineering question or obligation rather than the development methodology.",
-              "block_index": 50
+              "block_index": 53
             },
             {
               "slug": "more-modeling-need-not-mean-more-permanently-maintained-models",
               "text": "More modeling need not mean more permanently maintained models: construction cost can be repaid through repeated reuse or one consequential answer; cheap machine reasoning expands the one-off questions for which a purposeful reduction pays.",
-              "block_index": 53
+              "block_index": 56
             },
             {
               "slug": "recurring-judgment-becomes-engineering-capital-under-any-trajectory",
               "text": "Recurring judgment remains an opportunity for governance conversion; conversion and ratcheteering let later work inherit it while keeping the resulting structure open to correction.",
-              "block_index": 55
+              "block_index": 58
             }
           ]
         },
@@ -4172,17 +4172,17 @@
           "heading_text": "Engineering the Production System",
           "topic_sentence": "Chapter 6 distinguished two places engineering attention can go as realization becomes abundant.",
           "id_source": "derived",
-          "block_index": 57,
+          "block_index": 60,
           "points": [
             {
               "slug": "two-places-engineering-attention-can-go",
               "text": "Chapter 5 distinguished two places engineering attention can go as realization becomes abundant: operating agentic machinery, and engineering the production system around it so selected knowledge, evidence, and controls persist across acts of realization.",
-              "block_index": 58
+              "block_index": 61
             },
             {
               "slug": "not-a-new-lifecycle-phase-but-a-new-means-of-exercising-it",
-              "text": "This is not a new lifecycle phase: requirements, design, validation, operation, and maintenance remain, but engineers increasingly exercise those responsibilities through the production system in which agents work.",
-              "block_index": 65
+              "text": "Cheaper construction and maintenance of engineering machinery make more preserved decisions operational in subsequent work.",
+              "block_index": 68
             }
           ]
         }
@@ -4270,12 +4270,12 @@
           "heading_text": "What Must Transfer",
           "topic_sentence": "The first requirement is representability: a purposeful reduction must preserve the distinctions relevant to a consequential decision.",
           "id_source": "derived",
-          "block_index": 8,
+          "block_index": 7,
           "points": [
             {
               "slug": "unit-of-transfer-is-the-surface",
               "text": "Transfer depends on the properties, evidence, actions, and economics of an engineering surface rather than on a profession as a whole.",
-              "block_index": 13
+              "block_index": 12
             }
           ]
         },
@@ -4285,7 +4285,7 @@
           "heading_text": "Model-Based Engineering and Digital Twins",
           "topic_sentence": "Controlled change is a useful test of what transfers to physical engineering.",
           "id_source": "derived",
-          "block_index": 15,
+          "block_index": 14,
           "points": []
         },
         {
@@ -4294,22 +4294,22 @@
           "heading_text": "Professional Knowledge and Scientific Work",
           "topic_sentence": "In professional knowledge work, acceptance may authorize a consequential decision rather than release an artifact to a separate user.",
           "id_source": "derived",
-          "block_index": 22,
+          "block_index": 21,
           "points": [
             {
               "slug": "accounting-environment-already-engineered",
               "text": "Double-entry makes balancing checkable; reconciliation, source records, and allocated authority support correspondence and govern selected actions while classification, estimates, and materiality require further judgment.",
-              "block_index": 24
+              "block_index": 23
             },
             {
               "slug": "law-representation-without-determinization",
               "text": "Legal representations organize facts and authorities without resolving contested interpretation; procedural controls can govern filings while substantive conclusions remain matters of justified judgment.",
-              "block_index": 26
+              "block_index": 25
             },
             {
               "slug": "science-tests-the-theory",
               "text": "Scientific representations and procedural checks make inquiry examinable without establishing explanatory merit; reproducibility does not by itself establish discovery, and inquiry may revise its measurement models and assumptions.",
-              "block_index": 28
+              "block_index": 27
             }
           ]
         },
@@ -4319,12 +4319,12 @@
           "heading_text": "Where the Generalization Fails",
           "topic_sentence": "The transfer conditions also identify where MAGE may be difficult or inappropriate.",
           "id_source": "derived",
-          "block_index": 31,
+          "block_index": 30,
           "points": [
             {
               "slug": "failure-traits-named",
               "text": "Transfer is limited by tacit or embodied knowledge, reflexive effects, context-dependent obligations, missing intervention boundaries or evidence, and poor economics of maintaining representations.",
-              "block_index": 32
+              "block_index": 31
             }
           ]
         },
@@ -4334,7 +4334,7 @@
           "heading_text": "A Research Prediction",
           "topic_sentence": "The generalization makes two testable claims.",
           "id_source": "derived",
-          "block_index": 38,
+          "block_index": 37,
           "points": []
         }
       ],
@@ -4346,7 +4346,7 @@
         },
         {
           "slug": "what-mage-claims-is-new",
-          "text": "MAGE's contribution concerns engineering the surrounding environment when autonomous implementation becomes a primary productive substrate; the broader proposal extends that question to consequential work in other domains.",
+          "text": "MAGE applies beyond software where agents can reason through suitable representations, correspondence can be established, and consequential work can be independently governed.",
           "block_index": 4
         }
       ]
@@ -4414,7 +4414,7 @@
           "section_id": "the-judgment-frontier",
           "level": 3,
           "heading_text": "The judgment frontier",
-          "topic_sentence": "One social purpose of the engineer is to be entrusted with, and answerable for, technical work too complex or consequential for ordinary individuals to undertake for themselves [cite: bugliarello-social-function].",
+          "topic_sentence": "We began Chapter 1 by distinguishing the engineering of a bridge from its construction.",
           "id_source": "derived",
           "block_index": 27,
           "points": [

@@ -1,11 +1,11 @@
 {
   "source": "book/assets/where-effort-moves.svg",
-  "claim": "*Where Engineering Effort Moves.* As the fleet assumes work across the lifecycle, the engineer increasingly works through the surrounding engineering environment: specifying intent, choosing consequential abstractions, evaluating evidence, resolving tradeoffs, and adapting the environment itself.",
-  "topology": "Two horizontal comparisons connect pre-GenAI work to agentic engineering. Delegation and governance conversion each have their own right-pointing arrow.",
+  "claim": "*Where Engineering Effort Moves.* The engineering responsibilities established in Chapter 1 remain. Delegation redistributes the work through which they are fulfilled, while governance conversion preserves selected engineering knowledge and judgment in the environment through which subsequent work proceeds.",
+  "topology": "Two existing horizontal comparisons and transformation arrows retained under a common responsibilities header. Delegation redistributes work; governance conversion preserves judgment in reusable structure.",
   "required_terms": [
-    "Pre-GenAI allocation",
+    "Conventional engineering",
     "Agentic engineering",
-    "Implementation is a major claim on human effort.",
+    "Implementation consumes substantial engineering capacity.",
     "More implementation is delegated, and more judgment is preserved in structure.",
     "Human engineering work",
     "Requirements and intent",
@@ -13,7 +13,7 @@
     "Implementation",
     "Review and acceptance",
     "Operation and adaptation",
-    "Human engineering judgment",
+    "Human engineering work and judgment",
     "Intent and abstractions",
     "Modeling:",
     "consequential",
@@ -25,12 +25,12 @@
     "Adaptation",
     "Commodity intelligence",
     "Implementation",
-    "Analysis",
-    "Transformation",
-    "Routine remediation",
+    "Investigation and analysis",
+    "Design and implementation",
+    "Evaluation and remediation",
     "Delegation",
     "Shifts more implementation and routine work to agents.",
-    "Engineering tools and processes",
+    "Engineering knowledge, tools, and processes",
     "CI/CD and build automation",
     "Tests and test infrastructure",
     "Static analysis and quality checks",
@@ -43,50 +43,82 @@
     "Admission",
     "Operational controls",
     "Governance conversion",
-    "Turns recurring judgment into durable, reusable structure."
+    "Turns recurring judgment into durable, reusable structure.",
+    "ENGINEERING RESPONSIBILITIES",
+    "Determine the product · Direct and evaluate realization · Preserve engineering knowledge"
   ],
   "bw_encoding": "Light gray distinguishes the two transfer arrows and commodity intelligence; the comparison columns use open headings and horizontal rules.",
-  "redesign": "Show where human engineering effort moves and distinguish delegation from governance conversion.",
+  "redesign": "Preserve the author-approved composition; clarify the shared engineering responsibilities and distributed work.",
   "questions": [],
-  "alt": "Delegation shifts implementation and routine work to agents, while engineers retain judgment. Governance conversion turns recurring judgment into models, controls and evidence in the governed engineering environment.",
+  "alt": "Engineering responsibilities remain: determine the product, direct and evaluate realization, and preserve engineering knowledge. Delegation shifts work across investigation, design, implementation, evaluation, and remediation. Governance conversion preserves judgment in reusable engineering knowledge, tools, and processes.",
   "qa": {
+    "date": "2026-12-07",
+    "status": "passed",
+    "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+    "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
     "page": 1,
-    "width_bp": 449.972,
-    "height_bp": 270.975,
-    "proof_sha256": "e7bd26ad025649a33cacee77522147c9f5fbc3309256027a82b4e03cdfded2b1",
+    "width_bp": 445.995,
+    "height_bp": 341.996,
     "minimum_prose_font_pt": 9,
     "geometry_findings": 0,
-    "semantic_typography_checks": 41,
-    "unapproved_compile_diagnostics": 0
+    "typography_findings": 0,
+    "semantic_typography_checks": 43,
+    "unapproved_compile_diagnostics": 0,
+    "reviewed_visually": true,
+    "monochrome_pixels": true,
+    "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+    "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+    "visual_review": "Inspected native PDF raster and browser SVG. Original columns and two transformation arrows remain. Added responsibilities and wrapped labels fit at unchanged type sizes.",
+    "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/where-effort-moves-svg-browser.png",
+    "svg_proof_sha256": "573aada22afa08576ab48e64668df16adf9b3fbaa0221d85aa9f595b1a33ba81",
+    "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+    "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+    "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+    "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
   },
   "reference_image_sha256": "c287958582e67b56d7d897b1409d26b814934c9271edcbb5e193edb101a0f192",
   "layout_review": {
     "source": "book/assets/where-effort-moves.svg",
     "candidate": "book/tikz/figures/where-effort-moves.tex",
-    "source_sha256": "7413d8e772b4751781d869d333835b6ccdd3fc09a8b578043b5af055f08b3386",
-    "candidate_sha256": "7b7876093e17ede526c9a997ad64f28cce0cb65894bc4616c2b24ce69ca2b72f",
+    "source_sha256": "9b6690a92d891a70899754ad7d43ce3dca855581aea8a6848e807cbb3156bf21",
+    "candidate_sha256": "fa637ab3cb79e95f2d8700d9c29f948e43bec8fff0b8c475bd714eadee46f67c",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Show where human engineering effort moves and distinguish delegation from governance conversion.",
+    "reason": "Preserve the author-approved composition; clarify the shared engineering responsibilities and distributed work.",
     "validation": {
+      "date": "2026-12-07",
+      "status": "passed",
+      "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+      "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
       "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 270.975,
-      "proof_sha256": "e7bd26ad025649a33cacee77522147c9f5fbc3309256027a82b4e03cdfded2b1",
+      "width_bp": 445.995,
+      "height_bp": 341.996,
       "minimum_prose_font_pt": 9,
       "geometry_findings": 0,
-      "semantic_typography_checks": 41,
-      "unapproved_compile_diagnostics": 0
+      "typography_findings": 0,
+      "semantic_typography_checks": 43,
+      "unapproved_compile_diagnostics": 0,
+      "reviewed_visually": true,
+      "monochrome_pixels": true,
+      "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "visual_review": "Inspected native PDF raster and browser SVG. Original columns and two transformation arrows remain. Added responsibilities and wrapped labels fit at unchanged type sizes.",
+      "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/where-effort-moves-svg-browser.png",
+      "svg_proof_sha256": "573aada22afa08576ab48e64668df16adf9b3fbaa0221d85aa9f595b1a33ba81",
+      "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+      "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+      "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+      "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
     },
     "contracts": {
       "peer_groups": [],
       "terminal_exceptions": []
     },
-    "visual_review": "Both arrows connect the appropriate rows; the brace groups human judgments beside the delegated operations.",
+    "visual_review": "Inspected native PDF raster and browser SVG. Original columns and two transformation arrows remain. Added responsibilities and wrapped labels fit at unchanged type sizes.",
     "page_layout": {
       "after_dimensions_bp": [
-        449.972,
-        270.975
+        445.995,
+        341.996
       ],
       "after_font_sizes_pt": [
         9,
@@ -102,31 +134,47 @@
         14
       ],
       "reviewed_visually": true,
-      "decision": "recomposed",
-      "reason": "Two horizontal comparisons connect pre-GenAI work to agentic engineering. Delegation and governance conversion each have their own right-pointing arrow."
+      "decision": "refined",
+      "reason": "Preserve the author-approved composition; clarify the shared engineering responsibilities and distributed work.",
+      "after_sha256": "fa637ab3cb79e95f2d8700d9c29f948e43bec8fff0b8c475bd714eadee46f67c"
     }
   },
   "typography_review": {
     "source": "book/assets/where-effort-moves.svg",
     "candidate": "book/tikz/figures/where-effort-moves.tex",
-    "source_sha256": "7413d8e772b4751781d869d333835b6ccdd3fc09a8b578043b5af055f08b3386",
-    "candidate_sha256": "7b7876093e17ede526c9a997ad64f28cce0cb65894bc4616c2b24ce69ca2b72f",
+    "source_sha256": "9b6690a92d891a70899754ad7d43ce3dca855581aea8a6848e807cbb3156bf21",
+    "candidate_sha256": "fa637ab3cb79e95f2d8700d9c29f948e43bec8fff0b8c475bd714eadee46f67c",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Show where human engineering effort moves and distinguish delegation from governance conversion.",
+    "reason": "Preserve the author-approved composition; clarify the shared engineering responsibilities and distributed work.",
     "validation": {
+      "date": "2026-12-07",
+      "status": "passed",
+      "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+      "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
       "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 270.975,
-      "proof_sha256": "e7bd26ad025649a33cacee77522147c9f5fbc3309256027a82b4e03cdfded2b1",
+      "width_bp": 445.995,
+      "height_bp": 341.996,
       "minimum_prose_font_pt": 9,
       "geometry_findings": 0,
-      "semantic_typography_checks": 41,
-      "unapproved_compile_diagnostics": 0
+      "typography_findings": 0,
+      "semantic_typography_checks": 43,
+      "unapproved_compile_diagnostics": 0,
+      "reviewed_visually": true,
+      "monochrome_pixels": true,
+      "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "visual_review": "Inspected native PDF raster and browser SVG. Original columns and two transformation arrows remain. Added responsibilities and wrapped labels fit at unchanged type sizes.",
+      "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/where-effort-moves-svg-browser.png",
+      "svg_proof_sha256": "573aada22afa08576ab48e64668df16adf9b3fbaa0221d85aa9f595b1a33ba81",
+      "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+      "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+      "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+      "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
     },
     "checks": [
       {
-        "text": "Pre-GenAI allocation",
+        "text": "Conventional engineering",
         "bold": true,
         "italic": false
       },
@@ -136,7 +184,7 @@
         "italic": false
       },
       {
-        "text": "Implementation is a major claim on human effort.",
+        "text": "Implementation consumes substantial engineering capacity.",
         "bold": false,
         "italic": true
       },
@@ -176,7 +224,7 @@
         "italic": false
       },
       {
-        "text": "Human engineering judgment",
+        "text": "Human engineering work and judgment",
         "bold": true,
         "italic": false
       },
@@ -236,17 +284,17 @@
         "italic": false
       },
       {
-        "text": "Analysis",
+        "text": "Investigation and analysis",
         "bold": false,
         "italic": false
       },
       {
-        "text": "Transformation",
+        "text": "Design and implementation",
         "bold": false,
         "italic": false
       },
       {
-        "text": "Routine remediation",
+        "text": "Evaluation and remediation",
         "bold": false,
         "italic": false
       },
@@ -261,7 +309,7 @@
         "italic": true
       },
       {
-        "text": "Engineering tools and processes",
+        "text": "Engineering knowledge, tools, and processes",
         "bold": true,
         "italic": false
       },
@@ -329,233 +377,268 @@
         "text": "Turns recurring judgment into durable, reusable structure.",
         "bold": false,
         "italic": true
+      },
+      {
+        "text": "ENGINEERING RESPONSIBILITIES",
+        "bold": true,
+        "italic": false
+      },
+      {
+        "text": "Determine the product · Direct and evaluate realization · Preserve engineering knowledge",
+        "bold": false,
+        "italic": false
       }
     ],
     "evidence": [
       {
-        "candidate_text": "Pre-GenAI allocation",
+        "candidate_text": "Conventional engineering",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Agentic engineering",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
-        "candidate_text": "Implementation is a major claim on human effort.",
+        "candidate_text": "Implementation consumes substantial engineering capacity.",
         "candidate_style": "italic",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "More implementation is delegated, and more judgment is preserved in structure.",
         "candidate_style": "italic",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Human engineering work",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Requirements and intent",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Design and abstractions",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Implementation",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Review and acceptance",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Operation and adaptation",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
-        "candidate_text": "Human engineering judgment",
+        "candidate_text": "Human engineering work and judgment",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Intent and abstractions",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Modeling:",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "consequential",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "knowledge and obligations",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Alignment:",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "evidence,",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "constraints, and controls",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Tradeoffs and acceptance",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Adaptation",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Commodity intelligence",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Implementation",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
-        "candidate_text": "Analysis",
+        "candidate_text": "Investigation and analysis",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
-        "candidate_text": "Transformation",
+        "candidate_text": "Design and implementation",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
-        "candidate_text": "Routine remediation",
+        "candidate_text": "Evaluation and remediation",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Delegation",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Shifts more implementation and routine work to agents.",
         "candidate_style": "italic",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
-        "candidate_text": "Engineering tools and processes",
+        "candidate_text": "Engineering knowledge, tools, and processes",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "CI/CD and build automation",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Tests and test infrastructure",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Static analysis and quality checks",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Repositories and code review",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Coding standards and policies",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Governed engineering environment",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Models and context",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Constraints and permissions",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Evidence and validators",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Admission",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Operational controls",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Governance conversion",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Turns recurring judgment into durable, reusable structure.",
         "candidate_style": "italic",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
+      },
+      {
+        "candidate_text": "ENGINEERING RESPONSIBILITIES",
+        "candidate_style": "bold",
+        "semantic_role": "heading, annotation, or item"
+      },
+      {
+        "candidate_text": "Determine the product · Direct and evaluate realization · Preserve engineering knowledge",
+        "candidate_style": "regular",
+        "semantic_role": "heading, annotation, or item"
       }
     ]
   },
   "style_review": {
     "source": "book/assets/where-effort-moves.svg",
     "candidate": "book/tikz/figures/where-effort-moves.tex",
-    "source_sha256": "7413d8e772b4751781d869d333835b6ccdd3fc09a8b578043b5af055f08b3386",
-    "candidate_sha256": "7b7876093e17ede526c9a997ad64f28cce0cb65894bc4616c2b24ce69ca2b72f",
+    "source_sha256": "9b6690a92d891a70899754ad7d43ce3dca855581aea8a6848e807cbb3156bf21",
+    "candidate_sha256": "fa637ab3cb79e95f2d8700d9c29f948e43bec8fff0b8c475bd714eadee46f67c",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Show where human engineering effort moves and distinguish delegation from governance conversion.",
+    "reason": "Preserve the author-approved composition; clarify the shared engineering responsibilities and distributed work.",
     "validation": {
+      "date": "2026-12-07",
+      "status": "passed",
+      "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+      "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
       "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 270.975,
-      "proof_sha256": "e7bd26ad025649a33cacee77522147c9f5fbc3309256027a82b4e03cdfded2b1",
+      "width_bp": 445.995,
+      "height_bp": 341.996,
       "minimum_prose_font_pt": 9,
       "geometry_findings": 0,
-      "semantic_typography_checks": 41,
-      "unapproved_compile_diagnostics": 0
+      "typography_findings": 0,
+      "semantic_typography_checks": 43,
+      "unapproved_compile_diagnostics": 0,
+      "reviewed_visually": true,
+      "monochrome_pixels": true,
+      "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "visual_review": "Inspected native PDF raster and browser SVG. Original columns and two transformation arrows remain. Added responsibilities and wrapped labels fit at unchanged type sizes.",
+      "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/where-effort-moves-svg-browser.png",
+      "svg_proof_sha256": "573aada22afa08576ab48e64668df16adf9b3fbaa0221d85aa9f595b1a33ba81",
+      "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+      "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+      "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+      "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
     },
     "receipt": "book/tikz/receipts/where-effort-moves.json",
     "status": "reviewed",
@@ -563,35 +646,50 @@
     "guidelines_sha256": "b550647e84038a0dec6c6143e732b0bf52b2c7dfa7a46ce352e8be48ecb4ba48",
     "fill": "Light gray distinguishes the two transfer arrows and commodity intelligence; the comparison columns use open headings and horizontal rules.",
     "bold": "Headings and arrow labels use bold type.",
-    "routing": "Two horizontal comparisons connect pre-GenAI work to agentic engineering. Delegation and governance conversion each have their own right-pointing arrow.",
+    "routing": "Two horizontal comparisons connect conventional work to agentic engineering. Delegation and governance conversion each have their own right-pointing arrow.",
     "shape": "Two aligned rows and paired transfer arrows.",
-    "visual_review": "Both arrows connect the appropriate rows; the brace groups human judgments beside the delegated operations.",
+    "visual_review": "Inspected native PDF raster and browser SVG. Original columns and two transformation arrows remain. Added responsibilities and wrapped labels fit at unchanged type sizes.",
     "book_references": [],
     "routing_exceptions": "None."
   },
   "fidelity_review": {
     "source": "book/assets/where-effort-moves.svg",
     "candidate": "book/tikz/figures/where-effort-moves.tex",
-    "source_sha256": "7413d8e772b4751781d869d333835b6ccdd3fc09a8b578043b5af055f08b3386",
-    "candidate_sha256": "7b7876093e17ede526c9a997ad64f28cce0cb65894bc4616c2b24ce69ca2b72f",
+    "source_sha256": "9b6690a92d891a70899754ad7d43ce3dca855581aea8a6848e807cbb3156bf21",
+    "candidate_sha256": "fa637ab3cb79e95f2d8700d9c29f948e43bec8fff0b8c475bd714eadee46f67c",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Show where human engineering effort moves and distinguish delegation from governance conversion.",
+    "reason": "Preserve the author-approved composition; clarify the shared engineering responsibilities and distributed work.",
     "validation": {
+      "date": "2026-12-07",
+      "status": "passed",
+      "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+      "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
       "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 270.975,
-      "proof_sha256": "e7bd26ad025649a33cacee77522147c9f5fbc3309256027a82b4e03cdfded2b1",
+      "width_bp": 445.995,
+      "height_bp": 341.996,
       "minimum_prose_font_pt": 9,
       "geometry_findings": 0,
-      "semantic_typography_checks": 41,
-      "unapproved_compile_diagnostics": 0
+      "typography_findings": 0,
+      "semantic_typography_checks": 43,
+      "unapproved_compile_diagnostics": 0,
+      "reviewed_visually": true,
+      "monochrome_pixels": true,
+      "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "visual_review": "Inspected native PDF raster and browser SVG. Original columns and two transformation arrows remain. Added responsibilities and wrapped labels fit at unchanged type sizes.",
+      "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/where-effort-moves-svg-browser.png",
+      "svg_proof_sha256": "573aada22afa08576ab48e64668df16adf9b3fbaa0221d85aa9f595b1a33ba81",
+      "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+      "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+      "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+      "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
     },
     "checks": {
-      "links_and_groups": "Two horizontal comparisons connect pre-GenAI work to agentic engineering. Delegation and governance conversion each have their own right-pointing arrow.",
+      "links_and_groups": "Two horizontal comparisons connect conventional work to agentic engineering. Delegation and governance conversion each have their own right-pointing arrow.",
       "annotation_placement": "Explanatory labels sit inside the two arrows.",
       "line_breaks": "Line breaks follow the author reference.",
-      "icons_and_symbols": "Both arrows point from pre-GenAI to agentic engineering."
+      "icons_and_symbols": "Both arrows point from conventional to agentic engineering."
     },
     "font_qa": {
       "rendered_prose_sizes_tex_pt": [
@@ -612,31 +710,74 @@
     },
     "geometry_findings": [],
     "compiler_diagnostics": [],
-    "width_bp": 449.972,
-    "height_bp": 270.975,
+    "width_bp": 445.995,
+    "height_bp": 341.996,
     "monochrome": true,
-    "review": "Both arrows connect the appropriate rows; the brace groups human judgments beside the delegated operations."
+    "review": "Inspected native PDF raster and browser SVG. Original columns and two transformation arrows remain. Added responsibilities and wrapped labels fit at unchanged type sizes."
   },
   "grayscale_review": {
     "source": "book/assets/where-effort-moves.svg",
     "candidate": "book/tikz/figures/where-effort-moves.tex",
-    "source_sha256": "7413d8e772b4751781d869d333835b6ccdd3fc09a8b578043b5af055f08b3386",
-    "candidate_sha256": "7b7876093e17ede526c9a997ad64f28cce0cb65894bc4616c2b24ce69ca2b72f",
+    "source_sha256": "9b6690a92d891a70899754ad7d43ce3dca855581aea8a6848e807cbb3156bf21",
+    "candidate_sha256": "fa637ab3cb79e95f2d8700d9c29f948e43bec8fff0b8c475bd714eadee46f67c",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Show where human engineering effort moves and distinguish delegation from governance conversion.",
+    "reason": "Preserve the author-approved composition; clarify the shared engineering responsibilities and distributed work.",
     "validation": {
+      "date": "2026-12-07",
+      "status": "passed",
+      "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+      "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
       "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 270.975,
-      "proof_sha256": "e7bd26ad025649a33cacee77522147c9f5fbc3309256027a82b4e03cdfded2b1",
+      "width_bp": 445.995,
+      "height_bp": 341.996,
       "minimum_prose_font_pt": 9,
       "geometry_findings": 0,
-      "semantic_typography_checks": 41,
-      "unapproved_compile_diagnostics": 0
+      "typography_findings": 0,
+      "semantic_typography_checks": 43,
+      "unapproved_compile_diagnostics": 0,
+      "reviewed_visually": true,
+      "monochrome_pixels": true,
+      "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "visual_review": "Inspected native PDF raster and browser SVG. Original columns and two transformation arrows remain. Added responsibilities and wrapped labels fit at unchanged type sizes.",
+      "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/where-effort-moves-svg-browser.png",
+      "svg_proof_sha256": "573aada22afa08576ab48e64668df16adf9b3fbaa0221d85aa9f595b1a33ba81",
+      "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+      "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+      "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+      "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
     },
     "receipt": "book/tikz/receipts/where-effort-moves.json",
     "reviewed": true,
     "rationale": "Light gray distinguishes the two transfer arrows and commodity intelligence; the comparison columns use open headings and horizontal rules."
+  },
+  "source_sha256": "9b6690a92d891a70899754ad7d43ce3dca855581aea8a6848e807cbb3156bf21",
+  "candidate": "book/tikz/figures/where-effort-moves.tex",
+  "candidate_sha256": "fa637ab3cb79e95f2d8700d9c29f948e43bec8fff0b8c475bd714eadee46f67c",
+  "validation": {
+    "date": "2026-12-07",
+    "status": "passed",
+    "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+    "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
+    "page": 1,
+    "width_bp": 445.995,
+    "height_bp": 341.996,
+    "minimum_prose_font_pt": 9,
+    "geometry_findings": 0,
+    "typography_findings": 0,
+    "semantic_typography_checks": 43,
+    "unapproved_compile_diagnostics": 0,
+    "reviewed_visually": true,
+    "monochrome_pixels": true,
+    "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+    "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+    "visual_review": "Inspected native PDF raster and browser SVG. Original columns and two transformation arrows remain. Added responsibilities and wrapped labels fit at unchanged type sizes.",
+    "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/where-effort-moves-svg-browser.png",
+    "svg_proof_sha256": "573aada22afa08576ab48e64668df16adf9b3fbaa0221d85aa9f595b1a33ba81",
+    "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+    "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+    "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+    "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
   }
 }

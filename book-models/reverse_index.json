@@ -984,7 +984,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.3-agentic-engineering-beyond-software::block-24",
+          "element": "8.3-agentic-engineering-beyond-software::block-23",
           "role": "paragraph-point"
         }
       ]
@@ -1254,7 +1254,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-40",
+          "element": "8.1-reorganization-of-se::block-43",
           "role": "paragraph-point"
         }
       ]
@@ -1264,7 +1264,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-44",
+          "element": "8.1-reorganization-of-se::block-47",
           "role": "paragraph-point"
         }
       ]
@@ -1404,7 +1404,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-45",
+          "element": "8.1-reorganization-of-se::block-48",
           "role": "paragraph-point"
         }
       ]
@@ -1434,7 +1434,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-43",
+          "element": "8.1-reorganization-of-se::block-46",
           "role": "paragraph-point"
         }
       ]
@@ -1444,7 +1444,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-41",
+          "element": "8.1-reorganization-of-se::block-44",
           "role": "paragraph-point"
         }
       ]
@@ -1504,7 +1504,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-50",
+          "element": "8.1-reorganization-of-se::block-53",
           "role": "paragraph-point"
         }
       ]
@@ -2184,7 +2184,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.3-agentic-engineering-beyond-software::block-32",
+          "element": "8.3-agentic-engineering-beyond-software::block-31",
           "role": "paragraph-point"
         }
       ]
@@ -2274,7 +2274,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-36",
+          "element": "8.1-reorganization-of-se::block-39",
           "role": "paragraph-point"
         }
       ]
@@ -2614,7 +2614,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.3-agentic-engineering-beyond-software::block-26",
+          "element": "8.3-agentic-engineering-beyond-software::block-25",
           "role": "paragraph-point"
         }
       ]
@@ -2879,7 +2879,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-53",
+          "element": "8.1-reorganization-of-se::block-56",
           "role": "paragraph-point"
         }
       ]
@@ -2984,7 +2984,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-65",
+          "element": "8.1-reorganization-of-se::block-68",
           "role": "paragraph-point"
         }
       ]
@@ -3454,7 +3454,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-55",
+          "element": "8.1-reorganization-of-se::block-58",
           "role": "paragraph-point"
         }
       ]
@@ -3514,7 +3514,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-42",
+          "element": "8.1-reorganization-of-se::block-45",
           "role": "paragraph-point"
         }
       ]
@@ -3684,7 +3684,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.3-agentic-engineering-beyond-software::block-28",
+          "element": "8.3-agentic-engineering-beyond-software::block-27",
           "role": "paragraph-point"
         }
       ]
@@ -5174,7 +5174,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-58",
+          "element": "8.1-reorganization-of-se::block-61",
           "role": "paragraph-point"
         }
       ]
@@ -5244,7 +5244,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.3-agentic-engineering-beyond-software::block-13",
+          "element": "8.3-agentic-engineering-beyond-software::block-12",
           "role": "paragraph-point"
         }
       ]
@@ -5354,7 +5354,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::block-34",
+          "element": "8.1-reorganization-of-se::block-37",
           "role": "paragraph-point"
         }
       ]
@@ -5454,12 +5454,12 @@
         }
       ]
     },
-    "section-id:agents-entered-an-implementation-centered-discipline": {
+    "section-id:agentic-software-engineering-began-with-implementation": {
       "kind": "section-id",
       "dependents": [
         {
           "view": "outline",
-          "element": "8.1-reorganization-of-se::agents-entered-an-implementation-centered-discipline",
+          "element": "8.1-reorganization-of-se::agentic-software-engineering-began-with-implementation",
           "role": "section-anchor"
         }
       ]

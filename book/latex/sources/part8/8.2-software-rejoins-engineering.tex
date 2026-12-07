@@ -10,7 +10,7 @@
 
 \chapter{Back to Models, but Not Back to Waterfall}
 
-\magevalue{chapter:engineering} distinguished engineering activities from the processes through which we organize them. Engineers can make decisions through prior analysis, experimentation, or feedback from successive realizations. The appropriate process depends partly on the costs of realization, representation, evaluation, and revision.
+\magevalue{chapter:engineering} distinguished engineering activities from the processes through which we organize them. It also distinguished the chronology of engineering decisions from their explicitness. Engineers can establish explicit commitments through prior analysis, experimentation, or feedback from successive realizations. The appropriate process depends partly on the costs of realization, representation, evaluation, and revision.
 
 Software engineering developed its characteristic practices under a particular balance of these costs. Commodity intelligence changes that balance. We can now reconsider engineering practices that were previously impractical, including more extensive use of explicit models. The question is when those representations help us engineer, rather than whether their use commits us to a particular sequence of activities.
 
@@ -18,7 +18,7 @@ Software engineering developed its characteristic practices under a particular b
 
 % <!-- index-def: universal-language -->
 
-Which engineering representations are worth constructing, and when? Physical fabrication often makes analysis before action valuable. Software's inexpensive execution and revision create a different balance.
+Which engineering representations are worth constructing, and when? As \autoref{engineering-evaluation-properties} illustrated, the value of analysis and experimentation depends on the property under investigation and the costs of realization and revision. Software's inexpensive execution and revision often create a different balance from physical fabrication.
 
 
 
@@ -75,4 +75,4 @@ DocAble's episodes in \magevalue{chapter:one-problem-many-models} show why a pro
 
 % <!-- point: mage-includes-model-first-organization-without-privileging-it | Degrees of Freedom and Tolerance help engineers decide which choices to settle through models and which to leave to realization; the balance depends on the engineering question and the costs and benefits of available representations. | terms: degrees-of-freedom, tolerance -->
 
-MAGE uses the concepts of Degrees of Freedom and Tolerance to help engineers decide which choices to settle through models and which to leave to realization. Where models determine the realization sufficiently completely, deterministic generation may be preferable. Where consequential choices remain open, engineers can preserve the obligations and tolerances that matter while leaving agents to choose among acceptable implementations. Those degrees of freedom are acceptable alternatives deliberately left open. Choices whose consequences remain unknown still require investigation; they have not become free merely because the model leaves them unspecified. The appropriate balance depends on the engineering question and the costs and benefits of the available representations, potentially differing even among components or properties of the same system.
+Recall the distinction in \cref{chapter:1.3-specification} among unknown, tacit, and genuinely free choices. More capable agents give engineers greater opportunity to exploit genuine degrees of freedom. Where models determine the realization sufficiently completely, deterministic generation may be preferable. Where several realizations are acceptable, agents can choose among them within the established obligations and tolerances. Choices whose consequences remain unknown still require investigation; leaving them unspecified does not make them free. The appropriate balance depends on the engineering question and the costs and benefits of the available representations, potentially differing even among properties of the same system.

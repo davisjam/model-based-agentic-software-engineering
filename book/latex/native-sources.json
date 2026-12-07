@@ -779,8 +779,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex",
       "projection": "book/frontmatter/0.1-how-to-read-this-book.md",
-      "source_hash": "fd383aed978714ec2b8e316941efa32c3f3418482fd52efe4ceda5853272f65a",
-      "projection_hash": "f67e24e97323fbdf18f170700e995840f2e966cf63148413a5f72d4a5808dc47"
+      "source_hash": "134b05310672d54f7f36bf0e318e4b6cc64b5476d8514cf880f13feb7dc4ea35",
+      "projection_hash": "9d7f556f36fbd52f4811c502003f371dc8cc358098d9095bd4cc830fb676814a"
     },
     {
       "source": "book/latex/sources/frontmatter/0.2-what-this-book-argues.tex",
@@ -1091,38 +1091,38 @@
     {
       "source": "book/latex/sources/part8/00-part-intro.tex",
       "projection": "book/part8/00-part-intro.md",
-      "source_hash": "dbed64f368d7e1de7d708602269f58c4a626875038d5d77c93d79971e64186a7",
-      "projection_hash": "68242addcf80da06332bf0f753b80c357b45cda0ab325daabaf740b5549f80da"
+      "source_hash": "34a491ec4946e69a2b2b3feace266384e297ff30909de8c97ec0e391e226acc3",
+      "projection_hash": "4149976c07f3470404e64d151da370a931c652f15ef2e05a3c2b5e53425dc250"
     },
     {
       "source": "book/latex/sources/part8/8.1-reorganization-of-se.tex",
       "projection": "book/part8/8.1-reorganization-of-se.md",
-      "source_hash": "de89f5c683ef47ca82e873c71fdb15cea3daa93dd5d46fd59eaa34597f2ddb99",
-      "projection_hash": "0fd0805e248ff6267c3b96091da7b37576e26d503cc47dc01e26813a7e28f359"
+      "source_hash": "501e2281ec16b247e7132a395adffb4cd9bc9c0008e49b772f81dcfb9e3487b5",
+      "projection_hash": "48083ec584c9055772502099391006ae01cfd57e0bd393b1086c5728335f80e9"
     },
     {
       "source": "book/latex/sources/part8/8.2-software-rejoins-engineering.tex",
       "projection": "book/part8/8.2-software-rejoins-engineering.md",
-      "source_hash": "7ccfc9a345303cb1c8bcc63f04ded2936365a1169e6f898a311a369754133e8a",
-      "projection_hash": "8dda911c6c00a7dd3a2a458da7263e77ae485fba149ba5e0bd23175515ec97d0"
+      "source_hash": "4563604295c03e257c501ba192fda5b1531b62ddd8cbe535897bb129f5972286",
+      "projection_hash": "d14d53d70ede2e8f5a65f38bf3a1a93a4936672a87a752f52a964a9a5b8c7176"
     },
     {
       "source": "book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex",
       "projection": "book/part8/8.3-agentic-engineering-beyond-software.md",
-      "source_hash": "3299ab8d00b717b412766fe83c545312a716b911ed63755798327f29e872d7da",
-      "projection_hash": "a28121e70434c02b9249ea06c7a2ddd84826eaa99330bce3f4c2d43ec58159e5"
+      "source_hash": "2a94ee978729c0b84ff9347dfcdf8d5188a726c70bd5ae74822604f72981a801",
+      "projection_hash": "38d048c59cefbd9e3d4578222d36d5094c284eea17baf7b88d5e2beb1306277d"
     },
     {
       "source": "book/latex/sources/part8/8.4-the-engineer.tex",
       "projection": "book/part8/8.4-the-engineer.md",
-      "source_hash": "432438506c4594718b8f889c948649f70aafe93c48d9e2a16df70b45b79bfa05",
-      "projection_hash": "c6c14859e564f82807c2d7244f98ab6be7316935c35c6e89539b8e69d9edfc26"
+      "source_hash": "e7c7de3fb17bedfd868d8252d3e7ef3983067862fd0804014609c2ed9a37befe",
+      "projection_hash": "95bbc9b92f006ee0366885cbb6901289115a2416413b928b4f783da9b98229bc"
     },
     {
       "source": "book/latex/sources/part8/8.5-what-cannot-be-delegated.tex",
       "projection": "book/part8/8.5-what-cannot-be-delegated.md",
-      "source_hash": "b35df137cba783c633bbdd58a19ed024a8e4d9b5660a8f930cbb5a107c7a9d14",
-      "projection_hash": "a8978987c587de3d880043b68b7807a9c57f3b20844cae1dc5ff9cbe06f39501"
+      "source_hash": "a575a419a154276b6a067a2c2a3a6d87069aff6a941cd9185d79c0844e391b09",
+      "projection_hash": "5a121887ff8dd1d0076b245280cb6ce2b8fa4ef899207dc2fd453c6ce552a8d1"
     },
     {
       "source": "book/latex/sources/appendix-teaching-mage/_opening.tex",

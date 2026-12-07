@@ -1,6 +1,6 @@
 {
   "source": "book/assets/established-traditions-new-composition.svg",
-  "claim": "*Established traditions, new composition.* MAGE draws on two long-running traditions. Engineering disciplines developed explicit models, constrained representations, verification, and external control; AI repeatedly extended reasoners through knowledge representation, planning state, memory, structured reasoning, tools, and surrounding machinery. MAGE brings these inheritances together around autonomous software work: Modeling makes engineering knowledge explicit, Alignment enforces selected obligations independently, and both meet in the Governed Engineering Environment. Governance conversion carries recurring judgment into durable engineering capital within that environment.",
+  "claim": "*Established traditions, new composition.* MAGE draws on two long-running traditions. Engineering disciplines developed explicit models, constrained representations, verification, and external control; AI repeatedly extended reasoners through knowledge representation, planning state, memory, structured reasoning, tools, and surrounding machinery. MAGE brings these inheritances together around autonomous engineering work: Modeling makes engineering knowledge explicit, Alignment enforces selected obligations independently, and both meet in the Governed Engineering Environment. Governance conversion preserves recurring engineering judgment in reusable structure within that environment.",
   "topology": "Two groups of four traditions feed MAGE. Modeling and Alignment each lead into the GEE. Engineering capital sits within the GEE, with an inheritance arrow to the intended outcome.",
   "required_terms": [
     "ENGINEERING TRADITIONS",
@@ -30,53 +30,83 @@
     "representations · tools · procedures · evidence · constraints · controls",
     "where both traditions meet",
     "Engineering capital",
-    "recurring judgment, made durable",
+    "reusable engineering knowledge and machinery",
     "inherited by subsequent work",
     "Trustworthy autonomy",
     "intended outcome"
   ],
   "bw_encoding": "The MAGE enclosure is shaded. A dashed outline identifies the intended outcome.",
-  "redesign": "Match the author reference for the composition of established engineering and AI traditions.",
+  "redesign": "Retain the established-traditions composition and identify engineering capital as reusable knowledge and machinery.",
   "questions": [],
   "alt": "Engineering and AI traditions feed MAGE. Modeling makes knowledge explicit and Alignment enforces selected obligations. Both contribute to a governed engineering environment that contains engineering capital. Subsequent work inherits that capital, with trustworthy autonomy as the intended outcome.",
   "qa": {
-    "page": 1,
-    "width_bp": 449.972,
-    "height_bp": 305.474,
-    "proof_sha256": "a731b2b201d36586656b972b5437a27ebb69408faa948e97891bcd1637fce43a",
+    "date": "2026-12-07",
+    "status": "passed",
+    "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+    "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
+    "page": 2,
+    "width_bp": 445.995,
+    "height_bp": 301.497,
     "minimum_prose_font_pt": 9,
     "geometry_findings": 0,
+    "typography_findings": 0,
     "semantic_typography_checks": 31,
-    "unapproved_compile_diagnostics": 0
+    "unapproved_compile_diagnostics": 0,
+    "reviewed_visually": true,
+    "monochrome_pixels": true,
+    "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+    "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+    "visual_review": "Inspected native PDF raster and browser SVG. Longer capital subtitle fits its existing box; all geometry and font sizes are unchanged. Legacy warm SVG tones now match monochrome native presentation.",
+    "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/established-traditions-new-composition-svg-browser.png",
+    "svg_proof_sha256": "bf22f06dc352a06fdc5c68924991ca2a58f2fc300dde715701adbec7af4207e6",
+    "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+    "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+    "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+    "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
   },
   "reference_image_sha256": "4a4acdcb57b797cff96f7dd3104b3faa9d24458143e11384f701fc31449f2c09",
   "layout_review": {
     "source": "book/assets/established-traditions-new-composition.svg",
     "candidate": "book/tikz/figures/established-traditions-new-composition.tex",
-    "source_sha256": "b10da3d486c12462b11966180cccf8a316d029fba51384912c72395b037fbf89",
-    "candidate_sha256": "9a80e18ba57a14326e6fbc4f1b338aef9f0b3d5fc7eb152e4ad51488ffe2bcd0",
+    "source_sha256": "89e685d88f0db87757ee04895c092110d86ae4fa74e9a253c485a652adbc519e",
+    "candidate_sha256": "e1da7754ebe7783e9e0490fec28995a75f8d17e6c6c3884fd1ea25dbb3b62770",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Match the author reference for the composition of established engineering and AI traditions.",
+    "reason": "Retain the established-traditions composition and identify engineering capital as reusable knowledge and machinery.",
     "validation": {
-      "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 305.474,
-      "proof_sha256": "a731b2b201d36586656b972b5437a27ebb69408faa948e97891bcd1637fce43a",
+      "date": "2026-12-07",
+      "status": "passed",
+      "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+      "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
+      "page": 2,
+      "width_bp": 445.995,
+      "height_bp": 301.497,
       "minimum_prose_font_pt": 9,
       "geometry_findings": 0,
+      "typography_findings": 0,
       "semantic_typography_checks": 31,
-      "unapproved_compile_diagnostics": 0
+      "unapproved_compile_diagnostics": 0,
+      "reviewed_visually": true,
+      "monochrome_pixels": true,
+      "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "visual_review": "Inspected native PDF raster and browser SVG. Longer capital subtitle fits its existing box; all geometry and font sizes are unchanged. Legacy warm SVG tones now match monochrome native presentation.",
+      "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/established-traditions-new-composition-svg-browser.png",
+      "svg_proof_sha256": "bf22f06dc352a06fdc5c68924991ca2a58f2fc300dde715701adbec7af4207e6",
+      "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+      "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+      "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+      "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
     },
     "contracts": {
       "peer_groups": [],
       "terminal_exceptions": []
     },
-    "visual_review": "Both groups enter MAGE, both principles enter the governed environment, and engineering capital is nested within that environment.",
+    "visual_review": "Inspected native PDF raster and browser SVG. Longer capital subtitle fits its existing box; all geometry and font sizes are unchanged. Legacy warm SVG tones now match monochrome native presentation.",
     "page_layout": {
       "after_dimensions_bp": [
-        449.972,
-        305.474
+        445.995,
+        301.497
       ],
       "after_font_sizes_pt": [
         9,
@@ -87,27 +117,43 @@
         13
       ],
       "reviewed_visually": true,
-      "decision": "recomposed",
-      "reason": "Two groups of four traditions feed MAGE. Modeling and Alignment each lead into the GEE. Engineering capital sits within the GEE, with an inheritance arrow to the intended outcome."
+      "decision": "refined",
+      "reason": "Retain the established-traditions composition and identify engineering capital as reusable knowledge and machinery.",
+      "after_sha256": "e1da7754ebe7783e9e0490fec28995a75f8d17e6c6c3884fd1ea25dbb3b62770"
     }
   },
   "typography_review": {
     "source": "book/assets/established-traditions-new-composition.svg",
     "candidate": "book/tikz/figures/established-traditions-new-composition.tex",
-    "source_sha256": "b10da3d486c12462b11966180cccf8a316d029fba51384912c72395b037fbf89",
-    "candidate_sha256": "9a80e18ba57a14326e6fbc4f1b338aef9f0b3d5fc7eb152e4ad51488ffe2bcd0",
+    "source_sha256": "89e685d88f0db87757ee04895c092110d86ae4fa74e9a253c485a652adbc519e",
+    "candidate_sha256": "e1da7754ebe7783e9e0490fec28995a75f8d17e6c6c3884fd1ea25dbb3b62770",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Match the author reference for the composition of established engineering and AI traditions.",
+    "reason": "Retain the established-traditions composition and identify engineering capital as reusable knowledge and machinery.",
     "validation": {
-      "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 305.474,
-      "proof_sha256": "a731b2b201d36586656b972b5437a27ebb69408faa948e97891bcd1637fce43a",
+      "date": "2026-12-07",
+      "status": "passed",
+      "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+      "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
+      "page": 2,
+      "width_bp": 445.995,
+      "height_bp": 301.497,
       "minimum_prose_font_pt": 9,
       "geometry_findings": 0,
+      "typography_findings": 0,
       "semantic_typography_checks": 31,
-      "unapproved_compile_diagnostics": 0
+      "unapproved_compile_diagnostics": 0,
+      "reviewed_visually": true,
+      "monochrome_pixels": true,
+      "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "visual_review": "Inspected native PDF raster and browser SVG. Longer capital subtitle fits its existing box; all geometry and font sizes are unchanged. Legacy warm SVG tones now match monochrome native presentation.",
+      "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/established-traditions-new-composition-svg-browser.png",
+      "svg_proof_sha256": "bf22f06dc352a06fdc5c68924991ca2a58f2fc300dde715701adbec7af4207e6",
+      "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+      "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+      "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+      "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
     },
     "checks": [
       {
@@ -246,7 +292,7 @@
         "italic": false
       },
       {
-        "text": "recurring judgment, made durable",
+        "text": "reusable engineering knowledge and machinery",
         "bold": false,
         "italic": true
       },
@@ -270,177 +316,192 @@
       {
         "candidate_text": "ENGINEERING TRADITIONS",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "AI TRADITIONS",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "MBSE / MDE",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "explicit models",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "PL / compilers",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Types · DSLs",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Knowledge representation",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "explicit knowledge",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Memory · planning state",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "external state",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Formal methods",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "specs; verification",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Systems / safety",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "boundaries; control",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Structured reasoning",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "intermediate structure",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Tools · interfaces",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "reasoner support",
         "candidate_style": "regular",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "MAGE",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Modeling",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "make knowledge explicit",
         "candidate_style": "italic",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Alignment",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "enforce selected obligations",
         "candidate_style": "italic",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Governed engineering environment",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "representations · tools · procedures · evidence · constraints · controls",
         "candidate_style": "italic",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "where both traditions meet",
         "candidate_style": "italic",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Engineering capital",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
-        "candidate_text": "recurring judgment, made durable",
+        "candidate_text": "reusable engineering knowledge and machinery",
         "candidate_style": "italic",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "inherited by subsequent work",
         "candidate_style": "italic",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "Trustworthy autonomy",
         "candidate_style": "bold",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       },
       {
         "candidate_text": "intended outcome",
         "candidate_style": "italic",
-        "semantic_role": "panel heading, annotation or legend"
+        "semantic_role": "heading, annotation, or item"
       }
     ]
   },
   "style_review": {
     "source": "book/assets/established-traditions-new-composition.svg",
     "candidate": "book/tikz/figures/established-traditions-new-composition.tex",
-    "source_sha256": "b10da3d486c12462b11966180cccf8a316d029fba51384912c72395b037fbf89",
-    "candidate_sha256": "9a80e18ba57a14326e6fbc4f1b338aef9f0b3d5fc7eb152e4ad51488ffe2bcd0",
+    "source_sha256": "89e685d88f0db87757ee04895c092110d86ae4fa74e9a253c485a652adbc519e",
+    "candidate_sha256": "e1da7754ebe7783e9e0490fec28995a75f8d17e6c6c3884fd1ea25dbb3b62770",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Match the author reference for the composition of established engineering and AI traditions.",
+    "reason": "Retain the established-traditions composition and identify engineering capital as reusable knowledge and machinery.",
     "validation": {
-      "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 305.474,
-      "proof_sha256": "a731b2b201d36586656b972b5437a27ebb69408faa948e97891bcd1637fce43a",
+      "date": "2026-12-07",
+      "status": "passed",
+      "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+      "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
+      "page": 2,
+      "width_bp": 445.995,
+      "height_bp": 301.497,
       "minimum_prose_font_pt": 9,
       "geometry_findings": 0,
+      "typography_findings": 0,
       "semantic_typography_checks": 31,
-      "unapproved_compile_diagnostics": 0
+      "unapproved_compile_diagnostics": 0,
+      "reviewed_visually": true,
+      "monochrome_pixels": true,
+      "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "visual_review": "Inspected native PDF raster and browser SVG. Longer capital subtitle fits its existing box; all geometry and font sizes are unchanged. Legacy warm SVG tones now match monochrome native presentation.",
+      "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/established-traditions-new-composition-svg-browser.png",
+      "svg_proof_sha256": "bf22f06dc352a06fdc5c68924991ca2a58f2fc300dde715701adbec7af4207e6",
+      "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+      "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+      "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+      "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
     },
     "receipt": "book/tikz/receipts/established-traditions-new-composition.json",
     "status": "reviewed",
@@ -450,27 +511,42 @@
     "bold": "Headings and arrow labels use bold type.",
     "routing": "Two groups of four traditions feed MAGE. Modeling and Alignment each lead into the GEE. Engineering capital sits within the GEE, with an inheritance arrow to the intended outcome.",
     "shape": "Two grids above nested MAGE, GEE and engineering capital boxes.",
-    "visual_review": "Both groups enter MAGE, both principles enter the governed environment, and engineering capital is nested within that environment.",
+    "visual_review": "Inspected native PDF raster and browser SVG. Longer capital subtitle fits its existing box; all geometry and font sizes are unchanged. Legacy warm SVG tones now match monochrome native presentation.",
     "book_references": [],
     "routing_exceptions": "None."
   },
   "fidelity_review": {
     "source": "book/assets/established-traditions-new-composition.svg",
     "candidate": "book/tikz/figures/established-traditions-new-composition.tex",
-    "source_sha256": "b10da3d486c12462b11966180cccf8a316d029fba51384912c72395b037fbf89",
-    "candidate_sha256": "9a80e18ba57a14326e6fbc4f1b338aef9f0b3d5fc7eb152e4ad51488ffe2bcd0",
+    "source_sha256": "89e685d88f0db87757ee04895c092110d86ae4fa74e9a253c485a652adbc519e",
+    "candidate_sha256": "e1da7754ebe7783e9e0490fec28995a75f8d17e6c6c3884fd1ea25dbb3b62770",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Match the author reference for the composition of established engineering and AI traditions.",
+    "reason": "Retain the established-traditions composition and identify engineering capital as reusable knowledge and machinery.",
     "validation": {
-      "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 305.474,
-      "proof_sha256": "a731b2b201d36586656b972b5437a27ebb69408faa948e97891bcd1637fce43a",
+      "date": "2026-12-07",
+      "status": "passed",
+      "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+      "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
+      "page": 2,
+      "width_bp": 445.995,
+      "height_bp": 301.497,
       "minimum_prose_font_pt": 9,
       "geometry_findings": 0,
+      "typography_findings": 0,
       "semantic_typography_checks": 31,
-      "unapproved_compile_diagnostics": 0
+      "unapproved_compile_diagnostics": 0,
+      "reviewed_visually": true,
+      "monochrome_pixels": true,
+      "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "visual_review": "Inspected native PDF raster and browser SVG. Longer capital subtitle fits its existing box; all geometry and font sizes are unchanged. Legacy warm SVG tones now match monochrome native presentation.",
+      "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/established-traditions-new-composition-svg-browser.png",
+      "svg_proof_sha256": "bf22f06dc352a06fdc5c68924991ca2a58f2fc300dde715701adbec7af4207e6",
+      "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+      "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+      "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+      "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
     },
     "checks": {
       "links_and_groups": "Two groups of four traditions feed MAGE. Modeling and Alignment each lead into the GEE. Engineering capital sits within the GEE, with an inheritance arrow to the intended outcome.",
@@ -492,31 +568,74 @@
     },
     "geometry_findings": [],
     "compiler_diagnostics": [],
-    "width_bp": 449.972,
-    "height_bp": 305.474,
+    "width_bp": 445.995,
+    "height_bp": 301.497,
     "monochrome": true,
-    "review": "Both groups enter MAGE, both principles enter the governed environment, and engineering capital is nested within that environment."
+    "review": "Inspected native PDF raster and browser SVG. Longer capital subtitle fits its existing box; all geometry and font sizes are unchanged. Legacy warm SVG tones now match monochrome native presentation."
   },
   "grayscale_review": {
     "source": "book/assets/established-traditions-new-composition.svg",
     "candidate": "book/tikz/figures/established-traditions-new-composition.tex",
-    "source_sha256": "b10da3d486c12462b11966180cccf8a316d029fba51384912c72395b037fbf89",
-    "candidate_sha256": "9a80e18ba57a14326e6fbc4f1b338aef9f0b3d5fc7eb152e4ad51488ffe2bcd0",
+    "source_sha256": "89e685d88f0db87757ee04895c092110d86ae4fa74e9a253c485a652adbc519e",
+    "candidate_sha256": "e1da7754ebe7783e9e0490fec28995a75f8d17e6c6c3884fd1ea25dbb3b62770",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Match the author reference for the composition of established engineering and AI traditions.",
+    "reason": "Retain the established-traditions composition and identify engineering capital as reusable knowledge and machinery.",
     "validation": {
-      "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 305.474,
-      "proof_sha256": "a731b2b201d36586656b972b5437a27ebb69408faa948e97891bcd1637fce43a",
+      "date": "2026-12-07",
+      "status": "passed",
+      "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+      "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
+      "page": 2,
+      "width_bp": 445.995,
+      "height_bp": 301.497,
       "minimum_prose_font_pt": 9,
       "geometry_findings": 0,
+      "typography_findings": 0,
       "semantic_typography_checks": 31,
-      "unapproved_compile_diagnostics": 0
+      "unapproved_compile_diagnostics": 0,
+      "reviewed_visually": true,
+      "monochrome_pixels": true,
+      "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+      "visual_review": "Inspected native PDF raster and browser SVG. Longer capital subtitle fits its existing box; all geometry and font sizes are unchanged. Legacy warm SVG tones now match monochrome native presentation.",
+      "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/established-traditions-new-composition-svg-browser.png",
+      "svg_proof_sha256": "bf22f06dc352a06fdc5c68924991ca2a58f2fc300dde715701adbec7af4207e6",
+      "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+      "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+      "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+      "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
     },
     "receipt": "book/tikz/receipts/established-traditions-new-composition.json",
     "reviewed": true,
     "rationale": "The MAGE enclosure is shaded. A dashed outline identifies the intended outcome."
+  },
+  "source_sha256": "89e685d88f0db87757ee04895c092110d86ae4fa74e9a253c485a652adbc519e",
+  "candidate": "book/tikz/figures/established-traditions-new-composition.tex",
+  "candidate_sha256": "e1da7754ebe7783e9e0490fec28995a75f8d17e6c6c3884fd1ea25dbb3b62770",
+  "validation": {
+    "date": "2026-12-07",
+    "status": "passed",
+    "proof": "book/data/local-evidence/ch8-redux-figures-20261207/proof.pdf",
+    "proof_sha256": "efd40238c5ec63c6b72b308f455d178a9962892452c3a904500139ed297c479e",
+    "page": 2,
+    "width_bp": 445.995,
+    "height_bp": 301.497,
+    "minimum_prose_font_pt": 9,
+    "geometry_findings": 0,
+    "typography_findings": 0,
+    "semantic_typography_checks": 31,
+    "unapproved_compile_diagnostics": 0,
+    "reviewed_visually": true,
+    "monochrome_pixels": true,
+    "scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+    "validation_scope": "Isolated two-figure LuaLaTeX proof using repository bundled fonts; parent performs assembled production build.",
+    "visual_review": "Inspected native PDF raster and browser SVG. Longer capital subtitle fits its existing box; all geometry and font sizes are unchanged. Legacy warm SVG tones now match monochrome native presentation.",
+    "svg_proof": "book/data/local-evidence/ch8-redux-figures-20261207/established-traditions-new-composition-svg-browser.png",
+    "svg_proof_sha256": "bf22f06dc352a06fdc5c68924991ca2a58f2fc300dde715701adbec7af4207e6",
+    "geometry_audit": "book/data/local-evidence/ch8-redux-figures-20261207/geometry-audit.json",
+    "geometry_audit_sha256": "171692c2099167cf4d3005889b010363837092570ccd93e74b9168c7997a141d",
+    "typography_audit": "book/data/local-evidence/ch8-redux-figures-20261207/typography-audit.json",
+    "typography_audit_sha256": "b703a39c9639af9975faaa3415a812ac7dfad721c609da3c8bfa32e816fff0c4"
   }
 }
