@@ -41064,3 +41064,390 @@ Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 33–33; remov
 ```latex
 The seven chapters developed an answer.
 ```
+# Downstream polish cutting-room-floor additions
+
+Append these entries to `book/editorial/cutting-room-floor.md` when integrating. Original passages are retained here because this draft task must not edit live files.
+
+## 2026-12-06 downstream polish 3
+
+Source: `book/latex/sources/part2/00-part-intro.tex`, section “Opening prose”, lines 5–5, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+The preceding chapter developed the activities through which we turn a purpose into an engineered product and obtain evidence for accepting it. Their organization depends partly on what work is difficult or expensive. When a constraint moves, engineering reorganizes~\citep{amdahl1967,goldratt1984}. Coding agents now reduce the cost of software implementation, and can participate in the decisions surrounding it. Engineers can delegate more work while retaining responsibility for the resulting systems. The challenge is to exercise informed control without inspecting or directing every implementation decision.
+```
+
+## 2026-12-06 downstream polish 6
+
+Source: `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex`, section “Scaffolding the Implementer”, lines 104–104, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+\caption{\emph{Obligation, scaffolding, and degrees of freedom.} The engineering obligation establishes the minimum consequential content that must be preserved. A particular agent may require additional scaffolding to interpret and satisfy that obligation reliably. Greater agent capability can reduce this scaffolding and leave more implementation choices open, but it does not change the obligation itself.}
+```
+
+## 2026-12-06 downstream polish 7
+
+Source: `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex`, section “Models Are Not a Silver Bullet”, lines 138–139, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+The purpose of modeling is to reduce these risks, not to eliminate engineering judgment. Engineers must decide which distinctions deserve representation, which assumptions remain valid, and which implementation choices can safely remain open. Agents can help construct and analyze models, but neither their apparent confidence nor the precision of the representation establishes that the underlying requirements are correct. Understanding those requirements still depends on the system’s purpose, its operating environment, and feedback from the people who use it. A model earns its place by the question it settles, not by how much of the system it represents. The next section examines how engineers construct, revise, and use models to answer those questions.
+
+```
+
+## 2026-12-06 downstream polish 8
+
+Source: `book/latex/sources/part3/3.6-system-knowledge.tex`, section “Connecting Models to Answer Engineering Questions”, lines 60–60, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+A model can also connect an obligation to its evidence. A latency requirement might identify the workload and response-time bound, while a test catalog identifies the measurement that evaluates them. Linking the requirement to that test makes a missing measurement visible. SysML represents this relationship through verification cases that identify the subject and the requirements to be evaluated~\citep{omg2025sysml}. Whether the test supplies adequate evidence, and whether its result should block release, remain further engineering decisions.
+```
+
+## 2026-12-06 downstream polish 9
+
+Source: `book/latex/sources/part3/3.6-system-knowledge.tex`, section “Connecting Requirements to Engineering Models”, lines 154–154, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+The registry stores these declared references in ordinary typed records. Its lint resolves selected identifiers and requires evidence references for active requirements. This is enough to find some missing or broken connections, while the engineering meaning of a connection still warrants review. For example, the contrast row requests an adjustment toward the specified threshold; it does not establish that every resulting document meets all accessibility requirements. When a requirement or design changes, the links identify what should be reconsidered. To find internal mechanisms with no corresponding requirement, we must also enumerate those mechanisms independently and trace in the reverse direction. \magevalue{chapter:alignment} examines how such relationships can support coverage checks.
+```
+
+## 2026-12-06 downstream polish 10
+
+Source: `book/latex/sources/part4/4.1-from-engineering-models-to-enforcement.tex`, section “Adequacy of Evidence”, lines 79–79, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+Software testing has long confronted the \emph{oracle problem}: how do we determine whether an observed result is correct? The means of making that judgment is an \emph{oracle}~\citep{barr2015oracle}. Consider testing a sorting function. Checking that the returned elements are in ascending order is insufficient; a function that returns an empty list would satisfy that check. We must also establish that the result contains the same elements, with the same multiplicities, as the input.
+```
+
+## 2026-12-06 downstream polish 14
+
+Source: `book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex`, section “The Semantic Gap and Enforcement Placement”, lines 72–72, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+Which of these boundaries provides enough evidence? We may know exactly what to check but try to check it too soon. The required evidence may span several changes, or the property may emerge only when components operate together. A semantic gap occurs when the chosen boundary does not expose enough information to decide whether the obligation holds.
+```
+
+## 2026-12-06 downstream polish 15
+
+Source: `book/latex/sources/part5/5.4-engineering-the-environment.tex`, section “Recovering the Requirements Behind the Controls”, lines 86–86, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+By December 2026, DocAble had a substantial collection of engineering models and checks, including a ledger of invariant families and their verification gaps. Yet the ledger could not answer a further question: did the collection cover the obligations that mattered? It described the treatment of families already identified. To investigate what might be missing, we needed a population of requirements against which to compare them.
+```
+
+## 2026-12-06 downstream polish 16
+
+Source: `book/latex/sources/part5/5.4-engineering-the-environment.tex`, section “Recovering the Requirements Behind the Controls”, lines 89–89, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+The first investigation also showed why that comparison required care. An initial design described the rule against requeueing failed work as a missing control. Independent review found related obligations in three existing models, with checks already attached. The concern became one of scattered ownership and justification. Adding another control on the original premise would have missed the actual problem. We needed to recover the engineering knowledge already present before deciding what to add.
+```
+
+## 2026-12-06 downstream polish 17
+
+Source: `book/latex/sources/part5/5.4-engineering-the-environment.tex`, section “Recovering the Requirements Behind the Controls”, lines 103–103, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+\engineeringlesson{A governed environment has requirements of its own. As it grows, inspect both the obligations its mechanisms preserve and the engineering questions they still cannot answer. Further governance conversion may begin with a limitation in the environment itself.}
+```
+
+## 2026-12-06 downstream polish 20
+
+Source: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`, section “Back to Models, but Not Back to Waterfall”, lines 15–15, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+The distinction is between working through models and requiring models to settle the implementation before work begins. Engineers have long used representations to make consequential decisions without expecting those representations to describe every detail of the finished artifact. Software engineering developed a different balance because code itself served as an unusually powerful representation and because maintaining additional models imposed costs. Commodity intelligence changes those costs. To understand what MAGE changes, and what it inherits, we need to examine why software engineering historically organized representation and implementation differently from other engineering disciplines.
+```
+
+## 2026-12-06 downstream polish 21
+
+Source: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`, section “Engineering Through Representations”, lines 21–21, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+The engineering foundations in \magevalue{chapter:engineering} (\autoref{engineering-determination}) explain why models serve decisions throughout engineering. Here the professional question is economic: which representations are worth constructing before realization, and which are worth recovering or revising as the system develops? Physical fabrication often makes analysis before action valuable. Software's inexpensive execution and revision create a different balance.
+```
+
+## 2026-12-06 downstream polish 22
+
+Source: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`, section “Engineering Through Representations”, lines 27–27, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+Software makes the same move through its own traditions. Requirements engineering externalizes obligations. Architecture exposes consequential structural relationships. Type systems and intermediate representations make selected program properties explicit. Formal methods construct representations over which stronger claims can be established. Model-driven and model-based approaches go further and make selected models primary engineering artifacts. These traditions differ substantially, and they share one move: represent the property at a level where it can be reasoned about.
+```
+
+## 2026-12-06 downstream polish 23
+
+Source: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`, section “Engineering Through Representations”, lines 29–29, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+The medium varies; the purpose does not. The analysis serves a decision. Salado makes this point directly by treating engineering as disciplined decision-making under uncertainty and competing objectives, rather than technical problem solving alone~\citep{salado2026}. Engineers model, calculate, measure, and experiment because consequential choices must be made: which design to pursue, what evidence to gather, which tradeoff to accept, or whether the resulting system is fit to proceed. A model earns its place when it stands in service of such a decision.
+```
+
+## 2026-12-06 downstream polish 24
+
+Source: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`, section “Why Software Often Modeled Differently”, lines 35–35, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+Software engineering already combines explicit obligations with rapid iteration. Test-driven development, for example, states an expected behavior in a test before implementing it, then revises the implementation through repeated test–code–refactor cycles~\citep{beck2003tdd}. Specifying an obligation before implementing it is not the same as specifying the entire system before development begins. Likewise, agile methods do not dispense with planning. They favor delivering useful results early, learning from them, and revising subsequent plans as evidence accumulates~\citep{agile-principles2001}.
+```
+
+## 2026-12-06 downstream polish 29
+
+Source: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`, section “Model-Based Engineering at Smaller Scales”, lines 57–57, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+Model-based engineering has long involved investment in the machinery that makes models useful. An established environment can provide modeling languages and editors, analyses, simulation, transformations, and verification tools. Engineers can then extend models within the supported vocabulary without constructing new machinery for every additional element. The investment can serve many engineering activities and, where the domain permits reuse, several products~\citep{schmidt2006model,kelly2008domain}.
+```
+
+## 2026-12-06 downstream polish 30
+
+Source: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`, section “Model-Based Engineering at Smaller Scales”, lines 59–59, revision `83d485db088bc7de0f02768fb1184521aec4c077`. Reason: localized integration edits approved in editorial packets 1-a and 1-b; remove repeated foundations while preserving the later chapter’s distinct argument.
+
+```latex
+Domain-specific modeling makes this economic relationship explicit. A vocabulary suited to a domain and its associated generators and analyses can reduce repeated work, but constructing them requires knowledge of both the domain and the tooling. Maintenance adds to that investment as the language, platform, and engineering needs change~\citep{kelly2008domain,kautz2018mbse}. Whether the arrangement pays therefore depends on the problems it serves and how often the machinery remains useful.
+```
+
+# Chapter 1 editorial cuts — 2026-12-06
+
+Source revision: `83d485db0`. These blocks are superseded by the approved Chapter 1 refinement packet. New examples and tighter exposition preserve their engineering distinctions; the unused formalization and redundant Apple illustration are deliberately removed.
+
+## book/latex/sources/part1/00-part-intro.tex:2–2
+
+```latex
+% Chapter question: What distinguishes an engineered product from a constructed one?
+```
+
+## book/latex/sources/part1/00-part-intro.tex:9–9
+
+```latex
+Engineering requires informed control over systems and responsibility for their outcomes. Requirements establish what the engineering effort must accomplish. Specification, architecture, and design determine how a product can satisfy those obligations while preserving useful choices. Verification and validation supply evidence of conformance and fitness for use; traceability connects that evidence to the decisions it supports.
+```
+
+## book/latex/sources/part1/00-part-intro.tex:12–12
+
+```latex
+A pump can move water and still be unsuitable for the farm that bought it. It may supply too little water during the irrigation season, consume more power than the site can provide, or require maintenance the operator cannot perform. Constructing a working pump establishes something useful. Engineering the product also requires understanding what it must accomplish, determining how it can accomplish it, and obtaining evidence that justifies putting it to use.
+```
+
+## book/latex/sources/part1/00-part-intro.tex:14–14
+
+```latex
+Engineering encompasses many disciplines, each with its own knowledge, methods, and professional practices. This chapter establishes the vocabulary needed to understand MAGE; it offers neither a comprehensive definition of engineering nor a universal development process. Sommerville's \emph{Software Engineering} and the INCOSE \emph{Systems Engineering Handbook} provide fuller treatments~\citep{sommerville2016,incose2023handbook}. We will use physical and software examples because the responsibilities recur even where the means of realization and evaluation differ.
+```
+
+## book/latex/sources/part1/00-part-intro.tex:16–16
+
+```latex
+\cref{chapter:1.1-engineering-a-product} distinguishes engineering activities from their organization into a process. \cref{chapter:1.2-requirements} grounds consequentiality in requirements, and \cref{chapter:1.3-specification} explains how specifications bound acceptable products. \cref{chapter:1.4-architecture-design-and-realization} follows those commitments into architecture, design, and realization. \cref{chapter:1.5-verification-and-validation} examines what evidence can justify acceptance, and \cref{chapter:1.6-traceability} connects these decisions and their evidence across changes.
+```
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:5–5
+
+```latex
+Constructing a product and engineering it are distinct accomplishments. The pump's fabricator must produce the specified parts and assemble them correctly. Someone must also decide which operating conditions matter, establish the required capacity, account for wear, and determine whether the evidence supports delivery. These responsibilities may belong to different people, and the same person may perform several of them.
+```
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:14–14
+
+```latex
+\textbf{Engineering judgment} is the exercise of relevant knowledge and evidence to decide what should be done under the obligations, alternatives, and uncertainty of an engineering situation.
+```
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:17–17
+
+```latex
+This is the book's working conception of engineering. Engineers need not personally perform every act required to realize a system. They must understand and direct the work, evaluate evidence for the properties that matter, and intervene when necessary. They remain answerable for the consequential decisions made under their authority. Informed control therefore requires more than the ability to request a change. It requires enough understanding to judge what the change might affect and enough evidence to decide whether the result is acceptable.
+```
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:19–20
+
+```latex
+% Relocated from Preface, Why MAGE? Why Models?
+Conventional engineering has long separated the engineering of an artifact from its physical realization. The familiar inscription ``\textit{Designed by Apple in California, Made in China}'' is an everyday example: the people who establish a product's architecture, requirements, and tolerances need not be the people---or machines---that realize it. Drawings, specifications, and other representations preserve consequential decisions across that separation.
+```
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:22–24
+
+```latex
+Engineering a product involves several kinds of work. Engineers investigate its intended purpose, establish requirements, specify what the product must do, organize its parts, and choose mechanisms by which those parts fulfill their responsibilities. \emph{Realization} embodies those decisions in a product; software implementation is one instance. Evaluation examines the decisions and their realization, while operation supplies further evidence about the product in its environment. Systems engineering treats these activities across the product's life, including support and eventual retirement~\citep{iso15288-2023}.
+
+The progression in \autoref{engineering-activities} helps explain what engineers must accomplish. It does not require them to finish all requirements before making any design decisions. A prototype can reveal a missing requirement. Detailed design can establish that a proposed architecture is infeasible. A field observation can invalidate an assumption that years of laboratory testing left unchallenged. Each discovery has a destination: the decision whose adequacy the new evidence calls into question.
+```
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:29–29
+
+```latex
+\caption{\emph{Engineering a product.} The progression identifies logical dependencies among engineering activities. Evaluation can examine intermediate decisions as well as the realized product; discoveries can reopen earlier work. Neither the size of an increment nor the order and frequency of these activities is fixed.}
+```
+
+## book/latex/sources/part1/1.2-requirements.tex:5–5
+
+```latex
+Requirements connect the purposes a product serves to the obligations its engineers must satisfy. Before choosing a pump, engineers need to understand the area to be irrigated, the water available, the operating season, and the people who will operate and maintain it. A request for a larger pump may reveal a genuine need without identifying the best response. Leaking pipes or a different irrigation schedule might explain the shortage.
+```
+
+## book/latex/sources/part1/1.2-requirements.tex:14–14
+
+```latex
+A \textbf{requirement} is an obligation applicable to an engineering effort because it has been accepted as a commitment or imposed by an authority or circumstance the effort must respect. A \textbf{candidate requirement} is an obligation under consideration.
+```
+
+## book/latex/sources/part1/1.2-requirements.tex:19–19
+
+```latex
+Discovery and commitment are coupled judgments. Engineers ask what would create value, then what they can responsibly promise given feasibility, cost, dependencies, risk, and available resources. Investigation can change either answer. A candidate may be accepted, revised, deferred while engineers learn more, or rejected. An applicable external obligation is different: engineers cannot dismiss a binding requirement merely because it is inconvenient. They must satisfy it, obtain an authorized change, alter the proposed undertaking, or decline the work. Laws, contracts, professional duties, operations, and the surrounding domain can all supply obligations that users never request.
+```
+
+## book/latex/sources/part1/1.2-requirements.tex:21–21
+
+```latex
+Requirements include both desired behavior and the qualities that make that behavior suitable. A \emph{functional requirement} might require a service to notify an operator when processing fails. A \emph{quality requirement} might constrain response time, reliability, security, or maintainability. These categories help engineers look beyond a feature list. A service that performs every requested operation but discloses confidential records has failed an engineering obligation even if confidentiality never appeared as a button in the interface.
+```
+
+## book/latex/sources/part1/1.2-requirements.tex:40–42
+
+```latex
+Requirements can be tacit or undiscovered. An absent requirement record therefore does not establish that a choice is immaterial. Observing users, examining failures, and building prototypes can expose obligations the engineers did not know to ask about. A prototype can teach us the requirements. It is not the specification, and it is not necessarily the product. Engineers must extract what they learned and decide which obligations apply to subsequent work.
+
+That decision still leaves many possible products. Specification makes the obligations precise enough to distinguish acceptable realizations from unacceptable ones.
+```
+
+## book/latex/sources/part1/1.3-specification.tex:5–5
+
+```latex
+A specification determines what responsibility belongs to the engineered product and bounds the behavior that can discharge it. Requirements commonly concern outcomes in the world; the product can control only part of what produces those outcomes. A pump can supply water at its outlet, but adequate irrigation also depends on the water source, power supply, pipe network, and operation. Engineering must establish what may be assumed about these conditions and what the pump itself must guarantee.
+```
+
+## book/latex/sources/part1/1.3-specification.tex:7–11
+
+```latex
+Zave and Jackson distinguish requirements about the environment from specifications of machine behavior and the domain knowledge connecting them~\citep{zave1997darkcorners}. Using the notation of this book, let $R$ denote requirements, $S$ the product specification, and $E$ the relevant environmental properties and assumptions. The intended argument is
+\[
+E \land S \;\Longrightarrow\; R.
+\]
+If the assumed environment holds and the product satisfies its specification, the requirements should follow. Constructing this argument requires engineering judgment: neither the environmental assumptions nor the allocation of responsibility arrives automatically with a requirement.
+```
+
+## book/latex/sources/part1/1.3-specification.tex:13–15
+
+```latex
+Consider the pump's supply of electrical power. One specification may assume that an operator keeps the pump within its permitted supply conditions. Another may require the product to detect an unsuitable supply and shut down safely. The latter assumes less of the operator and requires more of the product. The complexity has not disappeared. It has been allocated. Similar choices arise in software when an interface assumes well-formed input or instead requires the service to detect and explain malformed requests.
+
+The entailment is an argument within the chosen descriptions. It does not establish that the environmental assumptions hold in use or that the requirements adequately express the intended purpose. Nor does it establish that the realized product satisfies $S$. These are distinct questions requiring evidence. Keeping them distinct helps engineers diagnose a failure: they may need to repair the product, revise the specification, or reconsider an assumption about the world.
+```
+
+## book/latex/sources/part1/1.3-specification.tex:28–28
+
+```latex
+A specification should resolve the distinctions needed to discharge obligations while preserving useful choices. A pump specification might bound delivered flow and energy consumption under stated operating conditions without selecting an impeller geometry. A software service might require a consistency property without selecting a database. Other requirements may make those choices consequential, but the engineer should establish that connection before prescribing the mechanism.
+```
+
+## book/latex/sources/part1/1.3-specification.tex:31–31
+
+```latex
+Suppose a list of up to 1,000 names must be returned in alphabetical order within 200 milliseconds. \autoref{realization-space} represents the possible implementations and the two obligations they must satisfy. Only implementations within the overlap satisfy both obligations. The 200-millisecond tolerance bounds response time; the choice among sorting algorithms that meet both requirements is a degree of freedom.
+```
+
+## book/latex/sources/part1/1.3-specification.tex:36–36
+
+```latex
+\caption{\emph{Requirements bound the acceptable implementation space.} Each dot represents a possible implementation for lists of up to 1,000 names. Alphabetical ordering defines the left region, and the 200-millisecond response-time tolerance defines the right. Their intersection contains multiple acceptable implementations, leaving degrees of freedom such as the choice of algorithm.}
+```
+
+## book/latex/sources/part1/1.3-specification.tex:51–51
+
+```latex
+Suppose a service needs persistent storage. If either of two databases can satisfy every applicable obligation, engineers may leave the choice open. If one cannot preserve required transactions, silence about the database represents missing engineering knowledge. The implementer will eventually make the choice, but omission has not made its consequences acceptable. Conversely, selecting a database unnecessarily may impose migration and maintenance costs without improving the properties the requirements demand.
+```
+
+## book/latex/sources/part1/1.3-specification.tex:53–53
+
+```latex
+Specification therefore calls for three different responses. Constrain a choice when its consequences are understood and justify a boundary. Preserve freedom when alternatives are acceptable. Investigate when the distinction matters but engineers cannot yet defend either decision. The next activities operate within the resulting obligations and expose whether those obligations can be realized together.
+```
+
+## book/latex/sources/part1/1.4-architecture-design-and-realization.tex:5–5
+
+```latex
+Engineering progressively determines the organization and mechanisms of a product before and during their realization. A specification may separately constrain timing, information flow, reliability, and expected change. The product must satisfy these obligations together. Architecture establishes an organization in which they can coexist; design chooses how the parts work within it~\citep{bass-saip,fairbanks2010}.
+```
+
+## book/latex/sources/part1/1.4-architecture-design-and-realization.tex:29–29
+
+```latex
+Local decisions also have aggregate consequences. Suppose an architecture allocates a 500-millisecond response budget across five sequential components. Five mechanisms that each take 400 milliseconds do not satisfy that budget. Nor does local correctness establish that responsibilities are covered: if two components each assume that the other checks authorization, their composition may leave that obligation unsatisfied. Design must account for the properties arising from interaction as well as those of individual parts.
+```
+
+## book/latex/sources/part1/1.4-architecture-design-and-realization.tex:32–33
+
+```latex
+
+Once embodied, those decisions need evaluation. Engineers must establish both that the product has the properties they specified and that those properties make it suitable for its intended use.
+```
+
+## book/latex/sources/part1/1.5-verification-and-validation.tex:5–5
+
+```latex
+Engineering requires evidence both that a product satisfies its specified obligations and that it serves its intended purpose. A pump can meet its specified flow bound and still be inadequate for the field it must irrigate. Conversely, a suitable capacity specified on paper does not establish that the fabricated pump delivers it. These are the two classical questions of \emph{verification and validation} (V\&V): have we built the product right, and have we built the right product~\citep{nasa2016systems}?
+```
+
+## book/latex/sources/part1/1.5-verification-and-validation.tex:25–26
+
+```latex
+Pump & Delivered flow falls below the specified bound. & The specified flow cannot meet the irrigation need. \\
+Service & Response time exceeds its specified bound. & The specified response time is too slow for the workflow. \\
+```
+
+## book/latex/sources/part1/1.5-verification-and-validation.tex:48–50
+
+```latex
+% <!-- print-keep-with-next: 20 -->
+An assurance case makes these relationships inspectable. It is useful when the inference from collected evidence to an engineering claim deserves explicit scrutiny.
+
+```
+
+## book/latex/sources/part1/1.5-verification-and-validation.tex:61–61
+
+```latex
+Acceptance brings the evidence back to an engineering decision. The consequences of error influence how much uncertainty can responsibly remain. An occasional graphical defect in a game and an incorrect dose from a medical device warrant different assurance. Reversibility also matters: an update can repair software without undoing an injury or making disclosed information private again. Engineers may proceed, obtain stronger evidence, change the product, or reopen an earlier commitment. The decision must concern the claims and conditions actually supported, and new evidence can require it to be reconsidered.
+```
+
+## book/latex/sources/part1/1.6-traceability.tex:5–5
+
+```latex
+Engineering decisions and evidence are more useful when their relationships to the obligations they serve are explicit and traversable. If the pump must support a larger field, engineers need to identify the affected flow specification, sizing decisions, and capacity evidence. If a test becomes expensive to maintain, they need to recover the claim it supports before deciding whether to retire it. Requirements traceability has long addressed this need to follow obligations from their origins through development, deployment, and change~\citep{gotel1994traceability}.
+```
+
+## book/latex/sources/part1/1.6-traceability.tex:16–16
+
+```latex
+\autoref{engineering-traceability} places internal engineering models between requirements and realization. Here, a model is a representation used to reason about selected aspects of the product; the Modeling chapter develops that idea. A flow model may expose whether the pump and distribution network can meet demand. An architectural model may allocate a software response budget among interacting services. When such a model states authoritative obligations, two relationships require attention: why its obligations are adequate for the requirements, and whether its realization conforms to them.
+```
+
+## book/latex/sources/part1/1.6-traceability.tex:21–21
+
+```latex
+\caption{\emph{Traceability connects obligations, decisions, and evidence.} Arrows are read in their labeled direction. Internal engineering models connect requirements to realization, while evidence can support claims about requirements or models directly. The dashed relationship identifies a question requiring investigation; a missing link alone establishes neither a product defect nor satisfaction of an obligation.}
+```
+
+## book/latex/sources/part1/1.6-traceability.tex:25–25
+
+```latex
+These are complementary directions for analysis. The requirements-facing relationships expose the justification for internal decisions and support validation of their adequacy. The realization-facing relationships support verification of conformance. Traceability and modeling contribute to both objectives. A review of the same latency model may reveal either that the implementation exceeds its budget or that the budget itself is unsuitable for the user's workflow.
+```
+
+## book/latex/sources/part1/1.6-traceability.tex:27–27
+
+```latex
+The requirements population supplies a basis for asking whether engineering machinery covers what matters. An inventory of existing models or checks cannot by itself reveal requirements that none of them address. Starting from independently established requirements allows engineers to search for missing support. Starting from an independently enumerated population of controls allows them to investigate controls whose justification is absent or obsolete. Traversing only the requirements that already have links cannot establish either form of completeness.
+```
+
+## book/latex/sources/part1/1.6-traceability.tex:29–29
+
+```latex
+Structural completeness still leaves substantive work. A link may reach a model that misinterprets the requirement, a test unable to expose the relevant failure, or a result obtained for an obsolete version. Engineers must distinguish the existence of a relationship, its semantic adequacy, and the continuing applicability of its evidence. Traceability also establishes no enforcement by itself: a failed test can be recorded without preventing release.
+```
+
+## book/latex/sources/part1/1.7-summary.tex:5–5
+
+```latex
+Engineering connects a product's purpose to the decisions and evidence that justify putting it to use. Requirements establish obligations. Specification allocates responsibility and bounds acceptable behavior. Architecture and design progressively determine the product while preserving justified freedom. Verification and validation examine conformance and fitness for use; acceptance judges whether the resulting evidence warrants proceeding. Traceability preserves the relationships needed to understand and reconsider those judgments.
+```

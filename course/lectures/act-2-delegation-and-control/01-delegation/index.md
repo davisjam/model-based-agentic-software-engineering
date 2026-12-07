@@ -16,8 +16,8 @@ readings:
           locator: 'Part I, §§6–9 and selected dictionary entries'
           annotation: 'Pólya, *How to Solve It*. Read Part I, §§6–9 (PDF pp. 14–17 of the course scan), with "Draw a figure," "Working backwards," "Decomposing and recombining," and "Use a problem related to yours." Pólya improves reasoning by changing the problem presented to the reasoner; read his techniques as ways of moving work within the reasoner''s effective reasoning horizon.'
         - cite: davis2026mage
-          locator: '§7.1.2 and §7.1.4'
-          annotation: '{mage:7.1} Davis, 2026. Read §7.1.2 and §7.1.4 only. Together they locate agent capability in the larger engineered environment and ask where engineering effort moves as implementation becomes cheap. Read the pair against this unit''s question: where does the capability for delegated work live?'
+          locator: '§8.1.2 and §8.1.4'
+          annotation: '{mage:8.1} Davis, 2026. Read §8.1.2 and §8.1.4 only. Together they locate agent capability in the larger engineered environment and ask where engineering effort moves as implementation becomes cheap. Read the pair against this unit''s question: where does the capability for delegated work live?'
     - heading: Engineer the environment
       items:
         - cite: claxton2026sdlc

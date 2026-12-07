@@ -13,8 +13,8 @@ readings:
     - heading: Modeling and representation
       items:
         - cite: davis2026mage
-          locator: 'Part II introduction and §2.1'
-          annotation: '[MAGE, Part II — Introduction](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/part-2-intro.html) and {mage:2.1}. Read the Part II introduction and §2.1 together as one reading. The introduction frames modeling: why large systems are understood through purposeful views, and why commodity intelligence changes the economics that once kept explicit models secondary in code-centric practice. §2.1 then introduces models as purposeful reductions — representations chosen to make particular engineering questions tractable — and develops properties, invariants, acceptable realization spaces, and degrees of freedom as tools for reasoning about what should be constrained and what should remain open.'
+          locator: 'Part III introduction and §3.1'
+          annotation: '[MAGE, Part III — Introduction](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/part-3-intro.html) and {mage:3.1}. Read the Part III introduction and §3.1 together as one reading. The introduction frames modeling: why large systems are understood through purposeful views, and why commodity intelligence changes the economics that once kept explicit models secondary in code-centric practice. §3.1 then introduces models as purposeful reductions — representations chosen to make particular engineering questions tractable — and develops properties, invariants, acceptable realization spaces, and degrees of freedom as tools for reasoning about what should be constrained and what should remain open.'
 instructor_materials: []
 student_materials: []
 assignments: []

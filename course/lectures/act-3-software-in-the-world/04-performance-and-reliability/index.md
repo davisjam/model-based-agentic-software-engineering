@@ -8,8 +8,8 @@ readings:
     - heading: Performance
       items:
         - cite: davis2026mage
-          locator: 'chap. 4, §4.2'
-          annotation: '**Modeling and improving performance.** {mage:4.2} Davis, 2026. The DocAble performance episode follows a memory failure through changes in representation, execution, and resource models. Consider how the engineer uses models to predict performance, measurements to evaluate those predictions, and controls to preserve established performance properties during subsequent changes. Read §4.1 as optional background if you have not already.'
+          locator: 'chap. 5, §5.2'
+          annotation: '**Modeling and improving performance.** {mage:5.2} Davis, 2026. The DocAble performance episode follows a memory failure through changes in representation, execution, and resource models. Consider how the engineer uses models to predict performance, measurements to evaluate those predictions, and controls to preserve established performance properties during subsequent changes. Read §5.1 as optional background if you have not already.'
         - cite: yanacek_backlogs
           annotation: '**Understanding queues and overload.** Yanacek, ["Avoiding Insurmountable Queue Backlogs"](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/), Amazon Builders'' Library. Queues absorb bursts, but sustained arrivals above capacity can produce a backlog that is no longer useful to serve. As you read, look for the engineering decisions behind bounded queues and overload protection. When is rejecting work preferable to accepting work that will time out?'
         - cite: gregg_use_method
@@ -21,7 +21,7 @@ readings:
     - heading: Reliability
       items:
         - cite: davis2026mage
-          locator: 'chap. 3, §3.2.2 and §3.2.3'
+          locator: 'chap. 4, §4.2.2 and §4.2.3'
           annotation: '**Modeling failures and engineering reliability.** Davis, 2026, "Testing Failure Responses", "Testing the Governance Machinery", and "Choosing Mechanisms". These sections examine how failure models can guide fault injection, how engineers can evaluate recovery mechanisms, and how they can test the adequacy of their own validation machinery. Consider how the failure modes identified through FMEA could inform both the design of your system and the tests used to evaluate it.'
         - cite: davis2026mage
           locator: 'appendices A.8 and A.9'

@@ -1,0 +1,43 @@
+{
+  "snapshots": [
+    {
+      "project_week": "35",
+      "snapshot": "fbfdb97a104f1bd5fe456d30b35791800fa463c3",
+      "tracked_exported": 29058,
+      "counted_files": 25301,
+      "partition_disjoint": true,
+      "resolved_historical_overlaps": [],
+      "unclassified_source_files": 7,
+      "unclassified_source_lines": 58
+    },
+    {
+      "project_week": "38",
+      "snapshot": "7f123550381bec0333c63a5167c41889a2ad9df8",
+      "tracked_exported": 30370,
+      "counted_files": 26471,
+      "partition_disjoint": true,
+      "resolved_historical_overlaps": [],
+      "unclassified_source_files": 7,
+      "unclassified_source_lines": 58
+    },
+    {
+      "project_week": "39",
+      "snapshot": "84221cc017fed196d442ab6718301ecd0d899fe8",
+      "tracked_exported": 30775,
+      "counted_files": 26824,
+      "partition_disjoint": true,
+      "resolved_historical_overlaps": [],
+      "unclassified_source_files": 7,
+      "unclassified_source_lines": 58
+    }
+  ],
+  "cloc_version": "2.02",
+  "instrument_ref": "9fb6b111497cc14ef27931936f7e8aeff645bfec",
+  "source_ref": "84221cc017fed196d442ab6718301ecd0d899fe8",
+  "miner_sha256": "43ec5d0c8cd153da9d5c877a3a50ecd06f6ac3ac1f4fb0c921ac019fdcdb031a",
+  "instrument_files": {
+    "tools/dev/run-cloc.py": "c0e2ad3a4040588258920ca84a03f35304b6ff9a436733a24b3e105e4186ab90",
+    "system-models/components.py": "88c9c419b069c2fbc64ed9c13860d89aa66add348593a07dd5387f4a3dceca8f"
+  },
+  "method": "Frozen run-cloc report rows on historical trees; no historical documentation in apparatus; disjoint file ownership verified"
+}

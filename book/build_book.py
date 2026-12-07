@@ -616,7 +616,7 @@ _assert_chapter_label_parity()
 _PART_OPENER_QUESTION_LABEL = "Question this Chapter answers"
 _PART_OPENER_IDEAS_LABEL = "Key Ideas"
 _PART_OPENER_QUESTIONS = {
-    1: "What distinguishes an engineered product from a constructed one?",
+    1: "What does it mean to engineer a product?",
     2: "What engineering problems arise when software implementation becomes cheap?",
     3: "What should we abstract from a system, and how should we represent it?",
     4: "How can I enforce the obligations expressed in engineering models?",

@@ -1,0 +1,33 @@
+{
+  "ref": "84221cc017fed196d442ab6718301ecd0d899fe8",
+  "counts": {
+    "requirements": 22,
+    "active": 22,
+    "stories": 6,
+    "status_counts": {
+      "ACTIVE": 22
+    },
+    "user_class_counts": {
+      "AT_READER": 4,
+      "PROCUREMENT_BUYER": 2,
+      "ADMIN_OPERATOR": 16
+    },
+    "pattern_counts": {
+      "EVENT_DRIVEN": 5,
+      "UNWANTED_BEHAVIOR": 7,
+      "STATE_DRIVEN": 5,
+      "UBIQUITOUS": 3,
+      "OPTIONAL_FEATURE": 2
+    },
+    "requirement_model_links": 39,
+    "requirement_standard_links": 6,
+    "requirement_verifier_refs": 25,
+    "requirement_enforcer_refs": 7,
+    "active_without_grounding": 0,
+    "active_without_evidence_refs": 0,
+    "distinct_model_refs": 37,
+    "distinct_verifier_refs": 23,
+    "distinct_enforcer_refs": 5
+  },
+  "scope": "Structural counts from pinned registry; existence of references does not establish their resolution, execution, semantic adequacy or acceptance."
+}

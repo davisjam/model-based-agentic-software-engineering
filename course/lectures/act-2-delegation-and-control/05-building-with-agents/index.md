@@ -31,8 +31,8 @@ readings:
     - heading: The factory, as the textbook develops it
       items:
         - cite: davis2026mage
-          locator: '§5.1, §5.3, and §5.5'
-          annotation: '{mage:5.1}, {mage:5.3}, and {mage:5.5} Davis, 2026. Read §5.1 for what a software factory is, and §5.5 for the two problems this unit is organized around — process design and tolerance. Skim the industrial cases in §5.3: attend to the comparison between organizations rather than to every implementation detail. §5.2 provides a detailed account of the DocAble factory discussed in Lecture 3; it is recommended for students interested in the implementation, but is not required.'
+          locator: '§6.1, §6.4, and §6.5'
+          annotation: '{mage:6.1}, {mage:6.4}, and {mage:6.5} Davis, 2026. Read §6.1 for what a software factory is, and §6.5 for the two problems this unit is organized around — process design and tolerance. Skim the industrial cases in §6.4: attend to the comparison between organizations rather than to every implementation detail. §6.2 provides a detailed account of the DocAble factory discussed in Lecture 3; it is recommended for students interested in the implementation, but is not required.'
 instructor_materials: []
 student_materials: []
 assignments: []
@@ -128,7 +128,7 @@ The factory also requires maintenance. Instructions can become stale, models can
 
 ## How industrial factories differ
 
-Organizations are developing different agentic software factories according to their engineering problems. The industrial accounts in {mage:5.3} illustrate how the same production concerns lead to different arrangements.
+Organizations are developing different agentic software factories according to their engineering problems. The industrial accounts in {mage:6.4} illustrate how the same production concerns lead to different arrangements.
 
 Spotify provides a useful example of process design surrounding a replaceable fabricator. Its existing Fleet Management infrastructure already selected repositories, opened pull requests, arranged review, and merged changes. Replacing deterministic transformation scripts with coding agents extended the kinds of changes the system could perform without requiring the surrounding production process to be rebuilt. Agent-authored changes nevertheless retained different review requirements from deterministic transformations.
 

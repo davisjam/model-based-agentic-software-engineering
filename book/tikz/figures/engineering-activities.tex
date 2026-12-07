@@ -1,23 +1,22 @@
-% Teaching question: What work constitutes engineering a product?
-% Source: Handbook Process; new composition, monochrome.
-\begin{tikzpicture}[y=1.25cm,font=\fontsize{10}{12}\selectfont,>=Stealth,
-stage/.style={draw,rounded corners=2pt,minimum width=3.6cm,minimum height=.52cm,fill=white},
+% Logical dependencies with evaluation alongside every activity, not a final phase.
+\begin{tikzpicture}[font=\fontsize{10}{12}\selectfont,>=Stealth,
+stage/.style={draw,rounded corners=2pt,minimum width=3.35cm,minimum height=.57cm,fill=white},
 question/.style={anchor=west,font=\fontsize{9}{11}\selectfont},
 edge/.style={-Stealth,line width=.55pt}]
-\foreach \name/\label/\y in {purpose/Purpose and needs/0,requirements/Requirements/-.82,specification/Specification/-1.64,architecture/Architecture/-2.46,design/Design/-3.28,realization/Realization/-4.1,evaluation/Evaluation/-4.92,use/Product in use/-5.74}
+\foreach \name/\label/\y in {purpose/Purpose and needs/0,requirements/Requirements/-1,specification/Specification/-2,architecture/Architecture/-3,design/Design/-4,realization/Realization/-5,use/Product in use/-6}
   {\node[stage] (\name) at (0,\y) {\label};}
-\foreach \a/\b in {purpose/requirements,requirements/specification,specification/architecture,architecture/design,design/realization,realization/evaluation,evaluation/use}
+\foreach \a/\b in {purpose/requirements,requirements/specification,specification/architecture,architecture/design,design/realization,realization/use}
   {\draw[edge] (\a)--(\b);}
-\node[question] at (2.25,0) {What should the product accomplish?};
-\node[question] at (2.25,-.82) {Which obligations apply?};
-\node[question] at (2.25,-1.64) {What must the product guarantee?};
-\node[question] at (2.25,-2.46) {How should its parts be organized?};
-\node[question] at (2.25,-3.28) {How should those parts work?};
-\node[question] at (2.25,-4.1) {Embody the decisions};
-\node[question] at (2.25,-4.92) {Assess decisions and products};
-\node[question] at (2.25,-5.74) {Observe outcomes and operating conditions};
-\draw[edge] (use.west)--(-2.5,-5.74)--(-2.5,0)--(purpose.west);
-\node[rotate=90,fill=white,font=\fontsize{9}{11}\selectfont] at (-2.5,-2.87) {Discoveries reopen decisions};
-\draw[densely dashed] (evaluation.west)--(-1.97,-4.92)--(-1.97,-.82);
-\node[anchor=west,font=\itshape\fontsize{9}{11}\selectfont] at (-1.8,-6.5) {Evaluation accompanies the work throughout.};
+\node[question] at (2,0) {What should it accomplish?};
+\node[question] at (2,-1) {Which obligations apply?};
+\node[question] at (2,-2) {What must it guarantee?};
+\node[question] at (2,-3) {How are its parts organized?};
+\node[question] at (2,-4) {How should its parts work?};
+\node[question] at (2,-5) {Embody the decisions};
+\node[question] at (2,-6) {Observe outcomes};
+\node[draw,rounded corners=2pt,fill=black!8,text width=2cm,align=center,minimum height=6.57cm] (eval) at (8.5,-3) {\textbf{Evaluation}\\and evidence\\[8pt]\small Assess decisions\\and products};
+\foreach \name in {purpose,requirements,specification,architecture,design,realization,use}
+ {\draw[edge] (6.7,0 |- \name.east)--(eval.west |- \name.east);}
+\draw[edge] (eval.south)--(8.5,-6.8)--(-2.25,-6.8)--(-2.25,0)--(purpose.west);
+\node[fill=white,font=\itshape\fontsize{9}{11}\selectfont] at (3,-6.8) {Discoveries can reopen decisions.};
 \end{tikzpicture}

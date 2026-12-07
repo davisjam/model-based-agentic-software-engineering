@@ -1,56 +1,22 @@
 {
   "id": "docable-seip-composition-261109",
-  "date": "2026-11-11",
+  "date": "2026-12-06",
   "status": "ready_for_parent_integration",
   "source": "book/assets/docable-seip-composition-261109.svg",
   "candidate": "book/tikz/figures/docable-seip-composition-261109.tex",
-  "chapter": "5.2-inside-docables-software-factory",
-  "claim": "Production and apparatus source at 10 snapshots. Composition bands remain separate from the apparatus/production ratio: 2.6 at week 11, 3.6 at week 21, 3.8 at week 31. Historical documentation excluded; interpolating lines are not measurements.",
-  "alt": "Production and apparatus source at 10 snapshots. Composition bands remain separate from the apparatus/production ratio: 2.6 at week 11, 3.6 at week 21, 3.8 at week 31. Historical documentation excluded; interpolating lines are not measurements.",
-  "source_sha256": "a532f390f0787b32051d87c339544962546020b3d09b8c112d658b5885d33314",
-  "candidate_sha256": "2b8ad4d1197b5c9dff05c24e91a665893393e7dea582d18f836b4c160acfcb69",
-  "caption": "*The product and its supporting apparatus.* Production and apparatus composition at ten sampled revisions. The support ratio is apparatus divided by production: about 2.6× at week 11, 3.6× at week 21, and 3.8× at week 31. Lines between samples interpolate; they are not additional measurements. The apparatus’s size establishes investment, not its return. [short: Product and supporting apparatus]",
-  "generator": "book/figures/docable-case-261109/generate.py",
-  "data": "book/data/docable-case-261109",
+  "chapter": "6.2-inside-docables-software-factory",
+  "claim": "Production and supporting source at thirteen snapshots through December 6. Stacked monochrome bands distinguish implementation and apparatus categories. The final snapshot has 684,920 production lines and 2,671,517 apparatus lines, a ratio of 3.9.",
+  "alt": "Production and supporting source at thirteen snapshots through December 6. Stacked monochrome bands distinguish implementation and apparatus categories. The final snapshot has 684,920 production lines and 2,671,517 apparatus lines, a ratio of 3.9.",
+  "source_sha256": "94ed3dbc54969d76ce75cda19f779c4afe9bd99a8cfcd38fa2b18c1410eb4630",
+  "candidate_sha256": "42a29938c593594853cdf100e8f7f3123250596dab1c6991649e69a5cdeea424",
+  "caption": "Production and supporting source at thirteen snapshots through December 6. Stacked monochrome bands distinguish implementation and apparatus categories. The final snapshot has 684,920 production lines and 2,671,517 apparatus lines, a ratio of 3.9.",
+  "generator": "book/figures/docable-case-261206/generate.py",
+  "data": "book/data/docable-case-261206",
   "bw_encoding": "Gray fills plus hatching or dash patterns, with labels and counts; color carries no information.",
   "required_terms": [
     "(a) Production implementation",
     "(b) Engineering apparatus"
   ],
-  "native_validation": {
-    "date": "2026-11-11",
-    "proof": "latex/build/composition-proof/docable-seip-composition-261109.pdf",
-    "proof_sha256": "d465640b4f48692333fc0f56499b13f455170580303c3dd314e5f0b2f830a59f",
-    "page": 1,
-    "width_bp": 392.008,
-    "height_bp": 467.146,
-    "minimum_prose_font_pt": 10,
-    "unapproved_compile_diagnostics": 0,
-    "geometry_findings": 0,
-    "semantic_typography_checks": 13,
-    "monochrome_pixels": true,
-    "status": "passed",
-    "original_proof": "latex/build/composition-proof/proofs/docable-seip-composition-261109.png",
-    "original_pdf_sha256": "d8e2d1f4d1a5c377887bc60609fa207793e0dca5af88ac1c17e1cc9fb98858c4",
-    "legend_order": {
-      "production": [
-        "Shared/services",
-        "Frontend",
-        "Web processing",
-        "Core remediation"
-      ],
-      "apparatus": [
-        "Indexed docs",
-        "Models",
-        "Infra. as code",
-        "Agent infra.",
-        "Tools/helpers",
-        "Lints",
-        "Tests"
-      ]
-    },
-    "all_band_coordinates_unchanged": true
-  },
   "layout_review": {
     "source_sha256": "a532f390f0787b32051d87c339544962546020b3d09b8c112d658b5885d33314",
     "candidate_sha256": "2b8ad4d1197b5c9dff05c24e91a665893393e7dea582d18f836b4c160acfcb69",
@@ -340,9 +306,12 @@
   "publication_recommendation": {
     "registry": "book/tikz/monochrome-originals.json",
     "source": "book/assets/docable-seip-composition-261109.svg",
-    "reason": "Author selected the original monochrome Matplotlib design, with vertical legends matching top-to-bottom stack order.",
+    "reason": "Production and supporting source at thirteen snapshots through December 6. Stacked monochrome bands distinguish implementation and apparatus categories. The final snapshot has 684,920 production lines and 2,671,517 apparatus lines, a ratio of 3.9.",
     "generator": "book/figures/docable-case-261109/generate.py",
-    "provenance": "book/data/docable-case-261109/provenance.json"
+    "provenance": "book/data/docable-case-261109/provenance.json",
+    "source_sha256": "94ed3dbc54969d76ce75cda19f779c4afe9bd99a8cfcd38fa2b18c1410eb4630",
+    "candidate_sha256": "42a29938c593594853cdf100e8f7f3123250596dab1c6991649e69a5cdeea424",
+    "reviewed_visually": true
   },
   "data_validation": {
     "all_native_band_coordinates_unchanged": true,
@@ -435,5 +404,8 @@
         "all_band_coordinates_unchanged": true
       }
     ]
-  }
+  },
+  "revision_date": "2026-12-06",
+  "reviewed_visually": true,
+  "reason": "Production and supporting source at thirteen snapshots through December 6. Stacked monochrome bands distinguish implementation and apparatus categories. The final snapshot has 684,920 production lines and 2,671,517 apparatus lines, a ratio of 3.9."
 }

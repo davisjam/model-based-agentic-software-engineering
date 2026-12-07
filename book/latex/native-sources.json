@@ -196,8 +196,8 @@
     {
       "source": "book/latex/sources/appendix-evidence-ledger/evidence-tables.tex",
       "projection": "book/appendix-evidence-ledger/evidence-tables.md",
-      "source_hash": "9be6759c9599ff6dc9f32550576815ff4a7feb4c5bd7e8033dec862f54f59f48",
-      "projection_hash": "08b373f45f2ed6b6b6e69cec565b57767910114925ab99b31600ae147093085b",
+      "source_hash": "61284a44bcda7e08bab828348c2d1651be37ca49d05ae9e65e0bedaf5200aa4c",
+      "projection_hash": "fc5e499af8fa5bf119dc5f822f0e22442923353589907d1be04b63a667c6fbc1",
       "publication_status": "retired",
       "retirement_reason": "Retained research/catalogue source; outside the current publication selection."
     },
@@ -785,8 +785,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.2-what-this-book-argues.tex",
       "projection": "book/frontmatter/0.2-what-this-book-argues.md",
-      "source_hash": "db4f1b4639acc0b55ddff33473386968514d306766f997641b5a3bdf38c7115b",
-      "projection_hash": "28232efd0dd77fb172750a8c6acbe8e5d9f2ff695bbddb6c91a15d7d548ba2fe"
+      "source_hash": "d324232e713ff63064c72b3271d39a5aee9d281eb44d0675d261f82fa5c1a6a0",
+      "projection_hash": "0e27ad78e036fbcc60a5fab768b100e5a6d5a18a39c0c2c15401fdcc52399162"
     },
     {
       "source": "book/latex/sources/frontmatter/0.3-authors-note.tex",
@@ -797,68 +797,68 @@
     {
       "source": "book/latex/sources/frontmatter/0.4-the-books-language.tex",
       "projection": "book/frontmatter/0.4-the-books-language.md",
-      "source_hash": "efe20816a8f59ac5dbf942c55dcb45cbe00c3f434b5ae5bcda35a95f3dff6543",
-      "projection_hash": "99f4ab30e48298e09305defc25730a04800c0f5662d812be639c19d6eaec2f39"
+      "source_hash": "91b0038465e164f3b477193aca36d961bdb294b15c994f4c99d11309b24fc6dc",
+      "projection_hash": "c6392c117cbfeeb5028d9ca74f59b6e9d8f9eed3360693cda2f3a7314a4b0c1c"
     },
     {
       "source": "book/latex/sources/frontmatter/0.5-preface.tex",
       "projection": "book/frontmatter/0.5-preface.md",
-      "source_hash": "47a67670c414fa8ae924f983636a4b8244a1f413d9a239ab0b9c0efe8fae75a5",
-      "projection_hash": "3cd951ae0b47698eac1992ebc9bf7ec872c7c053f40546ecbc6c866cc158cfee"
+      "source_hash": "a17f619cad9f074fc5b2baa97d89bcdb96a28497566b449c06116f78e9a91f01",
+      "projection_hash": "4501dc8da99324d915d8fde1fcbe401350441b2a3e9bb7bff0558e800c2f9273"
     },
     {
       "source": "book/latex/sources/part1/00-part-intro.tex",
       "projection": "book/part1/00-part-intro.md",
-      "source_hash": "e2122390b66ecde77044f36453729e4ece68bbf3d99242ca90111b89ec4a86dc",
-      "projection_hash": "c44546f6c65265456ed341e767c17eedc33529002db4ae5ecf18d434e29d0bdc"
+      "source_hash": "88945f72f801f2037d15e3f4137fb03434e99b5e92afd90d77ea444df3fefb26",
+      "projection_hash": "26ba3cc2f2344a14137c77edbb080de4da93bd5c7ceb9273ed6257e644ace243"
     },
     {
       "source": "book/latex/sources/part1/1.1-engineering-a-product.tex",
       "projection": "book/part1/1.1-engineering-a-product.md",
-      "source_hash": "2a01843fabe1d9ddd805c422493d9362adb1becdc9a5f30df010ce1193a478e3",
-      "projection_hash": "ab864594c293cef7f0bf93d665fc33db42c7eabb836ac0505c3894e2a1217b43"
+      "source_hash": "cf56b6e9a59afc0347ada3494df510a6a2ae2b3148b721ca971519e720092278",
+      "projection_hash": "1277cb3b196d5885b586f963ddb65c25849f02c9ff325117d323ebc3c75d94dd"
     },
     {
       "source": "book/latex/sources/part1/1.2-requirements.tex",
       "projection": "book/part1/1.2-requirements.md",
-      "source_hash": "1fde4e5842d77d374d8a786b2bae610f273440d2f93680cd090e688e92baab3f",
-      "projection_hash": "0a1d44b7fbef07fc574b62c428247d982c5edd7da268857bda16e067c53ca1e6"
+      "source_hash": "30aeec41f32f22310cb064e867558a01c5e3cb3c487b60c26d5abf2724313fb6",
+      "projection_hash": "7d4f8029188767cacb6db03bcaa3dd18b3b8bd420b7058bcb4446467f5802cf3"
     },
     {
       "source": "book/latex/sources/part1/1.3-specification.tex",
       "projection": "book/part1/1.3-specification.md",
-      "source_hash": "aa584fc993135b86fec4f1527286954ede7717a269febba9dfde638971390660",
-      "projection_hash": "b22a0f1b1eb50c5ef98be383ec097b508bee8d35d1e8a922e8a6f616ddad3ad3"
+      "source_hash": "35191a148ae6ca91ede08762bb62fb09f381cdc042f00bec2a2d9ddf1e9b4797",
+      "projection_hash": "7e63462bec394348b75a6b58fc3865dda101828712969eef96d79a874aeb8948"
     },
     {
       "source": "book/latex/sources/part1/1.4-architecture-design-and-realization.tex",
       "projection": "book/part1/1.4-architecture-design-and-realization.md",
-      "source_hash": "ee51740a83103233a3c5265746bda8bb36954db13c18652363f6a9afa16cffe7",
-      "projection_hash": "69fd7c653275fff9f9c0bf448d8181611600c61fa2bda794d1a5cf55c76baa6b"
+      "source_hash": "f6e5090ee99be5550f1c138d334e87da0d22021f7252ccb3fdfbb2120d9ffd11",
+      "projection_hash": "547aabc9a8ad03f4010ebbce4ac04a2d6af11fdc13b01633229c389664aaf097"
     },
     {
       "source": "book/latex/sources/part1/1.5-verification-and-validation.tex",
       "projection": "book/part1/1.5-verification-and-validation.md",
-      "source_hash": "5e4c930c4dc3890b318e8eeca2185daceeaeb9b99fcc1e2a1beda0427ad721cd",
-      "projection_hash": "41c63878d9d4ccf5c0c2faa8ee9d2c18654fc73d5c6de15e4137fbe497b5b34a"
+      "source_hash": "f82e772b3ac64bb1af9600354dbeb3bc447a1ab31f8a864be0fdb1417872dbc9",
+      "projection_hash": "ec66ef3d1bdad996d2c2bca2493358b7d03390860710604213adcd5aa35f89d6"
     },
     {
       "source": "book/latex/sources/part1/1.6-traceability.tex",
       "projection": "book/part1/1.6-traceability.md",
-      "source_hash": "a2af955efcc174d41213aa5263d90d6ed80dbb8f6df5d55b7660f61058f32a6d",
-      "projection_hash": "5e456fc1221157adaf837d7c3cd45d80102e4da9c95ce6eefa8249cdf8eca40b"
+      "source_hash": "d6071bb2f72e995a0888a08b2e8da10df651b0eb03de5bf75f9c96c4b5d8aa0a",
+      "projection_hash": "2d1a258db434acd90202fa5676ff6fe3d53c829d8145fc6a445317820845ff61"
     },
     {
       "source": "book/latex/sources/part1/1.7-summary.tex",
       "projection": "book/part1/1.7-summary.md",
-      "source_hash": "698b7bc9a37fcd03522dad0d62c5b5b9f72ce1d6cf773cc16a41b3c0b895f16d",
-      "projection_hash": "5c4943271b7ff92a58af571aa40b069f6447f31145a19fdb87593743a6d6f81b"
+      "source_hash": "7cf41fe211b5fd29be3e58495d089e53adb45abeba4dd02e70365c36bf330a88",
+      "projection_hash": "44c979203964d635b5646970580875fe5b04d267b80d652fbb09839261f9c340"
     },
     {
       "source": "book/latex/sources/part2/00-part-intro.tex",
       "projection": "book/part2/00-part-intro.md",
-      "source_hash": "9c40baf11bf39b61d6921d3aee4b1e04cad166496f113ebe9d9060309bfc787c",
-      "projection_hash": "a6df4a0887fc6e373cbe207ffbacccd51ec7c909ad5b2b73f388966340257290"
+      "source_hash": "7cb9df61a352f11252c3cf4eb1e0749db33e00fed9fcceea5b8d3430f31218d8",
+      "projection_hash": "b98ef86fdb0c8de9d543772ef10e70db5e5e5b8f881255b43a976e256e34254a"
     },
     {
       "source": "book/latex/sources/part2/2.1-the-printer.tex",
@@ -899,8 +899,8 @@
     {
       "source": "book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex",
       "projection": "book/part3/3.1-context-is-the-first-modeling-problem.md",
-      "source_hash": "95b4e9068898898d30ec950f9b94b4aaf1961aa5e4735ff0f73130eee90c4a0a",
-      "projection_hash": "3ff373b57e565752ef838af4162cd139a67bdd244f7b0553b6066f5bfa173918"
+      "source_hash": "e29521183439962409288d168f7c463c1e1067217381eda5bf2e095b9e4490fd",
+      "projection_hash": "4f4fa8e8e529ed27c7ace3e35bb46441844ba6b8e2a78629d8450261fa12421d"
     },
     {
       "source": "book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex",
@@ -929,8 +929,8 @@
     {
       "source": "book/latex/sources/part3/3.6-system-knowledge.tex",
       "projection": "book/part3/3.6-system-knowledge.md",
-      "source_hash": "91602cee14903dc026b792d095461ddf433c0e9433326897da135adafec0771a",
-      "projection_hash": "3dc84b5789550a40e895b811e7cc6ce2c887eda1da44fb7e3e9fe0fb74c0c576"
+      "source_hash": "d184cb668e583a50642d6e498986c06a56df90c95470988c77f15029e2164cdf",
+      "projection_hash": "4ebb56e4f134da4a04cd64e1637c46cd03894859681fe43fe0095cb9c3494872"
     },
     {
       "source": "book/latex/sources/part3/3.7-modeling-summary.tex",
@@ -947,20 +947,20 @@
     {
       "source": "book/latex/sources/part4/4.1-from-engineering-models-to-enforcement.tex",
       "projection": "book/part4/4.1-from-engineering-models-to-enforcement.md",
-      "source_hash": "aa0a57bd316a8616f1f628f14b198088953306f395ce669994f0242cf44c3c36",
-      "projection_hash": "371a6b6976c927cb5dc980f48ed3ceef17c7d2b6aee651f37cc09d07fcf6b3f8"
+      "source_hash": "9ce7ba45800682f2db533bd794fbaa52031ad4d3e91a17783782bdb98becc216",
+      "projection_hash": "9bb8fb28d512fd21d33da5039bb4891d362c707e4e11e6ddf36ebc74234d00b3"
     },
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
       "projection": "book/part4/4.2-governance-mechanisms.md",
-      "source_hash": "21c90eb3da00d188c571b0e308238b24830b49e3dd1cd4a02f72ba1988a000bf",
-      "projection_hash": "03f34d42ab6458a286e95cc9daba25556e1147f3b3729724aac52a4b2c0ec786"
+      "source_hash": "8994c139f6851bd9180ed04ce8347941e3ae15e5fb1e9f53aa5e1c40ca132bc0",
+      "projection_hash": "a3ce833c1696bbf3d94d8ad60e950b48f4b42d6886af64360d62002ea7806494"
     },
     {
       "source": "book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex",
       "projection": "book/part4/4.3-where-obligations-can-be-enforced.md",
-      "source_hash": "751501b28ba5d6589f2666b3cb066997c9276e79408c312a1eb15dc8b63ca284",
-      "projection_hash": "1b6108e3f73782223b64ffb61c2a2e8a42f8d746ab81ca9832bbb20e84cd3e9d"
+      "source_hash": "0fcb7949d997d26c46838f7eb099fc6361ada1a5e25715b83940a120266c0024",
+      "projection_hash": "bf60d53af95bf4c588bf59c642584bbb928add81e036667a396a17411b3d0157"
     },
     {
       "source": "book/latex/sources/part4/4.4-governance-conversion.tex",
@@ -1007,8 +1007,8 @@
     {
       "source": "book/latex/sources/part5/5.4-engineering-the-environment.tex",
       "projection": "book/part5/5.4-engineering-the-environment.md",
-      "source_hash": "a05e35235ee0561280bdd9294b5783444fe03ae25a38d6269df269f390dda422",
-      "projection_hash": "3d0d419850913215a413a2c641f07b20343caac6c20da362941884efaabb99cd"
+      "source_hash": "db2843af38c87b78b71eb51cccc7600d8de10e87bffc37eb6d9837f558a25e33",
+      "projection_hash": "bbc207a0fe2ab379a2e217480c32175c83c427b0a902c80dba1af2487fcf0151"
     },
     {
       "source": "book/latex/sources/part5/5.5-mage-in-motion-summary.tex",
@@ -1031,8 +1031,8 @@
     {
       "source": "book/latex/sources/part6/6.2-inside-docables-software-factory.tex",
       "projection": "book/part6/6.2-inside-docables-software-factory.md",
-      "source_hash": "f4e46f163f83d7aee1957fd91388b8c4d5539e30a9ceb7c00ed838b2033291fd",
-      "projection_hash": "43493b692b55e6474714a8ee779ca3c28ef286419d196b1ea356a5c6b99a9751"
+      "source_hash": "ab6848e4f6aa30e1825a526ab145a73973f3421abcc56d46bc28e54f8ace3307",
+      "projection_hash": "da224c1d156ffd76e6e3c37ad79a183d4ac91126b4bab2fa94671482fdd90b21"
     },
     {
       "source": "book/latex/sources/part6/6.3-evaluating-docable.tex",
@@ -1061,14 +1061,14 @@
     {
       "source": "book/latex/sources/part7/7.1-toward-a-theory-of-mage.tex",
       "projection": "book/part7/7.1-toward-a-theory-of-mage.md",
-      "source_hash": "0abb4210fa8f1bf940fb4ad6163a4f09dc57a5faa75c85215c27f422b087568c",
-      "projection_hash": "6f44f418dcd9a2b05baa9cb70130cff8c53d4a6d5c1607f3877f13925a4486ea"
+      "source_hash": "97aa4b3c4927d96018fc94cbb5d03cd4828a82c7d3ce955d35ca2350bf8e33f1",
+      "projection_hash": "1233c9260b9ec2438879fabc3d8a8670fed63d803467a2db6f7ea44adf341aa8"
     },
     {
       "source": "book/latex/sources/part7/7.2-what-the-theory-predicts.tex",
       "projection": "book/part7/7.2-what-the-theory-predicts.md",
-      "source_hash": "2594c28d2659a79d190fae6b68c98777d055cfea7fc33ece8249c56785e02bf7",
-      "projection_hash": "7141327d9ca9cc1d015f6e05a8784c78ceb1e9339ec4450d96f114f80b4fef08"
+      "source_hash": "fb84a4e7378db16a590bcd64df8504a56079ebb0bf340a3d825bf083ee5163a3",
+      "projection_hash": "4df54e3f8e8c302d519e497c9910ee45750ebb3fab198ebe6aec5caf566aa89e"
     },
     {
       "source": "book/latex/sources/part7/7.3-scope-conditions.tex",
@@ -1103,8 +1103,8 @@
     {
       "source": "book/latex/sources/part8/8.2-software-rejoins-engineering.tex",
       "projection": "book/part8/8.2-software-rejoins-engineering.md",
-      "source_hash": "6ede61855515bd523837288627676eddc0aec215a421fe2b1af8fb5d7ec284b4",
-      "projection_hash": "dda1b7ea212462dbddc7720df2a0850e9880638a0ff33dee450656f98bd04f7c"
+      "source_hash": "4e65ca023b8fb3b321469c1b9a8d78877be902688045a7be349b1ca20e96a19b",
+      "projection_hash": "1e3c270ce0879ae9bd27776a45b36b6300f717f7d3523780159502cffb8bb298"
     },
     {
       "source": "book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex",

@@ -1,0 +1,82 @@
+{
+  "observation_start": "2026-03-12",
+  "observation_end": "2026-12-06",
+  "repository_ref": "84221cc017fed196d442ab6718301ecd0d899fe8",
+  "repository_cutoff": "2026-12-06T22:21:18-05:00",
+  "timezone": "America/Indiana/Indianapolis",
+  "complete_weeks": 38,
+  "partial_week": 39,
+  "partial_week_start": "2026-12-03",
+  "complete_week_end": "2026-12-02",
+  "definitions": "Original longitudinal work-commit, launch, model and registered-verifier definitions retained. All weekly counts recomputed against pinned history; capped-squash tails replayed from matching original reviewed source-ID receipts.",
+  "work_commits": 42102,
+  "first31_work_commits": 36523,
+  "prior_first31_work_commits": 36578,
+  "historical_difference": {
+    "empty_submodule_only_commits_after_history_rewrite": 53,
+    "source_commits_in_pruned_squash_landing": 2
+  },
+  "missing_source_objects": 85,
+  "unresolved_squashes": 1,
+  "agent_dispatches": 18008,
+  "prior_dispatch_receipt_retained": 1,
+  "epic_review": {
+    "through_week31": 428,
+    "additional_reviewed_oct15_to19": 20,
+    "new_closed_roots_unreviewed": 149,
+    "blank_weekly_values": "Not reviewed, not zero completions"
+  },
+  "endpoint_inventory": {
+    "model_modules": 194,
+    "multi_model_consumers": 71,
+    "static_verifier_files": 287,
+    "dynamic_verifier_files": 251
+  },
+  "private_evidence": "book/data/local-evidence/factory-refresh-20261206/",
+  "unchanged_evaluation": "effectiveness.json remains the existing independent document cohort; no evaluation values refreshed.",
+  "source_size": {
+    "source_revision": "84221cc017fed196d442ab6718301ecd0d899fe8",
+    "instrument_revision": "9fb6b111497cc14ef27931936f7e8aeff645bfec",
+    "cloc_version": "2.02",
+    "new_samples": [
+      {
+        "project_week": "35",
+        "production": 661602,
+        "apparatus": 2561581,
+        "apparatus_per_production": 3.871785454094758
+      },
+      {
+        "project_week": "38",
+        "production": 681206,
+        "apparatus": 2646715,
+        "apparatus_per_production": 3.8853371814106157
+      },
+      {
+        "project_week": "39",
+        "production": 684920,
+        "apparatus": 2671517,
+        "apparatus_per_production": 3.9004803480698476
+      }
+    ],
+    "source_gaps": [
+      [
+        "35",
+        58
+      ],
+      [
+        "38",
+        58
+      ],
+      [
+        "39",
+        58
+      ]
+    ],
+    "endpoint": {
+      "project_week": "39",
+      "production": 684920,
+      "apparatus": 2671517,
+      "apparatus_per_production": 3.9004803480698476
+    }
+  }
+}

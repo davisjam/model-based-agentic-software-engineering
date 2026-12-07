@@ -24,7 +24,7 @@ Chapters \magevalue{chapter:modeling|num}--\magevalue{chapter:one-problem-many-m
 
 % Evidence: E12 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E12.md | kind: measurement
 % Evidence: E34 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E34.md | kind: dated-case-evidence
-The measurements cover \magevalue{seip_weeks} complete weeks, from March 12 through October 14, 2026. By October 14, DocAble contained \magevalue{seip_prod_loc} lines of production code supported by \magevalue{seip_apparatus_loc} lines of tests, checks, tools, infrastructure, models, and indexed documentation. Its engineering environment contained \magevalue{seip_models} model modules.
+The measurements cover March 12 through December 6, 2026: \magevalue{seip_weeks} complete weeks and part of week 39. By the December 6 snapshot, DocAble contained \magevalue{seip_prod_loc} lines of production code supported by \magevalue{seip_apparatus_loc} lines of tests, checks, tools, infrastructure, models, and indexed documentation. Its engineering environment contained \magevalue{seip_models} model modules.
 
 % <!-- point: the-engineers-role-was-engineering-not-implementation | Goals, users, production failures, standards and institutional use supplied engineering work; the engineer made consequential decisions while coding agents wrote every implementation line. | terms: governed-engineering-environment -->
 
@@ -150,21 +150,21 @@ DocAble's development began with PowerPoint remediation, then expanded to Word, 
 
 \subsection{Factory Development}\label{heading:the-build-measured-weekly}
 
-% <!-- point: four-traces-read-in-sequence | The 31-week repository reconstruction preserves landed commits, model/check inventories, dispatches and documented Epic completions as distinct measures. -->
+% <!-- point: four-traces-read-in-sequence | The extended repository reconstruction preserves landed commits, model/check inventories, dispatches and documented Epic completions as distinct measures. -->
 
 % Evidence: E34 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E34.md | kind: dated-case-evidence
 % <!-- point: longitudinal-methods-bound-the-inference | Work commits exclude duplicates and bookkeeping; Epic completions count recorded claims; model paths account for changes in declaration conventions. -->
 
-As I built DocAble, I also built the machinery for building it. \autoref{realization-over-time} traces implementation activity and the accumulation of engineering machinery over \magevalue{seip_weeks} weeks, from March 12 through October 14, 2026. It reports landed work commits, model and verifier inventories, agent dispatches, and documented Epic completions.\magefootnote{factory-development-measurement-methods}{Work commits include direct and squash landings, excluding duplicates, empty commits, and integration bookkeeping. Epic completions count recorded completion claims. Models are traced by file path to account for changes in declaration conventions.}
+As I built DocAble, I also built the machinery for building it. \autoref{realization-over-time} traces implementation activity and the accumulation of engineering machinery from March 12 through December 6, 2026. It reports landed work commits, model and verifier inventories, agent dispatches, and documented Epic completions.\magefootnote{factory-development-measurement-methods}{Work commits include direct and squash landings, excluding duplicates, empty commits, and integration bookkeeping. Models are traced by file path to account for changes in declaration conventions. The final week is partial. Epic completions count reviewed completion claims; later unreviewed records are marked separately.}
 
 % Evidence: E20 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E20.md | kind: mechanism-and-practice
 % Evidence: E34 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E34.md | kind: dated-case-evidence
-An \emph{Epic} represented a substantial engineering intention with a rationale, design, relevant invariants, phases, and acceptance criteria. Nontrivial designs received separate review using another foundation model, and a Definition-of-Done review assessed completion. One Epic could require several dispatches and many commits. Over these \magevalue{seip_weeks} weeks, the records show \magevalue{seip_commits} work commits, \magevalue{seip_dispatches} agent dispatches, and \magevalue{seip_completions} recorded Epic completions.
+An \emph{Epic} represented a substantial engineering intention with a rationale, design, relevant invariants, phases, and acceptance criteria. Nontrivial designs received separate review using another foundation model, and a Definition-of-Done review assessed completion. One Epic could require several dispatches and many commits. Across the observation window, the records show \magevalue{seip_commits} work commits and \magevalue{seip_dispatches} agent dispatches. The reviewed Epic records establish \magevalue{seip_completions} completion claims through October 14; subsequent closed records have not received the same review.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{book/latex/assets/docable-seip-longitudinal-261109-4fdf2b18d2.pdf}
-\caption[Development activity and engineering structure]{\emph{Development activity and engineering structure over 31 weeks:} (a) landed work commits; (b) declared models, consumers of multiple models, and registered static and dynamic verifier files; (c) agent dispatches; (d) recorded Epic completions. Shaded intervals indicate missing records rather than zero activity.}
+\caption[Development activity and engineering structure]{\emph{Development activity and engineering structure:} (a) landed work commits; (b) declared models, consumers of multiple models, and registered static and dynamic verifier files; (c) agent dispatches; (d) recorded Epic completions. Weeks 1--38 are complete; week 39 ends at the December 6 observation cutoff. Shading distinguishes missing or unreviewed records from zero activity.}
 \label{realization-over-time}
 \end{figure}
 
@@ -180,26 +180,26 @@ The final snapshot identifies \magevalue{seip_models} model modules, \magevalue{
 In Week 11, I began a deliberate campaign to replace repeated agent audits with deterministic checks. My notes from May 22 and 24 document the accompanying typing, lint-authoring, and repair work. \autoref{realization-over-time}~(b) shows the subsequent growth in static checks.
 
 % Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: author-account
-A later development, outside the 31-week measurement period, concerned the justification of this accumulated machinery. In December 2026, the requirements-traceability work asked which originating obligations the internal models and controls served. A census of those models could not answer whether the obligations themselves were adequately covered. The work introduced an independently authored requirements population, tried a small structured encoding, and moved its trace checks from an advisory trial to blocking registration. It also corrected an early diagnosis: an apparently missing recovery obligation already had related controls in several model families. The problem included recovering and connecting existing knowledge, not simply adding controls.
+As the collection of models and controls grew, I began investigating which originating obligations they served. The requirements-traceability work introduced an independently authored requirements population, tried a small structured encoding, and moved its trace checks from an advisory trial to blocking registration. At the December 6 snapshot, the registry contained 22 active requirements organized through six user stories, with 39 links to engineering models, 25 verifier references, and seven enforcer references. A census of internal models alone could not establish this coverage. The work also corrected an early diagnosis: an apparently missing recovery obligation already had related controls in several model families. The problem included recovering and connecting existing knowledge, not simply adding controls.
 
 \subsection{The Support Ratio}\label{heading:support-ratio-curve}
 
 % <!-- index-def: support-ratio -->
 
-% <!-- point: the-environment-outgrew-the-product | Ten consistently categorized snapshots show the growing apparatus; support ratio measures investment rather than return. | terms: support-ratio, governance-target-product -->
+% <!-- point: the-environment-outgrew-the-product | Thirteen consistently categorized snapshots show the growing apparatus; support ratio measures investment rather than return. | terms: support-ratio, governance-target-product -->
 
 % Evidence: E34 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E34.md | kind: dated-case-evidence
 The source composition gives a different view of the investment (\autoref{support-ratio-curve}). Production includes remediation, web processing, the frontend, and shared services. The supporting apparatus includes tests, lints, tools, agent infrastructure, infrastructure-as-code, models, and indexed documentation. Historical snapshots and generated copies are excluded.
 
 % Evidence: E34 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E34.md | kind: dated-case-evidence
-Call apparatus divided by production the \textbf{support ratio}. At weeks 11, 21, and 31 it was approximately 2.6, 3.6, and \magevalue{seip_support_ratio}, respectively; it reached about 4.5 at week 17.
+Call apparatus divided by production the \textbf{support ratio}. At weeks 11, 21, and 31 it was approximately 2.6, 3.6, and 3.8, respectively; it reached about 4.5 at week 17. At the December 6 snapshot, the ratio was \magevalue{seip_support_ratio}.
 
 The size of the apparatus also says little about the scope of its application. One checker may protect a single obligation, while another may govern hundreds of obligations expressed in a common model. The coverage of the latter can grow without a corresponding increase in checking code.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{book/latex/assets/docable-seip-composition-261109-68ce0c8bdb.pdf}
-\caption[Product and supporting apparatus]{\emph{The product and its supporting apparatus:} composition at ten sampled revisions. The support ratio is apparatus divided by production: about 2.6× at week 11, 3.6× at week 21, and 3.8× at week 31. The last snapshot contains \magevalue{seip_apparatus_loc} apparatus lines supporting \magevalue{seip_prod_loc} production lines.}
+\caption[Product and supporting apparatus]{\emph{The product and its supporting apparatus:} composition at thirteen sampled revisions. The support ratio is apparatus divided by production: about 2.6× at week 11, 3.6× at week 21, and 3.8× at week 31; the December 6 ratio is \magevalue{seip_support_ratio}×. The last snapshot contains \magevalue{seip_apparatus_loc} apparatus lines supporting \magevalue{seip_prod_loc} production lines.}
 \label{support-ratio-curve}
 \end{figure}
 
@@ -229,7 +229,7 @@ The supporting apparatus recorded in \autoref{support-ratio-curve} includes mode
 
 \subsection{Engineering Models}\label{heading:what-the-factory-knows}
 
-% <!-- point: the-census-is-live-not-frozen | The 31-week reconstruction identifies 143 model modules; models remain maintained artifacts rather than a fixed inventory. | terms: modeling-principle -->
+% <!-- point: the-census-is-live-not-frozen | The March--December reconstruction identifies 194 model modules; models remain maintained artifacts rather than a fixed inventory. | terms: modeling-principle -->
 
 % Evidence: E12 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E12.md | kind: measurement
 % Evidence: E34 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E34.md | kind: dated-case-evidence

@@ -38,6 +38,8 @@ This distinction is particularly important for security. By the time an agent co
 \item \textbf{Acceptance.} May the implementation proceed, given the applicable obligations, evidence, and authorization? The GEE implements selected portions of the broader engineering acceptance decision introduced in \magevalue{chapter:engineering}.
 \end{enumerate}
 
+These questions concern different relationships in the engineering argument developed in \magevalue{chapter:engineering}. Validation adds a requirements-facing question: are the modeled obligations adequate for the intended use? A system can conform to its models and satisfy its admission controls while remaining unsuitable for its purpose.
+
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{book/latex/assets/three-relations-ac66d52458.pdf}
@@ -76,7 +78,7 @@ Design by Contract provides a familiar precedent for expressing obligations thro
 
 % <!-- index-def: oracle -->
 
-Software testing has long confronted the \emph{oracle problem}: how do we determine whether an observed result is correct? The means of making that judgment is an \emph{oracle}~\citep{barr2015oracle}. Consider testing a sorting function. Checking that the returned elements are in ascending order is insufficient; a function that returns an empty list would satisfy that check. We must also establish that the result contains the same elements, with the same multiplicities, as the input.
+Recall the sorting specification in \magevalue{chapter:engineering}. Checking that the returned elements are in alphabetical order is insufficient: a function that returns an empty list would satisfy that check. We must also establish that the result contains the same elements, with the same multiplicities, as the input. Software testing has long confronted the \emph{oracle problem}: how do we determine whether an observed result is correct? The means of making that judgment is an \emph{oracle}~\citep{barr2015oracle}.
 
 The problem is particularly important when implementation and evaluation are delegated separately. An independently constructed check can still be inadequate if it expresses only part of the intended obligation. The engineer must determine which properties constitute acceptable evidence, not merely whether the checks execute successfully.
 
@@ -92,11 +94,10 @@ If you work under a safety standard such as IEC 61508 or DO-178C, MAGE can compl
 
 % <!-- point: software-engineering-has-a-traceability-heritage-alignment-builds-on | Requirements traceability connects intent, implementation, and evidence to support evaluation and change analysis. | terms: independent-obligation, traceability -->
 
-The traceability relationships introduced in \magevalue{chapter:engineering} help locate evidence in a changing implementation. Alignment adds a further question: which of those relationships can the environment check, and what should follow from the result?
-
 % <!-- point: traceability-connects-intent-realization-evidence-without-enforcement | Traceability can relate an obligation, its realization, and its evidence without any mechanism enforcing the obligation — a requirement can trace cleanly to a test whose failure is merely reported, and a permission boundary can enforce firmly without a rich traceability model. | terms: independent-obligation, traceability, alignment-principle -->
 
-Traceability links do not themselves determine acceptance. A requirement may trace cleanly to a test whose failure is merely reported. Conversely, a permission boundary may enforce firmly without a rich traceability model.
+Traceability helps us locate the evidence associated with an obligation. Alignment adds a further question: what should happen when that evidence is missing or indicates a violation? A requirement may trace cleanly to a test whose failure is merely reported. Conversely, a permission boundary may enforce an obligation without a rich traceability model.
+
 
 % <!-- point: those-requirements-produce-the-two-lessons-agreement-not-correctness-and-placement-follows-semantics | Correspondence evidence is limited by what references and traces establish and by the operations they cover. | terms: agreement-vs-correctness, semantic-gap -->
 

@@ -3183,7 +3183,7 @@ def _v3_evidence() -> str:
         '  <div class="v3-cards v3-cards-2">\n'
         + _v3_card("DocAble — depth", "",
                    "The originating production system and the longitudinal record from which the early MAGE concepts emerged.",
-                   [("Explore the originating case", "book/mage-book/5.2-inside-docables-software-factory.html")]) + "\n"
+                   [("Explore the originating case", "book/mage-book/6.2-inside-docables-software-factory.html")]) + "\n"
         + _v3_card("Industrial cases — breadth", "",
                    f"Independent accounts from {_INDUSTRY_ORGS_PROSE}, examined through the MAGE framework for recurring patterns, differences, and limits.",
                    [("Explore the industrial cases", "industry-case-studies.html")]) + "\n"
@@ -3200,7 +3200,7 @@ def _v3_research() -> str:
         'human judgment remains necessary.</p>\n'
         '  <p class="v3-btn-row">\n'
         '    <a class="v3-btn v3-btn-secondary" href="theory.html">Read the theory &#8594;</a>\n'
-        '    <a class="v3-btn v3-btn-secondary" href="book/mage-book/6.4-research-agenda.html">Explore the research agenda &#8594;</a>\n'
+        '    <a class="v3-btn v3-btn-secondary" href="book/mage-book/7.4-research-agenda.html">Explore the research agenda &#8594;</a>\n'
         '  </p>\n</section>')
 
 
@@ -3756,17 +3756,17 @@ _APPLY_PAGE = "apply-mage.html"
 
 def _apply_body() -> str:
     """The 'Apply the MAGE Method' page — a concise, figure-led practical summary of the method (NOT a second
-    copy of Chapter 4). Three questions, three shared-source book figures: what do I do (Fig 4.1-2), where do I
-    start (Fig 4.2-1), and what changes as I delegate more (Fig G.1-1). It ends on pointers into Chapter 4 and
+    copy of Chapter 5). Three questions, three shared-source book figures: what do I do (Fig 5.1-2), where do I
+    start (Fig 5.2-1), and what changes as I delegate more (Fig G.1-1). It ends on pointers into Chapter 5 and
     Appendix B — no mechanism-catalogue exposition (the catalogue is no longer advertised). Exactly one
     <h1>. website-v3 (260906): replaces the old 'Constructing the GEE' catalogue page."""
     p: "list[str]" = []
     p.append("<h1>Apply the MAGE Method</h1>")
     p.append(render_md(
         "This page is a concise guide to applying MAGE. It summarizes the practical argument rather than "
-        "reproducing it: Chapter 4 of the book develops the method in full, and Appendix B provides "
+        "reproducing it: Chapter 5 of the book develops the method in full, and Appendix B provides "
         "a practical reference for beginning, operating, and evaluating a Governed Engineering Environment.\n\n"
-        "[Read Chapter 4: MAGE in Motion →](book/mage-book/4.1-the-dynamics-of-mage.html) · "
+        "[Read Chapter 5: MAGE in Motion →](book/mage-book/5.1-the-dynamics-of-mage.html) · "
         "[Read Appendix B: Practicing MAGE →](book/mage-book/appendix-practicing-mage.html)"))
     p.append(render_md(
         "## Engineer the environment, not just the realization\n\n"
@@ -3787,7 +3787,7 @@ def _apply_body() -> str:
         "learned.\n\n"
         "The result is an iterative engineering process, not an attempt to specify everything correctly in "
         "advance.\n\n"
-        "[Read the full method in Chapter 4 →](book/mage-book/4.1-the-dynamics-of-mage.html)"))
+        "[Read the full method in Chapter 5 →](book/mage-book/5.1-the-dynamics-of-mage.html)"))
     p.append(render_md(
         "## Start where you are\n\n"
         "There is no single MAGE starting point. Where to begin depends on two questions: how much of the "
@@ -3823,9 +3823,9 @@ def _apply_body() -> str:
         "Different systems—and different requirements within the same system—can support different amounts "
         "of delegation.\n\n"
         "## Go deeper\n\n"
-        "**MAGE in Motion: Engineering Through Models — Chapter 4.** The complete treatment of the practical method: "
+        "**MAGE in Motion: Engineering Through Models — Chapter 5.** The complete treatment of the practical method: "
         "the dynamics, the worked DocAble case, brownfield recovery, and engineering the environment — "
-        "validation, operations, and reusable skills. [Read Chapter 4 →](book/mage-book/4.1-the-dynamics-of-mage.html)\n\n"
+        "validation, operations, and reusable skills. [Read Chapter 5 →](book/mage-book/5.1-the-dynamics-of-mage.html)\n\n"
         "**Practicing MAGE — Appendix B.** A practical reference for getting started on one engineering "
         "surface, migrating existing systems, operating a Governed Engineering Environment, and measuring "
         "whether the investment improves future work. [Read Appendix B →](book/mage-book/appendix-practicing-mage.html)"))

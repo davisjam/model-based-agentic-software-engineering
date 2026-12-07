@@ -2,17 +2,11 @@
 % <!-- chapter-title: Specification -->
 \chapter{Specification}\label{chapter:1.3-specification}
 
-A specification determines what responsibility belongs to the engineered product and bounds the behavior that can discharge it. Requirements commonly concern outcomes in the world; the product can control only part of what produces those outcomes. A pump can supply water at its outlet, but adequate irrigation also depends on the water source, power supply, pipe network, and operation. Engineering must establish what may be assumed about these conditions and what the pump itself must guarantee.
+Requirements often concern outcomes in the world, whereas a product controls only some of the conditions that produce those outcomes. A specification establishes what the product must guarantee and what may be assumed about its environment. Together, these guarantees and assumptions should be sufficient to satisfy the requirements~\citep{zave1997darkcorners}.
 
-Zave and Jackson distinguish requirements about the environment from specifications of machine behavior and the domain knowledge connecting them~\citep{zave1997darkcorners}. Using the notation of this book, let $R$ denote requirements, $S$ the product specification, and $E$ the relevant environmental properties and assumptions. The intended argument is
-\[
-E \land S \;\Longrightarrow\; R.
-\]
-If the assumed environment holds and the product satisfies its specification, the requirements should follow. Constructing this argument requires engineering judgment: neither the environmental assumptions nor the allocation of responsibility arrives automatically with a requirement.
+Consider a service receiving requests from another system. Its specification might assume that incoming requests are well formed, or require the service to detect malformed requests and respond appropriately. The latter assumes less of the environment and requires more of the product. Specification allocates these responsibilities~\citep{meyer1997oosc}.
 
-Consider the pump's supply of electrical power. One specification may assume that an operator keeps the pump within its permitted supply conditions. Another may require the product to detect an unsuitable supply and shut down safely. The latter assumes less of the operator and requires more of the product. The complexity has not disappeared. It has been allocated. Similar choices arise in software when an interface assumes well-formed input or instead requires the service to detect and explain malformed requests.
-
-The entailment is an argument within the chosen descriptions. It does not establish that the environmental assumptions hold in use or that the requirements adequately express the intended purpose. Nor does it establish that the realized product satisfies $S$. These are distinct questions requiring evidence. Keeping them distinct helps engineers diagnose a failure: they may need to repair the product, revise the specification, or reconsider an assumption about the world.
+Engineers must establish that the environmental assumptions hold, that the specification adequately addresses the requirements, and that the realized product satisfies the specification. A failure may arise in any of these relationships.
 
 % <!-- box-family: definition -->
 % mage-box-prefix: Definition —
@@ -23,17 +17,19 @@ A \textbf{specification} states obligations the product must satisfy under state
 A \textbf{constraint} restricts permitted choices, states, or actions. A \textbf{tolerance} specifies acceptable variation in a property. A \textbf{degree of freedom} is a choice deliberately left open because its permitted alternatives are acceptable within the established obligations.
 \end{bookbox}
 
-\section{Bounding Acceptable Realizations}
+Stating a constraint and enforcing it are separate engineering activities.
 
-A specification should resolve the distinctions needed to discharge obligations while preserving useful choices. A pump specification might bound delivered flow and energy consumption under stated operating conditions without selecting an impeller geometry. A software service might require a consistency property without selecting a database. Other requirements may make those choices consequential, but the engineer should establish that connection before prescribing the mechanism.
+\subsection{Bounding Acceptable Realizations}
+
+A specification should resolve the distinctions needed to discharge obligations while preserving useful choices~\citep{alspaugh1992a7e}. A software service might require a consistency property without selecting a database. Other requirements may make those choices consequential, but the engineer should establish that connection before prescribing the mechanism.
 
 % Relocated from old Modeling 2.1, preserving the worked example and figure.
-Suppose a list of up to 1,000 names must be returned in alphabetical order within 200 milliseconds. \autoref{realization-space} represents the possible implementations and the two obligations they must satisfy. Only implementations within the overlap satisfy both obligations. The 200-millisecond tolerance bounds response time; the choice among sorting algorithms that meet both requirements is a degree of freedom.
+Suppose a list of up to 1,000 names must be returned in alphabetical order within 200 milliseconds. \autoref{realization-space} represents possible implementations and two selected obligations. Only implementations within the overlap satisfy both of these obligations. Other obligations, such as preserving every input element, would further restrict the acceptable region. The 200-millisecond tolerance bounds response time; the choice among sorting algorithms that meet all applicable requirements is a degree of freedom.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=.8\linewidth]{book/latex/assets/realization-space-2a3916a20a.pdf}
-\caption{\emph{Requirements bound the acceptable implementation space.} Each dot represents a possible implementation for lists of up to 1,000 names. Alphabetical ordering defines the left region, and the 200-millisecond response-time tolerance defines the right. Their intersection contains multiple acceptable implementations, leaving degrees of freedom such as the choice of algorithm.}
+\caption{\emph{Requirements bound the acceptable implementation space.} Each dot represents a possible implementation for lists of up to 1,000 names. Alphabetical ordering defines the left region, and the 200-millisecond response-time tolerance defines the right. The intersection contains implementations satisfying both illustrated obligations; other obligations, including preservation of the input elements and their multiplicities, further bound the acceptable space.}
 \label{realization-space}
 \end{figure}
 
@@ -48,6 +44,6 @@ Each justified constraint excludes some alternatives and leaves others available
 
 An unconstrained choice can have three importantly different meanings. It may be \textbf{unknown}: engineers do not yet understand its consequences well enough to decide. It may be \textbf{tacit}: a consequential boundary exists but has not been made explicit. Or it may genuinely be \textbf{free}: the permitted alternatives are acceptable. Only the third is a deliberate degree of freedom.
 
-Suppose a service needs persistent storage. If either of two databases can satisfy every applicable obligation, engineers may leave the choice open. If one cannot preserve required transactions, silence about the database represents missing engineering knowledge. The implementer will eventually make the choice, but omission has not made its consequences acceptable. Conversely, selecting a database unnecessarily may impose migration and maintenance costs without improving the properties the requirements demand.
+Suppose a service needs persistent storage. If either of two databases can satisfy every applicable obligation, engineers may leave the choice open. If one cannot preserve required transactions, the choice is not genuinely free, even if the specification leaves it open. The implementer will eventually make the choice, but omission has not made its consequences acceptable. Conversely, selecting a database unnecessarily may impose migration and maintenance costs without improving the properties the requirements demand.
 
-Specification therefore calls for three different responses. Constrain a choice when its consequences are understood and justify a boundary. Preserve freedom when alternatives are acceptable. Investigate when the distinction matters but engineers cannot yet defend either decision. The next activities operate within the resulting obligations and expose whether those obligations can be realized together.
+Constrain a choice when its consequences justify doing so. Preserve freedom when the alternatives are acceptable. Investigate consequential choices whose effects are not yet understood.

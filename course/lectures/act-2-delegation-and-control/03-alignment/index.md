@@ -5,11 +5,11 @@ readings:
     - heading: The Alignment principle
       items:
         - cite: davis2026mage
-          locator: '§§3.3.4–3.3.7 and §3.5'
-          annotation: 'MAGE, Chapter 3, §§3.3.4–3.3.7 and {mage:3.5}. The later control mechanisms, and what happens once accumulated controls become a system in their own right. Read it after the principle itself has landed: it shows the principle applied repeatedly until the controls acquire their own structure, which is where the chapter stops being about one check and starts being about a substrate.'
+          locator: '§§4.3.4–4.3.7 and §4.5'
+          annotation: 'MAGE, Chapter 4, §§4.3.4–4.3.7 and {mage:4.5}. The later control mechanisms, and what happens once accumulated controls become a system in their own right. Read it after the principle itself has landed: it shows the principle applied repeatedly until the controls acquire their own structure, which is where the chapter stops being about one check and starts being about a substrate.'
         - cite: davis2026mage
-          locator: 'chap. 3 introduction, §§3.1–3.3.3, and §3.4'
-          annotation: '{mage:3.1} and {mage:3.4} Davis, 2026. Read the chapter 3 introduction, §§3.1–3.3.3, and §3.4. The opening sections establish the core Alignment account: obligations become enforceable through checks and controls placed where they can be decided; §3.4 shows the governed environment accumulating controls through experience.'
+          locator: 'chap. 4 introduction, §§4.1–4.3.3, and §4.4'
+          annotation: '{mage:4.1} and {mage:4.4} Davis, 2026. Read the chapter 4 introduction, §§4.1–4.3.3, and §4.4. The opening sections establish the core Alignment account: obligations become enforceable through checks and controls placed where they can be decided; §4.4 shows the governed environment accumulating controls through experience.'
     - heading: Place the check where the semantics exist
       items:
         - cite: saltzerreedclark1984e2e

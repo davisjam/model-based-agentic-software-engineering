@@ -38,11 +38,11 @@ THREE CLASSES OF ROW, because not every book number should be machine-written:
                   (comma-grouped integer, one-decimal ratio). Emitted as a copy-pasteable JSON
                   block, and written by `--write`.
   * FROZEN    --- a citation to a PUBLISHED, figure-coupled dataset. The `seip_*` tokens quote the
-                  2026-10-28 SEIP manuscript export, whose week-31 values are also PLOTTED in
-                  `book/assets/docable-seip-capital-261028.svg` (its caption states "Week 31 ratio is
-                  3.8"). Refreshing them would make the prose contradict the chart printed beside it, so
-                  they are compared and REPORTED but never written. They go stale only by republishing
-                  the dataset and regenerating the figures together.
+                  frozen longitudinal receipt in book/data/docable-case-261206, pinned to
+                  December 6, 2026. Its LOC values use the original study instrument and wider
+                  supporting-source categories. They are compared and REPORTED but never written
+                  by this independent census. Refresh only by republishing the longitudinal
+                  dataset and regenerating its figures together.
   * ADVISORY  --- the book deliberately carries a word-form or rounded approximation ("around eighty",
                   "1.75 million") so small drift cannot falsify the prose, and some advisory rows are
                   measured by a DIFFERENT instrument whose categories are not run-cloc's. Reported
@@ -254,12 +254,12 @@ ROWS: "tuple[Row, ...]" = (
         lambda d: _bucket(d, "production_code") / PROTOTYPE_PROD_LOC, _multiple,
         f"prod_loc at the window end / production LoC at the prototype window ({PROTOTYPE_PROD_LOC:,})"),
     Row("seip_prod_loc", lambda d: _bucket(d, "production_code"), _commas,
-        "FROZEN at SEIP week 31; plotted in docable-seip-capital-261028.svg", FROZEN),
+        "FROZEN at December 6, 2026; docable-case-261206 longitudinal receipt", FROZEN),
     Row("seip_apparatus_loc", lambda d: _sum_buckets(d, SEIP_APPARATUS_BUCKETS), _commas,
-        "FROZEN at SEIP week 31 (support rollup PLUS IaC and models — the WIDER scope)", FROZEN),
+        "FROZEN December 6, 2026 (support rollup PLUS IaC and models — the WIDER scope)", FROZEN),
     Row("seip_support_ratio",
         lambda d: _sum_buckets(d, SEIP_APPARATUS_BUCKETS) / max(_bucket(d, "production_code"), 1),
-        _one_dp, "FROZEN — the capital-chart caption states 'Week 31 ratio is 3.8'", FROZEN),
+        _one_dp, "FROZEN — December 6 longitudinal composition-chart endpoint", FROZEN),
     Row("mined_test_loc", lambda d: _bucket(d, "tests"), _millions,
         "FOREIGN instrument: the 29-week history-mining pass carries its OWN category path-map, "
         "so run-cloc's Tests bucket is not a like-for-like replacement", ADVISORY),

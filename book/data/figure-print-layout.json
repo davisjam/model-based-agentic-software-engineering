@@ -270,6 +270,11 @@
       "width_bp": 450,
       "placement": "centered",
       "float_placement": "!htb"
+    },
+    "book-map": {
+      "placement": "centered",
+      "width_bp": 240,
+      "reason": "Narrow vertical roadmap; preserve legible type and fit the complete sequence on a page."
     }
   }
 }

@@ -2,7 +2,7 @@
 % <!-- chapter-title: Verification and Validation -->
 \chapter{Verification and Validation}\label{chapter:1.5-verification-and-validation}
 
-Engineering requires evidence both that a product satisfies its specified obligations and that it serves its intended purpose. A pump can meet its specified flow bound and still be inadequate for the field it must irrigate. Conversely, a suitable capacity specified on paper does not establish that the fabricated pump delivers it. These are the two classical questions of \emph{verification and validation} (V\&V): have we built the product right, and have we built the right product~\citep{nasa2016systems}?
+A bridge may meet its specified load-bearing capacity and still be inadequate for the traffic it must carry. Conversely, specifying a suitable capacity does not establish that the constructed bridge can bear it. These are the classical questions of \emph{verification and validation} (V\&V): have we built the product right, and have we built the right product~\citep{nasa2016systems}?
 
 % <!-- box-family: definition -->
 % mage-box-prefix: Definition —
@@ -22,19 +22,19 @@ Verification and validation can examine intermediate artifacts as well as comple
 Product & Verification failure & Validation failure despite conformance \\
 \midrule
 Bridge & A member fails its specified load-bearing obligation. & The specified capacity is inadequate for intended traffic. \\
-Pump & Delivered flow falls below the specified bound. & The specified flow cannot meet the irrigation need. \\
-Service & Response time exceeds its specified bound. & The specified response time is too slow for the workflow. \\
+Medical device & The delivered dose falls outside its specified tolerance. & The specified dosing regimen is unsuitable for the intended patient population. \\
+Software service & Response time exceeds its specified bound. & The specified response time is too slow for the workflow. \\
 \bottomrule
 \end{tabular}
 \caption[Conformance and fitness for use]{Conformance and fitness for use answer different questions. The examples assume that the relevant checks correctly establish what they claim.}
 \label{engineering-vv}
 \end{table}
 
-\section{Evidence at the Scope of the Property}
+\subsection{Evidence at the Scope of the Property}
 
-Evidence must address the scope at which the claimed property exists. A pressure test can establish something about a pipe, but water delivery at the top floor depends on the assembled plumbing and its operating conditions. A local software test may establish that a component recognizes duplicate identifiers; preventing duplicate charges also depends on retries, persistent state, and the payment provider. Local evidence contributes to the broader argument only through an account of how those parts interact.
+Evidence must address the scope at which the claimed property exists. A pressure test can establish something about a pipe, but water delivery at the top floor depends on the assembled plumbing and its operating conditions. A local software test may establish that a component recognizes duplicate identifiers; preventing duplicate charges also depends on retries, persistent state, and the payment provider. Local evidence contributes to the broader argument only through an account of how those parts interact~\citep{winters2020}.
 
-\autoref{engineering-v} relates engineering decisions to four useful scopes of evidence. Local evidence examines a mechanism; compositional evidence examines interactions; boundary evidence examines the assembled product; world evidence examines outcomes and assumptions in the intended environment. A calculation can sometimes establish a compositional property from local evidence and explicit assumptions. When those assumptions concern the world, engineers also need grounds for believing that they hold there.
+\autoref{engineering-v} relates engineering decisions to four useful scopes of evidence. Local evidence examines a mechanism; compositional evidence examines interactions; boundary evidence examines the assembled product; world evidence examines outcomes and assumptions in the intended environment. A calculation can sometimes establish a compositional property from local evidence and explicit assumptions~\citep{abadi1993composing}. When those assumptions concern the world, engineers also need grounds for believing that they hold there.
 
 \begin{figure}[htbp]
 \centering
@@ -43,10 +43,7 @@ Evidence must address the scope at which the claimed property exists. A pressure
 \label{engineering-v}
 \end{figure}
 
-The strength of evidence depends on its relationship to the claim. Coverage asks which relevant cases were examined. Detection power asks whether the evaluation could expose the failure of interest. Representativeness asks whether workloads, users, and operating conditions resemble those for which confidence is needed. Independence asks whether several pieces of evidence share the same potentially mistaken assumption. Ten thousand tests derived from one mistaken interpretation can repeat that mistake ten thousand times.
-
-% <!-- print-keep-with-next: 20 -->
-An assurance case makes these relationships inspectable. It is useful when the inference from collected evidence to an engineering claim deserves explicit scrutiny.
+The strength of evidence depends on its relationship to the claim. Coverage asks which relevant cases were examined. Detection power asks whether the evaluation could expose the failure of interest. Representativeness asks whether workloads, users, and operating conditions resemble those for which confidence is needed~\citep{littlewood1993dependability}. Independence asks whether several pieces of evidence share the same potentially mistaken assumption. Ten thousand tests derived from one mistaken interpretation can repeat that mistake ten thousand times~\citep{barr2015oracle}.
 
 % Relocated/adapted from part3/3.1, preserving the first two explanatory paragraphs.
 % <!-- box-family: inset -->
@@ -58,6 +55,6 @@ In safety-critical engineering, an assurance case makes explicit why a system sh
 Suppose a document-remediation service claims to preserve document content. Comparing the text before and after processing provides some evidence, but is it sufficient? Text extraction might miss content in images, equations, or annotations. An assurance argument would identify these limitations, explain which additional checks address them, and state what remains unverified. Passing every available test does not establish a claim broader than those tests support.
 \end{bookbox}
 
-Acceptance brings the evidence back to an engineering decision. The consequences of error influence how much uncertainty can responsibly remain. An occasional graphical defect in a game and an incorrect dose from a medical device warrant different assurance. Reversibility also matters: an update can repair software without undoing an injury or making disclosed information private again. Engineers may proceed, obtain stronger evidence, change the product, or reopen an earlier commitment. The decision must concern the claims and conditions actually supported, and new evidence can require it to be reconsidered.
+Acceptance is an engineering decision informed by evidence and the consequences of error~\citep{leveson2011}. An occasional graphical defect in a game and an incorrect dose from a medical device warrant different assurance. Reversibility matters too: a software update cannot undo an injury or make disclosed information private again. Engineers may proceed, obtain stronger evidence, revise the product, or reconsider an earlier commitment.
 
 Maintaining that judgment as the product changes requires knowing which obligations, decisions, and evidence depend on one another.

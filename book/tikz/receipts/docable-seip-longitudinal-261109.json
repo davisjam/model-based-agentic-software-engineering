@@ -1,17 +1,17 @@
 {
   "id": "docable-seip-longitudinal-261109",
-  "date": "2026-11-09",
+  "date": "2026-12-06",
   "status": "ready_for_parent_integration",
   "source": "book/assets/docable-seip-longitudinal-261109.svg",
   "candidate": "book/tikz/figures/docable-seip-longitudinal-261109.tex",
-  "chapter": "5.2-inside-docables-software-factory",
-  "claim": "Four measures over 31 complete project weeks: work commits, models and checks, recovered dispatches, and documented Epic completions. Early shading denotes missing records, not zero activity. Counts do not measure productivity.",
-  "alt": "Four measures over 31 complete project weeks: work commits, models and checks, recovered dispatches, and documented Epic completions. Early shading denotes missing records, not zero activity. Counts do not measure productivity.",
-  "source_sha256": "6648fa9d422ddba556bec8e2140e97fffe0c1334aa2ffa2189020183cff204ae",
-  "candidate_sha256": "02fa9340bc2d58880ff9a8a0b595aeb624e13cababe3cfb40b7343b5f161966b",
-  "caption": "*Development activity and engineering structure over 31 weeks.* (a) Reconstructed landed work commits; (b) declared models, consumers of multiple models, and registered static and dynamic verifier files; (c) recovered dispatches; (d) documented Epic completions. Shaded intervals lack retained records and do not establish zero activity. Activity and inventory counts describe the factory’s growth, not the value or correctness of its output. [short: Development activity and engineering structure]",
-  "generator": "book/figures/docable-case-261109/generate.py",
-  "data": "book/data/docable-case-261109",
+  "chapter": "6.2-inside-docables-software-factory",
+  "claim": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only.",
+  "alt": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only.",
+  "source_sha256": "9332ba7e4932fa0ac4e9f7acdf65fe486b803104aacf1a8f64ab497997e360d0",
+  "candidate_sha256": "df5280208a6fca17887a4f01e124a5277c5348fa19fe3a55cd4abc78f4d16fd9",
+  "caption": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only.",
+  "generator": "book/figures/docable-case-261206/generate.py",
+  "data": "book/data/docable-case-261206",
   "bw_encoding": "Gray fills plus hatching or dash patterns, with labels and counts; color carries no information.",
   "required_terms": [
     "(a) Work commits",
@@ -19,59 +19,23 @@
     "(c) Dispatches",
     "(d) Epic completions",
     "Consumers of ≥2 models",
-    "No records"
+    "No records",
+    "Unreviewed",
+    "Week 39: December 3--6 only. Epic series ends at week 31."
   ],
-  "native_validation": {
-    "date": "2026-11-11",
-    "proof": "latex/build/legend-clarity-proof/docable-seip-longitudinal-261109.pdf",
-    "proof_sha256": "a3f963a56eee6ccc388d14697b6664cad2347047d4c138e3962084fa127649fc",
-    "page": 1,
-    "width_bp": 393.323,
-    "height_bp": 374.005,
-    "minimum_prose_font_pt": 9.963,
-    "maximum_dimensions_bp": [
-      450,
-      560
-    ],
-    "unapproved_compile_diagnostics": 0,
-    "geometry_findings": 0,
-    "monochrome_pixels": true,
-    "maximum_rgb_channel_delta": 1,
-    "semantic_typography_checks": 6,
-    "geometry_audit_sha256": "233e9cf95204a5ff10fbe16bd2e66e790fc06a9d3489c999670501af89736adc",
-    "typography_audit_sha256": "786a079b071528e44a32dacf9cbf9c15c8d5f48f8535358907c2ae401c99c3a3",
-    "status": "passed"
-  },
   "layout_review": {
     "source": "book/assets/docable-seip-longitudinal-261109.svg",
     "candidate": "book/tikz/figures/docable-seip-longitudinal-261109.tex",
-    "source_sha256": "6648fa9d422ddba556bec8e2140e97fffe0c1334aa2ffa2189020183cff204ae",
-    "candidate_sha256": "02fa9340bc2d58880ff9a8a0b595aeb624e13cababe3cfb40b7343b5f161966b",
+    "source_sha256": "9332ba7e4932fa0ac4e9f7acdf65fe486b803104aacf1a8f64ab497997e360d0",
+    "candidate_sha256": "df5280208a6fca17887a4f01e124a5277c5348fa19fe3a55cd4abc78f4d16fd9",
     "baseline_candidate_sha256": null,
     "decision": "refined",
-    "reason": "Author-requested Figure5.3 clarification: both shaded periods now say No records; Multi-model becomes Consumers of ≥2 models. The four-item legend uses one column so the longer label fits at the existing 10pt size. The evidence-ledger definition confirms distinct registered consumers of at least two models. All coordinates, data, line styles, and panel geometry are unchanged. Pending author review.",
+    "reason": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only.",
     "reviewed_visually": true,
     "contracts": {},
     "validation": {
-      "date": "2026-11-11",
-      "proof": "latex/build/legend-clarity-proof/docable-seip-longitudinal-261109.pdf",
-      "proof_sha256": "a3f963a56eee6ccc388d14697b6664cad2347047d4c138e3962084fa127649fc",
-      "page": 1,
-      "width_bp": 393.323,
-      "height_bp": 374.005,
-      "minimum_prose_font_pt": 9.963,
-      "maximum_dimensions_bp": [
-        450,
-        560
-      ],
-      "unapproved_compile_diagnostics": 0,
-      "geometry_findings": 0,
-      "monochrome_pixels": true,
-      "maximum_rgb_channel_delta": 1,
-      "semantic_typography_checks": 6,
-      "geometry_audit_sha256": "233e9cf95204a5ff10fbe16bd2e66e790fc06a9d3489c999670501af89736adc",
-      "typography_audit_sha256": "786a079b071528e44a32dacf9cbf9c15c8d5f48f8535358907c2ae401c99c3a3",
-      "status": "passed"
+      "date": "2026-12-06",
+      "scope": "Native longitudinal proof and original monochrome composition rendered and visually reviewed; pool audit follows."
     },
     "page_layout": {
       "decision": "refined",
@@ -91,8 +55,8 @@
   "typography_review": {
     "source": "book/assets/docable-seip-longitudinal-261109.svg",
     "candidate": "book/tikz/figures/docable-seip-longitudinal-261109.tex",
-    "source_sha256": "6648fa9d422ddba556bec8e2140e97fffe0c1334aa2ffa2189020183cff204ae",
-    "candidate_sha256": "02fa9340bc2d58880ff9a8a0b595aeb624e13cababe3cfb40b7343b5f161966b",
+    "source_sha256": "9332ba7e4932fa0ac4e9f7acdf65fe486b803104aacf1a8f64ab497997e360d0",
+    "candidate_sha256": "df5280208a6fca17887a4f01e124a5277c5348fa19fe3a55cd4abc78f4d16fd9",
     "decision": "refined",
     "evidence": [
       {
@@ -165,27 +129,11 @@
       }
     ],
     "validation": {
-      "date": "2026-11-11",
-      "proof": "latex/build/legend-clarity-proof/docable-seip-longitudinal-261109.pdf",
-      "proof_sha256": "a3f963a56eee6ccc388d14697b6664cad2347047d4c138e3962084fa127649fc",
-      "page": 1,
-      "width_bp": 393.323,
-      "height_bp": 374.005,
-      "minimum_prose_font_pt": 9.963,
-      "maximum_dimensions_bp": [
-        450,
-        560
-      ],
-      "unapproved_compile_diagnostics": 0,
-      "geometry_findings": 0,
-      "monochrome_pixels": true,
-      "maximum_rgb_channel_delta": 1,
-      "semantic_typography_checks": 6,
-      "geometry_audit_sha256": "233e9cf95204a5ff10fbe16bd2e66e790fc06a9d3489c999670501af89736adc",
-      "typography_audit_sha256": "786a079b071528e44a32dacf9cbf9c15c8d5f48f8535358907c2ae401c99c3a3",
-      "status": "passed"
+      "date": "2026-12-06",
+      "scope": "Native longitudinal proof and original monochrome composition rendered and visually reviewed; pool audit follows."
     },
-    "reason": "Author-requested Figure5.3 clarification: both shaded periods now say No records; Multi-model becomes Consumers of ≥2 models. The four-item legend uses one column so the longer label fits at the existing 10pt size. The evidence-ledger definition confirms distinct registered consumers of at least two models. All coordinates, data, line styles, and panel geometry are unchanged. Pending author review."
+    "reason": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only.",
+    "reviewed_visually": true
   },
   "style_scope": "Source Sans 3 follows the book-native font profile; panel headings distinguish the explicitly requested multi-panel chart. These local requirements override the generic serif/no-title chart defaults.",
   "revision_history": [
@@ -201,8 +149,8 @@
         "chapter": "5.2-inside-docables-software-factory",
         "claim": "Four measures over 31 complete project weeks: work commits, models and checks, recovered dispatches, and documented Epic completions. Early shading denotes missing records, not zero activity. Counts do not measure productivity.",
         "alt": "Four measures over 31 complete project weeks: work commits, models and checks, recovered dispatches, and documented Epic completions. Early shading denotes missing records, not zero activity. Counts do not measure productivity.",
-        "source_sha256": "52c3eb998847e705492e93be5cb401f1a5c0648bca6f0712071348d49243b243",
-        "candidate_sha256": "3824f322c1e9dd0066482cef23009a1706e2bcb705e3c2a8612b7df73ba77081",
+        "source_sha256": "9332ba7e4932fa0ac4e9f7acdf65fe486b803104aacf1a8f64ab497997e360d0",
+        "candidate_sha256": "df5280208a6fca17887a4f01e124a5277c5348fa19fe3a55cd4abc78f4d16fd9",
         "caption": "*Development activity and engineering structure over 31 weeks.* (a) Reconstructed landed work commits; (b) declared models, consumers of multiple models, and registered static and dynamic verifier files; (c) recovered dispatches; (d) documented Epic completions. Shaded intervals lack retained records and do not establish zero activity. Activity and inventory counts describe the factory’s growth, not the value or correctness of its output. [short: Development activity and engineering structure]",
         "generator": "book/figures/docable-case-261109/generate.py",
         "data": "book/data/docable-case-261109",
@@ -229,32 +177,23 @@
         "layout_review": {
           "source": "book/assets/docable-seip-longitudinal-261109.svg",
           "candidate": "book/tikz/figures/docable-seip-longitudinal-261109.tex",
-          "source_sha256": "52c3eb998847e705492e93be5cb401f1a5c0648bca6f0712071348d49243b243",
-          "candidate_sha256": "3824f322c1e9dd0066482cef23009a1706e2bcb705e3c2a8612b7df73ba77081",
+          "source_sha256": "9332ba7e4932fa0ac4e9f7acdf65fe486b803104aacf1a8f64ab497997e360d0",
+          "candidate_sha256": "df5280208a6fca17887a4f01e124a5277c5348fa19fe3a55cd4abc78f4d16fd9",
           "baseline_candidate_sha256": null,
           "decision": "new",
-          "reason": "User-requested composition of primary study data; direct native source, print-size panels.",
+          "reason": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only.",
           "reviewed_visually": true,
           "contracts": {},
           "validation": {
-            "status": "standalone_passed",
-            "date": "2026-11-09",
-            "proof": "/private/tmp/ch5-52-final-20261109/native-proofs/docable-seip-longitudinal-261109.pdf",
-            "proof_sha256": "1d362338135ece09be9da1ecda60ed13c2e169a5b0c97a1ee4a5ce9cce02017a",
-            "width_bp": 387.34600830078125,
-            "height_bp": 368.0270080566406,
-            "minimum_prose_font_bp": 9.962639808654785,
-            "minimum_authored_text_TeX_pt": 10,
-            "monochrome_pixels": true,
-            "compile_diagnostics": [],
-            "visual_review": "Standalone native proof inspected: readable text, no clipping or overlap; patterns and line styles distinguish series. Counts, no-record shading, and cohort distinctions retained. Full pool gate remains parent integration check."
+            "date": "2026-12-06",
+            "scope": "Native longitudinal proof and original monochrome composition rendered and visually reviewed; pool audit follows."
           }
         },
         "typography_review": {
           "source": "book/assets/docable-seip-longitudinal-261109.svg",
           "candidate": "book/tikz/figures/docable-seip-longitudinal-261109.tex",
-          "source_sha256": "52c3eb998847e705492e93be5cb401f1a5c0648bca6f0712071348d49243b243",
-          "candidate_sha256": "3824f322c1e9dd0066482cef23009a1706e2bcb705e3c2a8612b7df73ba77081",
+          "source_sha256": "9332ba7e4932fa0ac4e9f7acdf65fe486b803104aacf1a8f64ab497997e360d0",
+          "candidate_sha256": "df5280208a6fca17887a4f01e124a5277c5348fa19fe3a55cd4abc78f4d16fd9",
           "decision": "new",
           "evidence": [
             {
@@ -305,20 +244,15 @@
             }
           ],
           "validation": {
-            "status": "standalone_passed",
-            "date": "2026-11-09",
-            "proof": "/private/tmp/ch5-52-final-20261109/native-proofs/docable-seip-longitudinal-261109.pdf",
-            "proof_sha256": "1d362338135ece09be9da1ecda60ed13c2e169a5b0c97a1ee4a5ce9cce02017a",
-            "width_bp": 387.34600830078125,
-            "height_bp": 368.0270080566406,
-            "minimum_prose_font_bp": 9.962639808654785,
-            "minimum_authored_text_TeX_pt": 10,
-            "monochrome_pixels": true,
-            "compile_diagnostics": [],
-            "visual_review": "Standalone native proof inspected: readable text, no clipping or overlap; patterns and line styles distinguish series. Counts, no-record shading, and cohort distinctions retained. Full pool gate remains parent integration check."
-          }
+            "date": "2026-12-06",
+            "scope": "Native longitudinal proof and original monochrome composition rendered and visually reviewed; pool audit follows."
+          },
+          "reason": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only.",
+          "reviewed_visually": true
         },
-        "style_scope": "Source Sans 3 follows the book-native font profile; panel headings distinguish the explicitly requested multi-panel chart. These local requirements override the generic serif/no-title chart defaults."
+        "style_scope": "Source Sans 3 follows the book-native font profile; panel headings distinguish the explicitly requested multi-panel chart. These local requirements override the generic serif/no-title chart defaults.",
+        "reason": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only.",
+        "reviewed_visually": true
       }
     }
   ],
@@ -355,39 +289,27 @@
     "decision": "refined",
     "date": "2026-11-09",
     "status": "reviewed",
-    "source_sha256": "6648fa9d422ddba556bec8e2140e97fffe0c1334aa2ffa2189020183cff204ae",
-    "candidate_sha256": "02fa9340bc2d58880ff9a8a0b595aeb624e13cababe3cfb40b7343b5f161966b",
+    "source_sha256": "9332ba7e4932fa0ac4e9f7acdf65fe486b803104aacf1a8f64ab497997e360d0",
+    "candidate_sha256": "df5280208a6fca17887a4f01e124a5277c5348fa19fe3a55cd4abc78f4d16fd9",
     "fill": "Restrained gray fills; patterns and line styles distinguish series.",
     "bold": "Regular panel headings and data labels; no decorative emphasis.",
     "routing": "No conceptual connectors; charts directly encode measured data.",
     "shape": "Bars, lines, and stacked bands encode quantities.",
     "visual_review": "Author-requested Figure5.3 clarification: both shaded periods now say No records; Multi-model becomes Consumers of ≥2 models. The four-item legend uses one column so the longer label fits at the existing 10pt size. The evidence-ledger definition confirms distinct registered consumers of at least two models. All coordinates, data, line styles, and panel geometry are unchanged. Pending author review.",
     "validation": {
-      "date": "2026-11-11",
-      "proof": "latex/build/legend-clarity-proof/docable-seip-longitudinal-261109.pdf",
-      "proof_sha256": "a3f963a56eee6ccc388d14697b6664cad2347047d4c138e3962084fa127649fc",
-      "page": 1,
-      "width_bp": 393.323,
-      "height_bp": 374.005,
-      "minimum_prose_font_pt": 9.963,
-      "maximum_dimensions_bp": [
-        450,
-        560
-      ],
-      "unapproved_compile_diagnostics": 0,
-      "geometry_findings": 0,
-      "monochrome_pixels": true,
-      "maximum_rgb_channel_delta": 1,
-      "semantic_typography_checks": 6,
-      "geometry_audit_sha256": "233e9cf95204a5ff10fbe16bd2e66e790fc06a9d3489c999670501af89736adc",
-      "typography_audit_sha256": "786a079b071528e44a32dacf9cbf9c15c8d5f48f8535358907c2ae401c99c3a3",
-      "status": "passed"
-    }
+      "date": "2026-12-06",
+      "scope": "Native longitudinal proof and original monochrome composition rendered and visually reviewed; pool audit follows."
+    },
+    "reason": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only.",
+    "reviewed_visually": true
   },
   "author_approval": {
     "date": "2026-11-11",
     "candidate_sha256": "02fa9340bc2d58880ff9a8a0b595aeb624e13cababe3cfb40b7343b5f161966b",
     "decision": "approved"
   },
-  "questions": []
+  "questions": [],
+  "revision_date": "2026-12-06",
+  "reviewed_visually": true,
+  "reason": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only."
 }

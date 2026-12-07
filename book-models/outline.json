@@ -36,7 +36,7 @@
           "section_id": "why-mage-why-models",
           "level": 2,
           "heading_text": "Why MAGE? Why Models?",
-          "topic_sentence": "One way to understand MAGE is as a classical software-engineering move: **add a level of indirection.**[^indirection] Engineering representations preserve decisions across the separation between designing a product and realizing it.",
+          "topic_sentence": "One way to understand MAGE is as a classical software-engineering move: **add a level of indirection.**[^indirection] Engineering models preserve decisions across the separation between designing a product and realizing it.",
           "id_source": "explicit",
           "block_index": 13,
           "points": []
@@ -70,7 +70,7 @@
           "section_id": "engineering",
           "level": 2,
           "heading_text": "Engineering",
-          "topic_sentence": "**Authority.** Who is entitled to exercise engineering judgment: to decide what a system must do, permit or refuse an action, and answer for the result?",
+          "topic_sentence": "**Engineering.** The discipline of exercising informed *control* over consequential systems and accepting *responsibility* for their outcomes.",
           "id_source": "derived",
           "block_index": 3,
           "points": []
@@ -102,7 +102,7 @@
       "sections": [
         {
           "section_id": "what-makes-a-distinction-consequential",
-          "level": 2,
+          "level": 3,
           "heading_text": "What Makes a Distinction Consequential?",
           "topic_sentence": "Whether a distinction matters depends on the requirements applicable to the engineering effort.",
           "id_source": "derived",
@@ -118,11 +118,11 @@
       "sections": [
         {
           "section_id": "bounding-acceptable-realizations",
-          "level": 2,
+          "level": 3,
           "heading_text": "Bounding Acceptable Realizations",
-          "topic_sentence": "A specification should resolve the distinctions needed to discharge obligations while preserving useful choices.",
+          "topic_sentence": "A specification should resolve the distinctions needed to discharge obligations while preserving useful choices [cite: alspaugh1992a7e].",
           "id_source": "derived",
-          "block_index": 9,
+          "block_index": 7,
           "points": []
         }
       ],
@@ -134,7 +134,7 @@
       "sections": [
         {
           "section_id": "evidence-at-the-scope-of-the-property",
-          "level": 2,
+          "level": 3,
           "heading_text": "Evidence at the Scope of the Property",
           "topic_sentence": "Evidence must address the scope at which the claimed property exists.",
           "id_source": "derived",
@@ -1371,32 +1371,32 @@
           "heading_text": "Independent Obligations and Evidence",
           "topic_sentence": null,
           "id_source": "explicit",
-          "block_index": 21,
+          "block_index": 22,
           "points": [
             {
               "slug": "enforcement-needs-an-independent-obligation-and-a-legible-boundary",
               "text": "Enforcement needs an obligation independent of the work being judged, and a boundary at which that obligation is legible.",
-              "block_index": 22
+              "block_index": 23
             },
             {
               "slug": "an-obligation-may-live-in-a-model-or-directly-in-a-type-or-policy",
               "text": "An obligation may live in a model, or directly in a type, permission, schema, test, or policy; Alignment does not require a particular representation.",
-              "block_index": 23
+              "block_index": 24
             },
             {
               "slug": "a-drift-check-establishes-agreement-not-that-the-correspondence-is-right",
               "text": "A drift check establishes agreement between two artifacts, not that the correspondence expresses the right intent.",
-              "block_index": 25
+              "block_index": 26
             },
             {
               "slug": "the-distinction-is-description-versus-independent-obligation",
               "text": "The distinction is not derived versus authored; it is description versus independent obligation.",
-              "block_index": 29
+              "block_index": 30
             },
             {
               "slug": "tolerance-independence-comes-from-intent-not-realization",
               "text": "Where an obligation permits variation, the acceptable region must come from governing intent, not from the realization being judged.",
-              "block_index": 31
+              "block_index": 32
             }
           ]
         },
@@ -1406,26 +1406,26 @@
           "heading_text": "Independent Engineering Obligations",
           "topic_sentence": "Chapter 3 distinguished descriptive models from models that are authoritative for a property.",
           "id_source": "explicit",
-          "block_index": 32,
+          "block_index": 33,
           "points": []
         },
         {
           "section_id": "adequacy-of-evidence",
           "level": 3,
           "heading_text": "Adequacy of Evidence",
-          "topic_sentence": "Software testing has long confronted the *oracle problem*: how do we determine whether an observed result is correct?",
+          "topic_sentence": "Recall the sorting specification in Chapter 1.",
           "id_source": "explicit",
-          "block_index": 37,
+          "block_index": 38,
           "points": [
             {
               "slug": "proof-strength-applies-to-the-proposition-proved-not-to-its-adequacy",
               "text": "Proofs and model checks evaluate stated properties under their assumptions; they do not establish that the chosen properties capture the engineering requirement.",
-              "block_index": 41
+              "block_index": 42
             },
             {
               "slug": "docable-requested-temporal-checking-for-an-obligation-its-models-already-carried",
               "text": "Fix the required behavior before choosing an analysis; independence concerns the source of the obligation and the implementation judged against it.",
-              "block_index": 42
+              "block_index": 43
             }
           ]
         },
@@ -1433,14 +1433,14 @@
           "section_id": "connecting-models-to-evidence",
           "level": 3,
           "heading_text": "Connecting Models to Evidence",
-          "topic_sentence": "The traceability relationships introduced in Chapter 1 help locate evidence in a changing implementation.",
+          "topic_sentence": "Traceability helps us locate the evidence associated with an obligation.",
           "id_source": "explicit",
-          "block_index": 45,
+          "block_index": 46,
           "points": [
             {
               "slug": "software-engineering-has-a-traceability-heritage-alignment-builds-on",
               "text": "Requirements traceability connects intent, implementation, and evidence to support evaluation and change analysis.",
-              "block_index": 46
+              "block_index": 47
             },
             {
               "slug": "traceability-connects-intent-realization-evidence-without-enforcement",
@@ -1856,7 +1856,7 @@
           "section_id": "the-semantic-gap",
           "level": 2,
           "heading_text": "The Semantic Gap and Enforcement Placement",
-          "topic_sentence": "Which of these boundaries provides enough evidence?",
+          "topic_sentence": "Chapter 1 established that evidence must address the scope at which a property exists ([ref:engineering-v]).",
           "id_source": "explicit",
           "block_index": 23,
           "points": [
@@ -2511,7 +2511,7 @@
           "section_id": "requirements-behind-the-controls",
           "level": 2,
           "heading_text": "Recovering the Requirements Behind the Controls",
-          "topic_sentence": "By December 2026, DocAble had a substantial collection of engineering models and checks, including a ledger of invariant families and their verification gaps.",
+          "topic_sentence": "By December, I had accumulated a substantial collection of models and checks.",
           "id_source": "explicit",
           "block_index": 29,
           "points": []
@@ -2740,7 +2740,7 @@
           "points": [
             {
               "slug": "four-traces-read-in-sequence",
-              "text": "The 31-week repository reconstruction preserves landed commits, model/check inventories, dispatches and documented Epic completions as distinct measures.",
+              "text": "The extended repository reconstruction preserves landed commits, model/check inventories, dispatches and documented Epic completions as distinct measures.",
               "block_index": 46
             },
             {
@@ -2770,7 +2770,7 @@
           "points": [
             {
               "slug": "the-environment-outgrew-the-product",
-              "text": "Ten consistently categorized snapshots show the growing apparatus; support ratio measures investment rather than return.",
+              "text": "Thirteen consistently categorized snapshots show the growing apparatus; support ratio measures investment rather than return.",
               "block_index": 58
             },
             {
@@ -2799,13 +2799,13 @@
           "section_id": "engineering-models",
           "level": 3,
           "heading_text": "Engineering Models",
-          "topic_sentence": "By the end of the measurement period, DocAble had 143 model modules.",
+          "topic_sentence": "By the end of the measurement period, DocAble had 194 model modules.",
           "id_source": "derived",
           "block_index": 71,
           "points": [
             {
               "slug": "the-census-is-live-not-frozen",
-              "text": "The 31-week reconstruction identifies 143 model modules; models remain maintained artifacts rather than a fixed inventory.",
+              "text": "The March--December reconstruction identifies 194 model modules; models remain maintained artifacts rather than a fixed inventory.",
               "block_index": 72
             },
             {
@@ -4207,7 +4207,7 @@
           "section_id": "engineering-through-representations",
           "level": 2,
           "heading_text": "Engineering Through Representations",
-          "topic_sentence": "The engineering foundations in Chapter 1 ([ref:engineering-determination]) explain why models serve decisions throughout engineering.",
+          "topic_sentence": "Which engineering representations are worth constructing, and when?",
           "id_source": "derived",
           "block_index": 3,
           "points": [
@@ -4247,7 +4247,7 @@
           "section_id": "model-based-engineering-at-smaller-scales",
           "level": 2,
           "heading_text": "Model-Based Engineering at Smaller Scales",
-          "topic_sentence": "Model-based engineering has long involved investment in the machinery that makes models useful.",
+          "topic_sentence": "Model-based engineering has long required investment in modeling languages, editors, analyses, simulation, transformations, and verification tools.",
           "id_source": "derived",
           "block_index": 21,
           "points": []
@@ -4258,12 +4258,12 @@
           "heading_text": "Model-First Engineering as One Point in the Methodological Spectrum",
           "topic_sentence": "If engineers can economically introduce modeling machinery for individual engineering problems, when should they construct the models themselves?",
           "id_source": "derived",
-          "block_index": 25,
+          "block_index": 24,
           "points": [
             {
               "slug": "mage-includes-model-first-organization-without-privileging-it",
               "text": "Degrees of Freedom and Tolerance help engineers decide which choices to settle through models and which to leave to realization; the balance depends on the engineering question and the costs and benefits of available representations.",
-              "block_index": 31
+              "block_index": 30
             }
           ]
         }
