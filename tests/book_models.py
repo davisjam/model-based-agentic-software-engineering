@@ -1309,6 +1309,11 @@ def check_governed_literal_source_scope():
     # --- NORMALIZATION: (label, authored LaTeX line, literals the gate must find, naive_blind)
     deny, _owner = gll.build_denylist_with_owners()
     ordered = sorted(deny, key=len, reverse=True)
+    # Exercise the live ledger without freezing the study's endpoint in a normalization test.
+    # Positive expectations still fail if these metrics stop entering the denylist.
+    metrics = gll._load_json("metrics.json")
+    production_lines = metrics["seip_prod_loc"]
+    support_ratio = metrics["seip_support_ratio"]
 
     def literals_in(text: str) -> list[str]:
         found: list[str] = []
@@ -1344,20 +1349,23 @@ def check_governed_literal_source_scope():
         ("non-rendering comment", r"% TODO revisit the 491,090 production-line figure", [], False),
         ("non-rendering trailing comment", r"\item A row.  % the 491,090 figure is stale", [], False),
         ("rendering point gloss",
-         r"% <!-- point: s | The snapshot contains 615,395 production lines. -->", ["615,395"], False),
+         f"% <!-- point: s | The snapshot contains {production_lines} production lines. -->",
+         [production_lines], False),
         # Discrimination: a prose numeral that is not a governed value must not fire.
         ("superstring guard", r"a 156\% increase and a 1,500,000 total", [], False),
         ("ungoverned math percentage", r"\(0.99^{3} \approx 97\%\) for three features", [], False),
-        ("governed ratio typeset in math", r"the ratio reached \(3.8\) at week 31", ["3.8"], False),
+        ("governed ratio typeset in math", rf"the ratio reached \({support_ratio}\) at the endpoint",
+         [support_ratio], False),
         # A SECTION LOCATOR is a cross-reference, never a measured quantity. Once a one-decimal value enters
         # the ledger, every `§N.M` in the manuscript becomes a candidate — `support_ratio_rounded` landing as
         # `3.5` immediately produced a finding on the `§3.5` inside a rendering `point:` gloss. The second
         # row is the one that matters: the narrowing must drop the LOCATOR, not suppress the whole line.
-        # Both rows also self-guard — if `3.8` ever leaves the denylist the positive row fails loudly rather
-        # than going vacuously green.
-        ("section locator is not a value", r"the control portfolio is deferred to §3.8.", [], False),
+        # Both rows use the current governed ratio; if it leaves the denylist the positive row fails
+        # loudly rather than going vacuously green.
+        ("section locator is not a value", f"the control portfolio is deferred to §{support_ratio}.", [], False),
         ("locator does not mask a real leak on the same line",
-         r"see §3.8; the ratio reached 3.8 at week 31", ["3.8"], False),
+         f"see §{support_ratio}; the ratio reached {support_ratio} at the endpoint",
+         [support_ratio], False),
     ]
     for label, line, expected, naive_blind in corpus:
         got = literals_in(gll._latex_to_scannable(line))
