@@ -434,7 +434,7 @@ The chapters of MAGE serve different purposes and should not be edited toward a 
 
 **Length and claims.** Keep the appendix concise enough for consultation without making it cryptic. Suggested page reductions guide editing, not a fixed quota. Remove repeated motivation, repeated metric definitions, and generic qualifications; preserve assumptions and limits that change a practical decision. Distinguish a configured check from its execution, an acknowledgment from repair, and reduced waiting or concurrency from reduced total work. Examples must not turn a proposed migration, test definition, or local practice into an observed universal result.
 
-### Appendix C — Teaching and Learning MAGE
+### Appendix C — Teaching with MAGE
 
 **Purpose and reader outcome.** Appendix C explains a pedagogical approach to teaching engineering with MAGE. A limited semester must support both learning principles and applying them to substantial problems; inexpensive implementation permits instructors to reconsider the ambition and scope of student projects. Develop regulation-grounded project-based learning as one application of this opportunity, drawing on the existing course and its published account. Do not make unsupported claims about historical courses, novelty, or superior learning outcomes.
 

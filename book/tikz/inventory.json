@@ -1974,14 +1974,14 @@
   {
     "chapter": "C.3-regulation-grounded-projects",
     "source": "assets/teaching-project.svg",
-    "caption": "Starting with an external obligation requires students to investigate engineering opportunities, justify product obligations, and develop both a product and its governed engineering environment. Evidence from development and demonstration can revise commitments or reopen their understanding of the problem.",
+    "caption": "Engineering from an external obligation. Students investigate the problem, establish product obligations, and develop both a product and its governed engineering environment. Evaluation can reveal reasons to reconsider earlier decisions.",
     "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
     "receipt": "book/tikz/receipts/teaching-project.json",
     "generator": null,
     "data": [],
     "conversion": "Original conceptual teaching diagram, paired native TikZ and SVG coordinates. Nested engineering region and explicit feedback corridors justify manual geometry.",
     "svg_title": "Regulation-grounded engineering projects",
-    "svg_description": "An authentic external obligation begins investigation of needs and practices, identification of engineering opportunities, and establishment of product obligations. Students develop both a product and a governed engineering environment through models, realization, evidence, evaluation, and revision. Demonstration and defense expose evidence that can revise commitments or reopen the investigation.",
+    "svg_description": "An external obligation begins investigation of needs and practices, identification of engineering opportunities, and establishment of product obligations. Students develop both a product and a governed engineering environment through models, realization, evidence, evaluation, and revision. Demonstration and defense expose evidence that can revise commitments or reopen the investigation.",
     "native_source": "book/tikz/figures/teaching-project.tex"
   }
 ]

@@ -13,6 +13,10 @@ chapter. These hints are editorial metadata; the generator occurrence-scans all 
 
 ## Book concepts
 
+- project-based learning
+- engineering education
+- assessment of engineering competence
+
 - engineering @ch01
 - requirement @ch01
 - requirements elicitation @ch01

@@ -3,10 +3,10 @@
   "_counts": {
     "tracked_slugs": 30,
     "slugs_rendered": 24,
-    "total_sites": 667,
+    "total_sites": 668,
     "by_projection": {
       "book-pdf": 16,
-      "book-web": 332,
+      "book-web": 333,
       "website-catalogue": 219,
       "website-industry-cases": 44,
       "website-landing": 14,
@@ -213,7 +213,7 @@
           },
           {
             "file": "book/web/docs/appendix-c-assessing-competence.md",
-            "occ": 2
+            "occ": 1
           },
           {
             "file": "book/web/docs/appendix-c-teaching-engineering.md",
@@ -933,7 +933,7 @@
           },
           {
             "file": "book/web/docs/1.1-engineering-a-product.md",
-            "occ": 65
+            "occ": 64
           },
           {
             "file": "book/web/docs/1.2-requirements.md",
@@ -1181,23 +1181,23 @@
           },
           {
             "file": "book/web/docs/appendix-c-assessing-competence.md",
-            "occ": 10
+            "occ": 13
           },
           {
             "file": "book/web/docs/appendix-c-organizing-a-course.md",
-            "occ": 9
+            "occ": 11
           },
           {
             "file": "book/web/docs/appendix-c-regulation-grounded-projects.md",
-            "occ": 17
+            "occ": 28
           },
           {
             "file": "book/web/docs/appendix-c-teaching-engineering.md",
-            "occ": 12
+            "occ": 13
           },
           {
             "file": "book/web/docs/appendix-c-teaching-materials.md",
-            "occ": 4
+            "occ": 2
           },
           {
             "file": "book/web/docs/appendix-handbook.md",
@@ -1209,15 +1209,15 @@
           },
           {
             "file": "book/web/docs/appendix-teaching-mage.md",
-            "occ": 6
+            "occ": 8
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 172
+            "occ": 177
           },
           {
             "file": "book/web/docs/book-index.md",
-            "occ": 4
+            "occ": 5
           },
           {
             "file": "book/web/docs/colophon.md",
@@ -1241,11 +1241,11 @@
           },
           {
             "file": "book/web/docs/part-1-intro.md",
-            "occ": 32
+            "occ": 34
           },
           {
             "file": "book/web/docs/part-2-intro.md",
-            "occ": 20
+            "occ": 19
           },
           {
             "file": "book/web/docs/part-3-intro.md",
@@ -1761,11 +1761,11 @@
           },
           {
             "file": "book/web/docs/appendix-c-assessing-competence.md",
-            "occ": 3
+            "occ": 2
           },
           {
             "file": "book/web/docs/appendix-c-regulation-grounded-projects.md",
-            "occ": 3
+            "occ": 2
           },
           {
             "file": "book/web/docs/bibliography.md",
@@ -2542,8 +2542,12 @@
             "occ": 1
           },
           {
+            "file": "book/web/docs/appendix-c-assessing-competence.md",
+            "occ": 3
+          },
+          {
             "file": "book/web/docs/appendix-c-regulation-grounded-projects.md",
-            "occ": 2
+            "occ": 3
           },
           {
             "file": "book/web/docs/appendix-c-teaching-engineering.md",
@@ -2551,7 +2555,7 @@
           },
           {
             "file": "book/web/docs/appendix-teaching-mage.md",
-            "occ": 3
+            "occ": 4
           },
           {
             "file": "book/web/docs/bibliography.md",
@@ -2577,7 +2581,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 44
+            "occ": 45
           }
         ]
       },

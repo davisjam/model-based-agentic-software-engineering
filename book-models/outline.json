@@ -184,7 +184,7 @@
           "section_id": "engineering-the-environment",
           "level": 2,
           "heading_text": "Engineering the Environment",
-          "topic_sentence": "Engineering organizations have long maintained knowledge and machinery to support subsequent engineering work.",
+          "topic_sentence": "As we saw in [ref:chapter:1.6-traceability], engineering organizations preserve knowledge and decisions to support subsequent engineering work.",
           "id_source": "derived",
           "block_index": 6,
           "points": [
@@ -401,7 +401,7 @@
         },
         {
           "slug": "the-problem-is-larger-than-software",
-          "text": "The engineering questions extend beyond software, while useful representations, credible evidence, and the appropriate balance of delegation and governance depend on the domain. The following chapters develop the mechanisms, practice, evidence, theory, and wider implications.",
+          "text": "The engineering questions extend beyond software, while useful representations and credible evidence depend on the domain. The next chapter develops Modeling.",
           "block_index": 17
         }
       ]

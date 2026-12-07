@@ -2,9 +2,7 @@
 
 <!-- part-foreshadows: abundant-implementation, govern-the-environment -->
 
-{{chapter:engineering}} examined how engineers organize their work according to what they can learn, when they can learn it, and the cost of realizing and revising their decisions. Coding agents change the cost of software implementation, with consequences for how we organize engineering work [cite: amdahl1967;goldratt1984]. They can also participate in the reasoning involved in engineering decisions.
-
-We consider where to use agents ([ref:chapter:2.1-the-printer]) and what delegation asks of the engineer ([ref:chapter:2.2-the-engineering-object]), then introduce DocAble as a worked example ([ref:chapter:2.3-mage-by-example]). We examine the properties of contemporary agents ([ref:chapter:2.4-the-agentic-substrate]) and develop MAGE’s response to the engineering problems they make particularly important ([ref:chapter:2.5-the-new-engineering-problem]).
+The responsibilities of engineers remain, but the means available to discharge them have changed. Coding agents can participate in determining a product, realizing and evaluating it, and maintaining the engineering knowledge on which subsequent work depends. How should we organize engineering to exploit these capabilities?
 
 <!-- principlebox -->
 

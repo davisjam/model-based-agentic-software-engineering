@@ -4783,7 +4783,7 @@ _PUBLISHED_APPENDICES = (
         ),
     },
     {
-        "letter": "C", "title": "Teaching and Learning MAGE",
+        "letter": "C", "title": "Teaching with MAGE",
         "slug": "appendix-teaching-mage", "directory": "appendix-teaching-mage",
         "pages": (
             ("teaching-engineering", "Teaching Engineering in the Age of Delegation"),

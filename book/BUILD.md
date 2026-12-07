@@ -324,7 +324,7 @@ EPUB, full PDF, standalone PDF selection, and native-source discovery. It select
   Maintaining the Machinery.
 - **B. Practicing MAGE:** Getting Started, Brownfield Migration, Operating a GEE,
   and Measuring MAGE.
-- **C. Teaching and Learning MAGE:** Teaching Engineering in the Age of Delegation,
+- **C. Teaching with MAGE:** Teaching Engineering in the Age of Delegation,
   Organizing a Course Around MAGE, Project-Based Learning Grounded in Regulation,
   Assessing Engineering Competence, and Accompanying Teaching Materials.
 

@@ -16,7 +16,7 @@ GenAI changes how that control is exercised. Students can now delegate substanti
 
 Teach with MAGE provides reusable materials for teaching software engineering from this perspective. The lectures, semester project, and assessments combine established software engineering foundations with contemporary GenAI-enabled practice. The underlying approach—MAGE (Model-Based Agentic Engineering)—is developed in full in the **[textbook](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/)**.
 
-[Appendix C, Teaching and Learning MAGE](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/appendix-teaching-mage.html) explains the pedagogical approach: the three acts of instruction, the regulation-grounded project, and assessment of students’ engineering judgment. The pages here provide the lecture materials, detailed project phases, and reference-course arrangements that an instructor can adapt.
+[Appendix C, Teaching with MAGE](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/appendix-teaching-mage.html) explains the pedagogical approach: the three acts of instruction, the regulation-grounded project, and assessment of students’ engineering judgment. The pages here provide the lecture materials, detailed project phases, and reference-course arrangements that an instructor can adapt.
 
 The materials are:
 

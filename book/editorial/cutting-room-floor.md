@@ -43124,3 +43124,186 @@ Engineering connects a product's purpose to the decisions and evidence that just
 ```latex
 \magevalue{chapter:engineering} examined what it means to engineer a product: determine what it must accomplish, investigate designs, realize decisions, and establish evidence that the result is suitable for use. Commodity intelligence changes how we can perform these activities. Agents can help investigate needs, explore alternatives, produce implementations, and construct evaluation machinery. The professional question is how to organize this capacity so that engineers can exercise informed control over the resulting systems.
 ```
+
+
+# Appendix C copyedit: originals and removed material
+
+Base: `99548b3521c46352c50a11da58720539db04d192`
+
+The user authorizes localized revisions, the 2026 first-person observation, and the six examination questions. Original sources below preserve the removed chapter recap, teaching-materials conclusion, prior questions, and supporting context.
+
+## book/latex/sources/appendix-teaching-mage/teaching-materials.tex:1
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+The accompanying \emph{Teach with MAGE} site provides lecture notes, slides, readings, exercises, laboratories, project assignments, and assessment materials:
+\begin{center}
+\url{https://davisjam.github.io/model-based-agentic-software-engineering/teach/}
+\end{center}
+The materials follow the three-act structure described here and connect project activities to relevant book readings. Laboratories give students opportunities to construct and analyze models; the project materials carry those activities into sustained engineering work. Detailed instructions and teaching resources remain online so that instructors can adapt them to their students and available tools.
+
+The site distinguishes reusable instructional materials from the Purdue course instance that demonstrates one way to organize them. Team arrangements, milestones, examination procedures, and local requirements belong to that instance. An instructor can change those arrangements while preserving the central educational purpose: students investigate an engineering problem, justify what they undertake, direct its realization, and establish evidence for the resulting claims. The book supplies the concepts through which to examine that work; the teaching materials supply opportunities to practice it.
+```
+
+## book/latex/sources/appendix-teaching-mage/regulation-grounded-projects.tex:1
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+% Teaching sources: course/project/{index,candidate-projects,phase-1,phase-2,phase-3-5,phase-6}.md.
+% Documented student examples: Davis et al., Software Engineering in the Age of Delegation, public technical report.
+
+A regulation can give a student project an authentic starting problem without supplying its product specification. It establishes obligations that affect people and organizations, while leaving students to investigate what engineering might usefully accomplish. Students must determine who faces the problem, how those people currently respond, what information and tools they use, and where difficulties remain. They read authoritative sources and relevant guidance, investigate existing products, and distinguish what a regulation says from their interpretation of its implications. These are engineering decisions that a conventional programming assignment often makes on the student's behalf.
+
+The course offers four regulatory starting points. The \emph{ADA Title II Digital Accessibility Rule} invites investigation of how people obtain access to digital content and how organizations evaluate or remediate it. The \emph{EU Artificial Intelligence Act} raises questions about documenting AI systems, preserving evidence, and supporting oversight. The \emph{EU Cyber Resilience Act} provides problems involving software inventories, vulnerability information, and the coordination of responses. The \emph{SEC Cybersecurity Disclosure Rules} motivate systems that connect evolving incident information with review, decisions, and reporting. Each admits several possible engineering responses. Their educational value lies in the need to interpret an external obligation, identify a useful contribution, and explain what evidence would support it.
+
+Students compare at least two product concepts before committing to one. This comparison should begin with the problem: for example, an organization needs to determine which releases contain a vulnerable component. A dashboard is one possible response, but so are a release check, an integration with an existing inventory, or a service that collects missing information. Students investigate whether to build, buy, integrate, or reuse before developing their proposed product. The semester imposes a real scope constraint. A defensible project identifies which part of the problem it addresses, which assumptions it makes about its users and environment, and which decisions remain with people. It need not attempt comprehensive legal compliance.
+
+These boundaries themselves provide material for engineering. In one accessibility project reported in our course study, students distinguished checks whose findings the system could repair automatically from findings requiring human review. They prohibited unsupported claims of ADA compliance and included acceptance tests addressing those restrictions~\citep{davis2026delegationeducation}. The distinction affected both behavior and the claims the product could make about its results. An instructor can ask students to trace such a decision from the underlying need to the specification, the implementation, and the evidence used to accept it.
+
+A project concerned with the Cyber Resilience Act encountered a different boundary: when does a manufacturer become aware of an exploited vulnerability? The students chose to require a user-supplied awareness timestamp, then perform the specified calculations from that input~\citep{davis2026delegationeducation}. The software could calculate consistently without claiming to determine the legal meaning of awareness from vulnerability data. This decision made the allocation of responsibility explicit. It also created concrete questions for the specification: who may provide the timestamp, how is a correction handled, and what record should the system preserve? The latter questions illustrate how an instructor can develop the example without expecting students to settle the legal question themselves.
+
+\cref{teaching-project} summarizes this progression and the feedback that can reopen earlier decisions.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/teaching-project-9788722871.pdf}
+\caption[Regulation-grounded engineering projects]{Starting with an external obligation requires students to investigate engineering opportunities, justify product obligations, and develop both a product and its governed engineering environment. Evidence from development and demonstration can revise commitments or reopen their understanding of the problem.}
+\label{teaching-project}
+\end{figure}
+
+Students also engineer the environment through which they develop the product. A project may need an architectural model to govern dependencies, a state machine to reason about recovery, or a representation connecting reported claims to supporting evidence. Students decide which obligations warrant automated checks, where human evaluation is needed, and what should prevent an unacceptable change from proceeding. Agents can help construct both the product and this machinery. The educational task is to justify the choices: what question does a model answer, what failure does a control prevent, and how will the team know that either remains useful as the system changes? Requiring a fixed number of diagrams or checks would obscure those decisions.
+
+In my course, groups of teams develop a shared specification while implementing independent services. They evaluate one another's services through a common external interface. This is one way to give students evidence that does not arise solely from their own implementation assumptions. Cross-team testing in the course exposed disagreements about which error should take precedence and failures when tests that assumed exclusive access ran concurrently~\citep{davis2026delegationeducation}. Such findings can require a specification decision, a test correction, or an implementation change. The shared specification makes the disagreement inspectable; it does not settle it automatically. Instructors can arrange independent evaluation differently while retaining the need to examine the source and adequacy of the evidence.
+
+Successive project increments remain deployed and available for evaluation. Students update models and tests as they add capabilities, so the project repeatedly presents the problem of changing a working system while preserving selected properties. The chapters supply recurring resources rather than a reading schedule tied rigidly to deliverables. \magevalue{chapter:engineering} helps students establish commitments; \magevalue{chapter:problem} motivates delegation beyond prototypes; Chapters \magevalue{chapter:modeling|num}--\magevalue{chapter:one-problem-many-models|num} explain how to model, govern, and revise the work. Chapters \magevalue{chapter:software-factories|num} and \magevalue{chapter:theory|num} help them examine its organization and costs. The questions of competence and authority in \magevalue{chapter:profession} become concrete when students must defend what they are prepared to claim about the product.
+```
+
+## book/latex/sources/appendix-teaching-mage/organizing-a-course.tex:1
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+% Teaching sources: course/lectures/act-1-foundations/index.md; course/lectures/act-2-delegation-and-control/index.md;
+% course/lectures/act-3-software-in-the-world/index.md; course/project/phase-{0,1,2,3-5,6}.md.
+
+The course has three acts: \emph{Foundations}, \emph{Delegation and Control}, and \emph{Engineering Software Systems}. Students begin with the engineering questions developed in \magevalue{chapter:engineering}. They need to understand requirements, specification, design, and evidence before they can judge how delegation changes their work. The second act develops Modeling and Alignment; the third applies these ideas to the concerns encountered when operating and changing a software system. The semester project proceeds alongside all three acts.
+
+\begin{longtable}{@{}p{.17\linewidth}p{.15\linewidth}p{.29\linewidth}p{.30\linewidth}@{}}
+\caption[Course organization and concurrent project]{The three acts connect engineering foundations, governed delegation, and software-system concerns to an ongoing project. Readings recur as the project raises new questions.}\label{teaching-course-organization}\\
+\toprule
+\textbf{Act} & \textbf{Book readings} & \textbf{Learning objectives} & \textbf{Concurrent project} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Act} & \textbf{Book readings} & \textbf{Learning objectives} & \textbf{Concurrent project} \\
+\midrule
+\endhead
+Foundations & Chapters \magevalue{chapter:engineering|num}--\magevalue{chapter:problem|num} & Investigate needs; distinguish requirements and specification; compare designs and evaluation methods. & Investigate a regulation and stakeholders, compare product concepts, and establish scope and initial design. \\
+Delegation and Control & Chapters \magevalue{chapter:problem|num}--\magevalue{chapter:one-problem-many-models|num}; factory examples in \magevalue{chapter:software-factories|num} & Construct and use engineering models; enforce selected obligations; direct and evaluate agentic work. & Deliver initial increments; develop checks and evaluate independently implemented services. \\
+Engineering Software Systems & Revisit Chapters \magevalue{chapter:modeling|num}--\magevalue{chapter:software-factories|num}; measurement and responsibility in \magevalue{chapter:theory|num}--\magevalue{chapter:profession|num} & Reason about deployment, data, architecture, performance, reliability, security, and operation. & Evolve a deployed system, revise its models and controls, and demonstrate accomplishments with evidence. \\
+\bottomrule
+\end{longtable}
+
+In the third act, a small campus room-reservation service provides a common classroom example. As the course introduces deployment, persistence, dependencies, load, security, and operation, students examine how each concern changes the engineering problem. Returning to one service makes the relationships visible: a decision about persistence affects failure recovery; a deployment choice affects observability and testing. Students then consider the corresponding questions in their own, larger projects.
+
+This is a sequence of instruction, not a prescribed sequence of engineering activities. Students begin investigating their projects before they know the whole methodology, and revisit requirements and design as implementations and evaluations reveal more. An instructor working with experienced engineers can abbreviate the foundations and begin the discussion of delegation with \magevalue{chapter:problem}, followed by selected material from Chapters \magevalue{chapter:modeling|num}--\magevalue{chapter:one-problem-many-models|num}. Even then, it is worth establishing a shared understanding of requirements, modeled obligations, and evidence. Disagreement about these concepts can otherwise hide beneath apparent agreement about tools and processes.
+```
+
+## book/latex/sources/appendix-teaching-mage/assessing-competence.tex:1
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+% Teaching sources: course/assessment/{project-assessment,oral-exams}.md.
+
+When students can delegate implementation, a working product supplies only part of the evidence needed for assessment. We also need to know whether the students understand the engineering decisions, can evaluate the resulting work, and can respond when conditions change. Project artifacts and demonstrations make their claims available for examination. Requirements, models, design records, tests, and operational evidence allow an assessor to follow a consequential decision through the project. The amount of material submitted matters less than whether it supports that examination.
+
+The course combines this project evidence with individual oral examinations. An early examination concerns the regulation, specification, and design; a later one concerns the realized system and its validation. This separates a team's accomplishment from an individual's understanding without requiring students to perform every implementation task unaided. The examiner can begin with a claim in the student's own project, ask why it matters, and follow the answer into a model, a design choice, a test, or the relevant code. An unexpected case then tests whether the student can reason beyond the prepared account.
+
+For example, questions of the following kind can expose the reasoning behind an engineering artifact:
+\begin{itemize}
+\item Which requirement justifies this obligation, and what would change if that requirement changed?
+\item Why did you choose this model or design over the alternatives you considered?
+\item What does this passing test establish, and which important behavior has it not examined?
+\item If an agent proposes changing this component, what would you investigate before accepting the change?
+\end{itemize}
+These are illustrative questions, not a fixed examination script. Their answers depend on the student's project and should invite further investigation of its particulars.
+
+Assessment should also distinguish an imperfect decision from an inability to reason about it. A student who can identify a failed assumption, explain its consequences, and propose an appropriate repair demonstrates a different competence from one who can only reproduce an agent's explanation. Conversely, a polished model is weak evidence of learning if the student cannot explain its relationships or interpret its analysis. Students should be able to use agents openly while remaining responsible for the engineering claims they defend. Where understanding a defect requires inspecting code, they must be able to do that too. The objective is informed direction and evaluation of engineering work, including the ability to intervene when the available machinery is inadequate.
+```
+
+## book/latex/sources/appendix-teaching-mage/_opening.tex:1
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+A course using MAGE should give students opportunities to make engineering decisions and establish evidence for them. This appendix explains how I organize such opportunities around the book and a semester-long project. It draws on the course materials accompanying MAGE and our account of teaching software engineering in the age of delegation~\citep{davis2026delegationeducation}. The online materials supply the lectures, laboratories, assignments, and assessment procedures; here we examine the educational reasoning behind them.
+```
+
+## book/latex/sources/appendix-teaching-mage/teaching-engineering.tex:1
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+% Teaching sources: course/index.md; public Davis et al. education technical report.
+
+A semester gives us a limited amount of time in which to teach engineering principles and let students practice them. We want projects substantial enough to require decisions about requirements, architecture, quality, and operation, while leaving time to examine why those decisions are justified. Coding agents offer additional implementation capacity with which students can undertake ambitious projects. They can also help students investigate alternatives, construct models, and develop evaluation machinery. The educational question is how to use that capacity so that students learn to engineer the resulting systems.
+
+\magevalue{chapter:engineering} supplies the starting point: engineering requires us to determine what a product must accomplish, direct its realization and establish its suitability for use, and preserve what we learn for subsequent work. \magevalue{chapter:problem} examines how agents change the means available for doing this work. A student may ask an agent to propose an architecture or implement a feature, but must still understand why the architecture is appropriate and what would establish that the feature works. The professional competence discussed in \magevalue{chapter:profession} begins here. Students need practice deciding which judgments to delegate, examining the resulting work, and recognizing when they lack sufficient knowledge or evidence to accept it.
+
+Project-based learning gives these decisions a common setting. Requirements, design, implementation, and evaluation become related activities undertaken to accomplish something, with new knowledge creating reasons to revisit earlier decisions. This builds on established inductive approaches to engineering education~\citep{prince2006inductive}. In the course described here, students already know how to program but are taking their first course in software engineering. I introduce the principles alongside a substantial project, so that students can use an idea, encounter its difficulties, and return to the classroom with questions. Agents participate in that work; the learning objectives concern the students' engineering understanding and judgment.
+```
+
+
+# ch1-dual-outcome: original prose
+
+Base commit: `99548b3521c46352c50a11da58720539db04d192`.
+
+## book/latex/sources/part1/00-part-intro.tex:14
+
+```tex
+An engineering process organizes the activities through which engineers accomplish these objectives. Engineers acquire knowledge through investigation, analysis, experimentation, and experience with the products they build. As their knowledge grows, they make increasingly specific commitments about the product, obtain evidence about its properties, and reconsider earlier decisions when necessary.
+```
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:5
+
+```tex
+Engineering a product involves decisions about its purpose, required properties, organization, and mechanisms, together with the evidence needed to justify putting it to use. These decisions need not be made by the people who realize the product, nor need they all be made before realization begins.
+```
+
+
+
+# ch2-continuity-final: original prose
+
+Base commit: `99548b3521c46352c50a11da58720539db04d192`.
+
+## book/latex/sources/part2/00-part-intro.tex:5
+
+```tex
+\magevalue{chapter:engineering} examined how engineers organize their work according to what they can learn, when they can learn it, and the cost of realizing and revising their decisions. Coding agents change the cost of software implementation, with consequences for how we organize engineering work~\citep{amdahl1967,goldratt1984}. They can also participate in the reasoning involved in engineering decisions.
+
+We consider where to use agents (\cref{chapter:2.1-the-printer}) and what delegation asks of the engineer (\cref{chapter:2.2-the-engineering-object}), then introduce DocAble as a worked example (\cref{chapter:2.3-mage-by-example}). We examine the properties of contemporary agents (\cref{chapter:2.4-the-agentic-substrate}) and develop MAGE's response to the engineering problems they make particularly important (\cref{chapter:2.5-the-new-engineering-problem}).
+```
+
+## book/latex/sources/part2/2.2-the-engineering-object.tex:27
+
+```tex
+Engineering organizations have long maintained knowledge and machinery to support subsequent engineering work.
+```
+
+## book/latex/sources/part2/2.4-the-agentic-substrate.tex:63
+
+```tex
+The distinction between separate production and independent failure has a precedent in multiversion software: Knight and Leveson found correlated failures among independently developed versions~\citep{knight1986independence}.
+```
+
+## book/latex/sources/part2/2.5-the-new-engineering-problem.tex:55
+
+```tex
+The same questions arise beyond software, although the representations and evidence differ. Chapters \magevalue{chapter:modeling|num} and \magevalue{chapter:alignment|num} develop Modeling and Alignment separately, \magevalue{chapter:one-problem-many-models} shows how they work together as systems evolve, and \magevalue{chapter:software-factories} examines DocAble and other software factories. \magevalue{chapter:theory} develops the theoretical argument, while \magevalue{chapter:profession} considers its implications beyond software.
+
+```
+
+## book/latex/sources/part2/2.5-the-new-engineering-problem.tex:53
+
+```tex
+% <!-- point: the-problem-is-larger-than-software | The engineering questions extend beyond software, while useful representations, credible evidence, and the appropriate balance of delegation and governance depend on the domain. The following chapters develop the mechanisms, practice, evidence, theory, and wider implications. -->
+```
