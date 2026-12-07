@@ -1,0 +1,22 @@
+% Adapted from Handbook validation/models-down-evidence-up.svg.
+\begin{tikzpicture}[font=\fontsize{10}{12}\selectfont,>=Stealth,
+n/.style={fill=white,inner sep=4pt,align=center},
+edge/.style={-Stealth,line width=.6pt},
+relation/.style={densely dashed,line width=.45pt},
+head/.style={font=\bfseries\fontsize{10}{12}\selectfont}]
+\node[head] at (-4.3,4.05) {Engineering decisions};
+\node[head] at (4.3,4.05) {Evidence about};
+\node[n] (r) at (-4.3,3.2) {Requirements};
+\node[n] (s) at (-3.3,2.2) {Specification};
+\node[n] (a) at (-2.3,1.2) {Architecture};
+\node[n] (d) at (-1.35,.2) {Design};
+\node[n] (i) at (0,-1) {\textbf{Realization}};
+\node[n] (w) at (4.3,3.2) {World outcomes};
+\node[n] (b) at (3.3,2.2) {Boundary behavior};
+\node[n] (c) at (2.3,1.2) {Composition};
+\node[n] (l) at (1.35,.2) {Local properties};
+\draw[edge] (r)--(s); \draw[edge] (s)--(a); \draw[edge] (a)--(d); \draw[edge] (d)--(i);
+\draw[edge] (i)--(l); \draw[edge] (l)--(c); \draw[edge] (c)--(b); \draw[edge] (b)--(w);
+\draw[relation] (r)--(w); \draw[relation] (s)--(b); \draw[relation] (a)--(c); \draw[relation] (d)--(l);
+\node[n,font=\itshape\fontsize{9}{11}\selectfont] at (0,-1.8) {Decisions and evidence can recur at any scope.};
+\end{tikzpicture}

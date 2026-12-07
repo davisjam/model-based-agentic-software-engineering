@@ -1,22 +1,28 @@
 <!-- GENERATED from book/latex/sources/part4/00-part-intro.tex; edit the LaTeX source, then run tools/mage_latex.py sync. -->
 
-<!-- part-foreshadows: modeling-principle, alignment-principle, govern-the-environment, failures-become-machinery -->
+<!-- part-foreshadows: govern-the-environment, alignment-principle, failures-become-machinery -->
 
 <!-- principlebox -->
 
 <!-- box-family: canonical -->
 
-> ### Key Ideas {#the-mage-cycle}
+<!-- index-def: alignment-principle -->
+
+> ### Key Ideas {#alignment-principle}
 >
-> Engineering rarely proceeds from a complete model to a finished implementation. Engineers learn as they work: implementations reveal missing requirements, analyses challenge assumptions, and failures expose decisions that should have been made explicit. Models and controls must therefore evolve with the system. What we learn while engineering one change can help us engineer the next.
+> Engineering models can express obligations without ensuring that an implementation satisfies them. Instructions and feedback may guide an agent toward acceptable behavior, but important obligations should not depend solely on the agent interpreting them correctly. Engineers can establish mechanisms that restrict actions, obtain evidence, and determine whether work may proceed. The semantics of an engineering model affect how much of this machinery can be derived mechanically. These mechanisms must be placed where the relevant obligations can be evaluated and enforced.
 >
-> *Model, Realize, Evaluate—in whatever order the engineering problem calls for.*
+> *Alignment Principle. Make selected engineering obligations enforceable through constraints that restrict actions or states, sensors that produce evidence, and gates that evaluate evidence and control whether work may proceed.*
 
-Chapters {{chapter:modeling|num}} and {{chapter:alignment|num}} developed a repertoire of engineering models and governance mechanisms. But knowing how to construct a model or enforce an obligation does not tell us when to do so. An engineer rarely has the luxury of attending to just one property of a system. A change that improves performance may threaten correctness; a model that helps us understand the architecture may reveal a better design. Rather than prescribe a development process, I will show you how I chose among these engineering activities as I developed DocAble, drawing out lessons that may be useful in your own engineering.
+{{chapter:modeling}} showed how engineering models make consequential knowledge and intent explicit. But an agent can produce an implementation that violates a correctly stated model. Suppose an agent is asked to add a reporting feature using billing data. The architectural model requires `Reporting` to access `BillingDB` through `BillingAPI`, where access-control and consistency rules can be applied. The agent instead connects directly to the database. The report may display the expected values while bypassing those rules. Repeating the requirement in the prompt may help, but it leaves the obligation dependent on another interpretation of the instruction.
 
-The episodes in this chapter come from my efforts to build and operate DocAble, not from exercises designed to illustrate MAGE. In many cases, I could have developed more precise models, undertaken more extensive analyses, or established stronger guarantees. But I was building a system for people to use, and I had a limited amount of time in which to do so. I had to decide which engineering questions warranted further investigation, how much evidence was sufficient, and when to turn my attention to another problem. These decisions are as much a part of engineering as the construction of the models and mechanisms themselves.
+How could we prevent the agent from making this mistake, or at least prevent the resulting change from being accepted? Alignment addresses this problem. We can restrict the operations available to the agent, obtain evidence about its work, and make acceptance depend on that evidence. [ref:engineer-agent-interaction] places Alignment alongside Modeling in the engineer’s interaction with agents.
 
-We will examine these interactions through several engineering episodes. [ref:chapter:4.1-the-dynamics-of-mage] examines how Modeling, Realization, and Evaluation interact as a system evolves. [ref:chapter:4.2-one-problem-many-models] follows one engineering problem through several related models, while [ref:chapter:4.3-brownfield-engineering] examines how to recover and govern knowledge in existing systems. Finally, [ref:chapter:4.4-engineering-the-environment] follows the modeling of engineering work, improvements to its execution, and revisions to its controls. [ref:mage-in-practice-map] provides a map of these activities.
+The engineer must decide which obligations warrant enforcement, what evidence is adequate, and which implementation choices should remain open. In making these decisions, we can draw on familiar practices such as architectural conformance checking, software testing, permissions, and system-safety engineering [cite: murphy1995reflexion;sangal2005dependency;passos2010conformance;leveson2011].
 
-<!-- label: mage-in-practice-map -->
-<!-- figure: assets/mage-in-practice-map.svg | *MAGE in practice.* Modeling, Realization, and Evaluation recur throughout engineering, without a prescribed order. This chapter examines their interaction in developing new designs, recovering knowledge from existing systems, and improving the environment in which agents work. -->
+<!-- label: engineer-agent-interaction -->
+<!-- figure: assets/engineer-agent-interaction.svg | *Engineer–agent interaction through Modeling and Alignment.* Engineers communicate intent and knowledge through natural language, specifications, and models; delegated realization returns evidence through review, testing, and analysis. The channels are complementary rather than sequential. Modeling makes selected engineering knowledge available to guide realization; Alignment evaluates the resulting work against engineering obligations and governs which actions or results may proceed. -->
+
+<!-- print-keep-with-next: 8 -->
+
+We begin with the obligations expressed in the engineering models of {{chapter:modeling}} and examine what it means to enforce them ([ref:chapter:4.1-from-engineering-models-to-enforcement]). [ref:chapter:4.2-governance-mechanisms] develops a repertoire of governance mechanisms and considers how to choose among them while preserving engineering freedom. [ref:chapter:4.3-where-obligations-can-be-enforced] examines where these mechanisms should act. As engineers learn more about their systems, they can add to and revise the machinery governing their work ([ref:chapter:4.4-governance-conversion]). Finally, [ref:chapter:4.5-when-guardrails-collide] examines how to model and maintain that machinery as a system in its own right.

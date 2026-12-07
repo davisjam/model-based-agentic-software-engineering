@@ -1,52 +1,62 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- Compact color geometry for Chapter 3. Original caption, title, and description retained; diagnostic branches match the monochrome partner. Print width is declared by stable figure label in book/data/figure-print-layout.json. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="figure-title figure-description" font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
-<title id="figure-title">Governance conversion: a failure is diagnosed for what was missing, and the missing
-    piece is encoded as durable structure that future work benefits from inheriting as engineering capital</title>
-<desc id="figure-description">A failure or surprise flows down into one question — what was missing — with five possible answers: missing representation/semantics, obligation, evidence, evaluation, or consequence.
-    Each branch encodes a durable answer: a model, an invariant, a sensor, a validator, or a constraint or
-    gate. The five converge into durable engineering structure, which future work benefits from inheriting,
-    accumulating as engineering capital. The figure's point: a recurring failure is not automatically a request for another
-    gate — you diagnose what the environment lacked and encode that.</desc>
-<defs><marker id="ink-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1c1917"/></marker><marker id="muted-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#57534e"/></marker><marker id="rust-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a3f12"/></marker><marker id="blue-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#2f5169"/></marker><marker id="green-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f7a4d"/></marker><marker id="red-arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#b23b3b"/></marker></defs>
-<rect id="failure" x="282" y="6" width="236" height="42" rx="7" fill="#faf1e6" stroke="#b23b3b" stroke-width="2"/>
-<text x="400" y="34" text-anchor="middle" font-size="20" fill="#b23b3b" font-weight="700">FAILURE / SURPRISE</text>
-<path d="M400 48 L400 66" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<rect id="diagnosis" x="260" y="68" width="280" height="42" rx="7" fill="#faf1e6" stroke="#9a3f12" stroke-width="2"/>
-<text x="400" y="96" text-anchor="middle" font-size="20" fill="#9a3f12" font-weight="700">What was missing?</text>
-<path d="M400 110 V134 M76 148 V134 H724 V148 M238 134 V148 M400 134 V148 M562 134 V148" fill="none" stroke="#2f5169" stroke-width="2"/>
-<text x="76" y="171" text-anchor="middle" font-size="20" fill="#2f5169" font-weight="700">representation</text>
-<path d="M76 179 L76 194" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<rect x="4" y="196" width="144" height="48" rx="7" fill="#e7edf3" stroke="#2f5169" stroke-width="2"/>
-<text x="76" y="225" text-anchor="middle" font-size="20" fill="#1c1917">model</text>
-<path d="M76 244 V263 H400 V282" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<text x="238" y="171" text-anchor="middle" font-size="20" fill="#2f5169" font-weight="700">obligation</text>
-<path d="M238 179 L238 194" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<rect x="166" y="196" width="144" height="48" rx="7" fill="#e7edf3" stroke="#2f5169" stroke-width="2"/>
-<text x="238" y="225" text-anchor="middle" font-size="20" fill="#1c1917">invariant</text>
-<path d="M238 244 V263 H400 V282" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<text x="400" y="171" text-anchor="middle" font-size="20" fill="#2f5169" font-weight="700">evidence</text>
-<path d="M400 179 L400 194" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<rect x="328" y="196" width="144" height="48" rx="7" fill="#e7edf3" stroke="#2f5169" stroke-width="2"/>
-<text x="400" y="225" text-anchor="middle" font-size="20" fill="#1c1917">sensor</text>
-<path d="M400 244 V263 H400 V282" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<text x="562" y="171" text-anchor="middle" font-size="20" fill="#2f5169" font-weight="700">evaluation</text>
-<path d="M562 179 L562 194" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<rect x="490" y="196" width="144" height="48" rx="7" fill="#e7edf3" stroke="#2f5169" stroke-width="2"/>
-<text x="562" y="225" text-anchor="middle" font-size="20" fill="#1c1917">validator</text>
-<path d="M562 244 V263 H400 V282" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<text x="724" y="171" text-anchor="middle" font-size="20" fill="#2f5169" font-weight="700">enforcement</text>
-<path d="M724 179 L724 194" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<rect x="652" y="196" width="144" height="48" rx="7" fill="#e7edf3" stroke="#2f5169" stroke-width="2"/>
-<text x="724" y="218" text-anchor="middle" font-size="20" fill="#1c1917">constraint /</text>
-<text x="724" y="240" text-anchor="middle" font-size="20" fill="#1c1917">gate</text>
-<path d="M724 244 V263 H400 V282" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<rect id="durable" x="165" y="284" width="470" height="42" rx="7" fill="#e7edf3" stroke="#2f5169" stroke-width="2"/>
-<text x="400" y="312" text-anchor="middle" font-size="20" fill="#2f5169" font-weight="700">DURABLE ENGINEERING STRUCTURE</text>
-<path d="M400 326 L400 339 M400 367 L400 387" fill="none" stroke="#2f5169" stroke-width="2" marker-end="url(#blue-arrow)"/>
-<text x="400" y="360" text-anchor="middle" font-size="20" fill="#1f7a4d">Future work benefits from inheriting it</text>
-<rect id="capital" x="230" y="389" width="340" height="44" rx="7" fill="#1f7a4d" stroke="#1f7a4d" stroke-width="2"/>
-<text x="400" y="418" text-anchor="middle" font-size="21" fill="#ffffff" font-weight="700">ENGINEERING CAPITAL</text>
-<text x="400" y="462" text-anchor="middle" font-size="20" fill="#57534e" font-style="italic">A failure is not a request for another gate —</text>
-<text x="400" y="485" text-anchor="middle" font-size="20" fill="#57534e" font-style="italic">diagnose what was missing, then encode it.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="252" viewBox="0 0 444 252" role="img" aria-labelledby="title desc">
+<title id="title">Governance conversion</title>
+<desc id="desc">A failure or surprise prompts a diagnosis of missing or mistaken requirements, specification, representation, evidence, evaluation, or enforcement. Responses include revised requirements, contracts or invariants, models, sensors or measurements, analyses or tests, and constraints or gates. Durable structure becomes engineering capital when subsequent work benefits from it.</desc>
+<defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="black"/></marker></defs>
+<rect x="145" y="1" width="154" height="23" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="222.0" y="15.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">FAILURE / SURPRISE</text>
+<rect x="108" y="38" width="228" height="23" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="222.0" y="52.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">What was missing or mistaken?</text>
+<path d="M222,24 L222,38" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M222,61 L222,73" fill="none" stroke="black" stroke-width=".7"/>
+<path d="M37,73 L407,73" fill="none" stroke="black" stroke-width=".7"/>
+<text x="37" y="94.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="700" font-style="normal">Requirements</text>
+<path d="M37,73 L37,83" fill="none" stroke="black" stroke-width=".7"/>
+<rect x="3" y="111" width="68" height="34" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="37.0" y="125.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Revised</text>
+<text x="37.0" y="137.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">requirements</text>
+<path d="M37,98 L37,111" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M37,145 L37,158" fill="none" stroke="black" stroke-width=".7"/>
+<text x="111" y="94.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="700" font-style="normal">Specification</text>
+<path d="M111,73 L111,83" fill="none" stroke="black" stroke-width=".7"/>
+<rect x="77" y="111" width="68" height="34" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="111.0" y="125.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Contract /</text>
+<text x="111.0" y="137.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">invariant</text>
+<path d="M111,98 L111,111" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M111,145 L111,158" fill="none" stroke="black" stroke-width=".7"/>
+<text x="185" y="94.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="700" font-style="normal">Representation</text>
+<path d="M185,73 L185,83" fill="none" stroke="black" stroke-width=".7"/>
+<rect x="151" y="111" width="68" height="34" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="185.0" y="131.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Model</text>
+<path d="M185,98 L185,111" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M185,145 L185,158" fill="none" stroke="black" stroke-width=".7"/>
+<text x="259" y="94.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="700" font-style="normal">Evidence</text>
+<path d="M259,73 L259,83" fill="none" stroke="black" stroke-width=".7"/>
+<rect x="225" y="111" width="68" height="34" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="259.0" y="125.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Sensor /</text>
+<text x="259.0" y="137.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">measurement</text>
+<path d="M259,98 L259,111" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M259,145 L259,158" fill="none" stroke="black" stroke-width=".7"/>
+<text x="333" y="94.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="700" font-style="normal">Evaluation</text>
+<path d="M333,73 L333,83" fill="none" stroke="black" stroke-width=".7"/>
+<rect x="299" y="111" width="68" height="34" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="333.0" y="125.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Analysis /</text>
+<text x="333.0" y="137.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">test</text>
+<path d="M333,98 L333,111" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M333,145 L333,158" fill="none" stroke="black" stroke-width=".7"/>
+<text x="407" y="94.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="700" font-style="normal">Enforcement</text>
+<path d="M407,73 L407,83" fill="none" stroke="black" stroke-width=".7"/>
+<rect x="373" y="111" width="68" height="34" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="407.0" y="125.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Constraint /</text>
+<text x="407.0" y="137.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">gate</text>
+<path d="M407,98 L407,111" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M407,145 L407,158" fill="none" stroke="black" stroke-width=".7"/>
+<path d="M37,158 L407,158" fill="none" stroke="black" stroke-width=".7"/>
+<path d="M222,158 L222,172" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="95" y="172" width="254" height="23" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="222.0" y="186.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">DURABLE ENGINEERING STRUCTURE</text>
+<text x="222" y="211.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Future work benefits from inheriting it</text>
+<path d="M222,195 L222,200" fill="none" stroke="black" stroke-width=".7"/>
+<path d="M222,214 L222,228" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="140" y="228" width="164" height="23" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="222.0" y="242.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">ENGINEERING CAPITAL</text>
 </svg>

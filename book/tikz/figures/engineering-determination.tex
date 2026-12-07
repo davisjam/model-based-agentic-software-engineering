@@ -1,0 +1,18 @@
+% Combines MAGE realization-space with Handbook Specification/Design progression.
+\begin{tikzpicture}[font=\fontsize{10}{12}\selectfont,
+region/.style={draw,rounded corners=2pt,line width=.6pt},
+title/.style={anchor=north west,font=\bfseries\fontsize{10}{12}\selectfont},
+point/.style={circle,fill=black,inner sep=1.5pt}]
+\draw[region] (0,0) rectangle (12,5.7);
+\node[title] at (.15,5.55) {Possible realizations};
+\draw[region] (.45,.35) rectangle (10.25,4.75);
+\node[title] at (.6,4.6) {Specification: acceptable realizations};
+\draw[region] (1,.75) rectangle (8.8,3.8);
+\node[title] at (1.15,3.65) {Architecture};
+\draw[region] (1.55,1.15) rectangle (6.9,2.85);
+\node[title] at (1.7,2.7) {Design};
+\node[point,label=right:{A}] at (4,1.85) {};
+\node[point,label=right:{B}] at (7.55,1.85) {};
+\node[point,label=right:{C}] at (9.15,1.85) {};
+\node[point,label=right:{D}] at (10.8,3) {};
+\end{tikzpicture}

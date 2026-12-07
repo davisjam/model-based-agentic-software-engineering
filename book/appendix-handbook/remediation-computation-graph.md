@@ -4,6 +4,8 @@
 
 A remediation system performs computations whose dependencies do not necessarily follow document structure. A pass may inspect one element, produce information for several later passes, or modify state that another computation reads. When these relationships exist only inside implementations, changing execution order requires reconstructing them. The engineering problem is to make composition explicit enough to support scheduling and analysis while keeping the declarations connected to the operations that actually execute.
 
+The relationships should express engineering obligations: information must exist before it is consumed, conflicting mutations must not overlap, and required repairs must not be silently skipped. These obligations determine which dependency and mutation distinctions the graph needs to preserve.
+
 ## Conceptual Design
 
 Represent each registered computation by a stable identity, its role, and the information it reads or produces. Distinguish data dependencies from control dependencies: one carries information to another computation; the other determines whether work should execute. Record mutation behavior separately, because independence of declared inputs does not establish that two writers can safely run concurrently. [ref:from-nodes-to-composition] illustrates these distinctions.
@@ -31,7 +33,7 @@ The declarations and their distinct execution and analysis consumers appear in [
 | Execution | Readiness, completion, and scheduling choices within the declared dependencies and resource limits. | The scheduler and tests of execution order and permitted concurrency. |
 | Analytical views | Derived relationships joined to measurements, costs, or coverage observations through computation identities. | Critical-path queries, architectural investigation, and correspondence checks. |
 
-The static graph describes possible composition, not the history of one run. Telemetry joined to computation identities supplies measurements for selected analyses; the document edit history records realized mutations through a separate attribution channel. Missing measurements must remain distinguishable from measured zero cost. [ref:2.6-system-knowledge:heading:docable-connecting-engineering-models] explains these connections; [ref:chapter:appendix-a-controlled-mutation] describes the supported mutation interface.
+The static graph describes possible composition, not the history of one run. Telemetry joined to computation identities supplies measurements for selected analyses; the document edit history records realized mutations through a separate attribution channel. Missing measurements must remain distinguishable from measured zero cost. [ref:3.6-system-knowledge:heading:docable-connecting-engineering-models] explains these connections; [ref:chapter:appendix-a-controlled-mutation] describes the supported mutation interface.
 
 ## Realization
 
@@ -84,7 +86,7 @@ The registry’s ordering test registers a reader before its producer and checks
 | Missing computation | Executable work is absent from the population under comparison. | Inspect registrations and direct runner invocations, including paths outside the registry. |
 | Undeclared effect | A pass reads or writes state beyond its declarations. | Inspect relevant code effects and test the execution behavior; declaration agreement is insufficient. |
 
-A DocAble coverage audit supplies a concrete missing-population case: DOCX math promotion executes through a direct runner call outside the enum-based registry, so comparing enum members with graph nodes cannot see it. Qualified PDF constructor names also escape the registration reader. The repair includes these execution paths in the checked population and makes correspondence findings block admission. Making an incomplete check blocking cannot repair its blind spot. [ref:3.1-from-engineering-models-to-enforcement:heading:docable-from-correspondence-to-enforcement] develops that distinction.
+A DocAble coverage audit supplies a concrete missing-population case: DOCX math promotion executes through a direct runner call outside the enum-based registry, so comparing enum members with graph nodes cannot see it. Qualified PDF constructor names also escape the registration reader. The repair includes these execution paths in the checked population and makes correspondence findings block admission. Making an incomplete check blocking cannot repair its blind spot. [ref:4.1-from-engineering-models-to-enforcement:heading:docable-from-correspondence-to-enforcement] develops that distinction.
 
 ## Adaptation and Limits
 

@@ -1,185 +1,307 @@
 {
   "_note": "Definitions model — the SSOT for the book's four core-term definitions and their SITE realization. A sibling of concepts.json: same 'structured model the site is a projection of' discipline, scoped to the green-box DEFINITIONS. Each record is the concise green-box definition (`box`) plus the per-aspect elaboration keys the site's Definitions section renders, and the traceability every definition owes: its site realization (`site_home` — the id on the landing), its OWED book home (`book_home_owed` — the planned Chapter-2 Definitions section, NOT written yet; the projection thesis 'book coverage ⊇ site framings' makes this a tracked debt the drain fills), the source draft it is derived from (`derived_from`), and its cross-links to the lexicon/index-terms registry and to concepts.json. The drift check (`check_definitions_*` in tests/html.py) joins on the slug and asserts: (a) every record's `site_home` resolves to an id on the built landing (site element traces to a model element), and (b) every definition surfaced on the site has a record here (no unbacked site definition). Lands AUDIT-ONLY-first (the repo's blocking-lint landing discipline) while the book home is still owed. `book_home_owed.status` in {owed, drafted, landed}; a definition whose book home is `landed` (an `<!-- index-def: <slug> -->` tagged in a chapter) can promote to a resolved book_home the way concepts.json derives one. Queryable via `catalog.py definitions`.",
-
   "_derivation": "Derived (not hand-copied) from book/transcripts/DEFINITIONS-DRAFT.md — the green-box + per-aspect-elaboration drafts. When that draft or its Chapter-2 landing changes, regenerate this record set and re-check.",
-
   "_book_home_note": "The four CORE-TERM definitions (model, agent, engineering, software-engineering) are tagged with an index-def in §2.1 (The Agent Stack), so their `book_home_owed.status: landed` and each carries a resolved `book_home` (the `#idx-def-<slug>` anchor on the 2.1 page). The fifth record, `structured`, is the ADJECTIVE rider on the model definition — also index-def-tagged in §2.1 (`book_home_owed.status: landed`, `book_home` → `#idx-def-structured`), rendering as the blue def-box in the web book + PDF. The book home is the definitions' realization; the landing no longer projects them (see `_book_only_note`).",
-
   "_book_only_note": "Every record now carries `site_home` = \"N/A\": the landing dropped its on-landing definitions strip (commit 727378a — 'end the landing at the nav cards; drop on-landing catalogue + vocabulary strip'), so NO definition projects to the site. The landing's conceptual preview is carried by the big-ideas projection (`id=bi-*`) plus the nav cards; each definition's realization is its BOOK home (§2.1 for the core four + the structured rider; the preface, §2.3, and §1.4 for the three core-construct insets — churn, governance-mechanism, engineered-agent-loop). `check_definitions_site` skips N/A records in the model→site direction, and the site→model direction is vacuously satisfied (no `def-*` ids on the landing). The three core-construct records also carry the concepts model's L1 home (joined by slug); their definitional text here is the SSOT the prose insets mirror. RECONCILIATION (projection metamodel, book-models/projections.json + projection-index.json): `site_home` names only the landing def-strip anchor (dropped in 727378a), NOT every website appearance of the concept. Churn, for instance, is `site_home:\"N/A\"` here yet renders a dedicated website concept page (concept-churn.html) plus a landing Big-Idea card (bi-churn) — a real cross-cutting site presence this field cannot express. That contradiction is now caught mechanically by the projection-index SITE-HOME gate (`projections_model.py site-home`, audit-only): a book-only definition whose concept has its own website concept page is flagged, so the `site_home:\"N/A\"` claim can no longer silently under-report a concept that does project to the site. The value is left as-is on purpose — flipping it would re-render the removed def-strip and break `check_definitions_site`; the projection index is the reconciling source of truth for where the concept actually renders.",
-
-  "_order": ["model", "agent", "agentic-harness", "engineered-environment", "engineering", "software-engineering", "structured", "churn", "compounding", "governance-mechanism", "engineered-agent-loop", "reasoning-horizon", "long-horizon-task"],
-
+  "_order": [
+    "model",
+    "agent",
+    "agentic-harness",
+    "engineered-environment",
+    "engineering",
+    "software-engineering",
+    "structured",
+    "churn",
+    "compounding",
+    "governance-mechanism",
+    "engineered-agent-loop",
+    "reasoning-horizon",
+    "long-horizon-task"
+  ],
   "model": {
     "term": "Model",
     "box": "A purposeful simplification of a system that preserves what matters for a particular engineering question.",
     "aspects": [
-      {"lead": "Purposeful simplification", "text": "By leaving other details out, a model makes the relevant properties easier to understand and reason about than the system itself."}
+      {
+        "lead": "Purposeful simplification",
+        "text": "By leaving other details out, a model makes the relevant properties easier to understand and reason about than the system itself."
+      }
     ],
     "site_home": "N/A",
     "derived_from": "book/latex/sources/frontmatter/0.4-the-books-language.tex",
     "book_home": "the-agent-stack#idx-def-model",
-    "book_home_owed": {"section": "Chapter 2 — §2.1 The Agent Stack", "status": "landed", "note": "Landed: the definition is tagged with an index-def in §2.1 (The Agent Stack) and renders as the blue def-box in the web book + PDF."},
+    "book_home_owed": {
+      "section": "Chapter 2 — §2.1 The Agent Stack",
+      "status": "landed",
+      "note": "Landed: the definition is tagged with an index-def in §2.1 (The Agent Stack) and renders as the blue def-box in the web book + PDF."
+    },
     "lexicon_link": "the-books-language",
     "concepts_link": "book/data/concepts.json"
   },
-
   "agent": {
     "term": "Agent",
     "box": "A controllable intelligence capable of independent reasoning over a knowledge base.",
     "aspects": [
-      {"lead": "On \"intelligence.\"", "text": "Given a set of constraints and a goal, it can devise a means of satisfying the goal without violating the constraints — a raven dropping pebbles to raise the water it cannot otherwise reach."},
-      {"lead": "On \"controllable\" (not controlled).", "text": "You can change its environment and the knowledge available to it and it does different things, generally following orders. Controllable means probabilistic guarantees; controlled means perfect ones. That one adjective is why governance is a major part of this book — if agents were controlled, we would not need governance at all."},
-      {"lead": "On \"independent reasoning.\"", "text": "It genuinely reasons in response to a query — not merely retrieving or pattern-matching stored answers."},
-      {"lead": "On \"over a knowledge base.\"", "text": "The thing it reasons over. For this book, the models are that knowledge base — which is what ties the agent definition to the model definition."}
+      {
+        "lead": "On \"intelligence.\"",
+        "text": "Given a set of constraints and a goal, it can devise a means of satisfying the goal without violating the constraints — a raven dropping pebbles to raise the water it cannot otherwise reach."
+      },
+      {
+        "lead": "On \"controllable\" (not controlled).",
+        "text": "You can change its environment and the knowledge available to it and it does different things, generally following orders. Controllable means probabilistic guarantees; controlled means perfect ones. That one adjective is why governance is a major part of this book — if agents were controlled, we would not need governance at all."
+      },
+      {
+        "lead": "On \"independent reasoning.\"",
+        "text": "It genuinely reasons in response to a query — not merely retrieving or pattern-matching stored answers."
+      },
+      {
+        "lead": "On \"over a knowledge base.\"",
+        "text": "The thing it reasons over. For this book, the models are that knowledge base — which is what ties the agent definition to the model definition."
+      }
     ],
     "site_home": "N/A",
     "derived_from": "book/transcripts/DEFINITIONS-DRAFT.md#Agent",
     "book_home": "the-agent-stack#idx-def-agent",
-    "book_home_owed": {"section": "Chapter 2 — §2.1 The Agent Stack", "status": "landed", "note": "Landed: the definition is tagged with an index-def in §2.1 (The Agent Stack) and renders as the blue def-box in the web book + PDF."},
+    "book_home_owed": {
+      "section": "Chapter 2 — §2.1 The Agent Stack",
+      "status": "landed",
+      "note": "Landed: the definition is tagged with an index-def in §2.1 (The Agent Stack) and renders as the blue def-box in the web book + PDF."
+    },
     "lexicon_link": "the-books-language",
     "concepts_link": "book/data/concepts.json"
   },
-
   "engineering": {
     "term": "Engineering",
-    "box": "The discipline of developing operable technological artifacts to solve problems, and of analytically identifying and assessing the competing means to those solutions, each with distinct trade-offs.",
+    "box": "The discipline of exercising informed control over consequential systems and accepting responsibility for their outcomes.",
     "aspects": [
-      {"lead": "On \"develops operable artifacts.\"", "text": "Engineering produces something that works — a technological artifact, with human operators, that addresses a real problem."},
-      {"lead": "On \"analytical assessment of competing means.\"", "text": "This is what separates the engineer from the technician: if you cannot articulate the trade-offs, you are not engineering. An engineer weighs competing architectures and designs against desired properties."},
-      {"lead": "On \"predictive.\"", "text": "An engineer can model and predict the outcomes of the decisions they are about to make — from the architecture and design they propose — prior to building. Prediction-before-construction is the engineering move."}
+      {
+        "lead": "Informed control",
+        "text": "Understand and direct consequential work, evaluate the evidence for the properties that matter, and intervene when necessary."
+      },
+      {
+        "lead": "Responsibility",
+        "text": "Engineers remain answerable for the consequential decisions made under their authority, including decisions embodied in reusable machinery."
+      }
     ],
     "site_home": "N/A",
-    "derived_from": "book/transcripts/DEFINITIONS-DRAFT.md#Engineering",
-    "book_home": "the-agent-stack#idx-def-engineering",
-    "book_home_owed": {"section": "Chapter 2 — §2.1 The Agent Stack", "status": "landed", "note": "Landed: the definition is tagged with an index-def in §2.1 (The Agent Stack) and renders as the blue def-box in the web book + PDF."},
+    "derived_from": "book/latex/sources/part1/1.1-engineering-a-product.tex",
+    "book_home": "1.1-engineering-a-product#definition-engineering",
+    "book_home_owed": {
+      "section": "Chapter 1 — §1.1 Engineering a Product",
+      "status": "landed",
+      "note": "Canonical definition and engineering judgment appear in the foundations chapter."
+    },
     "lexicon_link": "the-books-language",
     "concepts_link": "book/data/concepts.json"
   },
-
   "software-engineering": {
     "term": "Software engineering",
     "box": "Software development produces a functioning artifact. Software engineering predictively selects a software artifact according to its desired properties.",
     "aspects": [
-      {"lead": "Development vs. engineering.", "text": "Development asks \"does it function and meet requirements?\" Engineering asks \"of the artifacts that would function, which one should we build, given the properties we want?\" — and answers before building it."},
-      {"lead": "Why the book is about software engineering.", "text": "Prediction-before-construction, applied to software: choosing the artifact whose properties best serve the goal, not merely one that runs."}
+      {
+        "lead": "Development vs. engineering.",
+        "text": "Development asks \"does it function and meet requirements?\" Engineering asks \"of the artifacts that would function, which one should we build, given the properties we want?\" — and answers before building it."
+      },
+      {
+        "lead": "Why the book is about software engineering.",
+        "text": "Prediction-before-construction, applied to software: choosing the artifact whose properties best serve the goal, not merely one that runs."
+      }
     ],
     "site_home": "N/A",
     "derived_from": "book/transcripts/DEFINITIONS-DRAFT.md#Software-engineering",
     "book_home": "the-agent-stack#idx-def-software-engineering",
-    "book_home_owed": {"section": "Chapter 2 — §2.1 The Agent Stack", "status": "landed", "note": "Landed: the definition is tagged with an index-def in §2.1 (The Agent Stack) and renders as the blue def-box in the web book + PDF."},
+    "book_home_owed": {
+      "section": "Chapter 2 — §2.1 The Agent Stack",
+      "status": "landed",
+      "note": "Landed: the definition is tagged with an index-def in §2.1 (The Agent Stack) and renders as the blue def-box in the web book + PDF."
+    },
     "lexicon_link": "the-books-language",
     "concepts_link": "book/data/concepts.json"
   },
-
   "structured": {
     "term": "Structured",
     "box": "Said of a model: written in an explicit, declared shape a machine can read and validate — a schema, not prose. The declared structure is what lets a machine hold the system up to the model: read the shape, check it for drift, query it, reason over it, enforce it. Structured subsumes type-checking — a type is one way to declare a shape — and names the broader payoff, analyzability. Prose can be a model; only a structured model can be checked.",
     "aspects": [
-      {"lead": "On \"declared shape.\"", "text": "The structure is a written-down form — fields, states, relations — that a program can parse without a human in the loop. A type is one way to declare it, and type-checking is the sharpest case; a schema, a state table, or a registry declares a shape just as well. What matters is that the model has a shape, the shape is explicit, and a checker can validate any instance against it."},
-      {"lead": "On what the shape buys — analyzability.", "text": "A machine can do to a structured model what it cannot do to prose: read it, check it against the code and fail the build when they disagree, answer queries from it without re-deriving structure from the source, reason over it, and enforce it — refusing work that diverges. \"Structured\" was chosen over \"typed\" precisely because it names this whole span, not the type-check alone."},
-      {"lead": "Why it is the load-bearing half of the Modeling Principle.", "text": "Prose can be a model — simplified, predictive, even prescriptive. But only a structured model can sit at the apex of the documentation hierarchy, because only a machine-readable description can be the one the machine checks the others against. Every \"structured, drift-checked model\" in this book leans on the adjective: drop it and the drift gate has nothing to read."}
+      {
+        "lead": "On \"declared shape.\"",
+        "text": "The structure is a written-down form — fields, states, relations — that a program can parse without a human in the loop. A type is one way to declare it, and type-checking is the sharpest case; a schema, a state table, or a registry declares a shape just as well. What matters is that the model has a shape, the shape is explicit, and a checker can validate any instance against it."
+      },
+      {
+        "lead": "On what the shape buys — analyzability.",
+        "text": "A machine can do to a structured model what it cannot do to prose: read it, check it against the code and fail the build when they disagree, answer queries from it without re-deriving structure from the source, reason over it, and enforce it — refusing work that diverges. \"Structured\" was chosen over \"typed\" precisely because it names this whole span, not the type-check alone."
+      },
+      {
+        "lead": "Why it is the load-bearing half of the Modeling Principle.",
+        "text": "Prose can be a model — simplified, predictive, even prescriptive. But only a structured model can sit at the apex of the documentation hierarchy, because only a machine-readable description can be the one the machine checks the others against. Every \"structured, drift-checked model\" in this book leans on the adjective: drop it and the drift gate has nothing to read."
+      }
     ],
     "site_home": "N/A",
     "derived_from": "book/transcripts/DEFINITIONS-DRAFT.md#Structured",
     "book_home": "the-agent-stack#idx-def-structured",
-    "book_home_owed": {"section": "Chapter 2 — §2.1 The Agent Stack", "status": "landed", "note": "Landed: the adjective rider on the model definition in §2.1 is tagged with an index-def and renders as the blue def-box in the web book + PDF (the #idx-def-structured anchor). On the landing it reads as the rider on the four definitions, not a fifth peer."},
+    "book_home_owed": {
+      "section": "Chapter 2 — §2.1 The Agent Stack",
+      "status": "landed",
+      "note": "Landed: the adjective rider on the model definition in §2.1 is tagged with an index-def and renders as the blue def-box in the web book + PDF (the #idx-def-structured anchor). On the landing it reads as the rider on the four definitions, not a fifth peer."
+    },
     "lexicon_link": "the-books-language",
     "concepts_link": "book/data/concepts.json"
   },
-
   "churn": {
     "term": "Churn",
     "box": "The condition in which an increasing share of agent effort is spent rediscovering context, undoing recent changes, repairing regressions, or reconciling inconsistencies rather than advancing the system.",
     "aspects": [
-      {"lead": "The symptom, not the cause", "text": "Churn is what you can watch — the velocity decay. Its causes are the three not-knowings: what to build, how to realize it, how to change the system without breaking it. Every technique in the book attacks a cause, never the symptom (the churn-is-symptom claim)."},
-      {"lead": "Why it is the agent-era scaling wall", "text": "A team of people slows under Brooks's Law. A fleet does not drown in communication; it churns when the work outgrows what it can hold in view — re-deriving what exists, confidently undoing yesterday's fix. Fixing crowds out building."}
+      {
+        "lead": "The symptom, not the cause",
+        "text": "Churn is what you can watch — the velocity decay. Its causes are the three not-knowings: what to build, how to realize it, how to change the system without breaking it. Every technique in the book attacks a cause, never the symptom (the churn-is-symptom claim)."
+      },
+      {
+        "lead": "Why it is the agent-era scaling wall",
+        "text": "A team of people slows under Brooks's Law. A fleet does not drown in communication; it churns when the work outgrows what it can hold in view — re-deriving what exists, confidently undoing yesterday's fix. Fixing crowds out building."
+      }
     ],
     "site_home": "N/A",
     "derived_from": "book/_design/book-editorial-discipline-directive-260802.md#the-churn-definition",
     "book_home": "the-books-language#idx-def-churn",
-    "book_home_owed": {"section": "Front Matter — Glossary, Software Agents", "status": "landed", "note": "The Churn glossary entry carries the index-def tag. The shortened Preface introduces the problem without repeating this definition; Chapter 1 develops reasoning horizons and churn. The landing realizes churn as the bi-churn Big-Idea slot."},
+    "book_home_owed": {
+      "section": "Front Matter — Glossary, Software Agents",
+      "status": "landed",
+      "note": "The Churn glossary entry carries the index-def tag. The shortened Preface introduces the problem without repeating this definition; Chapter 1 develops reasoning horizons and churn. The landing realizes churn as the bi-churn Big-Idea slot."
+    },
     "lexicon_link": "the-books-language",
     "concepts_link": "book/data/concepts.json"
   },
-
   "compounding": {
     "term": "Compounding",
     "box": "The positive dual of churn: the regime in which converting recurring engineering judgment into durable mechanisms accrues engineering capital, so an increasing share of future effort can extend capability rather than re-solve settled problems — for as long as that capital stays fit.",
     "aspects": [
-      {"lead": "Read it as compound interest, not risk", "text": "Compounding is the return on judgment already spent: each conversion lowers the future cost of change, and the lowered costs stack. The word collides with a term the book already uses with the opposite sign — compounding failure probability, where risk multiplies across a long leap. The vehicle disambiguates: capital that earns interest, not error that snowballs."},
-      {"lead": "Engineering capital is the stock; bureaucracy is its shadow", "text": "Compounding is the flow; engineering capital is what it accrues — coherent, economical, quality-bearing governance that durably lowers recurring judgment while it stays fit. Bureaucracy is accumulation that raises the cost of change without reducing future reasoning, so it never compounds."},
-      {"lead": "Bounded, not permanent", "text": "The environment grows more capable only while the capital stays fit. Two ways accumulation stops compounding: apparatus pushed past the point of fit (the tower-of-governance band of the churn curve), and capital that outlived its fit. That is why mature adaptation is subtractive — reconcile and retire manage capital depreciation, not merely bad apparatus."}
+      {
+        "lead": "Read it as compound interest, not risk",
+        "text": "Compounding is the return on judgment already spent: each conversion lowers the future cost of change, and the lowered costs stack. The word collides with a term the book already uses with the opposite sign — compounding failure probability, where risk multiplies across a long leap. The vehicle disambiguates: capital that earns interest, not error that snowballs."
+      },
+      {
+        "lead": "Engineering capital is the stock; bureaucracy is its shadow",
+        "text": "Compounding is the flow; engineering capital is what it accrues — coherent, economical, quality-bearing governance that durably lowers recurring judgment while it stays fit. Bureaucracy is accumulation that raises the cost of change without reducing future reasoning, so it never compounds."
+      },
+      {
+        "lead": "Bounded, not permanent",
+        "text": "The environment grows more capable only while the capital stays fit. Two ways accumulation stops compounding: apparatus pushed past the point of fit (the tower-of-governance band of the churn curve), and capital that outlived its fit. That is why mature adaptation is subtractive — reconcile and retire manage capital depreciation, not merely bad apparatus."
+      }
     ],
     "site_home": "N/A",
     "derived_from": "book/_design/drafts/compounding-principle-design-260806.md#naming-recommendation",
     "book_home": "the-books-language#idx-def-compounding",
-    "book_home_owed": {"section": "Front Matter — The Book's Language (glossary, core-ideas group)", "status": "landed", "note": "Landed: the compounding green-box in the glossary's core-ideas group carries the index-def tag and renders as the light def-inset. Book-only by design; the formal treatment (the Compounding-Governance proposition + the Bureaucracy-vs-Engineering-capital section) is in Chapter 6. The compounding site preview folded into the reframed churn/compounding Big-Idea page (concept-churn.html) when Big Idea 1 was reframed to 'Choose Between Churn and Compounding'; the standalone concept-compounding page was removed. No landing Big-Idea card (six stays six)."},
+    "book_home_owed": {
+      "section": "Front Matter — The Book's Language (glossary, core-ideas group)",
+      "status": "landed",
+      "note": "Landed: the compounding green-box in the glossary's core-ideas group carries the index-def tag and renders as the light def-inset. Book-only by design; the formal treatment (the Compounding-Governance proposition + the Bureaucracy-vs-Engineering-capital section) is in Chapter 6. The compounding site preview folded into the reframed churn/compounding Big-Idea page (concept-churn.html) when Big Idea 1 was reframed to 'Choose Between Churn and Compounding'; the standalone concept-compounding page was removed. No landing Big-Idea card (six stays six)."
+    },
     "lexicon_link": "the-books-language",
     "concepts_link": "book/data/concepts.json"
   },
-
   "governance-mechanism": {
     "term": "Governance mechanism",
     "box": "A repeatable structure in the engineered environment that constrains agentic work, produces evidence about it, or controls whether it may proceed.",
     "aspects": [
-      {"lead": "Three questions", "text": "Constraints ask what actions or states are possible; sensors ask what evidence is available about the work; gates ask whether an action or result may proceed. These are functional categories: one mechanism may perform more than one function. Checking compares evidence with an obligation and may inform an advisory report or a gate’s decision."},
-      {"lead": "Models and mechanisms", "text": "A model states an obligation or represents relevant system knowledge. A sensor observes the work or system and supplies evidence; a checker can evaluate that evidence using the model; a constraint or gate determines what is possible or accepted. Producing a verdict does not by itself enforce it."},
-      {"lead": "Repeatable engineering structure", "text": "A configured mechanism acts at a defined point in the workflow or system. Its operation need not depend on each later agent remembering the obligation and deciding to check it."}
+      {
+        "lead": "Three questions",
+        "text": "Constraints ask what actions or states are possible; sensors ask what evidence is available about the work; gates ask whether an action or result may proceed. These are functional categories: one mechanism may perform more than one function. Checking compares evidence with an obligation and may inform an advisory report or a gate’s decision."
+      },
+      {
+        "lead": "Models and mechanisms",
+        "text": "A model states an obligation or represents relevant system knowledge. A sensor observes the work or system and supplies evidence; a checker can evaluate that evidence using the model; a constraint or gate determines what is possible or accepted. Producing a verdict does not by itself enforce it."
+      },
+      {
+        "lead": "Repeatable engineering structure",
+        "text": "A configured mechanism acts at a defined point in the workflow or system. Its operation need not depend on each later agent remembering the obligation and deciding to check it."
+      }
     ],
     "site_home": "N/A",
     "derived_from": "book/_design/book-editorial-discipline-directive-260802.md#bound-the-governance-mechanism-definition",
     "book_home": "constraints-sensors-validators-gates#idx-def-governance-mechanism",
-    "book_home_owed": {"section": "Chapter 3 — §3.3 Governance Mechanisms", "status": "landed", "note": "The canonical definition is in §3.3. The section retains its stable source filename and anchor while the title and three-category account change. Validator names an implementation of checking, not a fourth functional category."},
+    "book_home_owed": {
+      "section": "Chapter 3 — §3.3 Governance Mechanisms",
+      "status": "landed",
+      "note": "The canonical definition is in §3.3. The section retains its stable source filename and anchor while the title and three-category account change. Validator names an implementation of checking, not a fourth functional category."
+    },
     "lexicon_link": "the-books-language",
     "concepts_link": "book/data/concepts.json"
   },
-
   "engineered-agent-loop": {
     "term": "Engineered agent loop",
     "box": "A feedback process in which the environment supplies a modeled state, constrains available actions, measures progress against an explicit criterion, and determines whether the result may advance.",
     "aspects": [
-      {"lead": "The four engineered levers", "text": "The definition names the four things the engineer shapes: the state exposed to the agent, the action surface available to it, the success criterion it steers by, and the admission rule its output must pass. Nearly everything in the book pulls one of these levers."},
-      {"lead": "How the levers meet the principles", "text": "The modeled state is the Modeling Principle's lever. The constrained actions, the explicit criterion, and the admission rule are the Alignment Principle's three. The loop is where the two principles meet the running fleet."},
-      {"lead": "Not a generic control loop", "text": "Any agent runs in some loop. This one is distinctive because the environment, not the agent, owns all four levers — which makes agent behavior an engineering surface rather than a hope."}
+      {
+        "lead": "The four engineered levers",
+        "text": "The definition names the four things the engineer shapes: the state exposed to the agent, the action surface available to it, the success criterion it steers by, and the admission rule its output must pass. Nearly everything in the book pulls one of these levers."
+      },
+      {
+        "lead": "How the levers meet the principles",
+        "text": "The modeled state is the Modeling Principle's lever. The constrained actions, the explicit criterion, and the admission rule are the Alignment Principle's three. The loop is where the two principles meet the running fleet."
+      },
+      {
+        "lead": "Not a generic control loop",
+        "text": "Any agent runs in some loop. This one is distinctive because the environment, not the agent, owns all four levers — which makes agent behavior an engineering surface rather than a hope."
+      }
     ],
     "site_home": "N/A",
     "derived_from": "book/_design/book-editorial-discipline-directive-260802.md#the-engineered-agent-loop",
     "book_home": "the-agent-stack#idx-def-engineered-agent-loop",
-    "book_home_owed": {"section": "Chapter 3 — §3.1 The Agent Stack", "status": "landed", "note": "Landed: the engineered-loop index-def now anchors on §3.1 The Agent Stack's soft/hard/feedback three-kinds paragraph (re-homed from §1.4's orphan loop-def block when R24 restored §1.4's ending). Book-only by design."},
+    "book_home_owed": {
+      "section": "Chapter 3 — §3.1 The Agent Stack",
+      "status": "landed",
+      "note": "Landed: the engineered-loop index-def now anchors on §3.1 The Agent Stack's soft/hard/feedback three-kinds paragraph (re-homed from §1.4's orphan loop-def block when R24 restored §1.4's ending). Book-only by design."
+    },
     "lexicon_link": "the-books-language",
     "concepts_link": "book/data/concepts.json"
   },
-
   "reasoning-horizon": {
     "term": "Reasoning horizon",
     "box": "The practical limit of the work a reasoner and its supporting machinery can carry through reliably, given the available representations and resources.",
     "aspects": [
-      {"lead": "The whole reasoning system", "text": "For an agent, the horizon depends on the foundation model together with the harness, external memory, and tools. Stored information contributes only insofar as the system can recover and use it when needed."},
-      {"lead": "Two ways to extend the horizon", "text": "Better machinery can help the system handle more demanding tasks. Better representations can reduce the reasoning a task requires. Either can extend the range of tasks handled reliably or reduce cost within that range. The definition is a system-level generalization, not a universal scalar measurement; §1.4 distinguishes it from the narrower sequential-reasoning use in seqBench and cites ReadAgent, Larkin and Simon, and Zhang and Norman for the supporting mechanisms."}
+      {
+        "lead": "The whole reasoning system",
+        "text": "For an agent, the horizon depends on the foundation model together with the harness, external memory, and tools. Stored information contributes only insofar as the system can recover and use it when needed."
+      },
+      {
+        "lead": "Two ways to extend the horizon",
+        "text": "Better machinery can help the system handle more demanding tasks. Better representations can reduce the reasoning a task requires. Either can extend the range of tasks handled reliably or reduce cost within that range. The definition is a system-level generalization, not a universal scalar measurement; §1.4 distinguishes it from the narrower sequential-reasoning use in seqBench and cites ReadAgent, Larkin and Simon, and Zhang and Norman for the supporting mechanisms."
+      }
     ],
     "site_home": "N/A",
-    "derived_from": "book/part1/1.4-the-agentic-substrate.md#reasoning-horizon",
+    "derived_from": "book/part2/2.4-the-agentic-substrate.md#reasoning-horizon",
     "book_home": "reasoning-horizon#idx-def-reasoning-horizon",
-    "book_home_owed": {"section": "Chapter 1 — §1.4 The Reasoning Horizon", "status": "landed", "note": "Landed: the term's index-def anchor lives in §1.4 The Reasoning Horizon, the chapter that develops it (relocated from §1.1 when the Task-Mode fork moved to Chapter 4 §4.1). Book-only by design; the modeling-principle reframe (§1.5) is where the causal chain it names is worked out."},
+    "book_home_owed": {
+      "section": "Chapter 1 — §1.4 The Reasoning Horizon",
+      "status": "landed",
+      "note": "Landed: the term's index-def anchor lives in §1.4 The Reasoning Horizon, the chapter that develops it (relocated from §1.1 when the Task-Mode fork moved to Chapter 4 §4.1). Book-only by design; the modeling-principle reframe (§1.5) is where the causal chain it names is worked out."
+    },
     "lexicon_link": "the-books-language",
     "concepts_link": "book/data/concepts.json"
   },
-
   "long-horizon-task": {
     "term": "Long-horizon task",
     "box": "A task requiring a sequence of related decisions, with earlier results or commitments carried into later steps.",
     "aspects": [
-      {"lead": "Maintaining dependencies across steps", "text": "The system must preserve or recover the state that later decisions require. External memory, intermediate artifacts, retrieval, and useful representations can support that continuity; lossy compaction is one possible mechanism, not a necessary property of the task."},
-      {"lead": "Task demands and system capacity", "text": "A long sequence of decisions need not exceed the reasoning horizon of a well-supported system. Sequence length, required state, and reconstruction cost are distinct considerations. Their demands depend on the task and its representation; whether they can be met depends on the reasoner and supporting machinery."}
+      {
+        "lead": "Maintaining dependencies across steps",
+        "text": "The system must preserve or recover the state that later decisions require. External memory, intermediate artifacts, retrieval, and useful representations can support that continuity; lossy compaction is one possible mechanism, not a necessary property of the task."
+      },
+      {
+        "lead": "Task demands and system capacity",
+        "text": "A long sequence of decisions need not exceed the reasoning horizon of a well-supported system. Sequence length, required state, and reconstruction cost are distinct considerations. Their demands depend on the task and its representation; whether they can be met depends on the reasoner and supporting machinery."
+      }
     ],
     "site_home": "N/A",
-    "derived_from": "book/part1/1.4-the-agentic-substrate.md#long-horizon-task",
+    "derived_from": "book/part2/2.4-the-agentic-substrate.md#long-horizon-task",
     "book_home": "reasoning-horizon#idx-def-long-horizon-task",
-    "book_home_owed": {"section": "Chapter 1 — §1.4 The Reasoning Horizon", "status": "landed", "note": "Landed: the term's index-def anchor lives in §1.4 The Reasoning Horizon, its defining chapter, alongside reasoning horizon (relocated from §1.1 when the Task-Mode fork moved to Chapter 4 §4.1). Book-only by design."},
+    "book_home_owed": {
+      "section": "Chapter 1 — §1.4 The Reasoning Horizon",
+      "status": "landed",
+      "note": "Landed: the term's index-def anchor lives in §1.4 The Reasoning Horizon, its defining chapter, alongside reasoning horizon (relocated from §1.1 when the Task-Mode fork moved to Chapter 4 §4.1). Book-only by design."
+    },
     "lexicon_link": "the-books-language",
     "concepts_link": "book/data/concepts.json"
   },
-
   "agentic-harness": {
     "term": "Agentic harness",
     "box": "The runtime that turns the foundation model’s reasoning into action.",
@@ -194,7 +316,7 @@
       }
     ],
     "site_home": "N/A",
-    "derived_from": "book/latex/sources/part1/1.4-the-agentic-substrate.tex#idx-def-agentic-harness",
+    "derived_from": "book/latex/sources/part2/2.4-the-agentic-substrate.tex#idx-def-agentic-harness",
     "book_home": "reasoning-horizon#idx-def-agentic-harness",
     "book_home_owed": {
       "section": "Chapter 1 — §1.4 Agentic Machinery and Its Properties",
@@ -203,7 +325,6 @@
     },
     "lexicon_link": "the-books-language"
   },
-
   "engineered-environment": {
     "term": "Engineered environment",
     "box": "The project’s deliberate arrangement of representations, tools, processes, permissions, and checks around agentic machinery.",
@@ -222,7 +343,7 @@
       }
     ],
     "site_home": "N/A",
-    "derived_from": "book/latex/sources/part1/1.4-the-agentic-substrate.tex#idx-def-engineered-environment",
+    "derived_from": "book/latex/sources/part2/2.4-the-agentic-substrate.tex#idx-def-engineered-environment",
     "book_home": "reasoning-horizon#idx-def-engineered-environment",
     "book_home_owed": {
       "section": "Chapter 1 — §1.4 Agentic Machinery and Its Properties",

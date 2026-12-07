@@ -625,17 +625,17 @@ def emit(chapters: list[dict], extras: list[dict],
     # Static redirect leaves are absent from the reading sequence and search.
     for retired, (target, title) in {
         "3.1-where-obligations-can-be-enforced": (
-            "3.3-where-obligations-can-be-enforced.html", "Where Obligations Can Be Enforced"),
+            "4.3-where-obligations-can-be-enforced.html", "Where Obligations Can Be Enforced"),
         "3.2-models-and-the-semantic-gap": (
-            "3.1-from-engineering-models-to-enforcement.html", "From Engineering Models to Enforcement"),
+            "4.1-from-engineering-models-to-enforcement.html", "From Engineering Models to Enforcement"),
         "3.3-constraints-sensors-validators-gates": (
-            "3.2-governance-mechanisms.html", "Governance Mechanisms"),
+            "4.2-governance-mechanisms.html", "Governance Mechanisms"),
         "0.3-the-mage-method-at-a-glance": (
             "0.2-what-this-book-argues.html", "What This Book Argues"),
         "5.3-other-agentic-software-factories": (
-            "5.4-other-agentic-software-factories.html", "Other Agentic Software Factories"),
+            "6.4-other-agentic-software-factories.html", "Other Agentic Software Factories"),
         "1.6-problem-summary": (
-            "1.5-the-new-engineering-problem.html", "From the Engineering Problems to MAGE"),
+            "2.5-the-new-engineering-problem.html", "From the Engineering Problems to MAGE"),
     }.items():
         (docs / f"{retired}.html").write_text(
             '<!doctype html><html lang="en"><head><meta charset="utf-8">'

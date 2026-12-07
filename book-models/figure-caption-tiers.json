@@ -10,7 +10,7 @@
     "assets/realization-space.svg": {
       "tier": "B",
       "kind": "set-diagram",
-      "location": "part2",
+      "location": "part1",
       "rationale": "Sorting example: alphabetical order and the response-time tolerance bound an acceptable intersection while implementation choices remain open."
     },
     "assets/specified-region.svg": {
@@ -1422,6 +1422,36 @@
       "kind": "table",
       "location": "book/part3/3.4-governance-conversion.md",
       "rationale": "Compact diagnostic questions distinguish the five missing structures; the surrounding prose develops the examples."
+    },
+    "assets/engineering-activities.svg": {
+      "tier": "B",
+      "kind": "conceptual-framework",
+      "location": "part1",
+      "rationale": "Introduces the engineering relationship and explains how to read it; accompanying prose develops the argument."
+    },
+    "assets/engineering-determination.svg": {
+      "tier": "B",
+      "kind": "conceptual-framework",
+      "location": "part1",
+      "rationale": "Introduces the engineering relationship and explains how to read it; accompanying prose develops the argument."
+    },
+    "assets/engineering-v.svg": {
+      "tier": "B",
+      "kind": "conceptual-framework",
+      "location": "part1",
+      "rationale": "Introduces the engineering relationship and explains how to read it; accompanying prose develops the argument."
+    },
+    "assets/engineering-traceability.svg": {
+      "tier": "B",
+      "kind": "conceptual-framework",
+      "location": "part1",
+      "rationale": "Introduces the engineering relationship and explains how to read it; accompanying prose develops the argument."
+    },
+    "verification-and-validation::Conformance and fitness for use": {
+      "tier": "C",
+      "kind": "comparison-table",
+      "location": "part1",
+      "rationale": "Compact examples distinguish conformance from fitness for intended use."
     }
   },
   "historical_tiers": {

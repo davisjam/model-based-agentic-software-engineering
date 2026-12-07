@@ -316,7 +316,8 @@
     "scope-conditions": "discussion",
     "mage-in-the-wild": "discussion",
     "conclusion": "conclusion",
-    "agentic-engineering-beyond-software": "discussion"
+    "agentic-engineering-beyond-software": "discussion",
+    "summary": "end-of-part-synthesis"
   },
   "chapter_advances": {
     "preface": [
@@ -484,6 +485,31 @@
     "what-the-evidence-supports": [
       "govern-the-environment",
       "seat-moves"
-    ]
+    ],
+    "engineering-a-product": [
+      "modeling-principle",
+      "alignment-principle"
+    ],
+    "requirements": [
+      "modeling-principle",
+      "alignment-principle"
+    ],
+    "specification": [
+      "modeling-principle",
+      "alignment-principle"
+    ],
+    "architecture-design-and-realization": [
+      "modeling-principle",
+      "alignment-principle"
+    ],
+    "verification-and-validation": [
+      "modeling-principle",
+      "alignment-principle"
+    ],
+    "traceability": [
+      "modeling-principle",
+      "alignment-principle"
+    ],
+    "summary": []
   }
 }

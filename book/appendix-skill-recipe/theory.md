@@ -32,7 +32,7 @@ Build a process-skill in three steps.
 - **Step 2 — Type the decisions within the process.** Some steps are mechanically determined and should be executed directly where practical. Others require bounded judgment that an agent can exercise given the right state and criteria. Still others require human judgment because responsibility, consequence, or missing evidence prevents delegation. Make those distinctions explicit rather than representing every step as undifferentiated prose.
 - **Step 3 — Package the procedure and its transitions.** Give the agent enough information to determine where it is in the process, which procedure applies, what evidence each step produces, and what state follows. Use executable operations for deterministic steps where practical; reserve instructions for choices that actually require reasoning.
 
-This construction mirrors the Execute / Delegate / Escalate distinction from [Engineering the Environment](4.4-engineering-the-environment.html). A process-skill does not turn every process into automation. It makes the process explicit enough that each part can be handled by the appropriate mechanism or reasoner.
+This construction mirrors the Execute / Delegate / Escalate distinction from [Engineering the Environment](5.4-engineering-the-environment.html). A process-skill does not turn every process into automation. It makes the process explicit enough that each part can be handled by the appropriate mechanism or reasoner.
 
 <!-- point: the-discriminator-is-which-asset-survives-improved-judgment | The discriminator: which asset survives if individual judgments improve. | terms: process-skill, mastery-skill -->
 

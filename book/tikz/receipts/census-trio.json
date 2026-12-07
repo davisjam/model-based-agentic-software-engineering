@@ -1,18 +1,24 @@
 {
   "source": "book/assets/census-trio.svg",
-  "claim": "Three views of the control machinery. A catalogue identifies controls; an interaction graph relates controls through shared resources and exposes potential conflicts; and a coverage view relates controls to independently identified engineering obligations. The same control identities appear across all three views. Coverage analysis can reveal obligations lacking adequate controls (coverage gaps) and controls lacking a current justification (candidate orphans).",
-  "topology": "Control machinery feeds all three views. Engineering obligations feed only coverage. In the interaction graph the squash rule and diff-size guard point to the same commit set. Coverage connects atomic delivery to A and bounded change scope to B. Neither unmatched example has an edge.",
+  "candidate": "book/tikz/figures/census-trio.tex",
+  "source_sha256": "446aed1376f5e9c027424f007ea5292c1465eac0150df3851f01934062b96559",
+  "candidate_sha256": "51e77d6c9beff00c6041a520602bc67186b4967dde929dcb4857cf9c49640f70",
+  "decision": "refined",
+  "revision_date": "2026-12-06",
+  "reviewed_visually": true,
+  "claim": "Coverage compares declared supporting links against independently identified requirements and obligations, leaving adequacy to evaluation.",
+  "topology": "Control machinery supplies the catalogue, interaction graph, and coverage view. Independently identified requirements and obligations also feed coverage. Declared links identify support to assess; they do not prove adequacy. The squash rule and diff-size guard share the commit set. Atomic delivery traces to the squash rule, bounded change scope to the diff-size guard. A cost ceiling lacks coverage, and a legacy export check lacks a recorded justification.",
   "required_terms": [
     "Control machinery",
-    "Controls · Resources",
-    "Engineering",
+    "Controls \u00b7 Resources",
+    "Requirements and",
     "obligations",
     "Catalogue",
     "What exists?",
     "Interaction graph",
     "What collides?",
     "Coverage",
-    "What is governed?",
+    "What has declared support?",
     "[A] Squash rule",
     "[B] Diff-size guard",
     "[C] Legacy export check",
@@ -21,419 +27,34 @@
     "Commit set",
     "[B] Diff-size guard",
     "Maximum diff size",
-    "Potentially incompatible obligations",
+    "Potentially",
+    "incompatible",
+    "obligations",
     "Atomic delivery",
+    "[A]",
     "Bounded change scope",
+    "[B]",
     "Cost ceiling",
+    "[C]",
     "Coverage gap",
-    "Candidate orphan"
+    "Candidate orphan",
+    "A link identifies support to assess; it does not prove adequacy."
   ],
-  "bw_encoding": "Gray headers identify the three views. Dashed outlines mark the unmatched cost ceiling and legacy export check.",
-  "redesign": "Compare the machinery with independently identified obligations to find missing coverage and controls needing justification. Shared access to a resource identifies potential interactions.",
-  "questions": [],
-  "alt": "Control machinery supplies the catalogue, interaction graph, and coverage view. Independently identified obligations also feed coverage. The squash rule and diff-size guard share the commit set. Atomic delivery traces to the squash rule, bounded change scope to the diff-size guard. A cost ceiling lacks coverage, and a legacy export check lacks a recorded justification.",
-  "qa": {
-    "page": 1,
+  "bw_encoding": "White nodes and black arrows; pale gray groups related models or the software case. The census preserves labeled gap/orphan distinctions. No print meaning depends on color.",
+  "alt": "Control machinery supplies the catalogue, interaction graph, and coverage view. Independently identified requirements and obligations also feed coverage. Declared links identify support to assess; they do not prove adequacy. The squash rule and diff-size guard share the commit set. Atomic delivery traces to the squash rule, bounded change scope to the diff-size guard. A cost ceiling lacks coverage, and a legacy export check lacks a recorded justification.",
+  "validation": {
+    "date": "2026-12-06",
+    "proof": "book/data/local-evidence/requirements-foundations-20261206/figures/proof.pdf",
+    "proof_sha256": "227db72a7139b542f47f62d7705c19986453138d303a7c3acfab81b301860147",
+    "page": 4,
     "width_bp": 449.972,
-    "height_bp": 221.975,
-    "proof_sha256": "47cca6abfa5072645858a6526fc6f30ce37950d9300bc582de7a17ec34c78960",
-    "minimum_prose_font_pt": 9,
+    "height_bp": 242.975,
+    "unapproved_compile_diagnostics": 0,
     "geometry_findings": 0,
-    "semantic_typography_checks": 24,
-    "unapproved_compile_diagnostics": 0
+    "semantic_typography_checks": 30,
+    "monochrome_pixels": true,
+    "status": "passed",
+    "visual_review": "Inspected both native and SVG rendered outputs; labels fit their boxes and connector paths are unobscured. Book-map appendix labels wrap within their boxes."
   },
-  "reference_image_sha256": "e4218c1a83acbb96ff63733c5819a212c70a6dd1c0cfa784b9b20efb959a3d97",
-  "layout_review": {
-    "source": "book/assets/census-trio.svg",
-    "candidate": "book/tikz/figures/census-trio.tex",
-    "source_sha256": "521379edf101d4bb368526a58582accce42c69b743449bf9facc32f0bed9ac2e",
-    "candidate_sha256": "6ffbda924706c73261c2e9d1f5df8c94df4f927dd866a635e0f667e9f4537b4b",
-    "decision": "refined",
-    "reviewed_visually": true,
-    "reason": "Compare the machinery with independently identified obligations to find missing coverage and controls needing justification. Shared access to a resource identifies potential interactions.",
-    "validation": {
-      "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 221.975,
-      "proof_sha256": "47cca6abfa5072645858a6526fc6f30ce37950d9300bc582de7a17ec34c78960",
-      "minimum_prose_font_pt": 9,
-      "geometry_findings": 0,
-      "semantic_typography_checks": 24,
-      "unapproved_compile_diagnostics": 0
-    },
-    "contracts": {
-      "peer_groups": [],
-      "terminal_exceptions": []
-    },
-    "visual_review": "Rendered SVG and native TikZ at book width. The three panels align, both inputs to coverage are distinct, and the shared-resource brace identifies potential incompatibility.",
-    "page_layout": {
-      "after_dimensions_bp": [
-        449.972,
-        221.975
-      ],
-      "after_font_sizes_pt": [
-        9,
-        10,
-        11
-      ],
-      "reviewed_visually": true,
-      "decision": "recomposed",
-      "reason": "Control machinery feeds all three views. Engineering obligations feed only coverage. In the interaction graph the squash rule and diff-size guard point to the same commit set. Coverage connects atomic delivery to A and bounded change scope to B. Neither unmatched example has an edge."
-    }
-  },
-  "typography_review": {
-    "source": "book/assets/census-trio.svg",
-    "candidate": "book/tikz/figures/census-trio.tex",
-    "source_sha256": "521379edf101d4bb368526a58582accce42c69b743449bf9facc32f0bed9ac2e",
-    "candidate_sha256": "6ffbda924706c73261c2e9d1f5df8c94df4f927dd866a635e0f667e9f4537b4b",
-    "decision": "refined",
-    "reviewed_visually": true,
-    "reason": "Compare the machinery with independently identified obligations to find missing coverage and controls needing justification. Shared access to a resource identifies potential interactions.",
-    "validation": {
-      "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 221.975,
-      "proof_sha256": "47cca6abfa5072645858a6526fc6f30ce37950d9300bc582de7a17ec34c78960",
-      "minimum_prose_font_pt": 9,
-      "geometry_findings": 0,
-      "semantic_typography_checks": 24,
-      "unapproved_compile_diagnostics": 0
-    },
-    "checks": [
-      {
-        "text": "Control machinery",
-        "bold": true,
-        "italic": false
-      },
-      {
-        "text": "Controls · Resources",
-        "bold": false,
-        "italic": true
-      },
-      {
-        "text": "Engineering",
-        "bold": true,
-        "italic": false
-      },
-      {
-        "text": "obligations",
-        "bold": true,
-        "italic": false
-      },
-      {
-        "text": "Catalogue",
-        "bold": true,
-        "italic": false
-      },
-      {
-        "text": "What exists?",
-        "bold": false,
-        "italic": true
-      },
-      {
-        "text": "Interaction graph",
-        "bold": true,
-        "italic": false
-      },
-      {
-        "text": "What collides?",
-        "bold": false,
-        "italic": true
-      },
-      {
-        "text": "Coverage",
-        "bold": true,
-        "italic": false
-      },
-      {
-        "text": "What is governed?",
-        "bold": false,
-        "italic": true
-      },
-      {
-        "text": "[A] Squash rule",
-        "bold": false,
-        "italic": false
-      },
-      {
-        "text": "[B] Diff-size guard",
-        "bold": false,
-        "italic": false
-      },
-      {
-        "text": "[C] Legacy export check",
-        "bold": false,
-        "italic": false
-      },
-      {
-        "text": "[A] Squash rule",
-        "bold": false,
-        "italic": false
-      },
-      {
-        "text": "One atomic commit",
-        "bold": false,
-        "italic": true
-      },
-      {
-        "text": "Commit set",
-        "bold": false,
-        "italic": false
-      },
-      {
-        "text": "[B] Diff-size guard",
-        "bold": false,
-        "italic": false
-      },
-      {
-        "text": "Maximum diff size",
-        "bold": false,
-        "italic": true
-      },
-      {
-        "text": "Potentially incompatible obligations",
-        "bold": false,
-        "italic": true
-      },
-      {
-        "text": "Atomic delivery",
-        "bold": false,
-        "italic": false
-      },
-      {
-        "text": "Bounded change scope",
-        "bold": false,
-        "italic": false
-      },
-      {
-        "text": "Cost ceiling",
-        "bold": false,
-        "italic": false
-      },
-      {
-        "text": "Coverage gap",
-        "bold": true,
-        "italic": false
-      },
-      {
-        "text": "Candidate orphan",
-        "bold": true,
-        "italic": false
-      }
-    ],
-    "evidence": [
-      {
-        "candidate_text": "Control machinery",
-        "candidate_style": "bold",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Controls · Resources",
-        "candidate_style": "italic",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Engineering",
-        "candidate_style": "bold",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "obligations",
-        "candidate_style": "bold",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Catalogue",
-        "candidate_style": "bold",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "What exists?",
-        "candidate_style": "italic",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Interaction graph",
-        "candidate_style": "bold",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "What collides?",
-        "candidate_style": "italic",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Coverage",
-        "candidate_style": "bold",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "What is governed?",
-        "candidate_style": "italic",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "[A] Squash rule",
-        "candidate_style": "regular",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "[B] Diff-size guard",
-        "candidate_style": "regular",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "[C] Legacy export check",
-        "candidate_style": "regular",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "[A] Squash rule",
-        "candidate_style": "regular",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "One atomic commit",
-        "candidate_style": "italic",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Commit set",
-        "candidate_style": "regular",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "[B] Diff-size guard",
-        "candidate_style": "regular",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Maximum diff size",
-        "candidate_style": "italic",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Potentially incompatible obligations",
-        "candidate_style": "italic",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Atomic delivery",
-        "candidate_style": "regular",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Bounded change scope",
-        "candidate_style": "regular",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Cost ceiling",
-        "candidate_style": "regular",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Coverage gap",
-        "candidate_style": "bold",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      },
-      {
-        "candidate_text": "Candidate orphan",
-        "candidate_style": "bold",
-        "semantic_role": "view label, control, obligation, resource, or diagnostic"
-      }
-    ]
-  },
-  "style_review": {
-    "source": "book/assets/census-trio.svg",
-    "candidate": "book/tikz/figures/census-trio.tex",
-    "source_sha256": "521379edf101d4bb368526a58582accce42c69b743449bf9facc32f0bed9ac2e",
-    "candidate_sha256": "6ffbda924706c73261c2e9d1f5df8c94df4f927dd866a635e0f667e9f4537b4b",
-    "decision": "refined",
-    "reviewed_visually": true,
-    "reason": "Compare the machinery with independently identified obligations to find missing coverage and controls needing justification. Shared access to a resource identifies potential interactions.",
-    "validation": {
-      "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 221.975,
-      "proof_sha256": "47cca6abfa5072645858a6526fc6f30ce37950d9300bc582de7a17ec34c78960",
-      "minimum_prose_font_pt": 9,
-      "geometry_findings": 0,
-      "semantic_typography_checks": 24,
-      "unapproved_compile_diagnostics": 0
-    },
-    "receipt": "book/tikz/receipts/census-trio.json",
-    "status": "reviewed",
-    "guidelines": "book/tikz/README.md#publisher-grayscale-drawing-guidelines",
-    "guidelines_sha256": "b550647e84038a0dec6c6143e732b0bf52b2c7dfa7a46ce352e8be48ecb4ba48",
-    "fill": "Gray headers identify the three views. Dashed outlines mark the unmatched cost ceiling and legacy export check.",
-    "bold": "Inputs, view names, coverage IDs and diagnostic labels are bold.",
-    "routing": "Control machinery feeds all three views. Engineering obligations feed only coverage. In the interaction graph the squash rule and diff-size guard point to the same commit set. Coverage connects atomic delivery to A and bounded change scope to B. Neither unmatched example has an edge.",
-    "shape": "Rounded input, view, and item boxes.",
-    "visual_review": "Rendered SVG and native TikZ at book width. The three panels align, both inputs to coverage are distinct, and the shared-resource brace identifies potential incompatibility.",
-    "book_references": [],
-    "routing_exceptions": "None."
-  },
-  "fidelity_review": {
-    "source": "book/assets/census-trio.svg",
-    "candidate": "book/tikz/figures/census-trio.tex",
-    "source_sha256": "521379edf101d4bb368526a58582accce42c69b743449bf9facc32f0bed9ac2e",
-    "candidate_sha256": "6ffbda924706c73261c2e9d1f5df8c94df4f927dd866a635e0f667e9f4537b4b",
-    "decision": "refined",
-    "reviewed_visually": true,
-    "reason": "Compare the machinery with independently identified obligations to find missing coverage and controls needing justification. Shared access to a resource identifies potential interactions.",
-    "validation": {
-      "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 221.975,
-      "proof_sha256": "47cca6abfa5072645858a6526fc6f30ce37950d9300bc582de7a17ec34c78960",
-      "minimum_prose_font_pt": 9,
-      "geometry_findings": 0,
-      "semantic_typography_checks": 24,
-      "unapproved_compile_diagnostics": 0
-    },
-    "checks": {
-      "links_and_groups": "Control machinery feeds all three views. Engineering obligations feed only coverage. In the interaction graph the squash rule and diff-size guard point to the same commit set. Coverage connects atomic delivery to A and bounded change scope to B. Neither unmatched example has an edge.",
-      "annotation_placement": "The brace labels potential incompatibility. Diagnostic labels sit below independent dashed boxes.",
-      "line_breaks": "The obligations input and brace annotation wrap inside their allotted widths.",
-      "icons_and_symbols": "A, B and C identify controls across panels."
-    },
-    "font_qa": {
-      "rendered_prose_sizes_tex_pt": [
-        9,
-        10,
-        11
-      ],
-      "minimum": 9,
-      "final_size_no_scaling": true
-    },
-    "geometry_findings": [],
-    "compiler_diagnostics": [],
-    "width_bp": 449.972,
-    "height_bp": 221.975,
-    "monochrome": true,
-    "review": "Rendered SVG and native TikZ at book width. The three panels align, both inputs to coverage are distinct, and the shared-resource brace identifies potential incompatibility."
-  },
-  "grayscale_review": {
-    "source": "book/assets/census-trio.svg",
-    "candidate": "book/tikz/figures/census-trio.tex",
-    "source_sha256": "521379edf101d4bb368526a58582accce42c69b743449bf9facc32f0bed9ac2e",
-    "candidate_sha256": "6ffbda924706c73261c2e9d1f5df8c94df4f927dd866a635e0f667e9f4537b4b",
-    "decision": "refined",
-    "reviewed_visually": true,
-    "reason": "Compare the machinery with independently identified obligations to find missing coverage and controls needing justification. Shared access to a resource identifies potential interactions.",
-    "validation": {
-      "page": 1,
-      "width_bp": 449.972,
-      "height_bp": 221.975,
-      "proof_sha256": "47cca6abfa5072645858a6526fc6f30ce37950d9300bc582de7a17ec34c78960",
-      "minimum_prose_font_pt": 9,
-      "geometry_findings": 0,
-      "semantic_typography_checks": 24,
-      "unapproved_compile_diagnostics": 0
-    },
-    "receipt": "book/tikz/receipts/census-trio.json",
-    "reviewed": true,
-    "rationale": "Gray headers identify the three views. Dashed outlines mark the unmatched cost ceiling and legacy export check."
-  }
+  "previous_receipt_archive": "book/data/local-evidence/requirements-foundations-20261206/figures/before/census-trio.json"
 }

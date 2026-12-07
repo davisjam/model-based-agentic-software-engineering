@@ -21,7 +21,7 @@ This glossary groups the book’s vocabulary under Engineering, Software Agents,
 
 \textbf{Engineering judgment.} The use of technical knowledge, evidence, and experience to decide what matters in an engineering situation and what action is justified. It includes choosing appropriate models and assumptions, assessing whether evidence is sufficient, and weighing the consequences for people affected by the system~\citep{petroski1994judgment, swenson2025judgment}. Competence in making these decisions, together with accountability for their consequences, helps justify society entrusting engineers with authority over consequential systems~\citep{engineeringcouncil2026ethics}.
 
-\textbf{Engineering obligation.} A requirement or engineering decision that the responsible engineering authority has determined a system or its development must satisfy. Obligations may arise externally---from users, regulations, standards, contracts, or operating environments---or internally, from decisions about architecture, behavior, quality, or process. An obligation is evaluable when the environment can obtain evidence about whether it holds. It is enforceable when that evidence can be connected to a mechanism that prevents or refuses violations within a declared scope. Enforcement is the application of that mechanism.
+\textbf{Engineering obligation.} A condition the product or engineering work must satisfy. Requirements establish obligations; specification, architecture, design, and professional practice can establish further obligations through which they are discharged. Obligations may arise externally---from users, regulations, standards, contracts, or operating environments---or internally, from decisions about architecture, behavior, quality, or process. An obligation is evaluable when the environment can obtain evidence about whether it holds. It is enforceable when that evidence can be connected to a mechanism that prevents or refuses violations within a declared scope. Enforcement is the application of that mechanism.
 
 \textbf{Model.} A purposeful simplification of a system that preserves what matters for a particular engineering question. By leaving other details out, a model makes the relevant properties easier to understand and reason about than the system itself.
 
@@ -33,7 +33,21 @@ This glossary groups the book’s vocabulary under Engineering, Software Agents,
 
 \textbf{Tolerance and degree of freedom.} Engineering obligations need not determine a single acceptable implementation. Tolerances describe the bounds of acceptable variation; degrees of freedom describe the choices remaining within those bounds. Note that an unmodeled choice may not truly be free. If some alternatives would violate an unwritten engineering obligation, the choice remains constrained even if the model does not express that constraint.
 
-\textbf{Traceability.} Explicit, machine-readable links from model elements to the artifacts, evidence, obligations, or other model elements they represent, constrain, or correspond to. A link can remain intact while its meaning has gone stale: a test may still carry a requirement's identifier after it has stopped testing that requirement.
+\textbf{Traceability.} The ability to follow explicit relationships among requirements, engineering decisions and representations, realizations, and evidence, including their origins and revisions. Relationships may be maintained manually or through machine-readable links. A link can remain intact while its meaning has gone stale: a test may still carry a requirement's identifier after it has stopped testing that requirement.
+
+\textbf{Requirement.} An obligation applicable to an engineering effort because it has been accepted as a commitment or imposed by an authority or circumstance the effort must respect. A candidate requirement is an obligation under consideration.
+
+\textbf{Consequential.} A distinction is consequential to an engineering effort if it can materially affect satisfaction of an applicable requirement.
+
+\textbf{Property and quality attribute.} A property is a characteristic or condition of a system, its environment, or their behavior that can be stated and evaluated. A quality attribute is a dimension of suitability, such as performance, reliability, security, or maintainability, along which requirements can be expressed.
+
+\textbf{Specification.} A statement of obligations the product must satisfy under stated conditions. An environmental assumption states a condition taken to hold outside the product when reasoning about those obligations.
+
+\textbf{Architecture, design, and realization.} Architecture is a system's consequential organization: its major parts, their responsibilities and interfaces, and the rules governing their interactions. Design chooses mechanisms by which a part fulfills its responsibility. Realization constructs an artifact embodying these decisions.
+
+\textbf{Verification and validation.} Verification establishes whether an artifact satisfies specified requirements or obligations. Validation establishes whether it is fit for its intended use in its intended environment.
+
+\textbf{Evidence, assurance, and acceptance.} Evidence supplies grounds for assessing a claim. Assurance is justified confidence in specified claims. Acceptance is a judgment that the available evidence and residual uncertainty justify proceeding with a product or change.
 
 \section{Software Agents}\label{heading:software-agents}
 

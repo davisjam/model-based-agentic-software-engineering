@@ -1,4 +1,4 @@
-"""LINT `factory-vocab` — hold the DETERMINISTIC part of Chapter 5's factory vocabulary.
+"""LINT `factory-vocab` — hold the DETERMINISTIC part of Chapter 6's factory vocabulary.
 
 The vocabulary was REDUCED to a four-term core — fabricator, model, tool, control — inside the factory, and
 taught by one formulation: `Fabricators build the product from models, using tools, subject to controls.`
@@ -32,7 +32,7 @@ WHAT IS MECHANIZABLE, and is checked:
   1. RETIRED TERMS INSIDE THEIR BANNED SCOPE — `engineering apparatus` (plus the bare `apparatus` it hides
      behind, minus the `support apparatus` measurement licence) and `engineering capital`, each scoped to
      the globs the model declares. The scope is the load-bearing field: `engineering capital` is banned in
-     Chapter 5 ONLY. It is live and DEFINED elsewhere in the book — 52 uses across parts 3, 4, 6, 7 and the
+     Chapter 6 ONLY. It is live and DEFINED elsewhere in the book — 52 uses across parts 3, 4, 6, 7 and the
      conclusion — a known and accepted asymmetry the author ruled a later problem. Bare `capital` is NOT
      banned anywhere: ordinary economic prose stays, the defined term goes.
   2. THE FORMULATION IS PRESENT — a POSITIVE check, unusual for a lint and the reason it earns its keep
@@ -58,12 +58,12 @@ continue onto the next, and a multi-word phrase is routinely written across a li
 `book/findprose.py` exists to prevent). This lint therefore joins each hard-wrapped block, matches on the
 joined text, and maps the hit back to the line where the phrase starts.
 
-SCOPE — the numbered Chapter 5 files (`book/part5/*.md`). Deliberately excluded, each for a reason:
+SCOPE — the numbered Chapter 6 files (`book/part6/*.md`). Deliberately excluded, each for a reason:
   * The software-factory section's HISTORICAL-MANUFACTURING PREAMBLE (everything before that file's first
     `##` heading) — literal physical machinery is the CORRECT word there (Wilkinson's boring machinery,
     mechanization, machine tools). The author: "Leave all of this alone." Scoped STRUCTURALLY (before the
     first `##`) rather than by line number so it survives a reflow.
-  * The rest of the book — the retired terms' `banned_in` globs decide, and today they name Chapter 5 only.
+  * The rest of the book — the retired terms' `banned_in` globs decide, and today they name Chapter 6 only.
     Widening them is a separate editorial decision, taken in the model rather than in code.
   * Figure SVGs under `book/assets/` — hand-authored node labels with their own established vocabulary,
     governed by the figure lints; a label change is a figure edit.
@@ -100,12 +100,12 @@ import factory_vocabulary_model as fvm  # noqa: E402 — the vocabulary SSOT thi
 
 BOOK = _HERE.parent / "book"
 
-#: The scanned scope — the numbered Chapter 5 files. The retired terms' `banned_in` globs narrow it further.
-_SCAN_GLOBS = ("part5/*.md",)
+#: The scanned scope — the numbered Chapter 6 files. The retired terms' `banned_in` globs narrow it further.
+_SCAN_GLOBS = ("part6/*.md",)
 
 #: Files whose HISTORICAL-MANUFACTURING PREAMBLE (everything before the first `## ` heading) is excluded:
 #: literal machinery is correct there. Structural, so a reflow cannot shift the boundary.
-_PREAMBLE_EXCLUDED = ("5.1-software-factory.md",)
+_PREAMBLE_EXCLUDED = ("6.1-software-factory.md",)
 
 #: How far from a `stock` occurrence an accumulation word may sit and still license it — roughly a
 #: sentence of joined text on either side. Matching mechanics, not vocabulary: the accumulation WORDS are
@@ -258,9 +258,9 @@ def _formulation_findings(model: "fvm.FactoryVocabularyModel") -> "list[str]":
         return out
     pat = _phrase_re(model.formulation.rstrip("."), plural=False)
     for name in model.formulation_scope:
-        path = BOOK / "part5" / name
+        path = BOOK / "part6" / name
         if not path.is_file():
-            out.append(f"book/part5/{name}: FORMULATION SCOPE names a file that does not exist")
+            out.append(f"book/part6/{name}: FORMULATION SCOPE names a file that does not exist")
             continue
         joined = " ".join(b.text for b in _iter_blocks(path, skip_preamble=False))
         if not pat.search(joined):
@@ -331,7 +331,7 @@ def foreshadow_findings(model: "fvm.FactoryVocabularyModel | None" = None) -> "l
 
     def present(probes: "list[str]", names: "list[str]") -> bool:
         for name in names:
-            path = BOOK / "part5" / name
+            path = BOOK / "part6" / name
             if not path.is_file():
                 continue
             joined = " ".join(b.text for b in _iter_blocks(path, skip_preamble=False)).lower()
@@ -396,14 +396,14 @@ def gap_report(model: "fvm.FactoryVocabularyModel | None" = None) -> "tuple[list
     if model is None:
         model = fvm.derive_model()
     fs = findings(model)
-    hit = re.compile(r"^book/part5/([^:]+):(\d+):")
+    hit = re.compile(r"^book/part6/([^:]+):(\d+):")
     placed = [(m.group(1), int(m.group(2))) for m in (hit.match(f) for f in fs) if m]
 
     named_rows: "list[str]" = []
     covered: "set[tuple[str, int]]" = set()
     word = _residual_re(model)
     for s in model.author_named_sections:
-        path = BOOK / "part5" / s.file
+        path = BOOK / "part6" / s.file
         lo, hi = _heading_span(path, s.heading)
         if hi < lo:
             named_rows.append(f"{s.id} ({s.file}) — heading {s.heading!r} NOT FOUND; the section was "
@@ -425,14 +425,14 @@ def gap_report(model: "fvm.FactoryVocabularyModel | None" = None) -> "tuple[list
 
 
 #: The rest of the narrative body, scanned ONLY for the out-of-scope report below — never for findings.
-_OUT_OF_SCOPE_GLOBS = ("part1/*.md", "part2/*.md", "part3/*.md", "part4/*.md", "part6/*.md",
-                       "part7/*.md", "conclusion/*.md")
+_OUT_OF_SCOPE_GLOBS = ("part1/*.md", "part2/*.md", "part3/*.md", "part4/*.md", "part5/*.md",
+                       "part7/*.md", "part8/*.md", "conclusion/*.md")
 
 
 def out_of_scope_candidates(model: "fvm.FactoryVocabularyModel | None" = None) -> "list[str]":
     """Retired-term COMPOUNDS outside the banned scope, counted per file. Reported, never findings: the
-    reduction is Chapter 5's decision, and `engineering capital` is DEFINED outside it — the author ruled
-    the other chapters a later problem, to be settled after Chapter 5's metaphor is constrained. This is the
+    reduction is Chapter 6's decision, and `engineering capital` is DEFINED outside it — the author ruled
+    the other chapters a later problem, to be settled after Chapter 6's metaphor is constrained. This is the
     other half of the two-way gap, on the SCOPE axis rather than the site axis, and it is the accounting a
     decision to widen `banned_in` would need."""
     if model is None:
@@ -490,7 +490,7 @@ def render_worklist(model: "fvm.FactoryVocabularyModel | None" = None) -> str:
         "",
         "# Factory-vocabulary prose worklist",
         "",
-        "The deterministic findings of `factory-vocab` over `book/part5/`, plus the parts of the "
+        "The deterministic findings of `factory-vocab` over `book/part6/`, plus the parts of the "
         "vocabulary decision the lint cannot check. The lint is AUDIT-ONLY: these findings are the "
         "worklist, not a red gate.",
         "",
@@ -518,7 +518,7 @@ def render_worklist(model: "fvm.FactoryVocabularyModel | None" = None) -> str:
         "",
         "## Retired terms — the inverted half of the decision",
         "",
-        "These words LEFT Chapter 5. The lint's polarity now runs this way: it finds them, where an earlier "
+        "These words LEFT Chapter 6. The lint's polarity now runs this way: it finds them, where an earlier "
         "version steered prose toward one of them.",
         "",
         fvm.render_retired_md(model),
@@ -587,8 +587,8 @@ def render_worklist(model: "fvm.FactoryVocabularyModel | None" = None) -> str:
         "",
         "The retired terms elsewhere in the book. NOT findings, and the asymmetry is DELIBERATE: "
         "`engineering capital` is defined in the governance-conversion section and carried by the theory "
-        "and practice chapters, so it is live on both sides of a Chapter 5 that no longer uses it. The "
-        "author ruled the other chapters a later problem, to be settled once Chapter 5's metaphor is "
+        "and practice chapters, so it is live on both sides of a Chapter 6 that no longer uses it. The "
+        "author ruled the other chapters a later problem, to be settled once Chapter 6's metaphor is "
         "constrained. Listed so widening `banned_in` is a deliberate call with the cost visible.",
         "",
     ]
@@ -658,7 +658,7 @@ def main(argv: "list[str] | None" = None) -> int:
         return 0
 
     fs = findings(model)
-    print(f"== factory-vocab — Chapter 5 factory vocabulary over {', '.join(_SCAN_GLOBS)} [AUDIT-ONLY "
+    print(f"== factory-vocab — Chapter 6 factory vocabulary over {', '.join(_SCAN_GLOBS)} [AUDIT-ONLY "
           f"(prints, exits 0)] ==")
     if not fs:
         print(f"  clean — {len(model.retired_terms)} retired term(s) absent from their banned scope, the "

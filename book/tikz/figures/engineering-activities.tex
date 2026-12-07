@@ -1,0 +1,23 @@
+% Teaching question: What work constitutes engineering a product?
+% Source: Handbook Process; new composition, monochrome.
+\begin{tikzpicture}[y=1.25cm,font=\fontsize{10}{12}\selectfont,>=Stealth,
+stage/.style={draw,rounded corners=2pt,minimum width=3.6cm,minimum height=.52cm,fill=white},
+question/.style={anchor=west,font=\fontsize{9}{11}\selectfont},
+edge/.style={-Stealth,line width=.55pt}]
+\foreach \name/\label/\y in {purpose/Purpose and needs/0,requirements/Requirements/-.82,specification/Specification/-1.64,architecture/Architecture/-2.46,design/Design/-3.28,realization/Realization/-4.1,evaluation/Evaluation/-4.92,use/Product in use/-5.74}
+  {\node[stage] (\name) at (0,\y) {\label};}
+\foreach \a/\b in {purpose/requirements,requirements/specification,specification/architecture,architecture/design,design/realization,realization/evaluation,evaluation/use}
+  {\draw[edge] (\a)--(\b);}
+\node[question] at (2.25,0) {What should the product accomplish?};
+\node[question] at (2.25,-.82) {Which obligations apply?};
+\node[question] at (2.25,-1.64) {What must the product guarantee?};
+\node[question] at (2.25,-2.46) {How should its parts be organized?};
+\node[question] at (2.25,-3.28) {How should those parts work?};
+\node[question] at (2.25,-4.1) {Embody the decisions};
+\node[question] at (2.25,-4.92) {Assess decisions and products};
+\node[question] at (2.25,-5.74) {Observe outcomes and operating conditions};
+\draw[edge] (use.west)--(-2.5,-5.74)--(-2.5,0)--(purpose.west);
+\node[rotate=90,fill=white,font=\fontsize{9}{11}\selectfont] at (-2.5,-2.87) {Discoveries reopen decisions};
+\draw[densely dashed] (evaluation.west)--(-1.97,-4.92)--(-1.97,-.82);
+\node[anchor=west,font=\itshape\fontsize{9}{11}\selectfont] at (-1.8,-6.5) {Evaluation accompanies the work throughout.};
+\end{tikzpicture}

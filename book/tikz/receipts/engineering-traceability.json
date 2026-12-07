@@ -1,0 +1,39 @@
+{
+  "source": "book/assets/engineering-traceability.svg",
+  "candidate": "book/tikz/figures/engineering-traceability.tex",
+  "source_sha256": "c70e08380ace0ba997a0bce19b2b1aea0e6e00ed5128cee2308e1c154aaf84ad",
+  "candidate_sha256": "28ffbf38fc3cb6c222eb44e4948f42e6a0ff60ca7db272fed3199baf32499f03",
+  "decision": "new",
+  "reviewed_visually": true,
+  "reason": "Original conceptual trace graph separates requirements-facing and realization-facing relationships and shows a missing realization link. Evidence supports claims directly about a model or requirement, not solely through implementation. No claim about current DocAble coverage.",
+  "validation": {
+    "date": "2026-12-06",
+    "status": "passed",
+    "proof": "book/_design/drafts/engineering-foundations-20261206/new-chapter/figures/four-figures-reviewed.pdf",
+    "proof_sha256": "c9c9b07b9b2a19a1a83cba0f4df98697e8ec8656efb978dd6cd5dd8e474f8ca8",
+    "page": 4,
+    "width_bp": 389.988,
+    "height_bp": 244.557,
+    "minimum_prose_font_pt": 8.97,
+    "geometry_findings": 0,
+    "monochrome_pixels": true,
+    "reviewed_visually": true,
+    "scope": "Standalone four-figure native proof; final whole-book placement is a separate integration check.",
+    "typography_findings": 0,
+    "semantic_typography_checks": 5
+  },
+  "revision_date": "2026-12-06",
+  "claim": "Original conceptual trace graph separates requirements-facing and realization-facing relationships and shows a missing realization link. Evidence supports claims directly about a model or requirement, not solely through implementation. No claim about current DocAble coverage.",
+  "topology": "Requirements A and B derive from needs and external obligations and are addressed by internal models X and Y. X links to realization elements; Y has a dashed realization link marked as a question. Evidence connects directly to claims about X and requirement B as well as to realization elements. Requirements-facing and realization-facing relationships are marked separately.",
+  "alt": "Requirements A and B derive from needs and external obligations and are addressed by internal models X and Y. X links to realization elements; Y has a dashed realization link marked as a question. Evidence connects directly to claims about X and requirement B as well as to realization elements. Requirements-facing and realization-facing relationships are marked separately.",
+  "required_terms": [
+    "Requirement A",
+    "Internal model X",
+    "Evidence",
+    "realization link?",
+    "Requirements-facing relationships"
+  ],
+  "bw_encoding": "Black connectors and outlines, white backgrounds; dashed edges distinguish correspondence or an unresolved link. Meaning never depends on color.",
+  "questions": [],
+  "review_scope": "Four native figures rendered and visually reviewed; local geometry audit has zero findings and semantic typography checks pass. Final whole-book placement remains parent integration check."
+}

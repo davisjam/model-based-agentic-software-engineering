@@ -40330,3 +40330,737 @@ The appropriate degree of specification depends on the work. Some transformation
 ```latex
 A record can preserve information without changing what later engineers or agents can accomplish. An engineering asset becomes capital when its reuse provides capability, reduces cost, or controls risk. Governance conversion is the intervention; reusable engineering structure is what it produces. Whether that structure provides productive value is a question for subsequent work. An unsuccessful conversion remains a governance conversion, and its failure to produce useful engineering capital is evidence relevant to P3. A useful record can certainly do that; its format does not decide the question. When a model, validator, or procedure preserves the relevant distinction, its benefit need not depend on the continued presence of the engineer who supplied the original judgment. Later work can use the result without reconstructing all the reasoning that produced it.
 ```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.5-preface.tex:14
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 14–22; removed 2026-12-06. Move the working conception and its developed explanation to the new Engineering chapter.
+
+```latex
+This is a book about engineering: what engineering becomes when
+reasoning capacity is abundant. Engineering is the discipline of
+exercising informed control over consequential systems and accepting
+responsibility for their outcomes. Engineers need not personally perform
+every act required to realize a system. They must understand and direct
+the work, evaluate evidence for the properties that matter, and
+intervene when necessary. They remain answerable for the consequential
+decisions made under their authority.
+
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.5-preface.tex:49
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 49–49; removed 2026-12-06. Make the requirements-facing activity explicit.
+
+```latex
+\textbf{Model consequential knowledge.} Choose the engineering
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.5-preface.tex:78
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 78–84; removed 2026-12-06. Move classical foundations and the Apple example into Engineering; retain the economic argument here.
+
+```latex
+Conventional engineering has long separated the engineering of an
+artifact from its physical realization. The familiar inscription ``\textit{Designed by Apple in California, Made in China}'' is an everyday example: the people who
+establish a product's architecture, requirements, and tolerances need
+not be the people---or machines---that realize it. Drawings,
+specifications, and other representations preserve consequential
+decisions across that separation.
+
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex:12
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 12–12; removed 2026-12-06. The new foundations are the reader entry point.
+
+```latex
+then proceed directly to \magevalue{chapter:problem}.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex:16
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 16–16; removed 2026-12-06. Orient the reader before the disruption.
+
+```latex
+The book asks how we can safely grant autonomy to commodity intelligence. \magevalue{chapter:problem} frames the engineering problem.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex:32
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 32–32; removed 2026-12-06. Include foundations on conceptual route.
+
+```latex
+\textbf{The theory:} Preface → \magevalue{chapter:problem}
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex:33
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 33–33; removed 2026-12-06. Cross-disciplinary foundations route.
+
+```latex
+\textbf{Coming from another discipline?} Preface → \magevalue{chapter:problem}
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex:25
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 25–25; removed 2026-12-06. Provide an appropriate route for experienced and new engineers.
+
+```latex
+Readers can also take shorter routes:
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part1/00-part-intro.tex:5
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 5–6; removed 2026-12-06. Replace repeated industrial framing with a direct transition from the discipline to its disruption.
+
+```latex
+When a constraint moves, engineering reorganizes~\citep{amdahl1967,goldratt1984}. Steam engines made mechanical power widely available, shifting engineering effort toward designing machinery that could harness and transmit that power. Mechanized factories made production faster and cheaper, shifting engineering effort toward designing products for manufacture and organizing the machinery and processes that produced them. Coding agents are now reducing the cost of software implementation. I argue that their capabilities warrant a similar reorganization of engineering work. Engineers can delegate more implementation decisions while retaining responsibility for the resulting systems. The challenge is to exercise informed control without inspecting or directing every implementation decision.
+
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part1/1.2-the-engineering-object.tex:11
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 11–11; removed 2026-12-06. Foundational definitions now precede this agent-specific application.
+
+```latex
+\section{Consequential Choices and Degrees of Freedom}
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part1/1.2-the-engineering-object.tex:17
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 17–18; removed 2026-12-06. Consolidate generic freedom explanation into foundations; retain the specific authority problem raised by agents.
+
+```latex
+When implementation is delegated, engineers must decide which choices to make and which to leave open. A function could be implemented in ten lines or ten thousand. A service could be built as a monolith or decomposed into microservices. Different algorithms, data structures, and architectures might all satisfy the same requirements. Some choices are better than others, but engineers need not make every choice in advance. They can specify the properties that matter and leave other decisions to the intelligence performing the work. Which choices can safely remain open is itself an engineering decision.
+
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part1/1.2-the-engineering-object.tex:21
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 21–25; removed 2026-12-06. Move the persistent-storage and unmodeled-versus-free example to Engineering.
+
+```latex
+The same distinction applies at larger scales. Suppose a service needs persistent storage. If either a relational or nonrelational database can satisfy every property that matters, choosing between them may simply be a degree of freedom left to implementation. But if the system requires transactions across related records, a particular consistency model, or another property that distinguishes the alternatives, the choice becomes consequential. MAGE does not supply the database theory needed to make that judgment. It asks that the consequential property be represented---and, where necessary, enforced---rather than relying on each implementing agent to rediscover why the choice mattered.
+
+Notice the distinction between unmodeled and free. A choice is unmodeled when the engineering representations do not state it; it is free only when engineers permit the alternatives. Suppose the model says nothing about which database to use. If either database really can satisfy every consequential property, the omission represents a genuine degree of freedom. But if one alternative would violate a security, consistency, or performance obligation, the choice was never free. The engineering model simply failed to make the relevant obligation explicit.
+
+
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part1/1.2-the-engineering-object.tex:27
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 27–27; removed 2026-12-06. Make requirements and validation evidence part of the environment.
+
+```latex
+An engineering environment includes the representations, tools, processes, permissions, evidence, and mechanisms surrounding the agents’ work.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part1/1.2-the-engineering-object.tex:61
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 61–61; removed 2026-12-06. Apply the foundations to failure diagnosis without inventing a new taxonomy.
+
+```latex
+Were important properties missing? Did an instruction leave a decision open that should have been settled? Could the checks detect the error?
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/00-part-intro.tex:47
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 47–47; removed 2026-12-06. Ground the fourth modeling question in requirements; quality attributes remain part of the answer.
+
+```latex
+\textbf{Quality attribute} --- What engineering concern does that property serve?
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.1-context-is-the-first-modeling-problem.tex:56
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 56–56; removed 2026-12-06. Explain the distinct analytical purpose and requirements-facing justification of a model.
+
+```latex
+\section{Purposeful Reduction and Engineering Freedom}
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.1-context-is-the-first-modeling-problem.tex:87
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 87–98; removed 2026-12-06. Move general definitions and acceptable-realization-space figure into Engineering.
+
+```latex
+A model is not the system it represents. An engineering model can specify what a system must accomplish without prescribing every detail of its implementation. Engineering obligations constrain the set of acceptable implementations. A \textbf{tolerance} specifies variation in a resulting property that the engineer will accept. A \textbf{degree of freedom} is a choice the implementer can make while satisfying those obligations. For example, a service may have to respond within 200 milliseconds. That timing tolerance constrains the result, but does not prescribe the algorithm, data structures, or internal organization used to achieve it. Those implementation choices remain open insofar as they satisfy the timing requirement and the system’s other obligations.
+
+Suppose a list of up to 1,000 names must be returned in alphabetical order within 200 milliseconds. \autoref{realization-space} represents the possible implementations and the two obligations they must satisfy. Only implementations within the overlap satisfy both obligations. The 200-millisecond tolerance bounds response time; the choice among sorting algorithms that meet both requirements is a degree of freedom.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/realization-space-2a3916a20a.pdf}
+\caption{\emph{Requirements bound the acceptable implementation space.} Each dot represents a possible implementation for lists of up to 1,000 names. Alphabetical ordering defines the left region, and the 200-millisecond response-time tolerance defines the right. Their intersection contains multiple acceptable implementations, leaving degrees of freedom such as the choice of algorithm.}
+\label{realization-space}
+\end{figure}
+
+
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.1-context-is-the-first-modeling-problem.tex:110
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 110–112; removed 2026-12-06. Apply the earlier distinction rather than reteach its three cases.
+
+```latex
+As you model a system, you may make the unpleasant discovery that you are not perfect. A choice omitted from a model is not necessarily a genuine degree of freedom. If an implementation would cause you to say, ``\textbf{\emph{NOT THAT!}}'', you have discovered a consequential boundary that the model left implicit. Uncertainty is different again. A degree of freedom permits a choice among alternatives known to be acceptable; an unresolved question means we do not yet know which alternatives are acceptable. We can record what is known, investigate the uncertain cases, and revise the model when new evidence reveals a distinction we had not thought to specify.
+
+
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.1-from-engineering-models-to-enforcement.tex:9
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 9–9; removed 2026-12-06. Keep the chapter transition consistent with Modeling’s revised fourth question.
+
+```latex
+which quality attribute that property concerns
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.1-from-engineering-models-to-enforcement.tex:22
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 22–22; removed 2026-12-06. Connect governance to evidence obligations at both product and process levels.
+
+```latex
+The environment must be able to enforce both.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.1-from-engineering-models-to-enforcement.tex:38
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 38–38; removed 2026-12-06. Distinguish local admission policy from engineering acceptance.
+
+```latex
+\item \textbf{Acceptance.} May the implementation proceed, given the applicable obligations, evidence, and authorization?
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.1-from-engineering-models-to-enforcement.tex:44
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 44–44; removed 2026-12-06. Bound the existing figure without adding a lifecycle diagram.
+
+```latex
+Evidence for one relation does not establish the others.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.1-from-engineering-models-to-enforcement.tex:97
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 97–108; removed 2026-12-06. Move the general Assurance Cases inset to Engineering; retain the specific implication for MAGE.
+
+```latex
+\begin{bookbox}{inset}{Assurance Cases}
+\label{inset-assurance-cases}
+In safety-critical engineering, an assurance case makes explicit why a system should be trusted. It connects claims about the system to supporting evidence through an argument explaining why that evidence supports the claims~\citep{iso15026-2-2022,kelly2004gsn}. Knowing which tests correspond to a requirement does not establish that those tests adequately verify it; an assurance case must explain why the evidence is sufficient for the claim.
+
+Suppose DocAble claims to preserve document content during accessibility remediation. Comparing the text before and after processing provides some evidence, but is it sufficient? Text extraction might miss content in images, equations, or annotations. An assurance argument would identify these limitations, explain which additional checks address them, and state what remains unverified. Passing every available test does not establish a claim broader than those tests support.
+
+Assurance cases help engineers justify why a system should be trusted. MAGE helps establish and preserve selected properties on which that justification depends.
+
+If you work under a safety standard such as IEC 61508 or DO-178C, MAGE can complement your existing assurance process~\citep{iec61508-1-2010,rtca-do178c-2011}. The claims and arguments in an assurance case can guide what you model, what you check, and what evidence you retain. Agents can help produce and maintain that evidence as the system evolves.
+\end{bookbox}
+
+
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.1-from-engineering-models-to-enforcement.tex:103
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 103–105; removed 2026-12-06. Retain the mechanism-facing development without reintroducing general traceability.
+
+```latex
+Having established an obligation and decided what evidence would be adequate, how do we obtain that evidence from a changing implementation? Requirements traceability connects requirements to relevant design elements, implementation, tests, and other evidence~\citep{estefan2008mbse}. These connections help engineers find the evidence needed to evaluate an implementation and identify what must be reconsidered when the system changes.
+
+
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.3-structural.tex:82
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 82–82; removed 2026-12-06. Connect the worked model to its originating requirement, retaining useful quality concerns.
+
+```latex
+\textbf{Quality attribute} --- architectural integrity and modifiability.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.3-structural.tex:139
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 139–139; removed 2026-12-06. Connect the worked model to its originating requirement, retaining useful quality concerns.
+
+```latex
+\textbf{Quality attribute} --- analyzability, modifiability, and architectural integrity.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.4-behavioral.tex:110
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 110–110; removed 2026-12-06. Connect the worked model to its originating requirement, retaining useful quality concerns.
+
+```latex
+\textbf{Quality attribute} --- data integrity; crash-safety.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.4-behavioral.tex:193
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 193–193; removed 2026-12-06. Connect the worked model to its originating requirement, retaining useful quality concerns.
+
+```latex
+\textbf{Quality attribute} --- correctness under concurrency; crash-safety.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.5-decision.tex:126
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 126–126; removed 2026-12-06. Connect the worked model to its originating requirement, retaining useful quality concerns.
+
+```latex
+\textbf{Quality attribute} --- least privilege; architectural integrity; security.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.5-decision.tex:211
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 211–211; removed 2026-12-06. Connect the worked model to its originating requirement, retaining useful quality concerns.
+
+```latex
+\textbf{Quality attribute} --- decision correctness; fidelity between the domain and its representations.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.2-constructing-and-using-engineering-models.tex:43
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 43–43; removed 2026-12-06. Develop co-design as a modeling activity before its economic treatment in Theory.
+
+```latex
+The engineer need not be the sole author of the engineering models, any more than the engineer must be the sole author of the implementation. The engineer's responsibility is to direct and supervise their construction, judge their adequacy, and establish which obligations they should express.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.2-constructing-and-using-engineering-models.tex:140
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 140–140; removed 2026-12-06. Show how requirements acquire selected machine-checkable semantics without claiming complete formalization.
+
+```latex
+The choice also has consequences for Alignment.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.2-constructing-and-using-engineering-models.tex:28
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 28–28; removed 2026-12-06. Distinguish logical relationships from process order.
+
+```latex
+Further engineering discoveries may motivate new or revised models.}
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.4-behavioral.tex:231
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 231–231; removed 2026-12-06. Keep the technical checking lesson while foundational property terminology moves earlier.
+
+```latex
+\begin{bookbox}{inset}{What is an invariant?}
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part2/2.6-system-knowledge.tex:146
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 146–146; removed 2026-12-06. Introduce requirements-facing connections once, through a verified concrete case; distinguish trace existence from satisfaction.
+
+```latex
+\subsection{One Dependency for Execution and Analysis}
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.4-governance-conversion.tex:59
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 59–59; removed 2026-12-06. Include missing requirements as a distinct source of failure.
+
+```latex
+around five kinds of missing engineering structure.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.4-governance-conversion.tex:73
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 73–74; removed 2026-12-06. Distinguish an inadequate requirement from its specification or representation.
+
+```latex
+Representation or semantics & Did the model express the distinction that mattered? \\
+Obligation or tolerance & Had we established what behavior was acceptable? \\
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.4-governance-conversion.tex:122
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 122–122; removed 2026-12-06. Include requirements-facing engineering capital and its role in retirement.
+
+```latex
+These investments earn their return when later work benefits from them.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.2-governance-mechanisms.tex:406
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 406–406; removed 2026-12-06. Refer to the relocated foundational treatment.
+
+```latex
+\magevalue{chapter:modeling} introduced tolerances
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.2-governance-mechanisms.tex:445
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 445–445; removed 2026-12-06. Prevent conformance-space analysis from standing for requirements adequacy.
+
+```latex
+Underconstraint leaves unacceptable realizations permitted;
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.5-when-guardrails-collide.tex:96
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 96–96; removed 2026-12-06. Connect coverage to verified requirements machinery and independent reverse enumeration.
+
+```latex
+\section{DocAble: Interacting Governance Mechanisms}
+```
+
+
+% Downstream substantive passages replaced in draft copies only.
+% Parent integrates into the single cutting-room archive.
+
+% Source: book/latex/sources/part5/5.1-software-factory.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 40--40
+% Removal draft date: 2026-12-06
+% Reason: The new Engineering chapter supplies the general definition of tolerance; retain the factory-specific mechanism.
+\textbf{Tolerance} states which variation in the product is acceptable. A drawing can specify a dimension and its allowable variation without prescribing every motion of the machinist or every property of the finished part. Gauges and metrology then establish whether selected properties of the realized part fall within those bounds. The factory can therefore leave substantial freedom to the fabricator while retaining control over the properties that matter~\citep{winchester2018}.
+
+% Source: book/latex/sources/part5/5.1-software-factory.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 103--103
+% Removal draft date: 2026-12-06
+% Reason: Integrate engineering foundations while preserving the local argument.
+\textbf{What does the factory produce?} What changes enter it, and where do they originate?
+
+% Source: book/latex/sources/part5/5.2-inside-docables-software-factory.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 52--52
+% Removal draft date: 2026-12-06
+% Reason: Integrate engineering foundations while preserving the local argument.
+here it becomes a specification for a service.
+
+% Source: book/latex/sources/part5/5.2-inside-docables-software-factory.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 64--64
+% Removal draft date: 2026-12-06
+% Reason: Integrate engineering foundations while preserving the local argument.
+What DocAble had to accomplish. The eight requirements, R1--R8 --- the specification the factory had to satisfy, which \magevalue{sec:mage-by-example} introduced by kind.
+
+% Source: book/latex/sources/part6/6.1-toward-a-theory-of-mage.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 123--125
+% Removal draft date: 2026-12-06
+% Reason: Keep the economic consequence here; the conceptual account of co-design belongs in Modeling.
+\magevalue{chapter:modeling} described how engineers and agents can construct engineering models together. This gives us another way to benefit from an agent's ability to infer obligations. Rather than rely on the agent to recover an omitted obligation during each implementation, we can use its engineering knowledge to help us discover and express that obligation in the first place. Subsequent work can then use it.
+
+Commodity intelligence can therefore improve both terms of our decomposition. Agents can help us construct more adequate encodings, increasing \(P(E\mid R)\), and help us realize those encodings, increasing \(P(F\mid E,R)\). They can also reduce the cost of constructing and maintaining the representations. The engineer retains responsibility for the obligations established through this collaboration and the evidence that the resulting system satisfies them.
+
+% Source: book/latex/sources/part7/7.2-software-rejoins-engineering.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 21--21
+% Removal draft date: 2026-12-06
+% Reason: Consolidate repeated foundational model explanation and broad aside; preserve the later historical and economic argument.
+The account of Modeling in \magevalue{chapter:modeling} belongs to a much older engineering practice. Civil, mechanical, electrical, aerospace, and systems engineers work through load models, schematics, state-space models, simulations, drawings, and analyses. Models are the building blocks of engineering.\mageaside{Here I mean model in the broad sense developed in \magevalue{chapter:modeling}: a purposeful reduction that preserves distinctions needed for some question. The claim is close to axiomatic under this book\textquotesingle s definition of Engineering. A consequential system sufficiently simple to understand and direct without reasoning through reduced representations does not present the complexity for which engineering, in this sense, is required.} A circuit schematic is not a circuit; a finite-element model is not a bridge; a process-flow diagram is not a refinery. Each representation preserves selected properties of the system while omitting others. In physical engineering, where fabrication can be expensive or irreversible, these representations allow engineers to evaluate designs before committing to realization. A structural model can answer a loading question before concrete is poured; circuit simulation can expose a design error before a mask set is fabricated.
+
+% Source: book/latex/sources/part7/7.2-software-rejoins-engineering.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 23--23
+% Removal draft date: 2026-12-06
+% Reason: The opening engineering chapter now establishes purposeful representations and evidence; adjacent professional prose develops their economic organization.
+\textbf{The common engineering move is simple: ask the question over the cheapest representation that preserves the property you care about, then use evidence to justify realization.} Mature engineering still uses prototypes, experiments, and direct inspection. Models do not replace the artifact. They organize the reasoning around it.
+
+% Source: book/latex/sources/part7/7.2-software-rejoins-engineering.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 82--82
+% Removal draft date: 2026-12-06
+% Reason: Integrate engineering foundations while preserving the local argument.
+Those degrees of freedom are not defects in the model; they are choices engineers have not, or could not, settle in advance.
+
+% Source: book/latex/sources/appendix-handbook/designing-your-own-blueprint.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 3--3
+% Removal draft date: 2026-12-06
+% Reason: Integrate engineering foundations while preserving the local argument.
+To construct an arrangement for a different problem, work backward from the capability to its obligations, then forward through the representations and mechanisms that can support them.
+
+% Source: book/latex/sources/appendix-practicing-mage/brownfield-migration.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 37--37
+% Removal draft date: 2026-12-06
+% Reason: Integrate engineering foundations while preserving the local argument.
+Audit & Inventory claims, their subjects, and existing mechanisms; classify gaps. & Claims needed for the selected work have been checked; consequential discrepancies have an owner and a next action.
+
+% Source: book/latex/sources/appendix-practicing-mage/brownfield-migration.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 38--38
+% Removal draft date: 2026-12-06
+% Reason: Integrate engineering foundations while preserving the local argument.
+Synchronize & Reconcile the representations that upcoming work will rely upon. & Required correspondences are established through review or independently checked evidence.
+
+% Source: book/latex/sources/appendix-practicing-mage/brownfield-migration.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 39--39
+% Removal draft date: 2026-12-06
+% Reason: Integrate engineering foundations while preserving the local argument.
+Govern & Enforce selected obligations where sufficient evidence is available. & The selected obligations no longer depend primarily on someone remembering to inspect them.
+
+% Source: book/latex/sources/appendix-practicing-mage/brownfield-migration.tex
+% Revision: d155e9c113a6e523141b8bf635b93980023bbf26; lines 40--40
+% Removal draft date: 2026-12-06
+% Reason: Integrate engineering foundations while preserving the local argument.
+Extend & Add capability where expected reuse or consequence justifies its cost. & Each addition has a named consumer or engineering question and a reason to exist.
+
+
+### Engineering foundations — book/latex/sources/part4/4.1-the-dynamics-of-mage.tex:62
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+This ordering is a form of risk-driven engineering. Boehm's spiral model organized development around identifying and resolving risks, while risk-driven software architecture similarly asks engineers to invest in architectural knowledge where uncertainty threatens consequential decisions~\citep{boehm1988spiral,fairbanks2010}. The alignment kernel applies that judgment to the properties that must survive an upcoming transformation. An engineer should consider what the transformation might damage, the consequences of that damage, and whether the available evidence would detect it. A property that is expensive to recover, difficult to observe, or capable of invalidating subsequent work may warrant protection before other models are introduced.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.1-the-dynamics-of-mage.tex:70
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+Even when developing a new system, we need not begin with its models. An exploratory implementation can help us understand the problem. We might ask an agent to implement a proposed feature, examine the resulting software, and discover that the feature requires distinctions we had not anticipated. We can then make those distinctions explicit in a model and direct the agent to revise the implementation.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.4-engineering-the-environment.tex:39
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+As I increased the number of agents developing DocAble, the engineering environment encountered resource problems of its own. Agents could produce changes faster than some of the machinery could evaluate them. One particularly instructive example concerned the scheduling of validation.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.4-engineering-the-environment.tex:42
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+At one point, completed changes arrived in batches roughly every ten minutes, while the full test suite took about thirty minutes. The validation queue grew even though implementation was progressing well. I therefore asked which checks had to pass before each merge and which could examine several changes together.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.4-engineering-the-environment.tex:45
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+An initial asynchronous arrangement launched expensive checks in the background after each merge. Making validation asynchronous reduced the time an agent spent waiting for it. It did not reduce the amount of validation work the host performed. As more agents completed changes, more validation runs competed for the same resources and overloaded the host. I had changed when the work occurred without addressing how much work occurred.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.4-engineering-the-environment.tex:48
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+I therefore separated the scheduling of the expensive validation sweep from the arrival of individual merges. Several changes could be examined by one sweep, and a lock prevented overlapping sweeps. Inexpensive checks remained synchronous at the merge boundary, while broader validation ran separately, as \autoref{docable-validation-scheduling} shows.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.4-engineering-the-environment.tex:57
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+\caption{\emph{Separating integration from broad validation.} Shaded boxes identify validation work; initially, full validation delayed subsequent changes. The redesigned pipeline runs inexpensive checks before each merge, broad checks periodically against accumulated changes, and full validation before deployment. Separating these schedules reduces repeated computation and blocking latency, but delays detection of failures that escape the per-merge checks.}
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.4-engineering-the-environment.tex:61
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+Recall the discussion of enforcement boundaries in \magevalue{sec:the-agent-stack}. I could obtain some evidence earlier by running the full suite after every merge, but doing so consumed resources needed for other engineering work. Separating the checks allowed me to enforce some obligations at integration and others at deployment, with periodic validation supplying evidence in between. Delayed detection had a cost: several intervening changes could make a failure harder to localize. I had to decide which risks warranted earlier detection and which could tolerate a delay.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/00-part-intro.tex:18
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+Chapters \magevalue{chapter:modeling|num} and \magevalue{chapter:alignment|num} developed a repertoire of engineering models and governance mechanisms. But knowing how to construct a model or enforce an obligation does not tell us when to do so. An engineer rarely has the luxury of attending to just one property of a system. A change that improves performance may threaten correctness; a model that helps us understand the architecture may reveal a better design. Rather than prescribe a development process, I will show you how I chose among these engineering activities as I developed DocAble, drawing out lessons that may be useful in your own engineering.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/00-part-intro.tex:22
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+We will examine these interactions through several engineering episodes. \cref{chapter:4.1-the-dynamics-of-mage} examines how Modeling, Realization, and Evaluation interact as a system evolves. \cref{chapter:4.2-one-problem-many-models} follows one engineering problem through several related models, while \cref{chapter:4.3-brownfield-engineering} examines how to recover and govern knowledge in existing systems. Finally, \cref{chapter:4.4-engineering-the-environment} follows the modeling of engineering work, improvements to its execution, and revisions to its controls. \autoref{mage-in-practice-map} provides a map of these activities.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.2-one-problem-many-models.tex:310
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+The execution model would help me identify the work that could proceed concurrently. The residency model would help me estimate the memory required by that work. The latency and cost models would help me assess whether the additional concurrency was worthwhile. Other models could identify ownership and ordering obligations affected by the proposed change.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.2-one-problem-many-models.tex:317
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+\caption{\emph{Model-aware change impact.} Suppose an agent proposes increasing concurrency. Which obligations might the change affect? The execution model identifies the affected work, the memory model exposes possible resource violations, and the latency model identifies performance consequences. These relationships guide the selection of correctness tests, memory measurements, and performance checks for admission.}
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.2-one-problem-many-models.tex:321
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+This use of model relationships builds on change-impact analysis, requirements traceability, model-based impact analysis, and regression test selection~\citep{bohner1996impact,gotel1994traceability,briand2006impact,rothermel1997selection}. The analysis identifies evaluations warranted by known dependencies; incomplete or stale relationships may require broader validation. \autoref{chapter:appendix-a-model-based-test-selection} develops the corresponding engineering machinery.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.3-brownfield-engineering.tex:16
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+Some of that knowledge describes deliberate engineering decisions; some describes implementation choices that nobody intended to preserve. Before we can use recovered models to direct further work, we must distinguish the two. Brownfield engineering therefore involves discovering useful representations, reconciling them with engineering intent, and establishing which properties should govern subsequent changes.
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.3-brownfield-engineering.tex:76
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+Suppose a recovered architecture diagram appears to route every database access through a repository layer, but code inspection finds a direct database call. The disagreement alone does not tell you which artifact to change. There are three possibilities to investigate:
+```
+
+
+### Engineering foundations — book/latex/sources/part4/4.3-brownfield-engineering.tex:88
+
+Source d155e9c113a6e523141b8bf635b93980023bbf26; requirements-aware engineering episode, 2026-12-06.
+
+```latex
+Resolve the intended obligation and the model\textquotesingle s scope before acting. Changing code to satisfy a mistaken model can introduce a defect; changing the model merely to match defective code can hide one. Reconciliation requires deciding which explanation fits the disagreement.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.4-the-books-language.tex:24
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 24–24; removed 2026-12-06. Align with foundational definition, including externally imposed obligations.
+
+```latex
+\textbf{Engineering obligation.} A requirement or engineering decision that the responsible engineering authority has determined a system or its development must satisfy.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.4-the-books-language.tex:36
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 36–36; removed 2026-12-06. Do not narrow classical traceability to a machine-readable implementation.
+
+```latex
+\textbf{Traceability.} Explicit, machine-readable links from model elements to the artifacts, evidence, obligations, or other model elements they represent, constrain, or correspond to.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.4-the-books-language.tex:38
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 38–38; removed 2026-12-06. Consolidate foundational vocabulary introduced in Engineering, without an encyclopedia of techniques.
+
+```latex
+\section{Software Agents}
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.2-what-this-book-argues.tex:18
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 18–18; removed 2026-12-06. Ground the economic shift in engineering activities.
+
+```latex
+deciding what to build, representing the system clearly enough to reason about it, producing evidence, and making requirements enforceable by the engineering environment.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.2-what-this-book-argues.tex:22
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 22–22; removed 2026-12-06. Include requirements-facing modeling among the six claims.
+
+```latex
+Engineering models capture the knowledge and intent needed for decisions.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/frontmatter/0.2-what-this-book-argues.tex:31
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 31–31; removed 2026-12-06. Avoid treating every gap as an implementation-enforcement failure.
+
+```latex
+As engineering work progresses, gaps are inevitable.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex:219
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 219–219; removed 2026-12-06. Keep the moved caption tied to chapter identity.
+
+```latex
+Chapter 3 takes up the separate question of which obligations should be enforced.
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part3/3.6-system-knowledge.tex:148
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 148–148; removed 2026-12-06. Correct chapter relation after insertion of the disruption chapter.
+
+```latex
+The preceding chapter introduced traceability
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/part8/8.2-software-rejoins-engineering.tex:21
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 21–21; removed 2026-12-06. Point the methodological discussion to progressive determination.
+
+```latex
+at the beginning of this book
+```
+
+
+### Engineering foundations consolidation — book/latex/sources/conclusion/9.1-the-part-that-stays-yours.tex:33
+
+Source revision `d155e9c113a6e523141b8bf635b93980023bbf26`, lines 33–33; removed 2026-12-06. The new foundations chapter supplies the opening responsibility and evidence frame.
+
+```latex
+The seven chapters developed an answer.
+```

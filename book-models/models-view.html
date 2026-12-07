@@ -66,12 +66,12 @@
 <nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">← Catalogue landing</a> · <a href="../book/index.html">The book</a></nav>
 <h1>The book models — a reading view</h1>
 <p class="subtitle">The book's outline and learning-outcome models, rendered as an alternative way to read the spine. Every heading, topic sentence, and outcome below is projected straight from <code>book-models/outline.json</code> and <code>outcomes.json</code> — regenerated on every commit, so it never goes stale.</p>
-<p class="counts"><b>39</b> chapters · <b>208</b> sections · <b>50</b> learning outcomes (? declared · ? derived · ? gap-recommended)</p>
+<p class="counts"><b>42</b> chapters · <b>214</b> sections · <b>50</b> learning outcomes (? declared · ? derived · ? gap-recommended)</p>
 <section class="book-outcomes">
 <h2>The program — what you'll be able to do after the whole book</h2>
 <div class="outcomes"><div class="oc-h">After the program — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-understand">understand</span><span class="oc-text">After the book, the reader can situate any governance move on the two thesis axes — constraint-vs-sensor and soft-vs-hard — and reach for the one the failure calls for. <span class="prov">declared</span></span></li><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After the book, the reader can design a governed engineering environment in which a fleet of coding agents produces correct work at bounded risk — choosing the right mechanism, the right model, and the right transformation for each failure class. <span class="prov">declared</span></span></li><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After the book, the reader can model a system as structured, drift-checked views an agent reasons through, rather than leaving the structure in a human&#x27;s head. <span class="prov">declared</span></span></li></ul></div>
 </section>
-<nav class="toc" aria-label="Modules"><b>Modules:</b> <a href="#part-0">Front Matter</a> · <a href="#part-1">Module 1</a> · <a href="#part-2">Module 2</a> · <a href="#part-3">Module 3</a> · <a href="#part-4">Module 4</a> · <a href="#part-5">Module 5</a> · <a href="#part-6">Module 6</a> · <a href="#part-7">Module 7</a> · <a href="#part-9">Module 9</a></nav>
+<nav class="toc" aria-label="Modules"><b>Modules:</b> <a href="#part-0">Front Matter</a> · <a href="#part-1">Module 1</a> · <a href="#part-2">Module 2</a> · <a href="#part-3">Module 3</a> · <a href="#part-4">Module 4</a> · <a href="#part-5">Module 5</a> · <a href="#part-6">Module 6</a> · <a href="#part-7">Module 7</a> · <a href="#part-8">Module 8</a> · <a href="#part-9">Module 9</a></nav>
 <section class="part" id="part-0">
 <h2>Front Matter</h2>
 <div class="chapter">
@@ -86,7 +86,7 @@
 </div>
 <div class="section s2" id="sec-0-5-preface--why-mage-why-models">
 <div class="sec-h"><a href="../book/0.5-preface.html">Why MAGE? Why Models?</a></div>
-<p class="topic">One way to understand MAGE is as a classical software-engineering move: **add a level of indirection.**[^indirection] Conventional engineering has long separated the engineering of an artifact from its physical realization.</p>
+<p class="topic">One way to understand MAGE is as a classical software-engineering move: **add a level of indirection.**[^indirection] Engineering representations preserve decisions across the separation between designing a product and realizing it.</p>
 </div>
 <div class="section s2" id="sec-0-5-preface--where-the-theory-came-from">
 <div class="sec-h"><a href="../book/0.5-preface.html">The origins of MAGE</a></div>
@@ -114,924 +114,960 @@
 </div>
 </section>
 <section class="part" id="part-1">
-<h2>Module 1 — The New Engineering Problem</h2>
-<div class="outcomes"><div class="oc-h">After Module 1 — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-evaluate">evaluate</span><span class="oc-text">After this Part, the reader can judge which engineering tasks warrant the book&#x27;s machinery — grounded in the founding premise that implementation has become abundant, so judgment is the scarce resource — and read an agent as a loop whose behavior you condition by handing it a model of its world. <span class="prov">declared</span></span></li></ul></div>
+<h2>Module 1 — Engineering</h2>
 <div class="chapter">
-<h3 id="ch-1-1-the-printer"><span class="tier-kick">Lesson</span><a href="../book/1.1-the-printer.html" class="ch-link">1.1-the-printer</a> <span class="ch-slug">1.1-the-printer</span></h3>
+<h3 id="ch-1-2-requirements"><span class="tier-kick">Lesson</span><a href="../book/1.2-requirements.html" class="ch-link">1.2-requirements</a> <span class="ch-slug">1.2-requirements</span></h3>
+<div class="section s2" id="sec-1-2-requirements--what-makes-a-distinction-consequential">
+<div class="sec-h"><a href="../book/1.2-requirements.html">What Makes a Distinction Consequential?</a></div>
+<p class="topic">Whether a distinction matters depends on the requirements applicable to the engineering effort.</p>
+</div>
 </div>
 <div class="chapter">
-<h3 id="ch-1-2-the-engineering-object"><span class="tier-kick">Lesson</span><a href="../book/1.2-the-engineering-object.html" class="ch-link">1.2-the-engineering-object</a> <span class="ch-slug">1.2-the-engineering-object</span></h3>
-<div class="section s2" id="sec-1-2-the-engineering-object--consequential-choices-and-degrees-of-freedom">
-<div class="sec-h"><a href="../book/1.2-the-engineering-object.html">Consequential Choices and Degrees of Freedom</a></div>
+<h3 id="ch-1-3-specification"><span class="tier-kick">Lesson</span><a href="../book/1.3-specification.html" class="ch-link">1.3-specification</a> <span class="ch-slug">1.3-specification</span></h3>
+<div class="section s2" id="sec-1-3-specification--bounding-acceptable-realizations">
+<div class="sec-h"><a href="../book/1.3-specification.html">Bounding Acceptable Realizations</a></div>
+<p class="topic">A specification should resolve the distinctions needed to discharge obligations while preserving useful choices.</p>
+</div>
+</div>
+<div class="chapter">
+<h3 id="ch-1-5-verification-and-validation"><span class="tier-kick">Lesson</span><a href="../book/1.5-verification-and-validation.html" class="ch-link">1.5-verification-and-validation</a> <span class="ch-slug">1.5-verification-and-validation</span></h3>
+<div class="section s2" id="sec-1-5-verification-and-validation--evidence-at-the-scope-of-the-property">
+<div class="sec-h"><a href="../book/1.5-verification-and-validation.html">Evidence at the Scope of the Property</a></div>
+<p class="topic">Evidence must address the scope at which the claimed property exists.</p>
+</div>
+</div>
+</section>
+<section class="part" id="part-2">
+<h2>Module 2 — The New Engineering Problem</h2>
+<div class="outcomes"><div class="oc-h">After Module 2 — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-evaluate">evaluate</span><span class="oc-text">After this Part, the reader can judge which engineering tasks warrant the book&#x27;s machinery — grounded in the founding premise that implementation has become abundant, so judgment is the scarce resource — and read an agent as a loop whose behavior you condition by handing it a model of its world. <span class="prov">declared</span></span></li></ul></div>
+<div class="chapter">
+<h3 id="ch-2-1-the-printer"><span class="tier-kick">Lesson</span><a href="../book/2.1-the-printer.html" class="ch-link">2.1-the-printer</a> <span class="ch-slug">2.1-the-printer</span></h3>
+</div>
+<div class="chapter">
+<h3 id="ch-2-2-the-engineering-object"><span class="tier-kick">Lesson</span><a href="../book/2.2-the-engineering-object.html" class="ch-link">2.2-the-engineering-object</a> <span class="ch-slug">2.2-the-engineering-object</span></h3>
+<div class="section s2" id="sec-2-2-the-engineering-object--delegating-engineering-decisions">
+<div class="sec-h"><a href="../book/2.2-the-engineering-object.html">Delegating Engineering Decisions</a></div>
 <p class="topic">Delegating implementation is useful only if we can avoid doing much of the implementation work ourselves.</p>
 </div>
-<div class="section s2" id="sec-1-2-the-engineering-object--engineering-the-environment">
-<div class="sec-h"><a href="../book/1.2-the-engineering-object.html">Engineering the Environment</a></div>
+<div class="section s2" id="sec-2-2-the-engineering-object--engineering-the-environment">
+<div class="sec-h"><a href="../book/2.2-the-engineering-object.html">Engineering the Environment</a></div>
 <p class="topic">Engineers can externalize those decisions by shaping the environment in which agents work.</p>
 <div class="outcomes"><div class="oc-h">After this section — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After this chapter, the reader can author a lifecycle and its runbook, typing each runbook step Execute, Delegate, or Escalate and surrounding the judgment-laden steps with deterministic work. <span class="prov">derived</span></span></li><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After this chapter, the reader can design a metric that measures one level deeper — turning a number that reports into one that drives a decision — keeping measurement separate from enforcement: the metric supplies evidence a validator may interpret and a gate may act on. <span class="prov">derived</span></span></li><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After this chapter, the reader can package a recurring procedure as a skill — the representations needed to reason about the work, the recurring decisions that matter, and a procedure for making them — and recognize that packaging preserves knowledge capital but does not by itself grant authority. <span class="prov">declared</span></span></li></ul></div>
 </div>
-<div class="section s2" id="sec-1-2-the-engineering-object--whose-fault-is-it">
-<div class="sec-h"><a href="../book/1.2-the-engineering-object.html">When Agents Produce the Wrong Result</a></div>
+<div class="section s2" id="sec-2-2-the-engineering-object--whose-fault-is-it">
+<div class="sec-h"><a href="../book/2.2-the-engineering-object.html">When Agents Produce the Wrong Result</a></div>
 <p class="topic">“’Tis a poor craftsman who blames his tools.” A 3D-printed bracket may fail because the printer lacks the required accuracy, but also because its design or fabrication instructions were unsuitable.</p>
 <div class="outcomes"><div class="oc-h">After this section — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-apply">apply</span><span class="oc-text">After this section, the reader can inspect the instructions, problem representation, task boundary, tools, and required evidence before diagnosing failed output as an agent capability limit. <span class="prov">derived</span></span></li></ul></div>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-1-3-mage-by-example"><span class="tier-kick">Lesson</span><a href="../book/1.3-mage-by-example.html" class="ch-link">1.3-mage-by-example</a> <span class="ch-slug">1.3-mage-by-example</span></h3>
-<div class="section s2" id="sec-1-3-mage-by-example--the-accessibility-problem">
-<div class="sec-h"><a href="../book/1.3-mage-by-example.html">The Accessibility Problem</a></div>
+<h3 id="ch-2-3-mage-by-example"><span class="tier-kick">Lesson</span><a href="../book/2.3-mage-by-example.html" class="ch-link">2.3-mage-by-example</a> <span class="ch-slug">2.3-mage-by-example</span></h3>
+<div class="section s2" id="sec-2-3-mage-by-example--the-accessibility-problem">
+<div class="sec-h"><a href="../book/2.3-mage-by-example.html">The Accessibility Problem</a></div>
 <p class="topic">In 2024, the U.S.</p>
 </div>
-<div class="section s2" id="sec-1-3-mage-by-example--the-challenge-of-automated-accessibility">
-<div class="sec-h"><a href="../book/1.3-mage-by-example.html">The Challenge of Automated Accessibility</a></div>
+<div class="section s2" id="sec-2-3-mage-by-example--the-challenge-of-automated-accessibility">
+<div class="sec-h"><a href="../book/2.3-mage-by-example.html">The Challenge of Automated Accessibility</a></div>
 <p class="topic">Purdue had licensed tools that could identify accessibility problems in course materials, but they did not fix them.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-1-4-the-agentic-substrate"><span class="tier-kick">Lesson</span><a href="../book/1.4-the-agentic-substrate.html" class="ch-link">1.4-the-agentic-substrate</a> <span class="ch-slug">1.4-the-agentic-substrate</span></h3>
-<div class="section s2" id="sec-1-4-the-agentic-substrate--foundation-models-the-source-of-commodity-intelligence">
-<div class="sec-h"><a href="../book/1.4-the-agentic-substrate.html">Foundation Models: The Source of Commodity Intelligence</a></div>
+<h3 id="ch-2-4-the-agentic-substrate"><span class="tier-kick">Lesson</span><a href="../book/2.4-the-agentic-substrate.html" class="ch-link">2.4-the-agentic-substrate</a> <span class="ch-slug">2.4-the-agentic-substrate</span></h3>
+<div class="section s2" id="sec-2-4-the-agentic-substrate--foundation-models-the-source-of-commodity-intelligence">
+<div class="sec-h"><a href="../book/2.4-the-agentic-substrate.html">Foundation Models: The Source of Commodity Intelligence</a></div>
 <p class="topic">The coding agents available in 2026 are built primarily around large language models (LLMs), which serve as their **foundation models**.</p>
 </div>
-<div class="section s2" id="sec-1-4-the-agentic-substrate--four-properties-of-commodity-intelligence">
-<div class="sec-h"><a href="../book/1.4-the-agentic-substrate.html">Four Properties of Commodity Intelligence</a></div>
+<div class="section s2" id="sec-2-4-the-agentic-substrate--four-properties-of-commodity-intelligence">
+<div class="sec-h"><a href="../book/2.4-the-agentic-substrate.html">Four Properties of Commodity Intelligence</a></div>
 <p class="topic">Four properties of contemporary foundation models matter to the engineering argument.</p>
 </div>
-<div class="section s2" id="sec-1-4-the-agentic-substrate--engineering-the-agent-environment">
-<div class="sec-h"><a href="../book/1.4-the-agentic-substrate.html">Steering Agents</a></div>
+<div class="section s2" id="sec-2-4-the-agentic-substrate--engineering-the-agent-environment">
+<div class="sec-h"><a href="../book/2.4-the-agentic-substrate.html">Steering Agents</a></div>
 <p class="topic">A foundation model supplies general reasoning capabilities, but the effectiveness of an agent also depends on how its harness organizes the work.</p>
 </div>
-<div class="section s2" id="sec-1-4-the-agentic-substrate--a-simple-probabilistic-model-of-success-with-agents">
-<div class="sec-h"><a href="../book/1.4-the-agentic-substrate.html">A Simple Probabilistic Model of Success with Agents</a></div>
+<div class="section s2" id="sec-2-4-the-agentic-substrate--a-simple-probabilistic-model-of-success-with-agents">
+<div class="sec-h"><a href="../book/2.4-the-agentic-substrate.html">A Simple Probabilistic Model of Success with Agents</a></div>
 <p class="topic">An agent may be highly reliable on individual tasks.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-1-5-the-new-engineering-problem"><span class="tier-kick">Lesson</span><a href="../book/1.5-the-new-engineering-problem.html" class="ch-link">1.5-the-new-engineering-problem</a> <span class="ch-slug">1.5-the-new-engineering-problem</span></h3>
+<h3 id="ch-2-5-the-new-engineering-problem"><span class="tier-kick">Lesson</span><a href="../book/2.5-the-new-engineering-problem.html" class="ch-link">2.5-the-new-engineering-problem</a> <span class="ch-slug">2.5-the-new-engineering-problem</span></h3>
 </div>
 </section>
-<section class="part" id="part-2">
-<h2>Module 2 — Modeling</h2>
-<div class="outcomes"><div class="oc-h">After Module 2 — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After this chapter, the reader can select and construct models for engineering questions, establish the meaning and scope needed for analysis, and connect structural, behavioral, and decision models when a question spans views. <span class="prov">declared</span></span></li></ul></div>
+<section class="part" id="part-3">
+<h2>Module 3 — Modeling</h2>
+<div class="outcomes"><div class="oc-h">After Module 3 — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After this chapter, the reader can select and construct models for engineering questions, establish the meaning and scope needed for analysis, and connect structural, behavioral, and decision models when a question spans views. <span class="prov">declared</span></span></li></ul></div>
 <div class="chapter">
-<h3 id="ch-2-1-context-is-the-first-modeling-problem"><span class="tier-kick">Lesson</span><a href="../book/2.1-context-is-the-first-modeling-problem.html" class="ch-link">2.1-context-is-the-first-modeling-problem</a> <span class="ch-slug">2.1-context-is-the-first-modeling-problem</span></h3>
-<div class="section s2" id="sec-2-1-context-is-the-first-modeling-problem--choosing-what-to-model">
-<div class="sec-h"><a href="../book/2.1-context-is-the-first-modeling-problem.html">Attributes of an Engineering Model</a></div>
+<h3 id="ch-3-1-context-is-the-first-modeling-problem"><span class="tier-kick">Lesson</span><a href="../book/3.1-context-is-the-first-modeling-problem.html" class="ch-link">3.1-context-is-the-first-modeling-problem</a> <span class="ch-slug">3.1-context-is-the-first-modeling-problem</span></h3>
+<div class="section s2" id="sec-3-1-context-is-the-first-modeling-problem--choosing-what-to-model">
+<div class="sec-h"><a href="../book/3.1-context-is-the-first-modeling-problem.html">Attributes of an Engineering Model</a></div>
 <p class="topic">Engineering models can describe a system, its environment, or the relationship between them.</p>
 </div>
-<div class="section s2" id="sec-2-1-context-is-the-first-modeling-problem--a-model-is-a-purposeful-reduction">
-<div class="sec-h"><a href="../book/2.1-context-is-the-first-modeling-problem.html">Purposeful Reduction and Engineering Freedom</a></div>
+<div class="section s2" id="sec-3-1-context-is-the-first-modeling-problem--a-model-is-a-purposeful-reduction">
+<div class="sec-h"><a href="../book/3.1-context-is-the-first-modeling-problem.html">Purposeful Reduction and Engineering Freedom</a></div>
 <p class="topic no-topic">(no topic sentence — opens on a non-paragraph block)</p>
 </div>
-<div class="section s3" id="sec-2-1-context-is-the-first-modeling-problem--choosing-the-level-of-detail">
-<div class="sec-h"><a href="../book/2.1-context-is-the-first-modeling-problem.html">Choosing the Level of Detail</a></div>
+<div class="section s3" id="sec-3-1-context-is-the-first-modeling-problem--choosing-the-level-of-detail">
+<div class="sec-h"><a href="../book/3.1-context-is-the-first-modeling-problem.html">Choosing the Level of Detail</a></div>
 <p class="topic">Choosing a model also means choosing its granularity: how much detail should it contain?</p>
 </div>
-<div class="section s3" id="sec-2-1-context-is-the-first-modeling-problem--obligations-and-degrees-of-freedom">
-<div class="sec-h"><a href="../book/2.1-context-is-the-first-modeling-problem.html">Obligations and Degrees of Freedom</a></div>
-<p class="topic">A model is not the system it represents.</p>
+<div class="section s3" id="sec-3-1-context-is-the-first-modeling-problem--obligations-and-degrees-of-freedom">
+<div class="sec-h"><a href="../book/3.1-context-is-the-first-modeling-problem.html">Obligations and Degrees of Freedom</a></div>
+<p class="topic">The tolerances and degrees of freedom introduced in Chapter 1 guide the choice of representation.</p>
 </div>
-<div class="section s3" id="sec-2-1-context-is-the-first-modeling-problem--scaffolding-the-implementer">
-<div class="sec-h"><a href="../book/2.1-context-is-the-first-modeling-problem.html">Scaffolding the Implementer</a></div>
+<div class="section s3" id="sec-3-1-context-is-the-first-modeling-problem--scaffolding-the-implementer">
+<div class="sec-h"><a href="../book/3.1-context-is-the-first-modeling-problem.html">Scaffolding the Implementer</a></div>
 <p class="topic">An engineering model may establish the obligations without providing enough guidance for a particular implementer to satisfy them.</p>
 </div>
-<div class="section s2" id="sec-2-1-context-is-the-first-modeling-problem--models-are-not-a-silver-bullet">
-<div class="sec-h"><a href="../book/2.1-context-is-the-first-modeling-problem.html">Models Are Not a Silver Bullet</a></div>
+<div class="section s2" id="sec-3-1-context-is-the-first-modeling-problem--models-are-not-a-silver-bullet">
+<div class="sec-h"><a href="../book/3.1-context-is-the-first-modeling-problem.html">Models Are Not a Silver Bullet</a></div>
 <p class="topic">Modeling is not a silver bullet, to borrow Brooks’s phrase [cite: brooks1987].</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-2-2-constructing-and-using-engineering-models"><span class="tier-kick">Lesson</span><a href="../book/2.2-constructing-and-using-engineering-models.html" class="ch-link">2.2-constructing-and-using-engineering-models</a> <span class="ch-slug">2.2-constructing-and-using-engineering-models</span></h3>
-<div class="section s2" id="sec-2-2-constructing-and-using-engineering-models--constructing-models-with-agents">
-<div class="sec-h"><a href="../book/2.2-constructing-and-using-engineering-models.html">Constructing Models with Agents</a></div>
+<h3 id="ch-3-2-constructing-and-using-engineering-models"><span class="tier-kick">Lesson</span><a href="../book/3.2-constructing-and-using-engineering-models.html" class="ch-link">3.2-constructing-and-using-engineering-models</a> <span class="ch-slug">3.2-constructing-and-using-engineering-models</span></h3>
+<div class="section s2" id="sec-3-2-constructing-and-using-engineering-models--constructing-models-with-agents">
+<div class="sec-h"><a href="../book/3.2-constructing-and-using-engineering-models.html">Constructing Models with Agents</a></div>
 <p class="topic">You need not construct an engineering model yourself before giving it to an agent.</p>
 </div>
-<div class="section s2" id="sec-2-2-constructing-and-using-engineering-models--the-modeling-repertoire-for-engineering">
-<div class="sec-h"><a href="../book/2.2-constructing-and-using-engineering-models.html">The Modeling Repertoire for Engineering</a></div>
+<div class="section s2" id="sec-3-2-constructing-and-using-engineering-models--the-modeling-repertoire-for-engineering">
+<div class="sec-h"><a href="../book/3.2-constructing-and-using-engineering-models.html">The Modeling Repertoire for Engineering</a></div>
 <p class="topic">The engineer’s role is to identify the engineering question and select a model that makes it easier to answer.</p>
 </div>
-<div class="section s2" id="sec-2-2-constructing-and-using-engineering-models--semantic-commitment-and-analysis">
-<div class="sec-h"><a href="../book/2.2-constructing-and-using-engineering-models.html">Semantic Commitment and Analysis</a></div>
+<div class="section s2" id="sec-3-2-constructing-and-using-engineering-models--semantic-commitment-and-analysis">
+<div class="sec-h"><a href="../book/3.2-constructing-and-using-engineering-models.html">Semantic Commitment and Analysis</a></div>
 <p class="topic no-topic">(no topic sentence — opens on a non-paragraph block)</p>
 </div>
-<div class="section s3" id="sec-2-2-constructing-and-using-engineering-models--semantic-commitment">
-<div class="sec-h"><a href="../book/2.2-constructing-and-using-engineering-models.html">Semantic Commitment</a></div>
+<div class="section s3" id="sec-3-2-constructing-and-using-engineering-models--semantic-commitment">
+<div class="sec-h"><a href="../book/3.2-constructing-and-using-engineering-models.html">Semantic Commitment</a></div>
 <p class="topic">Engineering models range from whiteboard sketches to specifications written in a programming language.</p>
 </div>
-<div class="section s3" id="sec-2-2-constructing-and-using-engineering-models--representing-and-interacting-with-models">
-<div class="sec-h"><a href="../book/2.2-constructing-and-using-engineering-models.html">Representing and Interacting with Models</a></div>
+<div class="section s3" id="sec-3-2-constructing-and-using-engineering-models--representing-and-interacting-with-models">
+<div class="sec-h"><a href="../book/3.2-constructing-and-using-engineering-models.html">Representing and Interacting with Models</a></div>
 <p class="topic">Models can be maintained in ordinary project files, databases, or specialized modeling environments.</p>
 </div>
-<div class="section s3" id="sec-2-2-constructing-and-using-engineering-models--from-analysis-to-engineering-decisions">
-<div class="sec-h"><a href="../book/2.2-constructing-and-using-engineering-models.html">From Analysis to Engineering Decisions</a></div>
+<div class="section s3" id="sec-3-2-constructing-and-using-engineering-models--from-analysis-to-engineering-decisions">
+<div class="sec-h"><a href="../book/3.2-constructing-and-using-engineering-models.html">From Analysis to Engineering Decisions</a></div>
 <p class="topic">[ref:question-to-consequence-progression] follows an engineering question from model selection through analysis to a decision.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-2-3-structural"><span class="tier-kick">Lesson</span><a href="../book/2.3-structural.html" class="ch-link">2.3-structural</a> <span class="ch-slug">2.3-structural</span></h3>
-<div class="section s2" id="sec-2-3-structural--entities-relationships-and-graph-analysis">
-<div class="sec-h"><a href="../book/2.3-structural.html">Entities, Relationships, and Graph Analysis</a></div>
+<h3 id="ch-3-3-structural"><span class="tier-kick">Lesson</span><a href="../book/3.3-structural.html" class="ch-link">3.3-structural</a> <span class="ch-slug">3.3-structural</span></h3>
+<div class="section s2" id="sec-3-3-structural--entities-relationships-and-graph-analysis">
+<div class="sec-h"><a href="../book/3.3-structural.html">Entities, Relationships, and Graph Analysis</a></div>
 <p class="topic">We will examine each class of model in the same way.</p>
 </div>
-<div class="section s3" id="sec-2-3-structural--constructing-a-structural-model">
-<div class="sec-h"><a href="../book/2.3-structural.html">Constructing a Structural Model</a></div>
+<div class="section s3" id="sec-3-3-structural--constructing-a-structural-model">
+<div class="sec-h"><a href="../book/3.3-structural.html">Constructing a Structural Model</a></div>
 <p class="topic">Consider a web application with an API, a cache, and a database.</p>
 </div>
-<div class="section s3" id="sec-2-3-structural--structural-properties-and-analyses">
-<div class="sec-h"><a href="../book/2.3-structural.html">Properties and Analyses</a></div>
+<div class="section s3" id="sec-3-3-structural--structural-properties-and-analyses">
+<div class="sec-h"><a href="../book/3.3-structural.html">Properties and Analyses</a></div>
 <p class="topic">Structural models support several kinds of questions about how a system is organized.</p>
 </div>
-<div class="section s2" id="sec-2-3-structural--docable-architecture-and-computation-dependencies">
-<div class="sec-h"><a href="../book/2.3-structural.html">DocAble: Architecture and Computation Dependencies</a></div>
+<div class="section s2" id="sec-3-3-structural--docable-architecture-and-computation-dependencies">
+<div class="sec-h"><a href="../book/3.3-structural.html">DocAble: Architecture and Computation Dependencies</a></div>
 <p class="topic">DocAble is a service that repairs accessibility problems in documents, such as missing alternative text, unmarked table headers, or incorrect reading order.</p>
 </div>
-<div class="section s3" id="sec-2-3-structural--where-may-a-document-change">
-<div class="sec-h"><a href="../book/2.3-structural.html">Where may a document change?</a></div>
+<div class="section s3" id="sec-3-3-structural--where-may-a-document-change">
+<div class="sec-h"><a href="../book/3.3-structural.html">Where may a document change?</a></div>
 <p class="topic">DocAble supports several document formats through libraries powerful enough to alter their underlying structures.</p>
 </div>
-<div class="section s3" id="sec-2-3-structural--what-computations-depend-on-one-another">
-<div class="sec-h"><a href="../book/2.3-structural.html">What computations depend on one another?</a></div>
+<div class="section s3" id="sec-3-3-structural--what-computations-depend-on-one-another">
+<div class="sec-h"><a href="../book/3.3-structural.html">What computations depend on one another?</a></div>
 <p class="topic">The document-mutation model identifies where changes belong.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-2-4-behavioral"><span class="tier-kick">Lesson</span><a href="../book/2.4-behavioral.html" class="ch-link">2.4-behavioral</a> <span class="ch-slug">2.4-behavioral</span></h3>
-<div class="section s2" id="sec-2-4-behavioral--states-transitions-and-behavioral-analysis">
-<div class="sec-h"><a href="../book/2.4-behavioral.html">States, Transitions, and Behavioral Analysis</a></div>
+<h3 id="ch-3-4-behavioral"><span class="tier-kick">Lesson</span><a href="../book/3.4-behavioral.html" class="ch-link">3.4-behavioral</a> <span class="ch-slug">3.4-behavioral</span></h3>
+<div class="section s2" id="sec-3-4-behavioral--states-transitions-and-behavioral-analysis">
+<div class="sec-h"><a href="../book/3.4-behavioral.html">States, Transitions, and Behavioral Analysis</a></div>
 <p class="topic">As with structural models, we begin with a small example, then examine the properties and analyses it supports before turning to DocAble.</p>
 </div>
-<div class="section s3" id="sec-2-4-behavioral--constructing-a-behavioral-model">
-<div class="sec-h"><a href="../book/2.4-behavioral.html">Constructing a Behavioral Model</a></div>
+<div class="section s3" id="sec-3-4-behavioral--constructing-a-behavioral-model">
+<div class="sec-h"><a href="../book/3.4-behavioral.html">Constructing a Behavioral Model</a></div>
 <p class="topic">A service processes jobs that may be waiting, running, completed, or failed.</p>
 </div>
-<div class="section s3" id="sec-2-4-behavioral--behavioral-properties-and-analyses">
-<div class="sec-h"><a href="../book/2.4-behavioral.html">Properties and Analyses</a></div>
+<div class="section s3" id="sec-3-4-behavioral--behavioral-properties-and-analyses">
+<div class="sec-h"><a href="../book/3.4-behavioral.html">Properties and Analyses</a></div>
 <p class="topic">Behavioral models let us investigate which states a system can reach, which sequences of events are permitted, and whether required outcomes eventually occur.</p>
 </div>
-<div class="section s2" id="sec-2-4-behavioral--docable-job-lifecycles-and-recovery">
-<div class="sec-h"><a href="../book/2.4-behavioral.html">DocAble: Job Lifecycles and Recovery</a></div>
+<div class="section s2" id="sec-3-4-behavioral--docable-job-lifecycles-and-recovery">
+<div class="sec-h"><a href="../book/3.4-behavioral.html">DocAble: Job Lifecycles and Recovery</a></div>
 <p class="topic">DocAble distributes document accessibility work across workers that may fail or lose their assignments.</p>
 </div>
-<div class="section s3" id="sec-2-4-behavioral--publishing-a-recovered-result">
-<div class="sec-h"><a href="../book/2.4-behavioral.html">Publishing a recovered result</a></div>
+<div class="section s3" id="sec-3-4-behavioral--publishing-a-recovered-result">
+<div class="sec-h"><a href="../book/3.4-behavioral.html">Publishing a recovered result</a></div>
 <p class="topic">A worker recovering a document job may have a corrected artifact available locally before uploading it to persistent storage.</p>
 </div>
-<div class="section s3" id="sec-2-4-behavioral--distinguishing-a-current-owner-from-a-returning-one">
-<div class="sec-h"><a href="../book/2.4-behavioral.html">Distinguishing a current owner from a returning one</a></div>
+<div class="section s3" id="sec-3-4-behavioral--distinguishing-a-current-owner-from-a-returning-one">
+<div class="sec-h"><a href="../book/3.4-behavioral.html">Distinguishing a current owner from a returning one</a></div>
 <p class="topic">DocAble leases each in-flight job to one worker.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-2-5-decision"><span class="tier-kick">Lesson</span><a href="../book/2.5-decision.html" class="ch-link">2.5-decision</a> <span class="ch-slug">2.5-decision</span></h3>
-<div class="section s2" id="sec-2-5-decision--conditions-alternatives-and-decision-analysis">
-<div class="sec-h"><a href="../book/2.5-decision.html">Conditions, Alternatives, and Decision Analysis</a></div>
+<h3 id="ch-3-5-decision"><span class="tier-kick">Lesson</span><a href="../book/3.5-decision.html" class="ch-link">3.5-decision</a> <span class="ch-slug">3.5-decision</span></h3>
+<div class="section s2" id="sec-3-5-decision--conditions-alternatives-and-decision-analysis">
+<div class="sec-h"><a href="../book/3.5-decision.html">Conditions, Alternatives, and Decision Analysis</a></div>
 <p class="topic">We will again begin with a small example, examine the properties and analyses it supports, and then turn to DocAble.</p>
 </div>
-<div class="section s3" id="sec-2-5-decision--constructing-a-decision-model">
-<div class="sec-h"><a href="../book/2.5-decision.html">Constructing a Decision Model</a></div>
+<div class="section s3" id="sec-3-5-decision--constructing-a-decision-model">
+<div class="sec-h"><a href="../book/3.5-decision.html">Constructing a Decision Model</a></div>
 <p class="topic">A service sells prepaid credits and also offers unlimited subscriptions.</p>
 </div>
-<div class="section s3" id="sec-2-5-decision--decision-properties-and-analyses">
-<div class="sec-h"><a href="../book/2.5-decision.html">Properties and Analyses</a></div>
+<div class="section s3" id="sec-3-5-decision--decision-properties-and-analyses">
+<div class="sec-h"><a href="../book/3.5-decision.html">Properties and Analyses</a></div>
 <p class="topic">Decision models let us examine whether the available rules cover the cases they must handle, whether those rules agree, and whether the choices they permit satisfy the applicable constraints.</p>
 </div>
-<div class="section s2" id="sec-2-5-decision--docable-policies-and-decisions">
-<div class="sec-h"><a href="../book/2.5-decision.html">DocAble: Policies and Decisions</a></div>
+<div class="section s2" id="sec-3-5-decision--docable-policies-and-decisions">
+<div class="sec-h"><a href="../book/3.5-decision.html">DocAble: Policies and Decisions</a></div>
 <p class="topic">DocAble uses decision models for several purposes: deciding whether an image needs a description, declaring which services may communicate, and determining whether a user may upload a document.</p>
 </div>
-<div class="section s3" id="sec-2-5-decision--when-is-an-image-decorative">
-<div class="sec-h"><a href="../book/2.5-decision.html">When is an image decorative?</a></div>
+<div class="section s3" id="sec-3-5-decision--when-is-an-image-decorative">
+<div class="sec-h"><a href="../book/3.5-decision.html">When is an image decorative?</a></div>
 <p class="topic">Accessibility remediation must distinguish images that convey information from those that are merely decorative.</p>
 </div>
-<div class="section s3" id="sec-2-5-decision--which-services-may-communicate">
-<div class="sec-h"><a href="../book/2.5-decision.html">Which services may communicate?</a></div>
+<div class="section s3" id="sec-3-5-decision--which-services-may-communicate">
+<div class="sec-h"><a href="../book/3.5-decision.html">Which services may communicate?</a></div>
 <p class="topic">DocAble distributes document remediation across several services.</p>
 </div>
-<div class="section s3" id="sec-2-5-decision--which-entitlement-authorizes-an-upload">
-<div class="sec-h"><a href="../book/2.5-decision.html">Which entitlement authorizes an upload?</a></div>
+<div class="section s3" id="sec-3-5-decision--which-entitlement-authorizes-an-upload">
+<div class="sec-h"><a href="../book/3.5-decision.html">Which entitlement authorizes an upload?</a></div>
 <p class="topic">The service-flow model determines which calls are permitted.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-2-6-system-knowledge"><span class="tier-kick">Lesson</span><a href="../book/2.6-system-knowledge.html" class="ch-link">2.6-system-knowledge</a> <span class="ch-slug">2.6-system-knowledge</span></h3>
-<div class="section s2" id="sec-2-6-system-knowledge--connecting-models-to-answer-engineering-questions">
-<div class="sec-h"><a href="../book/2.6-system-knowledge.html">Connecting Models to Answer Engineering Questions</a></div>
+<h3 id="ch-3-6-system-knowledge"><span class="tier-kick">Lesson</span><a href="../book/3.6-system-knowledge.html" class="ch-link">3.6-system-knowledge</a> <span class="ch-slug">3.6-system-knowledge</span></h3>
+<div class="section s2" id="sec-3-6-system-knowledge--connecting-models-to-answer-engineering-questions">
+<div class="sec-h"><a href="../book/3.6-system-knowledge.html">Connecting Models to Answer Engineering Questions</a></div>
 <p class="topic">Connecting models lets us answer questions that no individual representation can settle.</p>
 </div>
-<div class="section s2" id="sec-2-6-system-knowledge--maintaining-correspondence">
-<div class="sec-h"><a href="../book/2.6-system-knowledge.html">Maintaining Correspondence</a></div>
+<div class="section s2" id="sec-3-6-system-knowledge--maintaining-correspondence">
+<div class="sec-h"><a href="../book/3.6-system-knowledge.html">Maintaining Correspondence</a></div>
 <p class="topic">A connection remains useful only while the participating representations refer to the intended entities and preserve the relationships the analysis depends on.</p>
 </div>
-<div class="section s2" id="sec-2-6-system-knowledge--docable-connecting-engineering-models">
-<div class="sec-h"><a href="../book/2.6-system-knowledge.html">DocAble: Connecting Engineering Models</a></div>
+<div class="section s2" id="sec-3-6-system-knowledge--docable-connecting-engineering-models">
+<div class="sec-h"><a href="../book/3.6-system-knowledge.html">DocAble: Connecting Engineering Models</a></div>
 <p class="topic">DocAble uses connections among engineering models to answer questions about its remediation pipeline and deployed services.</p>
 </div>
-<div class="section s3" id="sec-2-6-system-knowledge--one-dependency-for-execution-and-analysis">
-<div class="sec-h"><a href="../book/2.6-system-knowledge.html">One Dependency for Execution and Analysis</a></div>
+<div class="section s3" id="sec-3-6-system-knowledge--connecting-requirements-to-engineering-models">
+<div class="sec-h"><a href="../book/3.6-system-knowledge.html">Connecting Requirements to Engineering Models</a></div>
+<p class="topic">Chapter 1 introduced traceability as a way to follow the relationships among requirements, engineering decisions, and evidence.</p>
+</div>
+<div class="section s3" id="sec-3-6-system-knowledge--one-dependency-for-execution-and-analysis">
+<div class="sec-h"><a href="../book/3.6-system-knowledge.html">One Dependency for Execution and Analysis</a></div>
 <p class="topic">Suppose we change a remediation pass.</p>
 </div>
-<div class="section s3" id="sec-2-6-system-knowledge--what-one-document-run-changed">
-<div class="sec-h"><a href="../book/2.6-system-knowledge.html">What One Document Run Changed</a></div>
+<div class="section s3" id="sec-3-6-system-knowledge--what-one-document-run-changed">
+<div class="sec-h"><a href="../book/3.6-system-knowledge.html">What One Document Run Changed</a></div>
 <p class="topic">A static computation graph does not record the mutations performed during a particular run.</p>
 </div>
-<div class="section s3" id="sec-2-6-system-knowledge--joining-a-call-to-its-deployment-permission">
-<div class="sec-h"><a href="../book/2.6-system-knowledge.html">Joining a Call to Its Deployment Permission</a></div>
+<div class="section s3" id="sec-3-6-system-knowledge--joining-a-call-to-its-deployment-permission">
+<div class="sec-h"><a href="../book/3.6-system-knowledge.html">Joining a Call to Its Deployment Permission</a></div>
 <p class="topic">A permitted interservice call requires several models to agree.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-2-7-modeling-summary"><span class="tier-kick">Lesson</span><a href="../book/2.7-modeling-summary.html" class="ch-link">2.7-modeling-summary</a> <span class="ch-slug">2.7-modeling-summary</span></h3>
+<h3 id="ch-3-7-modeling-summary"><span class="tier-kick">Lesson</span><a href="../book/3.7-modeling-summary.html" class="ch-link">3.7-modeling-summary</a> <span class="ch-slug">3.7-modeling-summary</span></h3>
 </div>
 </section>
-<section class="part" id="part-3">
-<h2>Module 3 — Alignment</h2>
-<div class="outcomes"><div class="oc-h">After Module 3 — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After this Part, the reader can construct a governed engineering environment: place a control at the right layer of the agent stack, separate up-front obligations from what the work teaches, write lifecycles and runbooks, and measure one level deeper. <span class="prov">declared</span></span></li></ul></div>
+<section class="part" id="part-4">
+<h2>Module 4 — Alignment</h2>
+<div class="outcomes"><div class="oc-h">After Module 4 — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After this Part, the reader can construct a governed engineering environment: place a control at the right layer of the agent stack, separate up-front obligations from what the work teaches, write lifecycles and runbooks, and measure one level deeper. <span class="prov">declared</span></span></li></ul></div>
 <div class="chapter">
-<h3 id="ch-3-1-from-engineering-models-to-enforcement"><span class="tier-kick">Lesson</span><a href="../book/3.1-from-engineering-models-to-enforcement.html" class="ch-link">3.1-from-engineering-models-to-enforcement</a> <span class="ch-slug">3.1-from-engineering-models-to-enforcement</span></h3>
-<div class="section s2" id="sec-3-1-from-engineering-models-to-enforcement--guidance-and-enforcement">
-<div class="sec-h"><a href="../book/3.1-from-engineering-models-to-enforcement.html">Guidance and Enforcement</a></div>
+<h3 id="ch-4-1-from-engineering-models-to-enforcement"><span class="tier-kick">Lesson</span><a href="../book/4.1-from-engineering-models-to-enforcement.html" class="ch-link">4.1-from-engineering-models-to-enforcement</a> <span class="ch-slug">4.1-from-engineering-models-to-enforcement</span></h3>
+<div class="section s2" id="sec-4-1-from-engineering-models-to-enforcement--guidance-and-enforcement">
+<div class="sec-h"><a href="../book/4.1-from-engineering-models-to-enforcement.html">Guidance and Enforcement</a></div>
 <p class="topic">Guidance tells an agent what to do.</p>
 </div>
-<div class="section s2" id="sec-3-1-from-engineering-models-to-enforcement--agreement-is-not-correctness">
-<div class="sec-h"><a href="../book/3.1-from-engineering-models-to-enforcement.html">Correspondence, Conformance, and Acceptance</a></div>
-<p class="topic">[ref:2.6-system-knowledge:heading:maintaining-correspondence] examined several ways to maintain correspondence between a model and its implementation.</p>
+<div class="section s2" id="sec-4-1-from-engineering-models-to-enforcement--agreement-is-not-correctness">
+<div class="sec-h"><a href="../book/4.1-from-engineering-models-to-enforcement.html">Correspondence, Conformance, and Acceptance</a></div>
+<p class="topic">[ref:3.6-system-knowledge:heading:maintaining-correspondence] examined several ways to maintain correspondence between a model and its implementation.</p>
 </div>
-<div class="section s2" id="sec-3-1-from-engineering-models-to-enforcement--independent-obligations-and-evidence">
-<div class="sec-h"><a href="../book/3.1-from-engineering-models-to-enforcement.html">Independent Obligations and Evidence</a></div>
+<div class="section s2" id="sec-4-1-from-engineering-models-to-enforcement--independent-obligations-and-evidence">
+<div class="sec-h"><a href="../book/4.1-from-engineering-models-to-enforcement.html">Independent Obligations and Evidence</a></div>
 <p class="topic no-topic">(no topic sentence — opens on a non-paragraph block)</p>
 </div>
-<div class="section s3" id="sec-3-1-from-engineering-models-to-enforcement--independent-engineering-obligations">
-<div class="sec-h"><a href="../book/3.1-from-engineering-models-to-enforcement.html">Independent Engineering Obligations</a></div>
-<p class="topic">Chapter 2 distinguished descriptive models from models that are authoritative for a property.</p>
+<div class="section s3" id="sec-4-1-from-engineering-models-to-enforcement--independent-engineering-obligations">
+<div class="sec-h"><a href="../book/4.1-from-engineering-models-to-enforcement.html">Independent Engineering Obligations</a></div>
+<p class="topic">Chapter 3 distinguished descriptive models from models that are authoritative for a property.</p>
 </div>
-<div class="section s3" id="sec-3-1-from-engineering-models-to-enforcement--adequacy-of-evidence">
-<div class="sec-h"><a href="../book/3.1-from-engineering-models-to-enforcement.html">Adequacy of Evidence</a></div>
+<div class="section s3" id="sec-4-1-from-engineering-models-to-enforcement--adequacy-of-evidence">
+<div class="sec-h"><a href="../book/4.1-from-engineering-models-to-enforcement.html">Adequacy of Evidence</a></div>
 <p class="topic">Software testing has long confronted the *oracle problem*: how do we determine whether an observed result is correct?</p>
 </div>
-<div class="section s3" id="sec-3-1-from-engineering-models-to-enforcement--connecting-models-to-evidence">
-<div class="sec-h"><a href="../book/3.1-from-engineering-models-to-enforcement.html">Connecting Models to Evidence</a></div>
-<p class="topic">Having established an obligation and decided what evidence would be adequate, how do we obtain that evidence from a changing implementation?</p>
+<div class="section s3" id="sec-4-1-from-engineering-models-to-enforcement--connecting-models-to-evidence">
+<div class="sec-h"><a href="../book/4.1-from-engineering-models-to-enforcement.html">Connecting Models to Evidence</a></div>
+<p class="topic">The traceability relationships introduced in Chapter 1 help locate evidence in a changing implementation.</p>
 </div>
-<div class="section s2" id="sec-3-1-from-engineering-models-to-enforcement--docable-from-correspondence-to-enforcement">
-<div class="sec-h"><a href="../book/3.1-from-engineering-models-to-enforcement.html">DocAble: From Correspondence to Enforcement</a></div>
-<p class="topic">[ref:2.6-system-knowledge:heading:docable-connecting-engineering-models] described how I developed DocAble’s computation model by examining the computations and dependencies in its different document engines.</p>
+<div class="section s2" id="sec-4-1-from-engineering-models-to-enforcement--docable-from-correspondence-to-enforcement">
+<div class="sec-h"><a href="../book/4.1-from-engineering-models-to-enforcement.html">DocAble: From Correspondence to Enforcement</a></div>
+<p class="topic">[ref:3.6-system-knowledge:heading:docable-connecting-engineering-models] described how I developed DocAble’s computation model by examining the computations and dependencies in its different document engines.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-3-2-governance-mechanisms"><span class="tier-kick">Lesson</span><a href="../book/3.2-governance-mechanisms.html" class="ch-link">3.2-governance-mechanisms</a> <span class="ch-slug">3.2-governance-mechanisms</span></h3>
-<div class="section s2" id="sec-3-2-governance-mechanisms--constraints-sensors-and-gates">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Constraints, Sensors, and Gates</a></div>
+<h3 id="ch-4-2-governance-mechanisms"><span class="tier-kick">Lesson</span><a href="../book/4.2-governance-mechanisms.html" class="ch-link">4.2-governance-mechanisms</a> <span class="ch-slug">4.2-governance-mechanisms</span></h3>
+<div class="section s2" id="sec-4-2-governance-mechanisms--constraints-sensors-and-gates">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Constraints, Sensors, and Gates</a></div>
 <p class="topic">Return to the billing architecture: `Reporting` may obtain data through `BillingAPI`, but must not connect directly to `BillingDB`.</p>
 </div>
-<div class="section s2" id="sec-3-2-governance-mechanisms--constructing-and-evaluating-governance-mechanisms">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Constructing and Validating Mechanisms</a></div>
+<div class="section s2" id="sec-4-2-governance-mechanisms--constructing-and-evaluating-governance-mechanisms">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Constructing and Validating Mechanisms</a></div>
 <p class="topic">Knowing a mechanism’s function does not establish that it enforces the intended obligation.</p>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--alignment-by-construction">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Alignment by Construction</a></div>
+<div class="section s3" id="sec-4-2-governance-mechanisms--alignment-by-construction">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Alignment by Construction</a></div>
 <p class="topic">One way to preserve an engineering obligation is to restrict how an implementation can be constructed or changed.</p>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--semantic-commitment-and-mechanization">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Semantic Commitment and Mechanization</a></div>
-<p class="topic">Recall the discussion of semantic commitment in [ref:2.2-constructing-and-using-engineering-models:heading:semantic-commitment-and-analysis].</p>
+<div class="section s3" id="sec-4-2-governance-mechanisms--semantic-commitment-and-mechanization">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Semantic Commitment and Mechanization</a></div>
+<p class="topic">Recall the discussion of semantic commitment in [ref:3.2-constructing-and-using-engineering-models:heading:semantic-commitment-and-analysis].</p>
 <div class="outcomes"><div class="oc-h">After this section — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-know">know</span><span class="oc-text">After this section, the reader can recall the discussion of semantic commitment in …. <span class="prov">derived</span></span></li></ul></div>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--tests-and-models-work-together">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Testing Against Models</a></div>
+<div class="section s3" id="sec-4-2-governance-mechanisms--tests-and-models-work-together">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Testing Against Models</a></div>
 <p class="topic">Tests can evaluate whether an implementation satisfies obligations expressed in a model.</p>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--model-and-exercise-failure-responses">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Testing Failure Responses</a></div>
+<div class="section s3" id="sec-4-2-governance-mechanisms--model-and-exercise-failure-responses">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Testing Failure Responses</a></div>
 <p class="topic">Testing expected behavior is not enough when a system must also respond correctly to failures.</p>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--testing-the-governance-machinery">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Testing the Governance Machinery</a></div>
+<div class="section s3" id="sec-4-2-governance-mechanisms--testing-the-governance-machinery">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Testing the Governance Machinery</a></div>
 <p class="topic">A passing test establishes that the implementation satisfied the checks performed.</p>
 </div>
-<div class="section s2" id="sec-3-2-governance-mechanisms--one-obligation-several-ways-to-hold-it">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Choosing Mechanisms</a></div>
-<p class="topic">Chapter 2 selected representations according to the engineering questions they could answer.</p>
+<div class="section s2" id="sec-4-2-governance-mechanisms--one-obligation-several-ways-to-hold-it">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Choosing Mechanisms</a></div>
+<p class="topic">Chapter 3 selected representations according to the engineering questions they could answer.</p>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--preventing-violations-or-detecting-them">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Preventing Violations or Detecting Them</a></div>
+<div class="section s3" id="sec-4-2-governance-mechanisms--preventing-violations-or-detecting-them">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Preventing Violations or Detecting Them</a></div>
 <p class="topic">Where practical, we can choose an operation that excludes a forbidden state rather than detect the state after it occurs.</p>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--analyzing-models-or-testing-implementations">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Analyzing Models or Testing Implementations</a></div>
+<div class="section s3" id="sec-4-2-governance-mechanisms--analyzing-models-or-testing-implementations">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Analyzing Models or Testing Implementations</a></div>
 <p class="topic">*Model checking* and *model-based testing* answer different questions.</p>
 <div class="outcomes"><div class="oc-h">After this section — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After this section, the reader can model checking* and *model-based testing* answer different questions. <span class="prov">derived</span></span></li></ul></div>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--deriving-verification-requirements">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Deriving Verification Requirements</a></div>
+<div class="section s3" id="sec-4-2-governance-mechanisms--deriving-verification-requirements">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Deriving Verification Requirements</a></div>
 <p class="topic">In the recovery protocol, I chose different verification techniques for different obligations.</p>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--establishing-that-a-required-operation-occurred">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Establishing That a Required Operation Occurred</a></div>
+<div class="section s3" id="sec-4-2-governance-mechanisms--establishing-that-a-required-operation-occurred">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Establishing That a Required Operation Occurred</a></div>
 <p class="topic">We can sometimes protect an obligation more effectively by requiring an authorized operation than by trying to enumerate every forbidden alternative.</p>
 </div>
-<div class="section s2" id="sec-3-2-governance-mechanisms--preserving-engineering-freedom">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Preserving Engineering Freedom</a></div>
+<div class="section s2" id="sec-4-2-governance-mechanisms--preserving-engineering-freedom">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Preserving Engineering Freedom</a></div>
 <p class="topic">Choosing an enforcement mechanism also changes which implementation choices remain available.</p>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--margin-and-engineering-freedom">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Tolerances and Margins</a></div>
-<p class="topic">Chapter 2 introduced tolerances as bounds on acceptable variation and degrees of freedom as choices left open to implementation.</p>
+<div class="section s3" id="sec-4-2-governance-mechanisms--margin-and-engineering-freedom">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Tolerances and Margins</a></div>
+<p class="topic">Chapter 1 introduced tolerances as bounds on acceptable variation and degrees of freedom as choices left open to implementation.</p>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--underconstraint-and-overconstraint">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Underconstraint and Overconstraint</a></div>
+<div class="section s3" id="sec-4-2-governance-mechanisms--underconstraint-and-overconstraint">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Underconstraint and Overconstraint</a></div>
 <p class="topic">Alignment should preserve the implementation freedom that Modeling deliberately leaves open.</p>
 </div>
-<div class="section s3" id="sec-3-2-governance-mechanisms--where-enforcement-stops">
-<div class="sec-h"><a href="../book/3.2-governance-mechanisms.html">Where Enforcement Stops</a></div>
+<div class="section s3" id="sec-4-2-governance-mechanisms--where-enforcement-stops">
+<div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Where Enforcement Stops</a></div>
 <p class="topic">Greater semantic commitment gives us more opportunities for mechanization, but we need not pursue all of them.</p>
 <div class="outcomes"><div class="oc-h">After this section — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-know">know</span><span class="oc-text">After this section, the reader can identify the residual — goals that are neither preventable nor detectable because the failure is an absence nobody specified — explain why it sets the throughput ceiling and is the complement of the two moves rather than a third axis value, and see how authoring the missing spec pulls a goal out of it. <span class="prov">derived</span></span></li></ul></div>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-3-3-where-obligations-can-be-enforced"><span class="tier-kick">Lesson</span><a href="../book/3.3-where-obligations-can-be-enforced.html" class="ch-link">3.3-where-obligations-can-be-enforced</a> <span class="ch-slug">3.3-where-obligations-can-be-enforced</span></h3>
-<div class="section s2" id="sec-3-3-where-obligations-can-be-enforced--reasoning-input-action-work-unit-and-artifactruntime">
-<div class="sec-h"><a href="../book/3.3-where-obligations-can-be-enforced.html">Intervention Boundaries</a></div>
+<h3 id="ch-4-3-where-obligations-can-be-enforced"><span class="tier-kick">Lesson</span><a href="../book/4.3-where-obligations-can-be-enforced.html" class="ch-link">4.3-where-obligations-can-be-enforced</a> <span class="ch-slug">4.3-where-obligations-can-be-enforced</span></h3>
+<div class="section s2" id="sec-4-3-where-obligations-can-be-enforced--reasoning-input-action-work-unit-and-artifactruntime">
+<div class="sec-h"><a href="../book/4.3-where-obligations-can-be-enforced.html">Intervention Boundaries</a></div>
 <p class="topic">Where the environment intervenes determines what it can examine and control.</p>
 </div>
-<div class="section s2" id="sec-3-3-where-obligations-can-be-enforced--the-semantic-gap">
-<div class="sec-h"><a href="../book/3.3-where-obligations-can-be-enforced.html">The Semantic Gap and Enforcement Placement</a></div>
+<div class="section s2" id="sec-4-3-where-obligations-can-be-enforced--the-semantic-gap">
+<div class="sec-h"><a href="../book/4.3-where-obligations-can-be-enforced.html">The Semantic Gap and Enforcement Placement</a></div>
 <p class="topic">Which of these boundaries provides enough evidence?</p>
 <div class="outcomes"><div class="oc-h">After this section — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-know">know</span><span class="oc-text">After this section, the reader can define the semantic gap — enforcing a property at the wrong level of abstraction — and identify the level where it becomes legible. <span class="prov">derived</span></span></li></ul></div>
 </div>
-<div class="section s2" id="sec-3-3-where-obligations-can-be-enforced--placement-and-strength-are-different-decisions">
-<div class="sec-h"><a href="../book/3.3-where-obligations-can-be-enforced.html">Placement, Strength, and Feedback</a></div>
+<div class="section s2" id="sec-4-3-where-obligations-can-be-enforced--placement-and-strength-are-different-decisions">
+<div class="sec-h"><a href="../book/4.3-where-obligations-can-be-enforced.html">Placement, Strength, and Feedback</a></div>
 <p class="topic">A later check is not necessarily a stronger check.</p>
 </div>
-<div class="section s2" id="sec-3-3-where-obligations-can-be-enforced--enforcement-boundaries-in-practice">
-<div class="sec-h"><a href="../book/3.3-where-obligations-can-be-enforced.html">Enforcement Boundaries in Practice</a></div>
+<div class="section s2" id="sec-4-3-where-obligations-can-be-enforced--enforcement-boundaries-in-practice">
+<div class="sec-h"><a href="../book/4.3-where-obligations-can-be-enforced.html">Enforcement Boundaries in Practice</a></div>
 <p class="topic">The appropriate boundary depends on the obligation and the evidence needed to evaluate it.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-3-4-governance-conversion"><span class="tier-kick">Lesson</span><a href="../book/3.4-governance-conversion.html" class="ch-link">3.4-governance-conversion</a> <span class="ch-slug">3.4-governance-conversion</span></h3>
-<div class="section s2" id="sec-3-4-governance-conversion--up-front-encode-what-you-already-know">
-<div class="sec-h"><a href="../book/3.4-governance-conversion.html">Establishing Known Obligations</a></div>
+<h3 id="ch-4-4-governance-conversion"><span class="tier-kick">Lesson</span><a href="../book/4.4-governance-conversion.html" class="ch-link">4.4-governance-conversion</a> <span class="ch-slug">4.4-governance-conversion</span></h3>
+<div class="section s2" id="sec-4-4-governance-conversion--up-front-encode-what-you-already-know">
+<div class="sec-h"><a href="../book/4.4-governance-conversion.html">Establishing Known Obligations</a></div>
 <p class="topic">Some engineering obligations are known before implementation begins.</p>
 </div>
-<div class="section s2" id="sec-3-4-governance-conversion--as-you-learn-convert-what-the-work-teaches">
-<div class="sec-h"><a href="../book/3.4-governance-conversion.html">Learning from Failures: Governance Conversion</a></div>
+<div class="section s2" id="sec-4-4-governance-conversion--as-you-learn-convert-what-the-work-teaches">
+<div class="sec-h"><a href="../book/4.4-governance-conversion.html">Learning from Failures: Governance Conversion</a></div>
 <p class="topic">A failure may reveal that the engineering environment lacks something needed to guide or govern subsequent work.</p>
 </div>
-<div class="section s2" id="sec-3-4-governance-conversion--engineering-capital">
-<div class="sec-h"><a href="../book/3.4-governance-conversion.html">Engineering Capital</a></div>
+<div class="section s2" id="sec-4-4-governance-conversion--engineering-capital">
+<div class="sec-h"><a href="../book/4.4-governance-conversion.html">Engineering Capital</a></div>
 <p class="topic no-topic">(no topic sentence — opens on a non-paragraph block)</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-3-5-when-guardrails-collide"><span class="tier-kick">Lesson</span><a href="../book/3.5-when-guardrails-collide.html" class="ch-link">3.5-when-guardrails-collide</a> <span class="ch-slug">3.5-when-guardrails-collide</span></h3>
-<div class="section s2" id="sec-3-5-when-guardrails-collide--model-interactions-between-controls">
-<div class="sec-h"><a href="../book/3.5-when-guardrails-collide.html">Modeling the Control Machinery</a></div>
+<h3 id="ch-4-5-when-guardrails-collide"><span class="tier-kick">Lesson</span><a href="../book/4.5-when-guardrails-collide.html" class="ch-link">4.5-when-guardrails-collide</a> <span class="ch-slug">4.5-when-guardrails-collide</span></h3>
+<div class="section s2" id="sec-4-5-when-guardrails-collide--model-interactions-between-controls">
+<div class="sec-h"><a href="../book/4.5-when-guardrails-collide.html">Modeling the Control Machinery</a></div>
 <p class="topic">[ref:census-trio] illustrates three useful representations of the control machinery: a catalogue of the mechanisms, a graph of their interactions, and a view of their coverage of engineering obligations.</p>
 </div>
-<div class="section s3" id="sec-3-5-when-guardrails-collide--interactions-among-controls">
-<div class="sec-h"><a href="../book/3.5-when-guardrails-collide.html">Interactions among Controls</a></div>
+<div class="section s3" id="sec-4-5-when-guardrails-collide--interactions-among-controls">
+<div class="sec-h"><a href="../book/4.5-when-guardrails-collide.html">Interactions among Controls</a></div>
 <p class="topic">The interaction graph uses controls as nodes and shared resources as the principal join key.</p>
 </div>
-<div class="section s3" id="sec-3-5-when-guardrails-collide--coverage-of-engineering-obligations">
-<div class="sec-h"><a href="../book/3.5-when-guardrails-collide.html">Coverage of Engineering Obligations</a></div>
+<div class="section s3" id="sec-4-5-when-guardrails-collide--coverage-of-engineering-obligations">
+<div class="sec-h"><a href="../book/4.5-when-guardrails-collide.html">Coverage of Engineering Obligations</a></div>
 <p class="topic">To find an uncovered obligation, start from the obligations engineers expect the environment to govern.</p>
 </div>
-<div class="section s2" id="sec-3-5-when-guardrails-collide--docable-interacting-governance-mechanisms">
-<div class="sec-h"><a href="../book/3.5-when-guardrails-collide.html">DocAble: Interacting Governance Mechanisms</a></div>
+<div class="section s2" id="sec-4-5-when-guardrails-collide--docable-interacting-governance-mechanisms">
+<div class="sec-h"><a href="../book/4.5-when-guardrails-collide.html">DocAble: Interacting Governance Mechanisms</a></div>
 <p class="topic">In DocAble, I wanted to identify governance mechanisms that could interfere with one another.</p>
 </div>
-<div class="section s2" id="sec-3-5-when-guardrails-collide--add-reconcile-and-retire-controls">
-<div class="sec-h"><a href="../book/3.5-when-guardrails-collide.html">Maintaining the Control Portfolio</a></div>
+<div class="section s2" id="sec-4-5-when-guardrails-collide--add-reconcile-and-retire-controls">
+<div class="sec-h"><a href="../book/4.5-when-guardrails-collide.html">Maintaining the Control Portfolio</a></div>
 <p class="topic">As we learn more about a system, we may introduce new controls.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-3-6-alignment-summary"><span class="tier-kick">Lesson</span><a href="../book/3.6-alignment-summary.html" class="ch-link">3.6-alignment-summary</a> <span class="ch-slug">3.6-alignment-summary</span></h3>
+<h3 id="ch-4-6-alignment-summary"><span class="tier-kick">Lesson</span><a href="../book/4.6-alignment-summary.html" class="ch-link">4.6-alignment-summary</a> <span class="ch-slug">4.6-alignment-summary</span></h3>
 </div>
 </section>
-<section class="part" id="part-4">
-<h2>Module 4 — MAGE in Motion: Engineering Through Models</h2>
+<section class="part" id="part-5">
+<h2>Module 5 — MAGE in Motion: Engineering Through Models</h2>
 <div class="chapter">
-<h3 id="ch-4-1-the-dynamics-of-mage"><span class="tier-kick">Lesson</span><a href="../book/4.1-the-dynamics-of-mage.html" class="ch-link">4.1-the-dynamics-of-mage</a> <span class="ch-slug">4.1-the-dynamics-of-mage</span></h3>
-<div class="section s2" id="sec-4-1-the-dynamics-of-mage--alignment-changes-the-system">
-<div class="sec-h"><a href="../book/4.1-the-dynamics-of-mage.html">Active and Passive Alignment</a></div>
-<p class="topic">In Chapter 3, we examined how models and governance mechanisms can protect engineering obligations during implementation.</p>
+<h3 id="ch-5-1-the-dynamics-of-mage"><span class="tier-kick">Lesson</span><a href="../book/5.1-the-dynamics-of-mage.html" class="ch-link">5.1-the-dynamics-of-mage</a> <span class="ch-slug">5.1-the-dynamics-of-mage</span></h3>
+<div class="section s2" id="sec-5-1-the-dynamics-of-mage--alignment-changes-the-system">
+<div class="sec-h"><a href="../book/5.1-the-dynamics-of-mage.html">Active and Passive Alignment</a></div>
+<p class="topic">In Chapter 4, we examined how models and governance mechanisms can protect engineering obligations during implementation.</p>
 </div>
-<div class="section s2" id="sec-4-1-the-dynamics-of-mage--establish-a-kernel-before-expanding">
-<div class="sec-h"><a href="../book/4.1-the-dynamics-of-mage.html">Establishing an Alignment Kernel</a></div>
-<p class="topic">Chapter 2 organized models by the properties they represent.</p>
+<div class="section s2" id="sec-5-1-the-dynamics-of-mage--establish-a-kernel-before-expanding">
+<div class="sec-h"><a href="../book/5.1-the-dynamics-of-mage.html">Establishing an Alignment Kernel</a></div>
+<p class="topic">Chapter 3 organized models by the properties they represent.</p>
 </div>
-<div class="section s2" id="sec-4-1-the-dynamics-of-mage--greenfield-and-brownfield-mage">
-<div class="sec-h"><a href="../book/4.1-the-dynamics-of-mage.html">Modeling Before, During, and After Implementation</a></div>
+<div class="section s2" id="sec-5-1-the-dynamics-of-mage--greenfield-and-brownfield-mage">
+<div class="sec-h"><a href="../book/5.1-the-dynamics-of-mage.html">Modeling Before, During, and After Implementation</a></div>
 <p class="topic">In an existing system, we can recover models from the implementation.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-4-2-one-problem-many-models"><span class="tier-kick">Lesson</span><a href="../book/4.2-one-problem-many-models.html" class="ch-link">4.2-one-problem-many-models</a> <span class="ch-slug">4.2-one-problem-many-models</span></h3>
-<div class="section s2" id="sec-4-2-one-problem-many-models--modeling-memory-residency">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Modeling Memory Residency</a></div>
+<h3 id="ch-5-2-one-problem-many-models"><span class="tier-kick">Lesson</span><a href="../book/5.2-one-problem-many-models.html" class="ch-link">5.2-one-problem-many-models</a> <span class="ch-slug">5.2-one-problem-many-models</span></h3>
+<div class="section s2" id="sec-5-2-one-problem-many-models--modeling-memory-residency">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Modeling Memory Residency</a></div>
 <p class="topic no-topic">(no topic sentence — opens on a non-paragraph block)</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--one-document-one-worker">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">One Document, One Worker</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--one-document-one-worker">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">One Document, One Worker</a></div>
 <p class="topic">Originally, one DocAble worker processed an entire document.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--pages-as-the-unit-of-scale">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Dividing the Document among Workers</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--pages-as-the-unit-of-scale">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Dividing the Document among Workers</a></div>
 <p class="topic">My first response was to introduce ChunkWorker, which divided a document into page ranges ([ref:interlude-execution-unit], panel b).</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--a-new-class-of-input">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Separating Document Structure from Media</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--a-new-class-of-input">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Separating Document Structure from Media</a></div>
 <p class="topic">Dividing documents into page ranges reduced the amount of content each worker processed, but did not remove the underlying dependence on document size.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--remove-media-from-the-working-set">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Skeletonizing the Document</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--remove-media-from-the-working-set">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Skeletonizing the Document</a></div>
 <p class="topic">I introduced a representation that retained the document’s structure but kept its media elsewhere.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--why-one-level-deeper-matters">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Measuring and Explaining Memory Consumption</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--why-one-level-deeper-matters">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Measuring and Explaining Memory Consumption</a></div>
 <p class="topic">I intended to use the residency model to make decisions about worker memory allocations.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--memory-did-not-stop-mattering">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Memory as an Obligation for Subsequent Changes</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--memory-did-not-stop-mattering">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Memory as an Obligation for Subsequent Changes</a></div>
 <p class="topic">I had prioritized memory because running out of it prevented DocAble from processing a document at all, whereas inefficient execution made processing slower or more expensive.</p>
 </div>
-<div class="section s2" id="sec-4-2-one-problem-many-models--modeling-execution-and-latency">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Modeling Execution and Latency</a></div>
+<div class="section s2" id="sec-5-2-one-problem-many-models--modeling-execution-and-latency">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Modeling Execution and Latency</a></div>
 <p class="topic no-topic">(no topic sentence — opens on a non-paragraph block)</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--why-are-we-still-chunking">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Why Are We Still Chunking?</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--why-are-we-still-chunking">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Why Are We Still Chunking?</a></div>
 <p class="topic">Skeletonization also gave me a reason to reconsider the execution architecture.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--analyze-before-you-build">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Using the Graph to Find and Remove Bottlenecks</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--analyze-before-you-build">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Using the Graph to Find and Remove Bottlenecks</a></div>
 <p class="topic">More workers cost money.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--the-second-resource-model">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Modeling the Cost of Repeated Document Processing</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--the-second-resource-model">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Modeling the Cost of Repeated Document Processing</a></div>
 <p class="topic">Improving the GenAI operations was an obvious way to try to reduce latency.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--predicting-latency">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Predicting Latency</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--predicting-latency">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Predicting Latency</a></div>
 <p class="topic">Running more computations concurrently in the cloud would introduce overhead for starting workers, transferring information, and coordinating their work.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--predicting-the-cost-of-a-design-change">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Evaluating a Design Before Implementing It</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--predicting-the-cost-of-a-design-change">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Evaluating a Design Before Implementing It</a></div>
 <p class="topic">Implementing an architectural alternative merely to discover that it would be too slow is an expensive way to evaluate a design.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--use-prediction-error-as-evidence">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Learning from Prediction Errors</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--use-prediction-error-as-evidence">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Learning from Prediction Errors</a></div>
 <p class="topic">I was using these predictions to decide which designs were worth implementing.</p>
 </div>
-<div class="section s2" id="sec-4-2-one-problem-many-models--preserving-and-revising-models">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Preserving and Revising Models</a></div>
+<div class="section s2" id="sec-5-2-one-problem-many-models--preserving-and-revising-models">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Preserving and Revising Models</a></div>
 <p class="topic no-topic">(no topic sentence — opens on a non-paragraph block)</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--models-get-falsified-the-obligation-survives">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Revising Models without Abandoning Obligations</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--models-get-falsified-the-obligation-survives">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Revising Models without Abandoning Obligations</a></div>
 <p class="topic">The memory model also made predictions that I could test independently of the implementation’s apparent success.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--what-carries-forward">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Preserving Performance Obligations</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--what-carries-forward">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Preserving Performance Obligations</a></div>
 <p class="topic">As I developed these models, I had to decide which of their properties should constrain subsequent engineering.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--the-resulting-model-family">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Combining Models to Answer Engineering Questions</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--the-resulting-model-family">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Combining Models to Answer Engineering Questions</a></div>
 <p class="topic">I could no longer make decisions about concurrency by considering latency alone.</p>
 </div>
-<div class="section s3" id="sec-4-2-one-problem-many-models--model-aware-change-impact">
-<div class="sec-h"><a href="../book/4.2-one-problem-many-models.html">Using the Models to Evaluate Subsequent Changes</a></div>
+<div class="section s3" id="sec-5-2-one-problem-many-models--model-aware-change-impact">
+<div class="sec-h"><a href="../book/5.2-one-problem-many-models.html">Using the Models to Evaluate Subsequent Changes</a></div>
 <p class="topic">The models developed during this episode also helped me reason about changes I had not yet undertaken.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-4-3-brownfield-engineering"><span class="tier-kick">Lesson</span><a href="../book/4.3-brownfield-engineering.html" class="ch-link">4.3-brownfield-engineering</a> <span class="ch-slug">4.3-brownfield-engineering</span></h3>
-<div class="section s2" id="sec-4-3-brownfield-engineering--start-from-the-system-you-own">
-<div class="sec-h"><a href="../book/4.3-brownfield-engineering.html">Engineering an Existing System</a></div>
-<p class="topic">In §4.2, I constructed models to answer new engineering questions about DocAble.</p>
+<h3 id="ch-5-3-brownfield-engineering"><span class="tier-kick">Lesson</span><a href="../book/5.3-brownfield-engineering.html" class="ch-link">5.3-brownfield-engineering</a> <span class="ch-slug">5.3-brownfield-engineering</span></h3>
+<div class="section s2" id="sec-5-3-brownfield-engineering--start-from-the-system-you-own">
+<div class="sec-h"><a href="../book/5.3-brownfield-engineering.html">Engineering an Existing System</a></div>
+<p class="topic">In §5.2, I constructed models to answer new engineering questions about DocAble.</p>
 </div>
-<div class="section s2" id="sec-4-3-brownfield-engineering--recover-latent-models">
-<div class="sec-h"><a href="../book/4.3-brownfield-engineering.html">Discovering Latent Models</a></div>
+<div class="section s2" id="sec-5-3-brownfield-engineering--recover-latent-models">
+<div class="sec-h"><a href="../book/5.3-brownfield-engineering.html">Discovering Latent Models</a></div>
 <p class="topic">We can recover models from several sources.</p>
 </div>
-<div class="section s3" id="sec-4-3-brownfield-engineering--recovering-domain-concepts">
-<div class="sec-h"><a href="../book/4.3-brownfield-engineering.html">Recovering Domain Concepts</a></div>
+<div class="section s3" id="sec-5-3-brownfield-engineering--recovering-domain-concepts">
+<div class="sec-h"><a href="../book/5.3-brownfield-engineering.html">Recovering Domain Concepts</a></div>
 <p class="topic">As DocAble grew, I became concerned that some important domain concepts remained implicit in its implementation.</p>
 </div>
-<div class="section s3" id="sec-4-3-brownfield-engineering--comparing-existing-designs">
-<div class="sec-h"><a href="../book/4.3-brownfield-engineering.html">Comparing Existing Designs</a></div>
+<div class="section s3" id="sec-5-3-brownfield-engineering--comparing-existing-designs">
+<div class="sec-h"><a href="../book/5.3-brownfield-engineering.html">Comparing Existing Designs</a></div>
 <p class="topic">Recovering a model need not immediately lead to changes in the implementation.</p>
 </div>
-<div class="section s2" id="sec-4-3-brownfield-engineering--reconcile-the-map-and-the-territory">
-<div class="sec-h"><a href="../book/4.3-brownfield-engineering.html">From Recovered Models to Enforcement</a></div>
-<p class="topic">Recall the distinction between correspondence and conformance introduced in [ref:3.1-from-engineering-models-to-enforcement:heading:agreement-is-not-correctness].</p>
+<div class="section s2" id="sec-5-3-brownfield-engineering--reconcile-the-map-and-the-territory">
+<div class="sec-h"><a href="../book/5.3-brownfield-engineering.html">From Recovered Models to Enforcement</a></div>
+<p class="topic">Recall the distinction between correspondence and conformance introduced in [ref:4.1-from-engineering-models-to-enforcement:heading:agreement-is-not-correctness].</p>
 <div class="outcomes"><div class="oc-h">After this section — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-know">know</span><span class="oc-text">After this section, the reader can recall the distinction between correspondence and conformance introduced in …. <span class="prov">derived</span></span></li></ul></div>
 </div>
-<div class="section s3" id="sec-4-3-brownfield-engineering--audit-drain-promote-move">
-<div class="sec-h"><a href="../book/4.3-brownfield-engineering.html">Introducing Enforcement into an Existing System</a></div>
+<div class="section s3" id="sec-5-3-brownfield-engineering--audit-drain-promote-move">
+<div class="sec-h"><a href="../book/5.3-brownfield-engineering.html">Introducing Enforcement into an Existing System</a></div>
 <p class="topic">When introducing new checks into DocAble, I often used a three-stage procedure: Audit, Drain, Promote.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-4-4-engineering-the-environment"><span class="tier-kick">Lesson</span><a href="../book/4.4-engineering-the-environment.html" class="ch-link">4.4-engineering-the-environment</a> <span class="ch-slug">4.4-engineering-the-environment</span></h3>
-<div class="section s2" id="sec-4-4-engineering-the-environment--lifecycle-models-and-recovery">
-<div class="sec-h"><a href="../book/4.4-engineering-the-environment.html">Engineering Recovery Procedures</a></div>
+<h3 id="ch-5-4-engineering-the-environment"><span class="tier-kick">Lesson</span><a href="../book/5.4-engineering-the-environment.html" class="ch-link">5.4-engineering-the-environment</a> <span class="ch-slug">5.4-engineering-the-environment</span></h3>
+<div class="section s2" id="sec-5-4-engineering-the-environment--lifecycle-models-and-recovery">
+<div class="sec-h"><a href="../book/5.4-engineering-the-environment.html">Engineering Recovery Procedures</a></div>
 <p class="topic">A method has to survive terrible, horrible, no good, very bad days, too.</p>
 </div>
-<div class="section s2" id="sec-4-4-engineering-the-environment--when-validation-becomes-the-bottleneck">
-<div class="sec-h"><a href="../book/4.4-engineering-the-environment.html">Improving the Execution of Engineering Work</a></div>
+<div class="section s2" id="sec-5-4-engineering-the-environment--when-validation-becomes-the-bottleneck">
+<div class="sec-h"><a href="../book/5.4-engineering-the-environment.html">Improving the Execution of Engineering Work</a></div>
 <p class="topic">As I increased the number of agents developing DocAble, the engineering environment encountered resource problems of its own.</p>
 </div>
-<div class="section s2" id="sec-4-4-engineering-the-environment--engineering-capital-depreciates">
-<div class="sec-h"><a href="../book/4.4-engineering-the-environment.html">Evaluating and Revising the Controls</a></div>
+<div class="section s2" id="sec-5-4-engineering-the-environment--engineering-capital-depreciates">
+<div class="sec-h"><a href="../book/5.4-engineering-the-environment.html">Evaluating and Revising the Controls</a></div>
 <p class="topic">An audit of my engineering models appeared to show that ten providers had the required uniqueness checks.</p>
+</div>
+<div class="section s2" id="sec-5-4-engineering-the-environment--requirements-behind-the-controls">
+<div class="sec-h"><a href="../book/5.4-engineering-the-environment.html">Recovering the Requirements Behind the Controls</a></div>
+<p class="topic">By December 2026, DocAble had a substantial collection of engineering models and checks, including a ledger of invariant families and their verification gaps.</p>
 </div>
 </div>
 </section>
-<section class="part" id="part-5">
-<h2>Module 5 — DocAble Among Other Software Factories</h2>
-<div class="outcomes"><div class="oc-h">After Module 5 — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-analyze">analyze</span><span class="oc-text">After this Part, the reader can analyze a software production system as a software factory — distinguish realization capacity from supervisory capacity, trace how one deeply observed factory made supervision possible through models, joins, enforcement, and governance conversion, and read independent factories through the same lens. <span class="prov">declared</span></span></li></ul></div>
+<section class="part" id="part-6">
+<h2>Module 6 — DocAble Among Other Software Factories</h2>
+<div class="outcomes"><div class="oc-h">After Module 6 — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-analyze">analyze</span><span class="oc-text">After this Part, the reader can analyze a software production system as a software factory — distinguish realization capacity from supervisory capacity, trace how one deeply observed factory made supervision possible through models, joins, enforcement, and governance conversion, and read independent factories through the same lens. <span class="prov">declared</span></span></li></ul></div>
 <div class="chapter">
-<h3 id="ch-5-1-software-factory"><span class="tier-kick">Lesson</span><a href="../book/5.1-software-factory.html" class="ch-link">5.1-software-factory</a> <span class="ch-slug">5.1-software-factory</span></h3>
-<div class="section s2" id="sec-5-1-software-factory--what-does-a-software-factory-produce">
-<div class="sec-h"><a href="../book/5.1-software-factory.html">What Does a Software Factory Produce?</a></div>
+<h3 id="ch-6-1-software-factory"><span class="tier-kick">Lesson</span><a href="../book/6.1-software-factory.html" class="ch-link">6.1-software-factory</a> <span class="ch-slug">6.1-software-factory</span></h3>
+<div class="section s2" id="sec-6-1-software-factory--what-does-a-software-factory-produce">
+<div class="sec-h"><a href="../book/6.1-software-factory.html">What Does a Software Factory Produce?</a></div>
 <p class="topic">The analogy requires one adjustment before we apply it to software.</p>
 </div>
-<div class="section s2" id="sec-5-1-software-factory--comparing-software-factories">
-<div class="sec-h"><a href="../book/5.1-software-factory.html">Comparing Software Factories</a></div>
+<div class="section s2" id="sec-6-1-software-factory--comparing-software-factories">
+<div class="sec-h"><a href="../book/6.1-software-factory.html">Comparing Software Factories</a></div>
 <p class="topic">If we are to adopt the metaphor of a software factory, we must consider how such factories might be organized.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-5-2-inside-docables-software-factory"><span class="tier-kick">Lesson</span><a href="../book/5.2-inside-docables-software-factory.html" class="ch-link">5.2-inside-docables-software-factory</a> <span class="ch-slug">5.2-inside-docables-software-factory</span></h3>
-<div class="section s2" id="sec-5-2-inside-docables-software-factory--nearly-free">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">The Problem</a></div>
+<h3 id="ch-6-2-inside-docables-software-factory"><span class="tier-kick">Lesson</span><a href="../book/6.2-inside-docables-software-factory.html" class="ch-link">6.2-inside-docables-software-factory</a> <span class="ch-slug">6.2-inside-docables-software-factory</span></h3>
+<div class="section s2" id="sec-6-2-inside-docables-software-factory--nearly-free">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">The Problem</a></div>
 <p class="topic">In 2024, the U.S.</p>
 </div>
-<div class="section s2" id="sec-5-2-inside-docables-software-factory--building-the-factory">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">Developing the Product and Factory</a></div>
+<div class="section s2" id="sec-6-2-inside-docables-software-factory--building-the-factory">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">Developing the Product and Factory</a></div>
 <p class="topic no-topic">(no topic sentence — opens on a non-paragraph block)</p>
 </div>
-<div class="section s3" id="sec-5-2-inside-docables-software-factory--the-feasibility-probe">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">The Feasibility Probe</a></div>
+<div class="section s3" id="sec-6-2-inside-docables-software-factory--the-feasibility-probe">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">The Feasibility Probe</a></div>
 <p class="topic">I tested the uncertain capability first.</p>
 </div>
-<div class="section s3" id="sec-5-2-inside-docables-software-factory--the-two-rules-of-agentic-software-engineering">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">The Two Rules of Agentic Software Engineering</a></div>
+<div class="section s3" id="sec-6-2-inside-docables-software-factory--the-two-rules-of-agentic-software-engineering">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">The Two Rules of Agentic Software Engineering</a></div>
 <p class="topic">I began with two rules.</p>
 </div>
-<div class="section s3" id="sec-5-2-inside-docables-software-factory--product-development">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">Product Development</a></div>
+<div class="section s3" id="sec-6-2-inside-docables-software-factory--product-development">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">Product Development</a></div>
 <p class="topic">DocAble’s development began with PowerPoint remediation, then expanded to Word, Excel, and PDF as colleagues brought other documents (R1).</p>
 </div>
-<div class="section s3" id="sec-5-2-inside-docables-software-factory--factory-development">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">Factory Development</a></div>
+<div class="section s3" id="sec-6-2-inside-docables-software-factory--factory-development">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">Factory Development</a></div>
 <p class="topic">As I built DocAble, I also built the machinery for building it.</p>
 </div>
-<div class="section s3" id="sec-5-2-inside-docables-software-factory--support-ratio-curve">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">The Support Ratio</a></div>
+<div class="section s3" id="sec-6-2-inside-docables-software-factory--support-ratio-curve">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">The Support Ratio</a></div>
 <p class="topic">The source composition gives a different view of the investment ([ref:support-ratio-curve]).</p>
 </div>
-<div class="section s2" id="sec-5-2-inside-docables-software-factory--inside-the-factory">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">Inside the Factory</a></div>
+<div class="section s2" id="sec-6-2-inside-docables-software-factory--inside-the-factory">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">Inside the Factory</a></div>
 <p class="topic">The supporting apparatus recorded in [ref:support-ratio-curve] includes models of service workflows, state ownership, and resource bounds, together with their consumers.</p>
 </div>
-<div class="section s3" id="sec-5-2-inside-docables-software-factory--engineering-models">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">Engineering Models</a></div>
+<div class="section s3" id="sec-6-2-inside-docables-software-factory--engineering-models">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">Engineering Models</a></div>
 <p class="topic">By the end of the measurement period, DocAble had 143 model modules.</p>
 </div>
-<div class="section s3" id="sec-5-2-inside-docables-software-factory--the-joins-deriving-evidence-and-enforcement">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">The Joins: Deriving Evidence and Enforcement</a></div>
-<p class="topic">In [ref:chapter:2.6-system-knowledge], we saw how connections among models help engineers answer questions about a system.</p>
+<div class="section s3" id="sec-6-2-inside-docables-software-factory--requirements-and-engineering-traceability">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">Requirements and Engineering Traceability</a></div>
+<p class="topic">The requirements registry gives the factory a population against which to examine the support its machinery provides.</p>
 </div>
-<div class="section s3" id="sec-5-2-inside-docables-software-factory--the-computation-graph-a-representation-that-took-over-execution">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">Computation Declarations Shared by Execution and Analysis</a></div>
-<p class="topic">The computation model introduced in [ref:2.3-structural:heading:what-computations-depend-on-one-another] became reusable infrastructure within DocAble&#x27;s factory.</p>
+<div class="section s3" id="sec-6-2-inside-docables-software-factory--the-joins-deriving-evidence-and-enforcement">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">The Joins: Deriving Evidence and Enforcement</a></div>
+<p class="topic">In [ref:chapter:3.6-system-knowledge], we saw how connections among models help engineers answer questions about a system.</p>
 </div>
-<div class="section s3" id="sec-5-2-inside-docables-software-factory--exploring-alternative-reasoning-engines">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">Substituting the Reasoning Engine</a></div>
+<div class="section s3" id="sec-6-2-inside-docables-software-factory--the-computation-graph-a-representation-that-took-over-execution">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">Computation Declarations Shared by Execution and Analysis</a></div>
+<p class="topic">The computation model introduced in [ref:3.3-structural:heading:what-computations-depend-on-one-another] became reusable infrastructure within DocAble&#x27;s factory.</p>
+</div>
+<div class="section s3" id="sec-6-2-inside-docables-software-factory--exploring-alternative-reasoning-engines">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">Substituting the Reasoning Engine</a></div>
 <p class="topic">The factory’s accumulated models, tools, and controls helped preserve a separation within DocAble’s architecture: the reasoning that proposes document repairs is distinct from the machinery that applies and evaluates them.</p>
 </div>
-<div class="section s2" id="sec-5-2-inside-docables-software-factory--the-factory-in-operation">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">The Factory in Operation</a></div>
+<div class="section s2" id="sec-6-2-inside-docables-software-factory--the-factory-in-operation">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">The Factory in Operation</a></div>
 <p class="topic">How does one engineer keep several agents working without continually prompting each one?</p>
 </div>
-<div class="section s2" id="sec-5-2-inside-docables-software-factory--improving-the-factory">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">Improving the Factory</a></div>
+<div class="section s2" id="sec-6-2-inside-docables-software-factory--improving-the-factory">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">Improving the Factory</a></div>
 <p class="topic">The factory’s operating process also exposed failures that required changes to the factory itself.</p>
 </div>
-<div class="section s2" id="sec-5-2-inside-docables-software-factory--the-supervisor-s-job">
-<div class="sec-h"><a href="../book/5.2-inside-docables-software-factory.html">The Supervisor&#x27;s Job</a></div>
+<div class="section s2" id="sec-6-2-inside-docables-software-factory--the-supervisor-s-job">
+<div class="sec-h"><a href="../book/6.2-inside-docables-software-factory.html">The Supervisor&#x27;s Job</a></div>
 <p class="topic">As DocAble’s engineering environment developed, my role changed with it.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-5-3-evaluating-docable"><span class="tier-kick">Lesson</span><a href="../book/5.3-evaluating-docable.html" class="ch-link">5.3-evaluating-docable</a> <span class="ch-slug">5.3-evaluating-docable</span></h3>
-<div class="section s2" id="sec-5-3-evaluating-docable--human-remediation-as-a-reference">
-<div class="sec-h"><a href="../book/5.3-evaluating-docable.html">Baselines and Evaluation</a></div>
-<p class="topic">**Human reference.** Across approximately six months, 42 trained undergraduates remediated course materials at Purdue.</p>
+<h3 id="ch-6-3-evaluating-docable"><span class="tier-kick">Lesson</span><a href="../book/6.3-evaluating-docable.html" class="ch-link">6.3-evaluating-docable</a> <span class="ch-slug">6.3-evaluating-docable</span></h3>
+<div class="section s2" id="sec-6-3-evaluating-docable--human-remediation-as-a-reference">
+<div class="sec-h"><a href="../book/6.3-evaluating-docable.html">Baselines and Evaluation</a></div>
+<p class="topic">The evidence must be read against the claim being evaluated.</p>
 </div>
-<div class="section s2" id="sec-5-3-evaluating-docable--production-economics">
-<div class="sec-h"><a href="../book/5.3-evaluating-docable.html">Production Economics</a></div>
+<div class="section s2" id="sec-6-3-evaluating-docable--production-economics">
+<div class="sec-h"><a href="../book/6.3-evaluating-docable.html">Production Economics</a></div>
 <p class="topic">**Runtime and inference cost.** Median elapsed time across all 63 remediation attempts was 1.36 minutes.</p>
 </div>
-<div class="section s2" id="sec-5-3-evaluating-docable--liability">
-<div class="sec-h"><a href="../book/5.3-evaluating-docable.html">What Can We Learn from DocAble?</a></div>
+<div class="section s2" id="sec-6-3-evaluating-docable--liability">
+<div class="sec-h"><a href="../book/6.3-evaluating-docable.html">What Can We Learn from DocAble?</a></div>
 <p class="topic">DocAble illustrates what one engineer can accomplish by developing a software factory alongside the product it produces.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-5-4-other-agentic-software-factories"><span class="tier-kick">Lesson</span><a href="../book/5.4-other-agentic-software-factories.html" class="ch-link">5.4-other-agentic-software-factories</a> <span class="ch-slug">5.4-other-agentic-software-factories</span></h3>
-<div class="section s2" id="sec-5-4-other-agentic-software-factories--cloudflare">
-<div class="sec-h"><a href="../book/5.4-other-agentic-software-factories.html">Cloudflare</a></div>
+<h3 id="ch-6-4-other-agentic-software-factories"><span class="tier-kick">Lesson</span><a href="../book/6.4-other-agentic-software-factories.html" class="ch-link">6.4-other-agentic-software-factories</a> <span class="ch-slug">6.4-other-agentic-software-factories</span></h3>
+<div class="section s2" id="sec-6-4-other-agentic-software-factories--cloudflare">
+<div class="sec-h"><a href="../book/6.4-other-agentic-software-factories.html">Cloudflare</a></div>
 <p class="topic">Cloudflare operates a global network that provides security, performance, and connectivity services for Internet applications.</p>
 </div>
-<div class="section s2" id="sec-5-4-other-agentic-software-factories--spotify">
-<div class="sec-h"><a href="../book/5.4-other-agentic-software-factories.html">Spotify</a></div>
+<div class="section s2" id="sec-6-4-other-agentic-software-factories--spotify">
+<div class="sec-h"><a href="../book/6.4-other-agentic-software-factories.html">Spotify</a></div>
 <p class="topic">Spotify operates a music and audio streaming service supported by many independently developed software components.</p>
 </div>
-<div class="section s2" id="sec-5-4-other-agentic-software-factories--shopify">
-<div class="sec-h"><a href="../book/5.4-other-agentic-software-factories.html">Shopify</a></div>
+<div class="section s2" id="sec-6-4-other-agentic-software-factories--shopify">
+<div class="sec-h"><a href="../book/6.4-other-agentic-software-factories.html">Shopify</a></div>
 <p class="topic">Shopify develops a commerce platform through which merchants operate online stores, manage transactions, and run their businesses.</p>
 </div>
-<div class="section s2" id="sec-5-4-other-agentic-software-factories--uber">
-<div class="sec-h"><a href="../book/5.4-other-agentic-software-factories.html">Uber</a></div>
+<div class="section s2" id="sec-6-4-other-agentic-software-factories--uber">
+<div class="sec-h"><a href="../book/6.4-other-agentic-software-factories.html">Uber</a></div>
 <p class="topic">Uber operates a platform for transportation and delivery, supported by software services that coordinate users, providers, transactions, and real-time operations.</p>
 </div>
-<div class="section s2" id="sec-5-4-other-agentic-software-factories--amazon">
-<div class="sec-h"><a href="../book/5.4-other-agentic-software-factories.html">Amazon</a></div>
+<div class="section s2" id="sec-6-4-other-agentic-software-factories--amazon">
+<div class="sec-h"><a href="../book/6.4-other-agentic-software-factories.html">Amazon</a></div>
 <p class="topic">Amazon develops software for commerce and cloud computing, including Amazon Web Services (AWS), whose products depend on large, continuously evolving software systems.</p>
 </div>
-<div class="section s2" id="sec-5-4-other-agentic-software-factories--gitlab">
-<div class="sec-h"><a href="../book/5.4-other-agentic-software-factories.html">GitLab</a></div>
+<div class="section s2" id="sec-6-4-other-agentic-software-factories--gitlab">
+<div class="sec-h"><a href="../book/6.4-other-agentic-software-factories.html">GitLab</a></div>
 <p class="topic">GitLab develops a software-development platform that brings source control, code review, continuous integration, and deployment workflows into a common environment.</p>
 </div>
-<div class="section s2" id="sec-5-4-other-agentic-software-factories--siemens">
-<div class="sec-h"><a href="../book/5.4-other-agentic-software-factories.html">Siemens</a></div>
+<div class="section s2" id="sec-6-4-other-agentic-software-factories--siemens">
+<div class="sec-h"><a href="../book/6.4-other-agentic-software-factories.html">Siemens</a></div>
 <p class="topic">Siemens develops industrial technologies and engineering software used to design, simulate, manufacture, and maintain physical products.</p>
 </div>
-<div class="section s2" id="sec-5-4-other-agentic-software-factories--what-the-factories-share-and-where-they-differ">
-<div class="sec-h"><a href="../book/5.4-other-agentic-software-factories.html">What the Factories Share, and Where They Differ</a></div>
+<div class="section s2" id="sec-6-4-other-agentic-software-factories--what-the-factories-share-and-where-they-differ">
+<div class="sec-h"><a href="../book/6.4-other-agentic-software-factories.html">What the Factories Share, and Where They Differ</a></div>
 <p class="topic">The factories differ in the products they support, the work they delegate, and the engineering machinery through which they govern production.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-5-5-engineering-the-factory"><span class="tier-kick">Lesson</span><a href="../book/5.5-engineering-the-factory.html" class="ch-link">5.5-engineering-the-factory</a> <span class="ch-slug">5.5-engineering-the-factory</span></h3>
+<h3 id="ch-6-5-engineering-the-factory"><span class="tier-kick">Lesson</span><a href="../book/6.5-engineering-the-factory.html" class="ch-link">6.5-engineering-the-factory</a> <span class="ch-slug">6.5-engineering-the-factory</span></h3>
 </div>
 </section>
-<section class="part" id="part-6">
-<h2>Module 6 — The Theory</h2>
+<section class="part" id="part-7">
+<h2>Module 7 — The Theory</h2>
 <div class="chapter">
-<h3 id="ch-6-1-toward-a-theory-of-mage"><span class="tier-kick">Lesson</span><a href="../book/6.1-toward-a-theory-of-mage.html" class="ch-link">6.1-toward-a-theory-of-mage</a> <span class="ch-slug">6.1-toward-a-theory-of-mage</span></h3>
-<div class="section s2" id="sec-6-1-toward-a-theory-of-mage--encoding-and-realization">
-<div class="sec-h"><a href="../book/6.1-toward-a-theory-of-mage.html">Did We Build What We Intended?</a></div>
-<p class="topic">In [ref:1.4-the-agentic-substrate:heading:a-simple-probabilistic-model-of-success-with-agents], we examined how the probability of successfully implementing individual features affects the probability of successfully implementing a whole system.</p>
+<h3 id="ch-7-1-toward-a-theory-of-mage"><span class="tier-kick">Lesson</span><a href="../book/7.1-toward-a-theory-of-mage.html" class="ch-link">7.1-toward-a-theory-of-mage</a> <span class="ch-slug">7.1-toward-a-theory-of-mage</span></h3>
+<div class="section s2" id="sec-7-1-toward-a-theory-of-mage--encoding-and-realization">
+<div class="sec-h"><a href="../book/7.1-toward-a-theory-of-mage.html">Did We Build What We Intended?</a></div>
+<p class="topic">In [ref:2.4-the-agentic-substrate:heading:a-simple-probabilistic-model-of-success-with-agents], we examined how the probability of successfully implementing individual features affects the probability of successfully implementing a whole system.</p>
 </div>
-<div class="section s4" id="sec-6-1-toward-a-theory-of-mage--what-affects-the-two-probabilities">
-<div class="sec-h"><a href="../book/6.1-toward-a-theory-of-mage.html">What Affects the Two Probabilities?</a></div>
+<div class="section s4" id="sec-7-1-toward-a-theory-of-mage--what-affects-the-two-probabilities">
+<div class="sec-h"><a href="../book/7.1-toward-a-theory-of-mage.html">What Affects the Two Probabilities?</a></div>
 <p class="topic">The first term is easy to overlook in an agentic setting.</p>
 </div>
-<div class="section s4" id="sec-6-1-toward-a-theory-of-mage--correctness-through-inference">
-<div class="sec-h"><a href="../book/6.1-toward-a-theory-of-mage.html">Correctness Through Inference</a></div>
+<div class="section s4" id="sec-7-1-toward-a-theory-of-mage--correctness-through-inference">
+<div class="sec-h"><a href="../book/7.1-toward-a-theory-of-mage.html">Correctness Through Inference</a></div>
 <p class="topic">An agent can sometimes produce correct software despite an inadequate encoding.</p>
 </div>
-<div class="section s4" id="sec-6-1-toward-a-theory-of-mage--co-designing-engineering-models">
-<div class="sec-h"><a href="../book/6.1-toward-a-theory-of-mage.html">Co-designing Engineering Models</a></div>
-<p class="topic">Chapter 2 described how engineers and agents can construct engineering models together.</p>
+<div class="section s4" id="sec-7-1-toward-a-theory-of-mage--co-designing-engineering-models">
+<div class="sec-h"><a href="../book/7.1-toward-a-theory-of-mage.html">Co-designing Engineering Models</a></div>
+<p class="topic">The collaborative model construction developed in Chapter 3 changes the economics of both terms.</p>
 </div>
-<div class="section s2" id="sec-6-1-toward-a-theory-of-mage--cost-and-failure-separately">
-<div class="sec-h"><a href="../book/6.1-toward-a-theory-of-mage.html">What Did It Cost?</a></div>
+<div class="section s2" id="sec-7-1-toward-a-theory-of-mage--cost-and-failure-separately">
+<div class="sec-h"><a href="../book/7.1-toward-a-theory-of-mage.html">What Did It Cost?</a></div>
 <p class="topic">Having considered whether an agent produces the intended result, we turn to what it costs.</p>
 </div>
-<div class="section s4" id="sec-6-1-toward-a-theory-of-mage--the-cost-of-production-and-assurance">
-<div class="sec-h"><a href="../book/6.1-toward-a-theory-of-mage.html">The Cost of Production and Assurance.</a></div>
+<div class="section s4" id="sec-7-1-toward-a-theory-of-mage--the-cost-of-production-and-assurance">
+<div class="sec-h"><a href="../book/7.1-toward-a-theory-of-mage.html">The Cost of Production and Assurance.</a></div>
 <p class="topic">Admission adds the cost of gathering evidence and acting on it.</p>
 </div>
-<div class="section s4" id="sec-6-1-toward-a-theory-of-mage--maintaining-or-reconstructing-knowledge">
-<div class="sec-h"><a href="../book/6.1-toward-a-theory-of-mage.html">Maintaining or Reconstructing Knowledge.</a></div>
+<div class="section s4" id="sec-7-1-toward-a-theory-of-mage--maintaining-or-reconstructing-knowledge">
+<div class="sec-h"><a href="../book/7.1-toward-a-theory-of-mage.html">Maintaining or Reconstructing Knowledge.</a></div>
 <p class="topic">Should we keep the knowledge explicit or pay to figure out the same thing again?</p>
 </div>
-<div class="section s2" id="sec-6-1-toward-a-theory-of-mage--the-dynamic-model">
-<div class="sec-h"><a href="../book/6.1-toward-a-theory-of-mage.html">How Does Today’s Work Affect Tomorrow’s?</a></div>
+<div class="section s2" id="sec-7-1-toward-a-theory-of-mage--the-dynamic-model">
+<div class="sec-h"><a href="../book/7.1-toward-a-theory-of-mage.html">How Does Today’s Work Affect Tomorrow’s?</a></div>
 <p class="topic">The cost of one engineering change is not the whole story.</p>
 </div>
-<div class="section s4" id="sec-6-1-toward-a-theory-of-mage--what-makes-the-environment-useful">
-<div class="sec-h"><a href="../book/6.1-toward-a-theory-of-mage.html">What Makes the Environment Useful?</a></div>
+<div class="section s4" id="sec-7-1-toward-a-theory-of-mage--what-makes-the-environment-useful">
+<div class="sec-h"><a href="../book/7.1-toward-a-theory-of-mage.html">What Makes the Environment Useful?</a></div>
 <p class="topic">The dynamic model raises a practical question: which changes to the GEE actually improve subsequent engineering?</p>
 </div>
-<div class="section s4" id="sec-6-1-toward-a-theory-of-mage--how-do-we-measure-progress">
-<div class="sec-h"><a href="../book/6.1-toward-a-theory-of-mage.html">How Do We Measure Progress?</a></div>
+<div class="section s4" id="sec-7-1-toward-a-theory-of-mage--how-do-we-measure-progress">
+<div class="sec-h"><a href="../book/7.1-toward-a-theory-of-mage.html">How Do We Measure Progress?</a></div>
 <p class="topic">The dynamic model distinguishes the engineering environment from the results it produces.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-6-2-what-the-theory-predicts"><span class="tier-kick">Lesson</span><a href="../book/6.2-what-the-theory-predicts.html" class="ch-link">6.2-what-the-theory-predicts</a> <span class="ch-slug">6.2-what-the-theory-predicts</span></h3>
-<div class="section s2" id="sec-6-2-what-the-theory-predicts--p1-representation-leverage">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">Proposition 1: Representation Leverage (P1)</a></div>
+<h3 id="ch-7-2-what-the-theory-predicts"><span class="tier-kick">Lesson</span><a href="../book/7.2-what-the-theory-predicts.html" class="ch-link">7.2-what-the-theory-predicts</a> <span class="ch-slug">7.2-what-the-theory-predicts</span></h3>
+<div class="section s2" id="sec-7-2-what-the-theory-predicts--p1-representation-leverage">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">Proposition 1: Representation Leverage (P1)</a></div>
 <p class="topic">*Proposition 1.</p>
 </div>
-<div class="section s3" id="sec-6-2-what-the-theory-predicts--why-representations-change-reasoning">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">Why Representations Change Reasoning</a></div>
+<div class="section s3" id="sec-7-2-what-the-theory-predicts--why-representations-change-reasoning">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">Why Representations Change Reasoning</a></div>
 <p class="topic">Consider an agent asked to remediate a large document.</p>
 </div>
-<div class="section s3" id="sec-6-2-what-the-theory-predicts--recovering-and-inventing-representations">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">Recovering and Inventing Representations</a></div>
+<div class="section s3" id="sec-7-2-what-the-theory-predicts--recovering-and-inventing-representations">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">Recovering and Inventing Representations</a></div>
 <p class="topic">The proposition does not require engineers to design every representation in advance.</p>
 </div>
-<div class="section s2" id="sec-6-2-what-the-theory-predicts--p2-representation-enabled-enforcement">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">Proposition 2: Representation-Enabled Enforcement (P2)</a></div>
+<div class="section s2" id="sec-7-2-what-the-theory-predicts--p2-representation-enabled-enforcement">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">Proposition 2: Representation-Enabled Enforcement (P2)</a></div>
 <p class="topic">*Proposition 2.</p>
 </div>
-<div class="section s3" id="sec-6-2-what-the-theory-predicts--production-and-admission">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">Production and Admission</a></div>
+<div class="section s3" id="sec-7-2-what-the-theory-predicts--production-and-admission">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">Production and Admission</a></div>
 <p class="topic">Suppose an architectural rule forbids a service from depending on a database directly.</p>
 </div>
-<div class="section s3" id="sec-6-2-what-the-theory-predicts--the-determinization-frontier">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">The Determinization Frontier</a></div>
+<div class="section s3" id="sec-7-2-what-the-theory-predicts--the-determinization-frontier">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">The Determinization Frontier</a></div>
 <p class="topic">Modeling can change which obligations admit such mechanisms.</p>
 </div>
-<div class="section s2" id="sec-6-2-what-the-theory-predicts--p3-governance-conversion-and-engineering-capital">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">Proposition 3: Governance Conversion and Engineering Capital (P3)</a></div>
+<div class="section s2" id="sec-7-2-what-the-theory-predicts--p3-governance-conversion-and-engineering-capital">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">Proposition 3: Governance Conversion and Engineering Capital (P3)</a></div>
 <p class="topic">*Proposition 3.</p>
 </div>
-<div class="section s3" id="sec-6-2-what-the-theory-predicts--how-engineering-capital-accumulates">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">How Engineering Capital Accumulates</a></div>
+<div class="section s3" id="sec-7-2-what-the-theory-predicts--how-engineering-capital-accumulates">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">How Engineering Capital Accumulates</a></div>
 <p class="topic">We build engineering capital by making things that help with later work.</p>
 </div>
-<div class="section s3" id="sec-6-2-what-the-theory-predicts--reuse-across-tasks-and-obligations">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">Reuse Across Tasks and Obligations</a></div>
+<div class="section s3" id="sec-7-2-what-the-theory-predicts--reuse-across-tasks-and-obligations">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">Reuse Across Tasks and Obligations</a></div>
 <p class="topic">Engineering capital can earn its return in two ways.</p>
 </div>
-<div class="section s3" id="sec-6-2-what-the-theory-predicts--the-return-on-engineering-capital">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">The Return on Engineering Capital</a></div>
+<div class="section s3" id="sec-7-2-what-the-theory-predicts--the-return-on-engineering-capital">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">The Return on Engineering Capital</a></div>
 <p class="topic">The analogy to technical debt is intentional.[^capital-and-debt] Debt makes future change more expensive; capital makes future change more productive.</p>
 </div>
-<div class="section s2" id="sec-6-2-what-the-theory-predicts--p4-governable-acceleration">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">Proposition 4: Governable Acceleration (P4)</a></div>
+<div class="section s2" id="sec-7-2-what-the-theory-predicts--p4-governable-acceleration">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">Proposition 4: Governable Acceleration (P4)</a></div>
 <p class="topic">*Proposition 4.</p>
 </div>
-<div class="section s3" id="sec-6-2-what-the-theory-predicts--capacity-and-environment">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">Capacity and Environment</a></div>
-<p class="topic">We can reach a point where agents build more than we can judge.</p>
+<div class="section s3" id="sec-7-2-what-the-theory-predicts--capacity-and-environment">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">Capacity and Environment</a></div>
+<p class="topic">The capacity being balanced includes requirements discovery, design, and assurance.</p>
 </div>
-<div class="section s3" id="sec-6-2-what-the-theory-predicts--when-the-work-becomes-more-demanding">
-<div class="sec-h"><a href="../book/6.2-what-the-theory-predicts.html">When the Work Becomes More Demanding</a></div>
+<div class="section s3" id="sec-7-2-what-the-theory-predicts--when-the-work-becomes-more-demanding">
+<div class="sec-h"><a href="../book/7.2-what-the-theory-predicts.html">When the Work Becomes More Demanding</a></div>
 <p class="topic">Cheaper implementation can also change how engineers learn.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-6-3-scope-conditions"><span class="tier-kick">Lesson</span><a href="../book/6.3-scope-conditions.html" class="ch-link">6.3-scope-conditions</a> <span class="ch-slug">6.3-scope-conditions</span></h3>
+<h3 id="ch-7-3-scope-conditions"><span class="tier-kick">Lesson</span><a href="../book/7.3-scope-conditions.html" class="ch-link">7.3-scope-conditions</a> <span class="ch-slug">7.3-scope-conditions</span></h3>
 </div>
 <div class="chapter">
-<h3 id="ch-6-4-research-agenda"><span class="tier-kick">Lesson</span><a href="../book/6.4-research-agenda.html" class="ch-link">6.4-research-agenda</a> <span class="ch-slug">6.4-research-agenda</span></h3>
-<div class="section s2" id="sec-6-4-research-agenda--research-measuring-engineering-progress">
-<div class="sec-h"><a href="../book/6.4-research-agenda.html">Measuring Engineering Progress</a></div>
+<h3 id="ch-7-4-research-agenda"><span class="tier-kick">Lesson</span><a href="../book/7.4-research-agenda.html" class="ch-link">7.4-research-agenda</a> <span class="ch-slug">7.4-research-agenda</span></h3>
+<div class="section s2" id="sec-7-4-research-agenda--research-measuring-engineering-progress">
+<div class="sec-h"><a href="../book/7.4-research-agenda.html">Measuring Engineering Progress</a></div>
 <p class="topic">Lines of code, commits, and token expenditure cannot by themselves establish engineering progress.</p>
 </div>
-<div class="section s2" id="sec-6-4-research-agenda--research-designing-the-comparisons">
-<div class="sec-h"><a href="../book/6.4-research-agenda.html">Designing the Comparisons</a></div>
+<div class="section s2" id="sec-7-4-research-agenda--research-designing-the-comparisons">
+<div class="sec-h"><a href="../book/7.4-research-agenda.html">Designing the Comparisons</a></div>
 <p class="topic">*Controlled comparisons* hold tasks, acceptance criteria, and relevant resources fixed while varying an intervention.</p>
 </div>
-<div class="section s2" id="sec-6-4-research-agenda--representation-engineering">
-<div class="sec-h"><a href="../book/6.4-research-agenda.html">Testing Representation Leverage (P1)</a></div>
+<div class="section s2" id="sec-7-4-research-agenda--representation-engineering">
+<div class="sec-h"><a href="../book/7.4-research-agenda.html">Testing Representation Leverage (P1)</a></div>
 <p class="topic">*Hypothesis H1 (Representation leverage).</p>
 </div>
-<div class="section s2" id="sec-6-4-research-agenda--research-representation-enabled-enforcement">
-<div class="sec-h"><a href="../book/6.4-research-agenda.html">Testing Representation-Enabled Enforcement (P2)</a></div>
+<div class="section s2" id="sec-7-4-research-agenda--research-representation-enabled-enforcement">
+<div class="sec-h"><a href="../book/7.4-research-agenda.html">Testing Representation-Enabled Enforcement (P2)</a></div>
 <p class="topic">*Hypothesis H2 (Representation-enabled enforcement).</p>
 </div>
-<div class="section s2" id="sec-6-4-research-agenda--governance-and-engineering-capital">
-<div class="sec-h"><a href="../book/6.4-research-agenda.html">Testing Governance Conversion (P3)</a></div>
+<div class="section s2" id="sec-7-4-research-agenda--governance-and-engineering-capital">
+<div class="sec-h"><a href="../book/7.4-research-agenda.html">Testing Governance Conversion (P3)</a></div>
 <p class="topic">*Hypothesis H3 (Governance conversion).</p>
 </div>
-<div class="section s2" id="sec-6-4-research-agenda--capacity-and-environment">
-<div class="sec-h"><a href="../book/6.4-research-agenda.html">Testing Governable Acceleration (P4)</a></div>
+<div class="section s2" id="sec-7-4-research-agenda--capacity-and-environment">
+<div class="sec-h"><a href="../book/7.4-research-agenda.html">Testing Governable Acceleration (P4)</a></div>
 <p class="topic">*Hypothesis H4 (Governable acceleration).</p>
 </div>
-<div class="section s2" id="sec-6-4-research-agenda--research-optimizing-the-engineering-environment">
-<div class="sec-h"><a href="../book/6.4-research-agenda.html">Engineering Routing</a></div>
+<div class="section s2" id="sec-7-4-research-agenda--research-optimizing-the-engineering-environment">
+<div class="sec-h"><a href="../book/7.4-research-agenda.html">Engineering Routing</a></div>
 <p class="topic">Suppose we have another hour to spend on a difficult change.</p>
 </div>
-<div class="section s4" id="sec-6-4-research-agenda--costs-and-future-value">
-<div class="sec-h"><a href="../book/6.4-research-agenda.html">Costs and Future Value.</a></div>
-<p class="topic">The cost model in [ref:6.1-toward-a-theory-of-mage:heading:cost-and-failure-separately] lets us compare what different arrangements cost.</p>
+<div class="section s4" id="sec-7-4-research-agenda--costs-and-future-value">
+<div class="sec-h"><a href="../book/7.4-research-agenda.html">Costs and Future Value.</a></div>
+<p class="topic">The cost model in [ref:7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately] lets us compare what different arrangements cost.</p>
 </div>
 </div>
 </section>
-<section class="part" id="part-7">
-<h2>Module 7 — The Profession</h2>
-<div class="outcomes"><div class="oc-h">After Module 7 — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-evaluate">evaluate</span><span class="oc-text">After this Part, the reader can evaluate the method&#x27;s implications for the discipline — where the judgment moved, what stays human, and where models become a common language of mature engineering. <span class="prov">declared</span></span></li></ul></div>
+<section class="part" id="part-8">
+<h2>Module 8 — The Profession</h2>
+<div class="outcomes"><div class="oc-h">After Module 8 — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-evaluate">evaluate</span><span class="oc-text">After this Part, the reader can evaluate the method&#x27;s implications for the discipline — where the judgment moved, what stays human, and where models become a common language of mature engineering. <span class="prov">declared</span></span></li></ul></div>
 <div class="chapter">
-<h3 id="ch-7-1-reorganization-of-se"><span class="tier-kick">Lesson</span><a href="../book/7.1-reorganization-of-se.html" class="ch-link">7.1-reorganization-of-se</a> <span class="ch-slug">7.1-reorganization-of-se</span></h3>
-<div class="section s2" id="sec-7-1-reorganization-of-se--was-implementation-ever-the-bottleneck">
-<div class="sec-h"><a href="../book/7.1-reorganization-of-se.html">Was Implementation Ever the Bottleneck?</a></div>
+<h3 id="ch-8-1-reorganization-of-se"><span class="tier-kick">Lesson</span><a href="../book/8.1-reorganization-of-se.html" class="ch-link">8.1-reorganization-of-se</a> <span class="ch-slug">8.1-reorganization-of-se</span></h3>
+<div class="section s2" id="sec-8-1-reorganization-of-se--was-implementation-ever-the-bottleneck">
+<div class="sec-h"><a href="../book/8.1-reorganization-of-se.html">Was Implementation Ever the Bottleneck?</a></div>
 <p class="topic">A reasonable objection begins with a fact: software engineers do not spend most of their workweek typing code.</p>
 </div>
-<div class="section s2" id="sec-7-1-reorganization-of-se--agents-entered-an-implementation-centered-discipline">
-<div class="sec-h"><a href="../book/7.1-reorganization-of-se.html">Agents Entered an Implementation-Centered Discipline</a></div>
+<div class="section s2" id="sec-8-1-reorganization-of-se--agents-entered-an-implementation-centered-discipline">
+<div class="sec-h"><a href="../book/8.1-reorganization-of-se.html">Agents Entered an Implementation-Centered Discipline</a></div>
 <p class="topic">The first generation of agentic software-engineering research inherited the engineering object already in front of it: a repository and a software-development task.</p>
 </div>
-<div class="section s2" id="sec-7-1-reorganization-of-se--the-old-dream-with-a-new-substrate">
-<div class="sec-h"><a href="../book/7.1-reorganization-of-se.html">The Old Dream, with a New Substrate</a></div>
+<div class="section s2" id="sec-8-1-reorganization-of-se--the-old-dream-with-a-new-substrate">
+<div class="sec-h"><a href="../book/8.1-reorganization-of-se.html">The Old Dream, with a New Substrate</a></div>
 <p class="topic">The ambition predates today&#x27;s coding agents.</p>
 </div>
-<div class="section s2" id="sec-7-1-reorganization-of-se--where-engineering-effort-moves">
-<div class="sec-h"><a href="../book/7.1-reorganization-of-se.html">Where Engineering Effort Moves</a></div>
+<div class="section s2" id="sec-8-1-reorganization-of-se--where-engineering-effort-moves">
+<div class="sec-h"><a href="../book/8.1-reorganization-of-se.html">Where Engineering Effort Moves</a></div>
 <p class="topic">As commodity intelligence assumes more implementation and routine engineering work, human effort shifts toward directing that work and governing its results.</p>
 </div>
-<div class="section s2" id="sec-7-1-reorganization-of-se--engineering-the-production-system">
-<div class="sec-h"><a href="../book/7.1-reorganization-of-se.html">Engineering the Production System</a></div>
-<p class="topic">Chapter 5 distinguished two places engineering attention can go as realization becomes abundant.</p>
+<div class="section s2" id="sec-8-1-reorganization-of-se--engineering-the-production-system">
+<div class="sec-h"><a href="../book/8.1-reorganization-of-se.html">Engineering the Production System</a></div>
+<p class="topic">Chapter 6 distinguished two places engineering attention can go as realization becomes abundant.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-7-2-software-rejoins-engineering"><span class="tier-kick">Lesson</span><a href="../book/7.2-software-rejoins-engineering.html" class="ch-link">7.2-software-rejoins-engineering</a> <span class="ch-slug">7.2-software-rejoins-engineering</span></h3>
-<div class="section s2" id="sec-7-2-software-rejoins-engineering--engineering-through-representations">
-<div class="sec-h"><a href="../book/7.2-software-rejoins-engineering.html">Engineering Through Representations</a></div>
-<p class="topic">The account of Modeling in Chapter 2 belongs to a much older engineering practice.</p>
+<h3 id="ch-8-2-software-rejoins-engineering"><span class="tier-kick">Lesson</span><a href="../book/8.2-software-rejoins-engineering.html" class="ch-link">8.2-software-rejoins-engineering</a> <span class="ch-slug">8.2-software-rejoins-engineering</span></h3>
+<div class="section s2" id="sec-8-2-software-rejoins-engineering--engineering-through-representations">
+<div class="sec-h"><a href="../book/8.2-software-rejoins-engineering.html">Engineering Through Representations</a></div>
+<p class="topic">The engineering foundations in Chapter 1 ([ref:engineering-determination]) explain why models serve decisions throughout engineering.</p>
 </div>
-<div class="section s2" id="sec-7-2-software-rejoins-engineering--why-software-often-modeled-differently">
-<div class="sec-h"><a href="../book/7.2-software-rejoins-engineering.html">Why Software Often Modeled Differently</a></div>
+<div class="section s2" id="sec-8-2-software-rejoins-engineering--why-software-often-modeled-differently">
+<div class="sec-h"><a href="../book/8.2-software-rejoins-engineering.html">Why Software Often Modeled Differently</a></div>
 <p class="topic">Software engineering did not reject models in favor of iteration.</p>
 </div>
-<div class="section s2" id="sec-7-2-software-rejoins-engineering--model-based-engineering-at-smaller-scales">
-<div class="sec-h"><a href="../book/7.2-software-rejoins-engineering.html">Model-Based Engineering at Smaller Scales</a></div>
+<div class="section s2" id="sec-8-2-software-rejoins-engineering--model-based-engineering-at-smaller-scales">
+<div class="sec-h"><a href="../book/8.2-software-rejoins-engineering.html">Model-Based Engineering at Smaller Scales</a></div>
 <p class="topic">Model-based engineering has long involved investment in the machinery that makes models useful.</p>
 </div>
-<div class="section s2" id="sec-7-2-software-rejoins-engineering--model-first-engineering-as-one-point-in-the-methodological-spectrum">
-<div class="sec-h"><a href="../book/7.2-software-rejoins-engineering.html">Model-First Engineering as One Point in the Methodological Spectrum</a></div>
+<div class="section s2" id="sec-8-2-software-rejoins-engineering--model-first-engineering-as-one-point-in-the-methodological-spectrum">
+<div class="sec-h"><a href="../book/8.2-software-rejoins-engineering.html">Model-First Engineering as One Point in the Methodological Spectrum</a></div>
 <p class="topic">If engineers can economically introduce modeling machinery for individual engineering problems, when should they construct the models themselves?</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-7-3-agentic-engineering-beyond-software"><span class="tier-kick">Lesson</span><a href="../book/7.3-agentic-engineering-beyond-software.html" class="ch-link">7.3-agentic-engineering-beyond-software</a> <span class="ch-slug">7.3-agentic-engineering-beyond-software</span></h3>
-<div class="section s2" id="sec-7-3-agentic-engineering-beyond-software--what-must-transfer">
-<div class="sec-h"><a href="../book/7.3-agentic-engineering-beyond-software.html">What Must Transfer</a></div>
+<h3 id="ch-8-3-agentic-engineering-beyond-software"><span class="tier-kick">Lesson</span><a href="../book/8.3-agentic-engineering-beyond-software.html" class="ch-link">8.3-agentic-engineering-beyond-software</a> <span class="ch-slug">8.3-agentic-engineering-beyond-software</span></h3>
+<div class="section s2" id="sec-8-3-agentic-engineering-beyond-software--what-must-transfer">
+<div class="sec-h"><a href="../book/8.3-agentic-engineering-beyond-software.html">What Must Transfer</a></div>
 <p class="topic">The first requirement is representability: a purposeful reduction must preserve the distinctions relevant to a consequential decision.</p>
 </div>
-<div class="section s2" id="sec-7-3-agentic-engineering-beyond-software--model-based-engineering-and-digital-twins">
-<div class="sec-h"><a href="../book/7.3-agentic-engineering-beyond-software.html">Model-Based Engineering and Digital Twins</a></div>
+<div class="section s2" id="sec-8-3-agentic-engineering-beyond-software--model-based-engineering-and-digital-twins">
+<div class="sec-h"><a href="../book/8.3-agentic-engineering-beyond-software.html">Model-Based Engineering and Digital Twins</a></div>
 <p class="topic">Controlled change is a useful test of what transfers to physical engineering.</p>
 </div>
-<div class="section s2" id="sec-7-3-agentic-engineering-beyond-software--professional-knowledge-and-scientific-work">
-<div class="sec-h"><a href="../book/7.3-agentic-engineering-beyond-software.html">Professional Knowledge and Scientific Work</a></div>
+<div class="section s2" id="sec-8-3-agentic-engineering-beyond-software--professional-knowledge-and-scientific-work">
+<div class="sec-h"><a href="../book/8.3-agentic-engineering-beyond-software.html">Professional Knowledge and Scientific Work</a></div>
 <p class="topic">In professional knowledge work, acceptance may authorize a consequential decision rather than release an artifact to a separate user.</p>
 </div>
-<div class="section s2" id="sec-7-3-agentic-engineering-beyond-software--where-the-generalization-fails">
-<div class="sec-h"><a href="../book/7.3-agentic-engineering-beyond-software.html">Where the Generalization Fails</a></div>
+<div class="section s2" id="sec-8-3-agentic-engineering-beyond-software--where-the-generalization-fails">
+<div class="sec-h"><a href="../book/8.3-agentic-engineering-beyond-software.html">Where the Generalization Fails</a></div>
 <p class="topic">The transfer conditions also identify where MAGE may be difficult or inappropriate.</p>
 </div>
-<div class="section s2" id="sec-7-3-agentic-engineering-beyond-software--a-research-prediction">
-<div class="sec-h"><a href="../book/7.3-agentic-engineering-beyond-software.html">A Research Prediction</a></div>
+<div class="section s2" id="sec-8-3-agentic-engineering-beyond-software--a-research-prediction">
+<div class="sec-h"><a href="../book/8.3-agentic-engineering-beyond-software.html">A Research Prediction</a></div>
 <p class="topic">The generalization makes two testable claims.</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-7-4-the-engineer"><span class="tier-kick">Lesson</span><a href="../book/7.4-the-engineer.html" class="ch-link">7.4-the-engineer</a> <span class="ch-slug">7.4-the-engineer</span></h3>
-<div class="section s2" id="sec-7-4-the-engineer--competence-authority-and-the-judgment-frontier">
-<div class="sec-h"><a href="../book/7.4-the-engineer.html">Competence, Authority, and the Judgment Frontier</a></div>
+<h3 id="ch-8-4-the-engineer"><span class="tier-kick">Lesson</span><a href="../book/8.4-the-engineer.html" class="ch-link">8.4-the-engineer</a> <span class="ch-slug">8.4-the-engineer</span></h3>
+<div class="section s2" id="sec-8-4-the-engineer--competence-authority-and-the-judgment-frontier">
+<div class="sec-h"><a href="../book/8.4-the-engineer.html">Competence, Authority, and the Judgment Frontier</a></div>
 <p class="topic">As agents acquire more of the engineering repertoire, the competence required of the engineer changes.</p>
 </div>
-<div class="section s3" id="sec-7-4-the-engineer--professional-authority">
-<div class="sec-h"><a href="../book/7.4-the-engineer.html">Professional authority</a></div>
+<div class="section s3" id="sec-8-4-the-engineer--professional-authority">
+<div class="sec-h"><a href="../book/8.4-the-engineer.html">Professional authority</a></div>
 <p class="topic">Being able to build something does not give you the right to build it.</p>
 </div>
-<div class="section s3" id="sec-7-4-the-engineer--the-judgment-frontier">
-<div class="sec-h"><a href="../book/7.4-the-engineer.html">The judgment frontier</a></div>
+<div class="section s3" id="sec-8-4-the-engineer--the-judgment-frontier">
+<div class="sec-h"><a href="../book/8.4-the-engineer.html">The judgment frontier</a></div>
 <p class="topic">One social purpose of the engineer is to be entrusted with, and answerable for, technical work too complex or consequential for ordinary individuals to undertake for themselves [cite: bugliarello-social-function].</p>
 </div>
-<div class="section s2" id="sec-7-4-the-engineer--sign-off-moves-toward-models-and-evidence">
-<div class="sec-h"><a href="../book/7.4-the-engineer.html">Sign-Off Moves Toward Models and Evidence</a></div>
-<p class="topic">In the factory Chapter 5 examined, the fleet constructed most of the implementation, maintained selected engineering representations, ran validators, and assembled evidence for the claims the design was supposed to satisfy.</p>
+<div class="section s2" id="sec-8-4-the-engineer--sign-off-moves-toward-models-and-evidence">
+<div class="sec-h"><a href="../book/8.4-the-engineer.html">Sign-Off Moves Toward Models and Evidence</a></div>
+<p class="topic">In the factory Chapter 6 examined, the fleet constructed most of the implementation, maintained selected engineering representations, ran validators, and assembled evidence for the claims the design was supposed to satisfy.</p>
 </div>
-<div class="section s2" id="sec-7-4-the-engineer--from-full-stack-to-full-system-engineering">
-<div class="sec-h"><a href="../book/7.4-the-engineer.html">From Full-Stack to Full-System Engineering</a></div>
+<div class="section s2" id="sec-8-4-the-engineer--from-full-stack-to-full-system-engineering">
+<div class="sec-h"><a href="../book/8.4-the-engineer.html">From Full-Stack to Full-System Engineering</a></div>
 <p class="topic">Software has used full-stack engineer to describe someone able to work across multiple implementation layers: interface, application logic, data, infrastructure, and deployment.</p>
 </div>
-<div class="section s2" id="sec-7-4-the-engineer--what-should-we-teach">
-<div class="sec-h"><a href="../book/7.4-the-engineer.html">What Should We Teach?</a></div>
+<div class="section s2" id="sec-8-4-the-engineer--what-should-we-teach">
+<div class="sec-h"><a href="../book/8.4-the-engineer.html">What Should We Teach?</a></div>
 <p class="topic">If the engineer&#x27;s work shifts toward judging systems, representations, evidence, and consequential tradeoffs, what should software engineering education preserve, and what should it change?</p>
 </div>
-<div class="section s3" id="sec-7-4-the-engineer--is-there-software-engineering-knowledge-you-cannot-just-figure-out-for-yourself">
-<div class="sec-h"><a href="../book/7.4-the-engineer.html">Is there software engineering knowledge you cannot just figure out for yourself?</a></div>
+<div class="section s3" id="sec-8-4-the-engineer--is-there-software-engineering-knowledge-you-cannot-just-figure-out-for-yourself">
+<div class="sec-h"><a href="../book/8.4-the-engineer.html">Is there software engineering knowledge you cannot just figure out for yourself?</a></div>
 <p class="topic">The question for software engineering education is whether there is important software engineering knowledge that practitioners cannot reasonably be expected to figure out for themselves, or whether software engineering is distinct among the engineering disciplines in being predicated on adaptability more than specific expertise.</p>
 </div>
-<div class="section s3" id="sec-7-4-the-engineer--shift-the-emphasis">
-<div class="sec-h"><a href="../book/7.4-the-engineer.html">Shift the emphasis</a></div>
+<div class="section s3" id="sec-8-4-the-engineer--shift-the-emphasis">
+<div class="sec-h"><a href="../book/8.4-the-engineer.html">Shift the emphasis</a></div>
 <p class="topic">The curriculum therefore remains substantially recognizable.</p>
 </div>
-<div class="section s3" id="sec-7-4-the-engineer--change-what-students-demonstrate">
-<div class="sec-h"><a href="../book/7.4-the-engineer.html">Change what students demonstrate</a></div>
+<div class="section s3" id="sec-8-4-the-engineer--change-what-students-demonstrate">
+<div class="sec-h"><a href="../book/8.4-the-engineer.html">Change what students demonstrate</a></div>
 <p class="topic">Program objectives may need to change less than daily engineering work does.</p>
 </div>
-<div class="section s2" id="sec-7-4-the-engineer--the-entry-rung-problem">
-<div class="sec-h"><a href="../book/7.4-the-engineer.html">The Entry-Rung Problem</a></div>
+<div class="section s2" id="sec-8-4-the-engineer--the-entry-rung-problem">
+<div class="sec-h"><a href="../book/8.4-the-engineer.html">The Entry-Rung Problem</a></div>
 <p class="topic">How will newly trained engineers enter the profession and become useful members of an engineering organization?</p>
 </div>
 </div>
 <div class="chapter">
-<h3 id="ch-7-5-what-cannot-be-delegated"><span class="tier-kick">Lesson</span><a href="../book/7.5-what-cannot-be-delegated.html" class="ch-link">7.5-what-cannot-be-delegated</a> <span class="ch-slug">7.5-what-cannot-be-delegated</span></h3>
+<h3 id="ch-8-5-what-cannot-be-delegated"><span class="tier-kick">Lesson</span><a href="../book/8.5-what-cannot-be-delegated.html" class="ch-link">8.5-what-cannot-be-delegated</a> <span class="ch-slug">8.5-what-cannot-be-delegated</span></h3>
 </div>
 </section>
 <section class="part" id="part-9">
@@ -1052,7 +1088,7 @@
 </div>
 <div class="section s2" id="sec-9-1-the-part-that-stays-yours--how-much-specification-and-of-what-kind">
 <div class="sec-h"><a href="../book/9.1-the-part-that-stays-yours.html">How much specification, and of what kind?</a></div>
-<p class="topic">In Chapter 1, I asked how much direction, and of what kind, an agent needs to produce an acceptable result.</p>
+<p class="topic">In Chapter 2, I asked how much direction, and of what kind, an agent needs to produce an acceptable result.</p>
 </div>
 <div class="section s2" id="sec-9-1-the-part-that-stays-yours--the-authority-and-responsibility-of-the-engineer">
 <div class="sec-h"><a href="../book/9.1-the-part-that-stays-yours.html">The Authority and Responsibility of the Engineer</a></div>

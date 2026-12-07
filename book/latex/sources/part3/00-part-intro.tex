@@ -1,35 +1,50 @@
+% mage-auto-heading: four-questions-for-every-model
 % Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
 
-% <!-- part-foreshadows: govern-the-environment, alignment-principle, failures-become-machinery -->
+% <!-- part-foreshadows: modeling-principle, mage-becomes-practical -->
 
 % <!-- principlebox -->
 
 % <!-- box-family: canonical -->
 
-% <!-- index-def: alignment-principle -->
-
 \begin{quote}
 \mbox{}%
-\subsection{Key Ideas}\label{heading:alignment-principle}
+\subsection{Key Ideas}\label{heading:modeling-principle}
 
-Engineering models can express obligations without ensuring that an implementation satisfies them. Instructions and feedback may guide an agent toward acceptable behavior, but important obligations should not depend solely on the agent interpreting them correctly. Engineers can establish mechanisms that restrict actions, obtain evidence, and determine whether work may proceed. The semantics of an engineering model affect how much of this machinery can be derived mechanically. These mechanisms must be placed where the relevant obligations can be evaluated and enforced.
+% <!-- index-def: modeling-principle -->
 
-\emph{Alignment Principle. Make selected engineering obligations enforceable through constraints that restrict actions or states, sensors that produce evidence, and gates that evaluate evidence and control whether work may proceed.}
+Engineering models preserve the information needed to answer particular questions about a system. A useful model makes consequential relationships easier to reason about while leaving irrelevant details out. Different questions may require different representations, and several models may need to be connected to understand one system.
+
+\emph{Modeling Principle. Externalize knowledge and intent into engineering models that both engineers and agents can reason through.}
 \end{quote}
 
-\magevalue{chapter:modeling} showed how engineering models make consequential knowledge and intent explicit. But an agent can produce an implementation that violates a correctly stated model. Suppose an agent is asked to add a reporting feature using billing data. The architectural model requires \texttt{Reporting} to access \texttt{BillingDB} through \texttt{BillingAPI}, where access-control and consistency rules can be applied. The agent instead connects directly to the database. The report may display the expected values while bypassing those rules. Repeating the requirement in the prompt may help, but it leaves the obligation dependent on another interpretation of the instruction.
+\magevalue{chapter:problem} established why engineering models become more valuable when agents perform implementation. Agents can also help construct and maintain those models. Which engineering models are worth constructing?
 
-How could we prevent the agent from making this mistake, or at least prevent the resulting change from being accepted? Alignment addresses this problem. We can restrict the operations available to the agent, obtain evidence about its work, and make acceptance depend on that evidence. \autoref{engineer-agent-interaction} places Alignment alongside Modeling in the engineer's interaction with agents.
+% <!-- point: part-2-asks-what-to-model-and-what-it-reveals | The engineering question determines which distinctions a useful model must preserve. | terms: modeling-principle, model-as-map, scope-of-modeling -->
 
-The engineer must decide which obligations warrant enforcement, what evidence is adequate, and which implementation choices should remain open. In making these decisions, we can draw on familiar practices such as architectural conformance checking, software testing, permissions, and system-safety engineering~\citep{murphy1995reflexion,sangal2005dependency,passos2010conformance,leveson2011}.
+The central skill is choosing a useful representation for the engineering question. A concurrency question may require ownership and lifecycle; an architectural-boundary question may require components and permitted communication edges. Different questions about the same system call for different models. A useful model preserves the distinctions needed to answer its question while leaving irrelevant details out.
 
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\linewidth]{book/latex/assets/engineer-agent-interaction-0b4a60f4a1.pdf}
-\caption{\emph{Engineer--agent interaction through Modeling and Alignment.} Engineers communicate intent and knowledge through natural language, specifications, and models; delegated realization returns evidence through review, testing, and analysis. The channels are complementary rather than sequential. Modeling makes selected engineering knowledge available to guide realization; Alignment evaluates the resulting work against engineering obligations and governs which actions or results may proceed.}
-\label{engineer-agent-interaction}
-\end{figure}
+% <!-- point: part-2-moves-through-five-model-classes | Structural, behavioral, and decision models answer different questions, and connected views support questions that span them. | terms: model-zoo, model-classes -->
 
-% <!-- print-keep-with-next: 8 -->
+% <!-- point: each-chapter-begins-with-a-representation-then-specializes-it-and-four-terms-stay-distinct | Connecting representations exposes relationships that no individual model captures. -->
 
-We begin with the obligations expressed in the engineering models of \magevalue{chapter:modeling} and examine what it means to enforce them (\cref{chapter:3.1-from-engineering-models-to-enforcement}). \cref{chapter:3.2-governance-mechanisms} develops a repertoire of governance mechanisms and considers how to choose among them while preserving engineering freedom. \cref{chapter:3.3-where-obligations-can-be-enforced} examines where these mechanisms should act. As engineers learn more about their systems, they can add to and revise the machinery governing their work (\cref{chapter:3.4-governance-conversion}). Finally, \cref{chapter:3.5-when-guardrails-collide} examines how to model and maintain that machinery as a system in its own right.
+We begin by examining what makes a representation an engineering model and how models are constructed and used (\cref{chapter:3.1-context-is-the-first-modeling-problem} and \cref{chapter:3.2-constructing-and-using-engineering-models}). We then develop three familiar classes: structural models describe relationships among parts of a system (\cref{chapter:3.3-structural}); behavioral models describe what may happen (\cref{chapter:3.4-behavioral}); and decision models describe how to choose among alternatives (\cref{chapter:3.5-decision}). Finally, \cref{chapter:3.6-system-knowledge} examines how representations can be connected to answer questions that no individual model can settle.
+
+% <!-- print-keep-with-next: 12 -->
+
+\subsection{Four questions for every model}\label{heading:four-questions-for-every-model}
+
+Read each worked model with these four questions in mind:
+
+\begin{itemize}
+\item
+  \textbf{Engineering question} --- What am I trying to know or decide?
+\item
+  \textbf{Model} --- What representation makes the question tractable?
+\item
+  \textbf{Property} --- What can I now state precisely?
+\item
+  \textbf{Engineering justification} --- Which requirement or engineering obligation makes that property consequential?
+\end{itemize}
+
+\magevalue{chapter:alignment} adds a fifth question: \textbf{What enforces the property?} Modeling makes properties explicit; Alignment makes selected obligations enforceable.

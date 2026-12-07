@@ -27,159 +27,187 @@
     },
     {
       "label": "the-printer",
-      "filename": "part1/1.1-the-printer.md"
+      "filename": "part2/2.1-the-printer.md"
     },
     {
       "label": "the-engineering-object",
-      "filename": "part1/1.2-the-engineering-object.md"
+      "filename": "part2/2.2-the-engineering-object.md"
     },
     {
       "label": "mage-by-example",
-      "filename": "part1/1.3-mage-by-example.md"
+      "filename": "part2/2.3-mage-by-example.md"
     },
     {
       "label": "reasoning-horizon",
-      "filename": "part1/1.4-the-agentic-substrate.md"
+      "filename": "part2/2.4-the-agentic-substrate.md"
     },
     {
       "label": "why-mage-follows-from-the-machine",
-      "filename": "part1/1.5-the-new-engineering-problem.md"
+      "filename": "part2/2.5-the-new-engineering-problem.md"
     },
     {
       "label": "the-agent-stack",
-      "filename": "part3/3.3-where-obligations-can-be-enforced.md"
+      "filename": "part4/4.3-where-obligations-can-be-enforced.md"
     },
     {
       "label": "models-and-the-semantic-gap",
-      "filename": "part3/3.1-from-engineering-models-to-enforcement.md"
+      "filename": "part4/4.1-from-engineering-models-to-enforcement.md"
     },
     {
       "label": "constraints-sensors-validators-gates",
-      "filename": "part3/3.2-governance-mechanisms.md"
+      "filename": "part4/4.2-governance-mechanisms.md"
     },
     {
       "label": "governance-conversion",
-      "filename": "part3/3.4-governance-conversion.md"
+      "filename": "part4/4.4-governance-conversion.md"
     },
     {
       "label": "modeling-summary",
-      "filename": "part2/2.7-modeling-summary.md"
+      "filename": "part3/3.7-modeling-summary.md"
     },
     {
       "label": "alignment-summary",
-      "filename": "part3/3.6-alignment-summary.md"
+      "filename": "part4/4.6-alignment-summary.md"
     },
     {
       "label": "what-the-evidence-supports",
-      "filename": "part5/5.5-engineering-the-factory.md"
+      "filename": "part6/6.5-engineering-the-factory.md"
     },
     {
       "label": "what-the-theory-claims",
-      "filename": "part6/6.5-what-the-theory-claims.md"
+      "filename": "part7/7.5-what-the-theory-claims.md"
     },
     {
       "label": "what-cannot-be-delegated",
-      "filename": "part7/7.5-what-cannot-be-delegated.md"
+      "filename": "part8/8.5-what-cannot-be-delegated.md"
     },
     {
       "label": "when-guardrails-collide",
-      "filename": "part3/3.5-when-guardrails-collide.md"
+      "filename": "part4/4.5-when-guardrails-collide.md"
     },
     {
       "label": "the-dynamics-of-mage",
-      "filename": "part4/4.1-the-dynamics-of-mage.md"
+      "filename": "part5/5.1-the-dynamics-of-mage.md"
     },
     {
       "label": "interlude-one-problem-many-models",
-      "filename": "part4/4.2-one-problem-many-models.md"
+      "filename": "part5/5.2-one-problem-many-models.md"
     },
     {
       "label": "brownfield-engineering",
-      "filename": "part4/4.3-brownfield-engineering.md"
+      "filename": "part5/5.3-brownfield-engineering.md"
     },
     {
       "label": "engineering-the-environment",
-      "filename": "part4/4.4-engineering-the-environment.md"
+      "filename": "part5/5.4-engineering-the-environment.md"
     },
     {
       "label": "mage-in-motion-summary",
-      "filename": "part4/4.5-mage-in-motion-summary.md"
+      "filename": "part5/5.5-mage-in-motion-summary.md"
     },
     {
       "label": "context-is-the-first-modeling-problem",
-      "filename": "part2/2.1-context-is-the-first-modeling-problem.md"
+      "filename": "part3/3.1-context-is-the-first-modeling-problem.md"
     },
     {
       "label": "constructing-and-using-engineering-models",
-      "filename": "part2/2.2-constructing-and-using-engineering-models.md"
+      "filename": "part3/3.2-constructing-and-using-engineering-models.md"
     },
     {
       "label": "modeling-structure-and-ownership",
-      "filename": "part2/2.3-structural.md"
+      "filename": "part3/3.3-structural.md"
     },
     {
       "label": "modeling-behavior-and-execution",
-      "filename": "part2/2.4-behavioral.md"
+      "filename": "part3/3.4-behavioral.md"
     },
     {
       "label": "modeling-decision",
-      "filename": "part2/2.5-decision.md"
+      "filename": "part3/3.5-decision.md"
     },
     {
       "label": "scenarios-and-the-joined-model",
-      "filename": "part2/2.6-system-knowledge.md"
+      "filename": "part3/3.6-system-knowledge.md"
     },
     {
       "label": "the-software-factory",
-      "filename": "part5/5.1-software-factory.md"
+      "filename": "part6/6.1-software-factory.md"
     },
     {
       "label": "inside-docables-software-factory",
-      "filename": "part5/5.2-inside-docables-software-factory.md"
+      "filename": "part6/6.2-inside-docables-software-factory.md"
     },
     {
       "label": "evaluating-docable",
-      "filename": "part5/5.3-evaluating-docable.md"
+      "filename": "part6/6.3-evaluating-docable.md"
     },
     {
       "label": "toward-a-theory-of-mage",
-      "filename": "part6/6.1-toward-a-theory-of-mage.md"
+      "filename": "part7/7.1-toward-a-theory-of-mage.md"
     },
     {
       "label": "scope-conditions",
-      "filename": "part6/6.3-scope-conditions.md"
+      "filename": "part7/7.3-scope-conditions.md"
     },
     {
       "label": "what-the-theory-predicts",
-      "filename": "part6/6.2-what-the-theory-predicts.md"
+      "filename": "part7/7.2-what-the-theory-predicts.md"
     },
     {
       "label": "research-agenda",
-      "filename": "part6/6.4-research-agenda.md"
+      "filename": "part7/7.4-research-agenda.md"
     },
     {
       "label": "reorganization-of-se",
-      "filename": "part7/7.1-reorganization-of-se.md"
+      "filename": "part8/8.1-reorganization-of-se.md"
     },
     {
       "label": "software-rejoins-engineering",
-      "filename": "part7/7.2-software-rejoins-engineering.md"
+      "filename": "part8/8.2-software-rejoins-engineering.md"
     },
     {
       "label": "mage-in-the-wild",
-      "filename": "part5/5.4-other-agentic-software-factories.md"
+      "filename": "part6/6.4-other-agentic-software-factories.md"
     },
     {
       "label": "agentic-engineering-beyond-software",
-      "filename": "part7/7.3-agentic-engineering-beyond-software.md"
+      "filename": "part8/8.3-agentic-engineering-beyond-software.md"
     },
     {
       "label": "education-research-open-problems",
-      "filename": "part7/7.4-the-engineer.md"
+      "filename": "part8/8.4-the-engineer.md"
     },
     {
       "label": "conclusion",
       "filename": "conclusion/9.1-the-part-that-stays-yours.md"
+    },
+    {
+      "label": "engineering-a-product",
+      "filename": "part1/1.1-engineering-a-product.md"
+    },
+    {
+      "label": "requirements",
+      "filename": "part1/1.2-requirements.md"
+    },
+    {
+      "label": "specification",
+      "filename": "part1/1.3-specification.md"
+    },
+    {
+      "label": "architecture-design-and-realization",
+      "filename": "part1/1.4-architecture-design-and-realization.md"
+    },
+    {
+      "label": "verification-and-validation",
+      "filename": "part1/1.5-verification-and-validation.md"
+    },
+    {
+      "label": "traceability",
+      "filename": "part1/1.6-traceability.md"
+    },
+    {
+      "label": "summary",
+      "filename": "part1/1.7-summary.md"
     }
   ]
 }

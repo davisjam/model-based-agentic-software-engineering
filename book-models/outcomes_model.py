@@ -98,13 +98,14 @@ _TIER_OF_GRANULARITY = {"book": "program", "part": "module", "chapter": "lesson"
 #: (check_part_title_parity, AUDIT-ONLY-first).
 PART_TITLES = {
     0: "Orientation and Reference",
-    1: "The New Engineering Problem",
-    2: "Modeling",
-    3: "Alignment",
-    4: "MAGE in Motion: Engineering Through Models",
-    5: "DocAble Among Other Software Factories",
-    6: "The Theory",
-    7: "The Profession",
+    1: "Engineering",
+    2: "The New Engineering Problem",
+    3: "Modeling",
+    4: "Alignment",
+    5: "MAGE in Motion: Engineering Through Models",
+    6: "DocAble Among Other Software Factories",
+    7: "The Theory",
+    8: "The Profession",
     9: "Conclusion",
 }
 

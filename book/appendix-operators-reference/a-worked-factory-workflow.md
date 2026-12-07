@@ -1,6 +1,6 @@
 <!-- GENERATED from book/latex/sources/appendix-operators-reference/a-worked-factory-workflow.tex; edit the LaTeX source, then run tools/mage_latex.py sync. -->
 
-This worked reference follows DocAble’s factory as described in November 2026. It expands the operating account in [{{sec:inside-docables-software-factory}}](5.2-inside-docables-software-factory.html). Use it to distinguish the information needed to organize a change, the checks that can enforce parts of the process, and the judgments that remain. The particular templates are examples of those roles; an organization can combine them or use different tools while preserving the relationships that matter.
+This worked reference follows DocAble’s factory as described in November 2026. It expands the operating account in [{{sec:inside-docables-software-factory}}](6.2-inside-docables-software-factory.html). Use it to distinguish the information needed to organize a change, the checks that can enforce parts of the process, and the judgments that remain. The particular templates are examples of those roles; an organization can combine them or use different tools while preserving the relationships that matter.
 
 ### The Artifacts and Their Consumers
 

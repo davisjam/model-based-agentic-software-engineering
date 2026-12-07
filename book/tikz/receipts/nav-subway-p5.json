@@ -1,155 +1,48 @@
 {
   "source": "assets/nav-subway-p5.svg",
   "claim": "Book chapter orientation.",
-  "topology": "Seven ordered chapter stations; current chapter filled.",
+  "topology": "Eight ordered chapter stations; current chapter filled.",
   "required_terms": [],
   "bw_encoding": "Explicit labels, distinct markers and monochrome patterns; no color-only distinction.",
-  "redesign": "Current chapter5 emphasized with larger solid station and bold label; ordered spine retained; full chapter heading restored.",
+  "redesign": "Current chapter 5 emphasized with larger solid station and bold label; ordered spine retained; full chapter heading restored.",
   "questions": [],
-  "alt": "Seven chapters in order, with current chapter marked.",
+  "alt": "Eight chapters in order, with current chapter marked.",
   "data": [],
   "style_review": {
-    "guidelines": "book/tikz/README.md#publisher-grayscale-drawing-guidelines",
-    "guidelines_sha256": "3af65468a482a3e5611f65ab9dbacab2a02a4692c8ab81082588af424ca0293c",
-    "status": "reviewed",
-    "source_sha256": "b3c242b4265c341474a4ca713e99929b9a36e6f789e73a38e3ff203ed7417afc",
-    "candidate_sha256": "e6b35ac8f32cf1dc294a8f547e1cd61ff96c221051e757592753ca2fea1320e6",
-    "fill": "Solid black station marks current chapter; all other station circles remain white. No shaded panels.",
-    "bold": "Source-derived emphasis includes Factories. Current-station and title emphasis already match the original; generated projection retained.",
-    "routing": "Straight ordered chapter line with circular stations; numbered heading links to the chapter.",
-    "shape": "Ordinary boxes use modest rounded corners; semantic document, state, decision, marker and quantitative shapes retain their roles.",
-    "visual_review": "Native-size render inspected for contrast, typography, shape cues, annotation placement and routing.",
+    "source": "book/assets/nav-subway-p5.svg",
+    "candidate": "book/tikz/figures/nav-subway-p5.tex",
+    "source_sha256": "ec4fbf5936f1c9e1db02216305ff6fe6b993c4201746d583db8afd1a6a8cff34",
+    "candidate_sha256": "c99198c65d9dd637e7d02c40446176c45524a562cce3ea632caa80343a297ba3",
+    "decision": "refined",
+    "reviewed_visually": true,
+    "reason": "Eight ordered chapter stations after the new Engineering chapter insertion; station 5 (MAGE in Motion) is bold with a filled marker, and the chapter heading names the same chapter.",
     "validation": {
-      "proof": "latex/build/tikz/candidates.pdf",
-      "proof_sha256": "bd79c763291d2dc7a3f1badba20d3bc4cd55301c8550f8bbefe9027850b281c4",
-      "page": 147,
-      "width_bp": 426.477,
-      "height_bp": 75.857,
-      "minimum_prose_font_pt": 10.0,
-      "unapproved_compile_diagnostics": 0,
+      "date": "2026-12-06",
+      "status": "passed",
+      "proof": "book/_design/drafts/engineering-foundations-20261206/new-chapter/figures/navigation-reviewed.pdf",
+      "proof_sha256": "69027954725ca3b92a0635abd873beb792bda22ef623f58f5e043fb6a1b32455",
+      "page": 5,
+      "width_bp": 443.485,
+      "height_bp": 75.967,
       "geometry_findings": 0,
       "monochrome_pixels": true,
-      "semantic_typography_checks": 2,
-      "audit_sha256": "ebd0f856e64898158986cf36b50a0ba5063a87939d01055a4dac29778a0c85be"
+      "reviewed_visually": true,
+      "scope": "Eight regenerated chapter navigation figures in an isolated native proof.",
+      "typography_findings": 0,
+      "semantic_typography_checks": 8
     },
+    "fill": "Current chapter marker filled black; peer markers white.",
+    "bold": "Current station and full chapter heading bold; other stations regular.",
+    "routing": "Straight ordered chapter spine.",
+    "shape": "Circular stations encode ordered chapters.",
     "book_references": [
       "part:5"
-    ]
-  },
-  "typography_review": {
-    "review": "book/tikz/typography-review.json",
-    "decision": "retained",
-    "source_sha256": "b3c242b4265c341474a4ca713e99929b9a36e6f789e73a38e3ff203ed7417afc",
-    "candidate_sha256": "e6b35ac8f32cf1dc294a8f547e1cd61ff96c221051e757592753ca2fea1320e6",
-    "reason": "Current-station and title emphasis already match the original; generated projection retained.",
-    "evidence": [
-      {
-        "source_text": "Factories",
-        "source_style": "font-weight=bold at current station; peers normal",
-        "semantic_role": "Current chapter locator",
-        "candidate_text": "Factories",
-        "candidate_style": "bfseries current station; regular peers"
-      },
-      {
-        "source_text": "Chapter 5 \u00b7 DocAble Among Other Software Factories",
-        "source_style": "bold chapter heading",
-        "semantic_role": "Linked current chapter title",
-        "candidate_text": "magebookref part:5",
-        "candidate_style": "bold 11 pt heading"
-      }
     ],
-    "checks": [
-      {
-        "text": "Factories",
-        "bold": true,
-        "italic": false
-      },
-      {
-        "text": "Theory",
-        "bold": false,
-        "italic": false
-      }
-    ],
-    "validation": {
-      "proof": "latex/build/tikz/candidates.pdf",
-      "proof_sha256": "bd79c763291d2dc7a3f1badba20d3bc4cd55301c8550f8bbefe9027850b281c4",
-      "page": 147,
-      "width_bp": 426.477,
-      "height_bp": 75.857,
-      "minimum_prose_font_pt": 10.0,
-      "unapproved_compile_diagnostics": 0,
-      "geometry_findings": 0,
-      "monochrome_pixels": true,
-      "semantic_typography_checks": 2,
-      "book_font_inheritance": {
-        "configuration": "latex/book-fonts.tex",
-        "configuration_sha256": "9a0c63c31c54bd4394caadb6be2523244fdcc84e174c110aca69e863f802a7b4",
-        "reference": "latex/build/tikz/body-font-reference.pdf",
-        "reference_sha256": "7420c44a26086ee806bc2ba9f8572a4891723f5aefd41186af0c5f3645b8b7eb",
-        "body_faces": [
-          "SourceSans3-Bold",
-          "SourceSans3-BoldIt",
-          "SourceSans3-It",
-          "SourceSans3-Regular"
-        ]
-      },
-      "audit_sha256": "ebd0f856e64898158986cf36b50a0ba5063a87939d01055a4dac29778a0c85be"
-    }
-  },
-  "layout_review": {
-    "review": "book/tikz/layout-review.json",
-    "decision": "retained",
-    "reason": "Retained generated chart/navigation: axis, legend or station spacing is clear; process-box alignment changes are not applicable.",
-    "candidate_sha256": "e6b35ac8f32cf1dc294a8f547e1cd61ff96c221051e757592753ca2fea1320e6",
-    "page_layout": {
-      "decision": "retained",
-      "reason": "Retain shallow navigation rail: station order, labels and current-position emphasis already read clearly; extra height would add empty space.",
-      "before_sha256": "b2fe97352a85b55ea8b2c9f3f2d3a2dd3aeaca97432d3deb557dfa8765a0f90d",
-      "after_sha256": "e6b35ac8f32cf1dc294a8f547e1cd61ff96c221051e757592753ca2fea1320e6",
-      "before_dimensions_bp": [
-        426.47698974609375,
-        75.85700225830078
-      ],
-      "after_dimensions_bp": [
-        426.47698974609375,
-        75.85700225830078
-      ],
-      "before_font_sizes_pt": [
-        10.0,
-        11.0
-      ],
-      "after_font_sizes_pt": [
-        10.0,
-        11.0
-      ],
-      "reviewed_visually": true
-    },
-    "validation": {
-      "proof": "latex/build/tikz/candidates.pdf",
-      "proof_sha256": "bd79c763291d2dc7a3f1badba20d3bc4cd55301c8550f8bbefe9027850b281c4",
-      "geometry_findings": 0,
-      "checked_terminal_approaches": 649,
-      "reviewed_peer_groups": 86,
-      "semantic_typography_checks": 927,
-      "unapproved_compile_diagnostics": 0,
-      "audit_sha256": "ebd0f856e64898158986cf36b50a0ba5063a87939d01055a4dac29778a0c85be",
-      "maximum_dimensions_bp": [
-        450,
-        560
-      ],
-      "shared_tikz_style_sha256": "e5a78046a7a90d840d399785355827ac2d6a8c121b11693c494621c8e07a15ab",
-      "status": "passed",
-      "page": 147,
-      "width_bp": 426.477,
-      "height_bp": 75.857,
-      "minimum_prose_font_pt": 10.0,
-      "monochrome_pixels": true
-    },
-    "title_revision_review": {
-      "date": "2026-11-09",
+    "receipt": "book/tikz/receipts/nav-subway-p5.json",
+    "status": "passed",
+    "previous_review": {
       "source_sha256": "b3c242b4265c341474a4ca713e99929b9a36e6f789e73a38e3ff203ed7417afc",
       "candidate_sha256": "e6b35ac8f32cf1dc294a8f547e1cd61ff96c221051e757592753ca2fea1320e6",
-      "reason": "Chapter 5 title changed to DocAble Among Other Software Factories. Color 450 \u00d7 81 bp and native 426.477 \u00d7 75.857 bp proofs visually inspected; full title fits, seven station labels remain legible, and the fifth station retains filled/bold emphasis. Color labels 9 bp; native labels 10 TeX pt and title 11 TeX pt. No topology or geometry change.",
       "validation": {
         "proof": "latex/build/tikz/candidates.pdf",
         "proof_sha256": "bd79c763291d2dc7a3f1badba20d3bc4cd55301c8550f8bbefe9027850b281c4",
@@ -157,11 +50,156 @@
         "width_bp": 426.477,
         "height_bp": 75.857,
         "minimum_prose_font_pt": 10.0,
-        "geometry_findings": 0,
         "unapproved_compile_diagnostics": 0,
+        "geometry_findings": 0,
         "monochrome_pixels": true,
         "semantic_typography_checks": 2,
         "audit_sha256": "ebd0f856e64898158986cf36b50a0ba5063a87939d01055a4dac29778a0c85be"
+      }
+    }
+  },
+  "typography_review": {
+    "source": "book/assets/nav-subway-p5.svg",
+    "candidate": "book/tikz/figures/nav-subway-p5.tex",
+    "source_sha256": "ec4fbf5936f1c9e1db02216305ff6fe6b993c4201746d583db8afd1a6a8cff34",
+    "candidate_sha256": "c99198c65d9dd637e7d02c40446176c45524a562cce3ea632caa80343a297ba3",
+    "decision": "refined",
+    "reviewed_visually": true,
+    "reason": "Eight ordered chapter stations after the new Engineering chapter insertion; station 5 (MAGE in Motion) is bold with a filled marker, and the chapter heading names the same chapter.",
+    "validation": {
+      "date": "2026-12-06",
+      "status": "passed",
+      "proof": "book/_design/drafts/engineering-foundations-20261206/new-chapter/figures/navigation-reviewed.pdf",
+      "proof_sha256": "69027954725ca3b92a0635abd873beb792bda22ef623f58f5e043fb6a1b32455",
+      "page": 5,
+      "width_bp": 443.485,
+      "height_bp": 75.967,
+      "geometry_findings": 0,
+      "monochrome_pixels": true,
+      "reviewed_visually": true,
+      "scope": "Eight regenerated chapter navigation figures in an isolated native proof.",
+      "typography_findings": 0,
+      "semantic_typography_checks": 8
+    },
+    "checks": [
+      {
+        "text": "Engineering",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "The Problem",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "Modeling",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "Alignment",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "MAGE in Motion",
+        "bold": true,
+        "italic": false
+      },
+      {
+        "text": "Factories",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "Theory",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "Profession",
+        "bold": false,
+        "italic": false
+      }
+    ],
+    "evidence": [
+      {
+        "source_text": "MAGE in Motion",
+        "source_style": "bold current station, regular peers",
+        "semantic_role": "Current chapter locator",
+        "candidate_text": "MAGE in Motion",
+        "candidate_style": "bold current station, regular peers"
+      }
+    ],
+    "previous_review": {
+      "source_sha256": "b3c242b4265c341474a4ca713e99929b9a36e6f789e73a38e3ff203ed7417afc",
+      "candidate_sha256": "e6b35ac8f32cf1dc294a8f547e1cd61ff96c221051e757592753ca2fea1320e6",
+      "validation": {
+        "proof": "latex/build/tikz/candidates.pdf",
+        "proof_sha256": "bd79c763291d2dc7a3f1badba20d3bc4cd55301c8550f8bbefe9027850b281c4",
+        "page": 147,
+        "width_bp": 426.477,
+        "height_bp": 75.857,
+        "minimum_prose_font_pt": 10.0,
+        "unapproved_compile_diagnostics": 0,
+        "geometry_findings": 0,
+        "monochrome_pixels": true,
+        "semantic_typography_checks": 2,
+        "audit_sha256": "ebd0f856e64898158986cf36b50a0ba5063a87939d01055a4dac29778a0c85be"
+      }
+    }
+  },
+  "layout_review": {
+    "source": "book/assets/nav-subway-p5.svg",
+    "candidate": "book/tikz/figures/nav-subway-p5.tex",
+    "source_sha256": "ec4fbf5936f1c9e1db02216305ff6fe6b993c4201746d583db8afd1a6a8cff34",
+    "candidate_sha256": "c99198c65d9dd637e7d02c40446176c45524a562cce3ea632caa80343a297ba3",
+    "decision": "refined",
+    "reviewed_visually": true,
+    "reason": "Eight ordered chapter stations after the new Engineering chapter insertion; station 5 (MAGE in Motion) is bold with a filled marker, and the chapter heading names the same chapter.",
+    "validation": {
+      "date": "2026-12-06",
+      "status": "passed",
+      "proof": "book/_design/drafts/engineering-foundations-20261206/new-chapter/figures/navigation-reviewed.pdf",
+      "proof_sha256": "69027954725ca3b92a0635abd873beb792bda22ef623f58f5e043fb6a1b32455",
+      "page": 5,
+      "width_bp": 443.485,
+      "height_bp": 75.967,
+      "geometry_findings": 0,
+      "monochrome_pixels": true,
+      "reviewed_visually": true,
+      "scope": "Eight regenerated chapter navigation figures in an isolated native proof.",
+      "typography_findings": 0,
+      "semantic_typography_checks": 8
+    },
+    "contracts": {
+      "peer_groups": [],
+      "terminal_exceptions": []
+    },
+    "previous_review": {
+      "source_sha256": "b3c242b4265c341474a4ca713e99929b9a36e6f789e73a38e3ff203ed7417afc",
+      "candidate_sha256": "e6b35ac8f32cf1dc294a8f547e1cd61ff96c221051e757592753ca2fea1320e6",
+      "validation": {
+        "proof": "latex/build/tikz/candidates.pdf",
+        "proof_sha256": "bd79c763291d2dc7a3f1badba20d3bc4cd55301c8550f8bbefe9027850b281c4",
+        "geometry_findings": 0,
+        "checked_terminal_approaches": 649,
+        "reviewed_peer_groups": 86,
+        "semantic_typography_checks": 927,
+        "unapproved_compile_diagnostics": 0,
+        "audit_sha256": "ebd0f856e64898158986cf36b50a0ba5063a87939d01055a4dac29778a0c85be",
+        "maximum_dimensions_bp": [
+          450,
+          560
+        ],
+        "shared_tikz_style_sha256": "e5a78046a7a90d840d399785355827ac2d6a8c121b11693c494621c8e07a15ab",
+        "status": "passed",
+        "page": 147,
+        "width_bp": 426.477,
+        "height_bp": 75.857,
+        "minimum_prose_font_pt": 10.0,
+        "monochrome_pixels": true
       }
     }
   },

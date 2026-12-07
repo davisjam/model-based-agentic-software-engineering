@@ -30,6 +30,8 @@ Reusable skills can supply procedures, examples, and tools that recur across ass
 
 The companion [epic](https://davisjam.github.io/model-based-agentic-software-engineering/downloads/EPIC-TEMPLATE-starter.md), [design-document](https://davisjam.github.io/model-based-agentic-software-engineering/downloads/design-doc-template-starter.md), and [dispatch-brief](https://davisjam.github.io/model-based-agentic-software-engineering/downloads/agent-brief-starter.md) starters supply field structures for these assignments.
 
+When a requirement changes, review its relationships before reusing an old acceptance result. Identify dependent models and controls, determine which evidence still applies, and record unresolved relationships. A narrowed requirement may allow a control to be retired; a broader one may invalidate evidence that previously sufficed. Put the required revisions and judgments into the assignment so that work does not proceed under silently outdated acceptance conditions.
+
 ### Keep the Checking Process Operational {#keep-the-checking-process-operational}
 
 Schedule validation according to the cost of obtaining evidence and the consequences of obtaining it late. In DocAble, expensive validation triggered after every merge overloaded the host. Separating its schedule from merge arrivals reduced contention, while inexpensive checks remained synchronous. {{sec:engineering-the-environment}} examines the engineering decisions and tradeoffs involved.

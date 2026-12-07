@@ -1,0 +1,139 @@
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-title: Alignment -->
+
+% <!-- chapter-title: Growing the Governed Environment -->
+
+\chapter{Growing the Governed Environment}
+
+% <!-- point: a-governed-environment-grows-from-known-obligations-and-from-what-the-work-teaches | A governed environment grows from known obligations and engineering experience; governance conversion preserves lessons from failures in reusable models, procedures, and controls. | terms: up-front-governance, governance-conversion -->
+
+% <!-- index-def: governed-environment -->
+
+% <!-- index-def: governance-conversion -->
+Some engineering obligations we know before we start. An API must require authentication. A job must not finish before it starts. We can establish models and controls for such obligations before undertaking implementation. But as we engineer a system, we discover obligations we had not anticipated, often when something goes wrong.
+
+When a failure exposes a missing model or an inadequate control, we can repair the immediate problem and also improve the environment in which subsequent work will occur.
+
+% <!-- box-family: definition -->
+% mage-box-prefix: Definition —
+\begin{bookbox}{Definition}{Governance conversion}
+\label{definition-governance-conversion}
+\textbf{Governance conversion} is the conversion of engineering lessons into reusable models, procedures, and controls.
+\end{bookbox}
+
+Governance conversion has a parallel in organizational learning. Organizations preserve lessons from experience in routines and procedures so that later work does not depend on the individuals who originally learned them~\citep{argyris1978organizational}. In a governed engineering environment, we can also preserve some of these lessons in models and executable controls.
+
+You may be familiar with software postmortems~\citep{dingsoyr2005postmortem}. Investigating a failure can reveal an incorrect assumption, a missing requirement, or a weakness in the system's design. Repairing the immediate defect is one response. Another is to change the engineering environment so that subsequent work is less likely to introduce the same class of defect.
+
+Applying lessons from earlier failures is difficult. Dingsøyr and colleagues found few companies that analyzed findings across project postmortems to support organizational learning~\citep{dingsoyr2007organizational}. In interviews at a national space research center, Anandayuvaraj and colleagues found that engineers often applied lessons only when someone remembered an earlier failure or knew where to look for it~\citep{anandayuvaraj2026failures}. Agents can help us construct the models and mechanisms that preserve these lessons and make them available during subsequent engineering.
+
+Failure-mode analysis can help us identify obligations before a failure occurs, as discussed in \autoref{4.2-governance-mechanisms:heading:constructing-and-evaluating-governance-mechanisms}. Governance conversion complements that approach by using actual failures and surprises to identify engineering knowledge that the environment did not yet preserve.
+
+\section{Establishing Known Obligations}\label{heading:up-front-encode-what-you-already-know}
+
+% <!-- section-terms: up-front-governance -->
+
+% <!-- point: up-front-encode-obligations-you-can-state-before-the-work-begins | Establish mechanisms for known obligations when violations are costly or evaluation recurs. | terms: up-front-governance -->
+
+% <!-- index-def: up-front-governance -->
+
+Some engineering obligations are known before implementation begins. We can represent a required output format with a schema, a forbidden dependency with an architectural model and checker, or a permitted lifecycle with a state-transition model. Permissions and narrow interfaces can restrict operations whose consequences we already understand.
+
+Establishing these mechanisms in advance can be worthwhile when a violation would be costly or when the obligation will need to be evaluated repeatedly. \magevalue{chapter:one-problem-many-models} examines how engineers choose which protections to establish before undertaking a transformation.
+
+\section{Learning from Failures: Governance Conversion}\label{heading:as-you-learn-convert-what-the-work-teaches}
+
+% <!-- section-terms: governance-conversion, constraints-and-sensors -->
+
+% <!-- point: diagnose-what-was-missing-do-not-assume-every-failure-wants-a-gate | Diagnose what was missing; not every failure calls for another gate. | terms: governance-conversion -->
+
+A failure may reveal that the engineering environment lacks something needed to guide or govern subsequent work. Adding another gate is not necessarily the solution. We first need to understand what the existing environment failed to represent, observe, evaluate, or enforce.
+
+% <!-- point: the-mechanism-that-discovers-need-not-carry-the-enforcement | The mechanism that discovers an obligation need not be the one that ultimately enforces it; \magevalue{chapter:one-problem-many-models} follows that migration. | terms: sensor, governance-conversion -->
+
+The mechanism that exposes a problem need not be the one that ultimately enforces the repair. A complexity warning may identify code worth examining without justifying a ban on every similar function. Investigation may instead reveal a missing type or an architectural boundary that a more precise control can enforce. \magevalue{chapter:one-problem-many-models} follows a migration of this kind, from an audit signal to more specific representations and controls.
+
+% <!-- point: the-conversion-lands-in-one-of-five-places | A failure can expose missing representation, obligation, evidence, evaluation, or enforcement. | terms: governance-conversion, constraints-and-sensors -->
+
+\autoref{governance-diagnostic-questions} organizes the diagnosis around six kinds of missing engineering structure.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.34}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.66}}@{}}
+\caption[Diagnosing missing engineering structure]{\emph{Diagnosing missing engineering structure.} The questions distinguish what the environment failed to represent, observe, evaluate, or enforce.}\label{governance-diagnostic-questions}\tabularnewline
+\toprule\noalign{}
+\textbf{Missing engineering structure} & \textbf{Diagnostic question} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\textbf{Missing engineering structure} & \textbf{Diagnostic question} \\
+\midrule\noalign{}
+\endhead
+Requirement & Did we understand what the product needed to accomplish? \\
+Specification or obligation & Had we established what behavior would satisfy that need? \\
+Representation or semantics & Did the model express the distinction that mattered? \\
+Evidence & Could we observe the relevant behavior? \\
+Evaluation & Could we determine whether the obligation held? \\
+Enforcement & Did the verdict affect what the environment permitted? \\
+\bottomrule\noalign{}
+\end{longtable}
+
+A failure can expose missing enforcement even when the environment already identifies the violation. In that case, adding another validator may accomplish nothing; the missing structure is enforcement of the existing verdict.
+
+% <!-- point: correct-judgment-without-enforcement | A correct validation result does not protect the system unless an appropriate mechanism acts on it. | terms: governance-conversion, validator, gate -->
+
+Suppose a deployment pipeline checks that every required configuration value is present. The validator detects a missing value, but the pipeline records only a warning and continues deploying. The evidence and evaluation are adequate for that obligation; acceptance does not depend on the verdict. Adding another check for the same missing value would repeat the judgment without repairing the gap.
+
+The durable change is to make the deployment decision depend on that result, if the configuration really is required. In another case, the safer repair may remove an unsafe operation entirely and require review when it would have been used. Governance conversion should change the part of the environment that permitted the failure. It can add a mechanism, strengthen its consequence, or retire a capability whose risk no longer has a useful justification.
+
+% <!-- point: modeling-and-alignment-form-a-feedback-loop | A failure may require changes to models, sensors, evaluators, and enforcement mechanisms together; subsequent work uses the revised environment. | terms: modeling-principle, alignment-principle, governance-conversion -->
+
+A failure can expose several missing pieces at once. A property that was never represented may also lack an explicit obligation and the machinery needed to observe it. Governance conversion may therefore require changes to models, sensors, evaluators, and enforcement mechanisms together. \autoref{governance-conversion-fig} summarizes the possible deficiencies and the kinds of engineering structure that can address them.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/governance-conversion-dbc51d550d.pdf}
+\caption{\emph{Governance conversion.} When a failure exposes a recurring failure mode rooted in missing representation, obligation, evidence, evaluation, or enforcement, encode the missing structure at the appropriate layer. Future work inherits the result as engineering capital when that durable structure continues to lower future cost or uncertainty.}
+\label{governance-conversion-fig}
+\end{figure}
+
+\section{Engineering Capital}\label{heading:engineering-capital}
+
+% <!-- section-terms: engineering-capital, governance-conversion, modeling-principle, alignment-principle -->
+
+% <!-- point: governance-conversion-forms-engineering-capital-the-positive-stock | Governance conversion forms engineering capital — the concrete positive stock software engineering has lacked a name for. | terms: engineering-capital, governance-conversion -->
+
+% <!-- index-def: engineering-capital -->
+
+% <!-- box-family: definition -->
+% mage-box-prefix: Definition —
+\begin{bookbox}{Definition}{Engineering capital}
+\label{definition-engineering-capital}
+\textbf{Engineering capital} is durable engineering structure---models, packaged procedures, mechanisms, canonical documentation, and other reusable assets---that makes later work cheaper or less uncertain.
+\end{bookbox}
+
+You may be familiar with technical debt, where a shortcut today makes future changes more expensive. Engineering capital works in the other direction. We invest in models, checks, and other engineering machinery that can make subsequent changes easier or less costly.
+
+% <!-- point: the-asset-is-something-you-can-point-at | Engineering capital consists of reusable models, checks, and other engineering machinery. | terms: engineering-capital, constraints-and-sensors -->
+
+% <!-- point: capital-earns-a-return-lower-marginal-engineering-cost | Capital earns a return: lower marginal engineering cost. Conversion is capital formation. | terms: engineering-capital, governance-conversion -->
+
+A model can save engineers from reconstructing knowledge about the system. A constraint can prevent a recurring failure. A sensor can expose information that would otherwise require investigation. A gate can enforce an obligation without requiring someone to evaluate it again by hand. Requirements records, design rationales, and assurance arguments can preserve judgments too. Their traces help later engineers find what a changed requirement affects, including controls that no longer serve a current purpose. These investments earn their return when later work benefits from them.
+
+% Evidence: AA1 | source: book/data/local-evidence/automated-alignment-11242026/records/AA1.md | kind: pinned-repository-investigation
+Some investments also reduce the cost of establishing further obligations. Recall the architectural checker in \autoref{4.2-governance-mechanisms:heading:semantic-commitment-and-mechanization}. With that machinery available, introducing another import boundary requires extending the component model rather than constructing another checker. Engineering capital can therefore reduce both the cost of subsequent implementation and the cost of further engineering the environment.
+
+% <!-- point: engineering-capital-can-transfer-between-projects | Engineering capital can transfer through reusable mechanisms or through the design judgment behind them; its value depends on work saved after adaptation and maintenance costs. | terms: engineering-capital, modeling-principle, alignment-principle -->
+
+% <!-- point: inherited-capital-improves-starting-conditions-without-supplying-every-control | Inherited automation and principles improve a new project's starting conditions; they do not supply every representation or control the new system needs. | terms: engineering-capital, governance-conversion -->
+
+Engineering capital can also transfer between projects. A reusable build check or task-completion procedure can give a new project an established starting point. Engineers may adapt the mechanism directly, or reuse the design judgment that led to it while building a different mechanism. Reuse still requires engineering: a deployment check may assume a particular hosting platform, or a review procedure may assume a team structure the new project lacks. The receiving project must identify those assumptions and adapt or discard the parts that do not fit. The value comes from work the next project no longer has to repeat, after accounting for adaptation and maintenance.
+
+% <!-- point: capital-depreciates-so-accumulation-cannot-be-the-objective | Capital depreciates; maintenance, reconciliation, and retirement manage it, so accumulation cannot be the objective. | terms: engineering-capital, governed-environment -->
+
+The engineered environment evolves with the system it governs.\magefootnote{lehman}{Lehman\textquotesingle s work on software evolution made the analogous observation about software itself: software used in a changing real-world environment must continually adapt, and its complexity tends to increase unless effort is spent maintaining or reducing it. MAGE extends that caution to the engineered environment surrounding the software. Models, validators, constraints, and procedures evolve too --- and can become liabilities when they no longer fit what they govern. See Lehman \& Ramil 2003~\citep{lehman2003evolution}.} Capital also \textbf{depreciates}. A model can drift from the system it represents. A validator can encode an assumption the architecture has outgrown. A sensor can become noisy; a gate can impose more delay than the failure it prevents; a once-important control can survive long after its obligation disappears. Maintenance preserves useful capital; reconciliation repairs assets that no longer match the system; retirement removes assets whose carrying cost now exceeds their return. This is why accumulation cannot be the objective. A governed environment with more mechanisms is not necessarily richer than one with fewer. What matters is the future engineering value those mechanisms continue to produce.
+
+% <!-- point: the-point-is-not-the-rightmost-leaf-it-is-knowing-where-each-obligation-sits-and-why | Governance conversion creates a portfolio of controls that can themselves become inconsistent, redundant, or orphaned. | terms: governance-conversion, residual, governed-environment -->
+
+As the environment acquires more models and controls, another engineering problem arises. Individually useful mechanisms can interfere with one another, and some may outlive the obligations that justified them. We now need to reason about the environment as a system.

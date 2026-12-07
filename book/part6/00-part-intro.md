@@ -1,19 +1,19 @@
 <!-- GENERATED from book/latex/sources/part6/00-part-intro.tex; edit the LaTeX source, then run tools/mage_latex.py sync. -->
 
-<!-- part-foreshadows: conversions-compound -->
-
-{{chapter:software-factories}} examined DocAble’s software factory and related arrangements reported by other organizations. These organizations differ in the engineering knowledge they preserve, the controls they enforce, and the work they delegate to agents. A representation that saves substantial effort in one environment may duplicate knowledge already available in another; a control that enables safe delegation may also impose costs that outweigh its benefit elsewhere. What determines whether an investment improves the reliability, cost, and cumulative value of engineering?
-
-We begin with three questions: did the agent produce what the engineer intended, what did it cost, and what did the work leave behind for subsequent engineering ([ref:chapter:6.1-toward-a-theory-of-mage])? Four theoretical propositions then explain how representations, independent enforcement, and engineering capital can affect the use of additional agentic capacity ([ref:chapter:6.2-what-the-theory-predicts]). We identify the conditions under which these relationships should matter ([ref:chapter:6.3-scope-conditions]) and then examine how measurements and comparisons can test them and guide engineering investment ([ref:chapter:6.4-research-agenda]).
+<!-- part-foreshadows: modeling-principle, alignment-principle, seat-moves -->
 
 <!-- principlebox -->
 
 <!-- box-family: canonical -->
 
-> ### Key Ideas {#the-synthesis}
+> ### Key Ideas {#depth-and-breadth}
 >
-> Agentic capacity makes implementation work cheaper, but more implementation does not necessarily mean more engineering progress. MAGE addresses the relationship between the two.
+> A software factory organizes how changes are produced and determines which resulting changes are acceptable. Process design and tolerance allow implementation to proceed without requiring continuous human supervision.
 >
-> Successful delegation requires engineers to express what they want and agents to produce it. But engineering does not consist of one attempt. Systems change repeatedly, and the work done today can make tomorrow’s work easier or harder.
->
-> The question is how engineers make today’s work useful for later tasks: which knowledge to represent, which obligations to enforce, and which decisions should remain with a reasoner. The objective is durable progress at a justified cost, rather than maximum machinery or maximum implementation speed.
+> As agents increase implementation capacity, the factory must also develop the means to direct, evaluate, and admit their work. Those arrangements differ across organizations, depending on the engineering knowledge, controls, and human judgment already available.
+
+{{chapter:one-problem-many-models}} followed Modeling and Alignment through individual engineering episodes, showing how representations and controls changed as DocAble evolved. We now widen the view from those episodes to the production system that made them possible. An agent may implement a change, but the surrounding factory determines how work is selected, what knowledge reaches the agent, which decisions remain open, how results are evaluated, and when a change may be accepted.
+
+The Industrial Revolution offers a useful comparison. It did more than increase the power available to fabricate things. It changed how production was organized and controlled. As machinery increased the rate of fabrication, engineers developed production processes, standards, and measurements that allowed work to proceed without continuous supervision of every operation. The factory became an engineered system in its own right.
+
+{{sec:the-software-factory}} develops the software-factory concept from the history of manufacturing, distinguishing process design from tolerance. {{sec:inside-docables-software-factory}} examines DocAble’s factory from the inside: how it developed, what engineering structures it acquired, and how those structures changed the work I could delegate. {{sec:evaluating-docable}} evaluates the resulting product and factory, including remediation quality, cost, and maintenance obligations. {{sec:mage-in-the-wild}} compares independently developed factories through their reported mechanisms and operating decisions. The coda returns to process design, tolerance, and engineering authority, preparing the theoretical questions developed in {{chapter:theory}}.

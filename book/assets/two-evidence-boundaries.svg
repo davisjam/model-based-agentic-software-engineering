@@ -1,56 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 298.4" width="446" height="298.4" role="img" aria-labelledby="title desc" font-family="'Source Sans 3', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="444" height="358" viewBox="0 0 444 358" role="img" aria-labelledby="title desc">
 <title id="title">Model-aware change impact</title>
-<desc id="desc">A proposed increase in worker concurrency leads through execution, memory, and latency models to legal ordering, peak-memory, and latency obligations. Correctness tests, memory analysis or measurement, and performance tests supply evidence for admission. Models, obligations, and evidence form three shaded bands connected by single downward arrows on a central spine.</desc>
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z"/></marker></defs>
-<rect x="156" y="1" width="202" height="35" rx="4" fill="white" stroke="#111" stroke-width=".7"/>
-<text x="257" y="15" text-anchor="middle" font-size="10" font-weight="700">Proposed change</text>
-<text x="257" y="28" text-anchor="middle" font-size="9">Increase worker concurrency</text>
-<path d="M257 36 L257 49.6" fill="none" stroke="#111" stroke-width="0.7" marker-end="url(#arrow)"/>
-<rect x="70" y="49.6" width="374" height="66" rx="6" fill="#f2f2f2" stroke="#111" stroke-width=".7"/>
-<rect x="76" y="58.6" width="112" height="32" rx="4" fill="white" stroke="#111" stroke-width=".7"/>
-<text x="132" y="72.6" text-anchor="middle" font-size="9.5" font-weight="700">Execution model</text>
-<text x="132" y="84.6" text-anchor="middle" font-size="9">(work and dependencies)</text>
-<rect x="201" y="58.6" width="112" height="32" rx="4" fill="white" stroke="#111" stroke-width=".7"/>
-<text x="257" y="72.6" text-anchor="middle" font-size="9.5" font-weight="700">Memory model</text>
-<text x="257" y="84.6" text-anchor="middle" font-size="9">(resource bounds)</text>
-<rect x="326" y="58.6" width="112" height="32" rx="4" fill="white" stroke="#111" stroke-width=".7"/>
-<text x="382" y="72.6" text-anchor="middle" font-size="9.5" font-weight="700">Latency model</text>
-<text x="382" y="84.6" text-anchor="middle" font-size="9">(response time)</text>
-<text x="257" y="101.6" text-anchor="middle" font-size="9" font-style="italic">Related models: concurrency constrained by memory;</text>
-<text x="257" y="112.6" text-anchor="middle" font-size="9" font-style="italic">latency depends on work and memory.</text>
-<text x="4" y="73.6" text-anchor="start" font-size="9" font-weight="700">Affected</text>
-<text x="4" y="85.6" text-anchor="start" font-size="9" font-weight="700">models</text>
-<text x="4" y="146.2" text-anchor="start" font-size="9" font-weight="700">Potentially</text>
-<text x="4" y="158.2" text-anchor="start" font-size="9" font-weight="700">affected</text>
-<text x="4" y="170.2" text-anchor="start" font-size="9" font-weight="700">obligations</text>
-<text x="4" y="205.8" text-anchor="start" font-size="9" font-weight="700">Required</text>
-<text x="4" y="217.8" text-anchor="start" font-size="9" font-weight="700">evidence</text>
-<text x="4" y="229.8" text-anchor="start" font-size="9">(evaluation)</text>
-<path d="M257 115.6 L257 129.2" fill="none" stroke="#111" stroke-width="0.7" marker-end="url(#arrow)"/>
-<rect x="70" y="129.2" width="374" height="48" rx="6" fill="#f2f2f2" stroke="#111" stroke-width=".7"/>
-<rect x="76" y="136.2" width="112" height="33" rx="4" fill="white" stroke="#111" stroke-width=".7"/>
-<text x="132" y="150.2" text-anchor="middle" font-size="9.5" font-weight="700">Legal ordering</text>
-<text x="132" y="163.2" text-anchor="middle" font-size="9">(no violated dependencies)</text>
-<rect x="201" y="136.2" width="112" height="33" rx="4" fill="white" stroke="#111" stroke-width=".7"/>
-<text x="257" y="150.2" text-anchor="middle" font-size="9.5" font-weight="700">Peak memory</text>
-<text x="257" y="163.2" text-anchor="middle" font-size="9">(within budget)</text>
-<rect x="326" y="136.2" width="112" height="33" rx="4" fill="white" stroke="#111" stroke-width=".7"/>
-<text x="382" y="150.2" text-anchor="middle" font-size="9.5" font-weight="700">Latency budget</text>
-<text x="382" y="163.2" text-anchor="middle" font-size="9">(within target)</text>
-<path d="M257 177.2 L257 190.8" fill="none" stroke="#111" stroke-width="0.7" marker-end="url(#arrow)"/>
-<rect x="70" y="190.8" width="374" height="54" rx="6" fill="#f2f2f2" stroke="#111" stroke-width=".7"/>
-<rect x="76" y="198.8" width="112" height="38" rx="4" fill="white" stroke="#111" stroke-width=".7"/>
-<rect x="201" y="198.8" width="112" height="38" rx="4" fill="white" stroke="#111" stroke-width=".7"/>
-<rect x="326" y="198.8" width="112" height="38" rx="4" fill="white" stroke="#111" stroke-width=".7"/>
-<text x="132" y="213.8" text-anchor="middle" font-size="9.5" font-weight="700">Correctness tests</text>
-<text x="132" y="227.8" text-anchor="middle" font-size="9">(ordering and results)</text>
-<text x="257" y="209.8" text-anchor="middle" font-size="9.5" font-weight="700">Memory analysis</text>
-<text x="257" y="220.8" text-anchor="middle" font-size="9.5" font-weight="700">or measurement</text>
-<text x="257" y="232.8" text-anchor="middle" font-size="9">(peak RSS)</text>
-<text x="382" y="213.8" text-anchor="middle" font-size="9.5" font-weight="700">Performance test</text>
-<text x="382" y="227.8" text-anchor="middle" font-size="9">(end-to-end latency)</text>
-<path d="M257 244.8 L257 258.4" fill="none" stroke="#111" stroke-width="0.7" marker-end="url(#arrow)"/>
-<rect x="78" y="258.4" width="358" height="37" rx="4" fill="white" stroke="#111" stroke-width=".7"/>
-<text x="257" y="273.4" text-anchor="middle" font-size="10" font-weight="700">Admission decision</text>
-<text x="257" y="287.4" text-anchor="middle" font-size="9" font-style="italic">Evaluate affected obligations with required evidence</text>
+<desc id="desc">A proposed concurrency increase identifies affected execution, memory, and latency models, then their obligations. The obligations connect in both directions to originating requirements, so a requirement change prompts reconsideration of the obligations. A separate branch selects required evidence. Requirements and evidence inform the engineering decision.</desc>
+<defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="black"/></marker></defs>
+<rect x="126" y="1" width="192" height="34" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="222.0" y="15.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">Proposed change</text>
+<text x="222.0" y="27.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">Increase worker concurrency</text>
+<rect x="1" y="51" width="442" height="62" rx="3" fill="rgb(242,242,242)" stroke="black" stroke-width=".65"/>
+<text x="222" y="66.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">Affected models</text>
+<rect x="9" y="78" width="132" height="27" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="75" y="89.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Execution</text>
+<text x="75" y="102.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="400" font-style="normal">Work and dependencies</text>
+<rect x="156" y="78" width="132" height="27" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="222" y="89.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Memory</text>
+<text x="222" y="102.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="400" font-style="normal">Resource bounds</text>
+<rect x="303" y="78" width="132" height="27" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="369" y="89.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Latency</text>
+<text x="369" y="102.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="400" font-style="normal">Response time</text>
+<path d="M222,35 L222,51" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="1" y="132" width="442" height="54" rx="3" fill="rgb(242,242,242)" stroke="black" stroke-width=".65"/>
+<text x="222" y="147.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">Potentially affected obligations</text>
+<rect x="9" y="157" width="132" height="21" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="75.0" y="170.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Legal ordering</text>
+<rect x="156" y="157" width="132" height="21" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="222.0" y="170.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Peak memory bound</text>
+<rect x="303" y="157" width="132" height="21" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="369.0" y="170.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Latency budget</text>
+<path d="M222,113 L222,132" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M145,186 L109,212" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M299,186 L335,212" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="9" y="212" width="200" height="76" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="109" y="228.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">Originating requirements</text>
+<text x="109" y="242.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Correct results</text>
+<text x="109" y="254.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Acceptable operating cost</text>
+<text x="109" y="266.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Acceptable response time</text>
+<text x="109" y="283.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="400" font-style="italic">Changes can revise obligations</text>
+<rect x="235" y="212" width="200" height="76" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="335" y="228.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">Required evidence</text>
+<text x="335" y="242.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Correctness tests</text>
+<text x="335" y="254.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Memory analysis or measurement</text>
+<text x="335" y="266.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">End-to-end performance tests</text>
+<path d="M109,288 L109,303 L222,303" fill="none" stroke="black" stroke-width=".7"/>
+<path d="M335,288 L335,303 L222,303" fill="none" stroke="black" stroke-width=".7"/>
+<path d="M222,303 L222,317" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="93" y="317" width="258" height="39" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="222" y="333.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">Engineering decision</text>
+<text x="222" y="348.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="400" font-style="normal">Accept the change, revise it, or reconsider an obligation</text>
 </svg>

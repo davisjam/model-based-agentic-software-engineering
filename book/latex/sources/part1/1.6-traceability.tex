@@ -1,0 +1,31 @@
+% <!-- part-title: Engineering -->
+% <!-- chapter-title: Traceability -->
+\chapter{Traceability}\label{chapter:1.6-traceability}
+
+Engineering decisions and evidence are more useful when their relationships to the obligations they serve are explicit and traversable. If the pump must support a larger field, engineers need to identify the affected flow specification, sizing decisions, and capacity evidence. If a test becomes expensive to maintain, they need to recover the claim it supports before deciding whether to retire it. Requirements traceability has long addressed this need to follow obligations from their origins through development, deployment, and change~\citep{gotel1994traceability}.
+
+% <!-- box-family: definition -->
+% mage-box-prefix: Definition —
+\begin{bookbox}{Definition}{Traceability}
+\label{definition-traceability}
+\textbf{Traceability} is the ability to follow explicit relationships among requirements, engineering decisions and representations, realizations, and evidence, including their origins and revisions.
+\end{bookbox}
+
+Forward traversal asks where and how a requirement is addressed. Reverse traversal asks why a particular decision, artifact, or control exists. Evidence traversal asks what supports the claim that an obligation holds. These relationships differ: a requirement can motivate a design without a test yet establishing that the design succeeds. Recording the type of relationship preserves that distinction.
+
+\autoref{engineering-traceability} places internal engineering models between requirements and realization. Here, a model is a representation used to reason about selected aspects of the product; the Modeling chapter develops that idea. A flow model may expose whether the pump and distribution network can meet demand. An architectural model may allocate a software response budget among interacting services. When such a model states authoritative obligations, two relationships require attention: why its obligations are adequate for the requirements, and whether its realization conforms to them.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.96\linewidth]{book/latex/assets/engineering-traceability.pdf}
+\caption{\emph{Traceability connects obligations, decisions, and evidence.} Arrows are read in their labeled direction. Internal engineering models connect requirements to realization, while evidence can support claims about requirements or models directly. The dashed relationship identifies a question requiring investigation; a missing link alone establishes neither a product defect nor satisfaction of an obligation.}
+\label{engineering-traceability}
+\end{figure}
+
+These are complementary directions for analysis. The requirements-facing relationships expose the justification for internal decisions and support validation of their adequacy. The realization-facing relationships support verification of conformance. Traceability and modeling contribute to both objectives. A review of the same latency model may reveal either that the implementation exceeds its budget or that the budget itself is unsuitable for the user's workflow.
+
+The requirements population supplies a basis for asking whether engineering machinery covers what matters. An inventory of existing models or checks cannot by itself reveal requirements that none of them address. Starting from independently established requirements allows engineers to search for missing support. Starting from an independently enumerated population of controls allows them to investigate controls whose justification is absent or obsolete. Traversing only the requirements that already have links cannot establish either form of completeness.
+
+Structural completeness still leaves substantive work. A link may reach a model that misinterprets the requirement, a test unable to expose the relevant failure, or a result obtained for an obsolete version. Engineers must distinguish the existence of a relationship, its semantic adequacy, and the continuing applicability of its evidence. Traceability also establishes no enforcement by itself: a failed test can be recorded without preventing release.
+
+Across revisions, the relationships help identify what needs reconsideration. Changing a requirement may invalidate a design argument while leaving its implementation untouched. Changing the operating environment may invalidate evidence while every test still passes. The graph directs investigation; engineers must then determine which claims remain justified. Maintaining these relationships is therefore part of maintaining the product's engineering basis.

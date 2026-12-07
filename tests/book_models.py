@@ -1104,8 +1104,8 @@ def check_canon_pins():
         spine = _json.load(source)
     by_id = {c["id"]: c for c in spine.get("spine", spine.get("claims", []))}
     for principle_id, name, part_dir, point_slug in (
-        ("modeling-principle", "Modeling", "part2", "the-modeling-principle-in-its-weakest-form"),
-        ("alignment-principle", "Alignment", "part3", "the-alignment-principle-stated-whole"),
+        ("modeling-principle", "Modeling", "part3", "the-modeling-principle-in-its-weakest-form"),
+        ("alignment-principle", "Alignment", "part4", "the-alignment-principle-stated-whole"),
     ):
         if principle_id not in by_id:
             issues.append(f"R3: argument_spine_declared.json carries no {principle_id!r} claim to pin against")

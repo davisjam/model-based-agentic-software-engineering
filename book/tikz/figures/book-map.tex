@@ -1,25 +1,49 @@
-% Compact navigation diagram; descriptive subtitles belong in the reading guide.
-\begin{tikzpicture}[font=\magefigurefont\fontsize{10}{11.5}\selectfont,>=Stealth,
-n/.style={draw,rounded corners=2pt,fill=white,align=center,inner xsep=3pt,inner ysep=3pt,text width=5.7cm},
-note/.style={align=center,inner sep=0pt,font=\magefigurefont\fontsize{10}{11.5}\selectfont},
-edge/.style={-Stealth,line width=.55pt}]
-\node[n] (s0) {\textbf{Preface}\\\textit{How do we safely grant autonomy\\to commodity intelligence?}};
-\node[n,below=13pt of s0] (s1) {\textbf{\magebookref{part:1}{1  The New Engineering Problem}}};
-\node[n,below=27pt of s1] (s2) {\textbf{\magebookref{part:2}{2  Modeling}}};
-\node[n,below=13pt of s2] (s3) {\textbf{\magebookref{part:3}{3  Alignment}}};
-\node[n,below=13pt of s3] (s4) {\textbf{\magebookref{part:4}{4  MAGE in Motion}}};
-\node[n,below=13pt of s4] (s5) {\textbf{\magebookref{part:5}{5  DocAble Among Other\\Software Factories}}};
-\node[n,below=27pt of s5] (s6) {\textbf{\magebookref{part:6}{6  The Theory}}};
-\node[n,below=13pt of s6] (s7) {\textbf{\magebookref{part:7}{7  The Profession}}};
-\node[n,below=13pt of s7] (s8) {\textbf{Conclusion}\\\textit{What cannot be delegated?}};
-\foreach \a/\b in {0/1,1/2,2/3,3/4,4/5,5/6,6/7,7/8} {\draw[edge] (s\a) -- (s\b);}
-\begin{scope}[on background layer]
-\node[draw,fill=black!10,inner xsep=4pt,inner ysep=13pt,fit=(s2)(s3)(s4)(s5)] (case) {};
-\end{scope}
-\node[note,rotate=90,anchor=south] at ([xshift=-3pt]case.west) {\textbf{SOFTWARE-ENGINEERING CASE}};
-% Subordinate reference destinations, separate from the chapter sequence.
-\node[n,text width=2.8cm,minimum height=39pt,below=21pt of s8,xshift=-46pt] (appA) {\magebookref{chapter:appendix-handbook}{Appendix A}\\Engineering\\Blueprints};
-\node[n,text width=2.8cm,minimum height=39pt,below=21pt of s8,xshift=46pt] (appB) {\magebookref{chapter:appendix-practicing-mage}{Appendix B}\\Practicing MAGE};
-\draw[dashed,line width=.55pt] (s8.south) -- ++(0,-9pt) -| (appA.north);
-\draw[dashed,line width=.55pt] ([yshift=-9pt]s8.south) -| (appB.north);
+% Engineering-foundations revision, 2026-12-06; matching SVG and native geometry.
+\begin{tikzpicture}[x=1bp,y=-1bp,font=\magefigurefont\fontsize{10}{12}\selectfont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (200,467);
+\path[fill=black!8,draw=black,line width=.65bp,rounded corners=4bp] (16,132) rectangle (198,299);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=90,font=\magefigurefont\fontsize{9}{12}\selectfont\bfseries] at (7,215.0) {SOFTWARE-ENGINEERING CASE};
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (22,1) rectangle (192,36);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,10.0) {Preface};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont\itshape] at (107,18.0) {How do we safely grant autonomy};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont\itshape] at (107,30.0) {to commodity intelligence?};
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (22,49) rectangle (192,71);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,60.0) {\magebookref{part:1}{1  Engineering}};
+\draw[->,line width=.7bp] (107,36) -- (107,49);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (22,84) rectangle (192,116);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,94.0) {\magebookref{part:2}{2  The New Engineering}};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,106.0) {\magebookref{part:2}{Problem}};
+\draw[->,line width=.7bp] (107,71) -- (107,84);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (22,145) rectangle (192,167);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,156.0) {\magebookref{part:3}{3  Modeling}};
+\draw[->,line width=.7bp] (107,116) -- (107,145);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (22,180) rectangle (192,202);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,191.0) {\magebookref{part:4}{4  Alignment}};
+\draw[->,line width=.7bp] (107,167) -- (107,180);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (22,215) rectangle (192,237);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,226.0) {\magebookref{part:5}{5  MAGE in Motion}};
+\draw[->,line width=.7bp] (107,202) -- (107,215);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (22,250) rectangle (192,288);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,263.0) {\magebookref{part:6}{6  DocAble Among Other}};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,275.0) {\magebookref{part:6}{Software Factories}};
+\draw[->,line width=.7bp] (107,237) -- (107,250);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (22,315) rectangle (192,337);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,326.0) {\magebookref{part:7}{7  The Theory}};
+\draw[->,line width=.7bp] (107,288) -- (107,315);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (22,350) rectangle (192,372);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,361.0) {\magebookref{part:8}{8  The Profession}};
+\draw[->,line width=.7bp] (107,337) -- (107,350);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (22,385) rectangle (192,415);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.8}{12}\selectfont\bfseries] at (107,394.0) {Conclusion};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont\itshape] at (107,407.0) {What cannot be delegated?};
+\draw[->,line width=.7bp] (107,372) -- (107,385);
+\draw[dashed,line width=.7bp] (107,415) -- (107,423) -- (60,423) -- (60,429);
+\draw[dashed,line width=.7bp] (107,423) -- (153,423) -- (153,429);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (18,429) rectangle (102,465);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (60.0,435.0) {\magebookref{chapter:appendix-handbook}{Appendix A}};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (60.0,447.0) {\magebookref{chapter:appendix-handbook}{Engineering}};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (60.0,459.0) {\magebookref{chapter:appendix-handbook}{Blueprints}};
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (111,429) rectangle (195,465);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (153.0,441.0) {\magebookref{chapter:appendix-practicing-mage}{Appendix B}};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (153.0,453.0) {\magebookref{chapter:appendix-practicing-mage}{Practicing MAGE}};
 \end{tikzpicture}

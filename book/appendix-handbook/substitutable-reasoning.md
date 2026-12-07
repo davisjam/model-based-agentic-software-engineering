@@ -4,6 +4,8 @@
 
 A system that relies on AI reasoning need not commit its architecture to a particular foundation model or reasoning strategy. Models differ in cost, latency, reliability, and capability, and these properties change as the technology advances. An engineering design that embeds one model, prompt, or orchestration strategy throughout the implementation makes alternatives expensive to evaluate. A better arrangement separates the reasoning that proposes work from the machinery that carries out and evaluates its effects.
 
+Substitution is acceptable only if the required output quality and preservation obligations survive the change. Fix those obligations and the evidence needed to judge them before comparing reasoning strategies; lower cost alone is not evidence that the replacement is suitable.
+
 ## Conceptual Design
 
 DocAble supplies examples for two distinct substitution decisions. Model selection chooses which foundation model performs a defined semantic task. Replacing the reasoning engine changes how the system decomposes and sequences work: a general-purpose agent can take over planning decisions made by a graph of specialized remediation passes. This blueprint separates both decisions from the domain contracts that define permitted changes and acceptable results.
@@ -89,7 +91,7 @@ Separate evaluation makes reasoning strategies easier to compare, but does not g
 
 A comparison should therefore use the same inputs and acceptance criteria for each candidate engine. Record the remaining violations, semantic quality, execution failures, latency, and cost. Where the evaluation cannot establish a property, retain that limitation rather than interpreting a passing checker as evidence of complete correctness.
 
-[ref:chapter:5.2-inside-docables-software-factory] reports the experimental comparisons and their limitations.
+[ref:chapter:6.2-inside-docables-software-factory] reports the experimental comparisons and their limitations.
 
 For an end-to-end trial, introduce an unsupported operation, a stale target, a missing required evaluation result, and a plausible but inadequate description. Confirm the appropriate refusal or review, the artifact actually produced, and the evidence used for acceptance. A successful path must produce an acceptable artifact; a failed path must not acquire a success record merely because the engine reports completion.
 

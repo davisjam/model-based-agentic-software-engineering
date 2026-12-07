@@ -1,41 +1,61 @@
-% Native black-and-white teaching figure; see matching receipt.
-\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,font=\magefigurefont\fontsize{10}{12}\selectfont,
- box/.style={draw=black,rounded corners=3pt,line width=.6pt,fill=white,align=center,inner sep=5pt,minimum height=.65cm},
- head/.style={box,font=\magefigurefont\fontsize{10}{12}\selectfont,fill=white},
- note/.style={align=center,font=\magefigurefont\fontsize{9}{11}\selectfont,inner sep=3pt},
- edge/.style={->,line width=.65pt},opt/.style={dashed,->,line width=.65pt}]
-\hyphenpenalty=10000 % Keep diagram labels in whole words.
-\node[head,text width=4cm,fill=white] (f) at (0,0) {\textbf{FAILURE / SURPRISE}};
-\node[box,text width=5cm,fill=white] (q) at (0,-1.3) {\textbf{What was missing?}};
-\draw[edge,] (f) -- (q);
-\node[note,text width=2.3cm] (m0) at (-5.7,-2.8) {\textbf{Representation}};
-\node[box,text width=2.3cm,fill=white,minimum height=1.2cm] (a0) at (-5.7,-4.2) {Model};
-\draw[edge,] (m0) -- (a0);
-\node[note,text width=2.3cm] (m1) at (-2.85,-2.8) {\textbf{Obligation}};
-\node[box,text width=2.3cm,fill=white,minimum height=1.2cm] (a1) at (-2.85,-4.2) {Invariant};
-\draw[edge,] (m1) -- (a1);
-\node[note,text width=2.3cm] (m2) at (0,-2.8) {\textbf{Evidence}};
-\node[box,text width=2.3cm,fill=white,minimum height=1.2cm] (a2) at (0,-4.2) {Sensor};
-\draw[edge,] (m2) -- (a2);
-\node[note,text width=2.3cm] (m3) at (2.85,-2.8) {\textbf{Evaluation}};
-\node[box,text width=2.3cm,fill=white,minimum height=1.2cm] (a3) at (2.85,-4.2) {Validator};
-\draw[edge,] (m3) -- (a3);
-\node[note,text width=2.3cm] (m4) at (5.7,-2.8) {\textbf{Enforcement}};
-\node[box,text width=2.3cm,fill=white,minimum height=1.2cm] (a4) at (5.7,-4.2) {Constraint / gate};
-\draw[edge,] (m4) -- (a4);
-% Diagnostic branches are plain connectors, not incoming action arrows.
-\draw[line width=.65pt] (q.south) -- (0,-2.05);
-\draw[line width=.65pt] (-5.7,-2.05) -- (5.7,-2.05);
-\foreach \n/\x in {0/-5.7,1/-2.85,2/0,3/2.85,4/5.7}
-  \draw[line width=.65pt] (\x,-2.05) -- (m\n.north);
-\node[head,text width=6cm,fill=white] (s) at (0,-6.0) {\textbf{DURABLE ENGINEERING STRUCTURE}};
-\draw[edge] (a0.south)--(-5.7,-5.1)--(0,-5.1)--(s.north);
-\draw[edge] (a1.south)--(-2.85,-5.1)--(0,-5.1)--(s.north);
-\draw[edge] (a2.south)--(0,-5.1)--(0,-5.1)--(s.north);
-\draw[edge] (a3.south)--(2.85,-5.1)--(0,-5.1)--(s.north);
-\draw[edge] (a4.south)--(5.7,-5.1)--(0,-5.1)--(s.north);
-\node[note,fill=white] (i) at (0,-7.05) {Future work benefits from inheriting it};
-\node[head,text width=5cm,fill=white] (c) at (0,-8.1) {\textbf{ENGINEERING CAPITAL}};
-\draw[line width=.65pt] (s.south) -- (i.north);
-\draw[edge] (i.south) -- (c.north);
+% Engineering-foundations revision, 2026-12-06; matching SVG and native geometry.
+\begin{tikzpicture}[x=1bp,y=-1bp,font=\magefigurefont\fontsize{10}{12}\selectfont,>=Latex]
+\path[use as bounding box] (0,0) rectangle (444,252);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (145,1) rectangle (299,24);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (222.0,12.5) {FAILURE / SURPRISE};
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (108,38) rectangle (336,61);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (222.0,49.5) {What was missing or mistaken?};
+\draw[->,line width=.7bp] (222,24) -- (222,38);
+\draw[line width=.7bp] (222,61) -- (222,73);
+\draw[line width=.7bp] (37,73) -- (407,73);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9}{12}\selectfont\bfseries] at (37,91.0) {Requirements};
+\draw[line width=.7bp] (37,73) -- (37,83);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (3,111) rectangle (71,145);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (37.0,122.0) {Revised};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (37.0,134.0) {requirements};
+\draw[->,line width=.7bp] (37,98) -- (37,111);
+\draw[line width=.7bp] (37,145) -- (37,158);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9}{12}\selectfont\bfseries] at (111,91.0) {Specification};
+\draw[line width=.7bp] (111,73) -- (111,83);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (77,111) rectangle (145,145);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (111.0,122.0) {Contract /};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (111.0,134.0) {invariant};
+\draw[->,line width=.7bp] (111,98) -- (111,111);
+\draw[line width=.7bp] (111,145) -- (111,158);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9}{12}\selectfont\bfseries] at (185,91.0) {Representation};
+\draw[line width=.7bp] (185,73) -- (185,83);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (151,111) rectangle (219,145);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (185.0,128.0) {Model};
+\draw[->,line width=.7bp] (185,98) -- (185,111);
+\draw[line width=.7bp] (185,145) -- (185,158);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9}{12}\selectfont\bfseries] at (259,91.0) {Evidence};
+\draw[line width=.7bp] (259,73) -- (259,83);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (225,111) rectangle (293,145);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (259.0,122.0) {Sensor /};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (259.0,134.0) {measurement};
+\draw[->,line width=.7bp] (259,98) -- (259,111);
+\draw[line width=.7bp] (259,145) -- (259,158);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9}{12}\selectfont\bfseries] at (333,91.0) {Evaluation};
+\draw[line width=.7bp] (333,73) -- (333,83);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (299,111) rectangle (367,145);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (333.0,122.0) {Analysis /};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (333.0,134.0) {test};
+\draw[->,line width=.7bp] (333,98) -- (333,111);
+\draw[line width=.7bp] (333,145) -- (333,158);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9}{12}\selectfont\bfseries] at (407,91.0) {Enforcement};
+\draw[line width=.7bp] (407,73) -- (407,83);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (373,111) rectangle (441,145);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (407.0,122.0) {Constraint /};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont] at (407.0,134.0) {gate};
+\draw[->,line width=.7bp] (407,98) -- (407,111);
+\draw[line width=.7bp] (407,145) -- (407,158);
+\draw[line width=.7bp] (37,158) -- (407,158);
+\draw[->,line width=.7bp] (222,158) -- (222,172);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (95,172) rectangle (349,195);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (222.0,183.5) {DURABLE ENGINEERING STRUCTURE};
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{9.5}{12}\selectfont\itshape] at (222,208.0) {Future work benefits from inheriting it};
+\draw[line width=.7bp] (222,195) -- (222,200);
+\draw[->,line width=.7bp] (222,214) -- (222,228);
+\path[fill=black!0,draw=black,line width=.65bp,rounded corners=3bp] (140,228) rectangle (304,251);
+\node[inner sep=0pt,outer sep=0pt,anchor=center,rotate=0,font=\magefigurefont\fontsize{10}{12}\selectfont\bfseries] at (222.0,239.5) {ENGINEERING CAPITAL};
 \end{tikzpicture}

@@ -14,6 +14,8 @@
 
 A system that relies on AI reasoning need not commit its architecture to a particular foundation model or reasoning strategy. Models differ in cost, latency, reliability, and capability, and these properties change as the technology advances. An engineering design that embeds one model, prompt, or orchestration strategy throughout the implementation makes alternatives expensive to evaluate. A better arrangement separates the reasoning that proposes work from the machinery that carries out and evaluates its effects.
 
+Substitution is acceptable only if the required output quality and preservation obligations survive the change. Fix those obligations and the evidence needed to judge them before comparing reasoning strategies; lower cost alone is not evidence that the replacement is suitable.
+
 \section{Conceptual Design}\label{heading:conceptual-design}
 
 % Evidence: BP-SUBSTITUTION-CONTRACTS | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/BP-SUBSTITUTION-CONTRACTS.md | kind: implementation-and-design
@@ -147,7 +149,7 @@ Separate evaluation makes reasoning strategies easier to compare, but does not g
 A comparison should therefore use the same inputs and acceptance criteria for each candidate engine. Record the remaining violations, semantic quality, execution failures, latency, and cost. Where the evaluation cannot establish a property, retain that limitation rather than interpreting a passing checker as evidence of complete correctness.
 
 % Evidence: E38 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E38.md | kind: dated-case-evidence
-\autoref{chapter:5.2-inside-docables-software-factory} reports the experimental comparisons and their limitations.
+\autoref{chapter:6.2-inside-docables-software-factory} reports the experimental comparisons and their limitations.
 
 For an end-to-end trial, introduce an unsupported operation, a stale target, a missing required evaluation result, and a plausible but inadequate description. Confirm the appropriate refusal or review, the artifact actually produced, and the evidence used for acceptance. A successful path must produce an acceptable artifact; a failed path must not acquire a success record merely because the engine reports completion.
 

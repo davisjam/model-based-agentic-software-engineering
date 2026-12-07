@@ -408,7 +408,7 @@ def compatibility(source: Path, output: Path):
     text = re.sub(r'\\magevalue\{([^}]+)\}', lambda m: token('{{' + m[1] + '}}'), text)
     text = re.sub(r'\\(?:autoref|cref)\{([^}]+)\}', lambda m: token('[ref:' + m[1] + ']'), text)
     text = re.sub(r'\\cite[pt]\{([^}]+)\}', lambda m: token('[cite: ' + m[1].replace(',', ';') + ']'), text)
-    # Chapter 4's episode conclusions remain ordinary emphasized paragraphs in
+    # MAGE in Motion's episode conclusions remain ordinary emphasized paragraphs in
     # web/EPUB, with the same label and content as the native print command.
     while r'\engineeringlesson{' in text:
         start = text.index(r'\engineeringlesson{')
@@ -524,7 +524,7 @@ def author_sources():
     The old native registry rows are still synchronized for catalogue/research use;
     their existence does not select them for publication or a fresh migration.
     """
-    directories = ['frontmatter', 'part1', 'part2', 'part3', 'part4', 'part5', 'part6', 'part7', 'conclusion', 'backmatter']
+    directories = [*bb._PART_DIRS.values(), 'backmatter']
     sources = [p for directory in directories for p in sorted((ROOT / 'book' / directory).glob('*.md'))]
     for spec in bb._PUBLISHED_APPENDICES:
         for stem in ('_opening', *(stem for stem, _title in spec['pages'])):
@@ -721,7 +721,8 @@ def _prepare_record(task):
                               m[1] + '\n' + r'\end{minipage}\par'), latex)
     latex = apply_print_keep_with_next(latex)
 
-    if record.get('chapter_title') == 'Summary' and record['part'] in (2, 3, 4, 6):
+    if record.get('chapter_title') == 'Summary' and record['part'] in {bb._CHAPTER_LABELS[label] for label in
+                ('modeling', 'alignment', 'one-problem-many-models', 'theory')}:
         # The block renderer emits each Markdown item as a resumed enumerate.
         # A summary is one uninterrupted numbered list in print and in its tags.
         latex = re.sub(r'\\end\{enumerate\}\s*\\begin\{enumerate\}\s*'
@@ -831,7 +832,7 @@ def _prepare_record(task):
         if r'\begin{figure}' in latex:
             # A chapter's organizing figure belongs before its first section.
             latex += '\n' + r'\FloatBarrier' + '\n'
-    elif section_page and 1 <= record['part'] <= 7 and bb._chap_ref(record):
+    elif section_page and record['part'] in bb._CHAPTER_LABELS.values() and bb._chap_ref(record):
         # Native sectioning numbers the heading and nests the bookmark under its chapter.
         heading = (r'\setcounter{secnumdepth}{2}\section{' + title + '}'
                    + r'\label{chapter:' + slug + '}')
@@ -856,10 +857,10 @@ def _prepare_record(task):
     opening = re.sub(r'^\s*(?:<!--.*?-->\s*)*', '', raw, flags=re.S)
     if section_page and re.match(r'#{2,6}\s', opening):
         heading = r'\Needspace{8\baselineskip}' + '\n' + heading
-    if section_page and slug == '4.2-one-problem-many-models':
+    if section_page and bb._stem_to_label(slug) == 'one-problem-many-models':
         # Keep the two-paragraph introduction with its section heading.
         heading = r'\Needspace{14\baselineskip}' + '\n' + heading
-    if section_page and record['part'] == 4 and record.get('chapter_title') == 'Summary':
+    if section_page and record['part'] == bb._CHAPTER_LABELS['one-problem-many-models'] and record.get('chapter_title') == 'Summary':
         # Keep the reviewed five-item summary and its chapter transition on one
         # page, instead of stranding the transition's last lines on a new page.
         heading = r'\Needspace{.65\textheight}' + '\n' + heading
@@ -990,7 +991,7 @@ def print_contents(records, selected, external_pages=None, end_entries=()):
     for record in records:
         title = record.get('chapter_title', record['part_title'])
         opener = record.get('is_part_page')
-        number = bb._chap_ref(record).lstrip('§') if 1 <= record['part'] <= 7 else ''
+        number = bb._chap_ref(record).lstrip('§') if record['part'] in bb._CHAPTER_LABELS.values() else ''
         if opener:
             title = f"Chapter {record['part']}: {record['part_title']}"
         elif number:
@@ -999,7 +1000,7 @@ def print_contents(records, selected, external_pages=None, end_entries=()):
         group = opener or record['slug'] in ('appendix-handbook', 'appendix-practicing-mage')
         entries.append((title, 'chapter:' + record['slug'], section, group))
     for title, label, indent, grouped in entries + list(end_entries):
-        if label == 'chapter:part-5-intro' and any(r.get('is_part_page') and r['part'] == 1 for r in records):
+        if label == f"chapter:part-{bb._CHAPTER_LABELS['one-problem-many-models']}-intro" and any(r.get('is_part_page') and r['part'] == 1 for r in records):
             rows.append(r'\clearpage\chapter*{Contents (continued)}')
         if label == 'chapter:colophon':
             rows.append(r'\Needspace{3\baselineskip}\smallskip\textbf{Back Matter}\par')

@@ -4,6 +4,8 @@
 
 A service can know a dependency’s URL and still be unable to call it. DocAble’s deployment failure illustrates the problem: service addresses are wired without the corresponding invocation grants. Calls reach the cloud authorization boundary and fail before application code runs. Repairing one missing grant restores one call; deriving wiring and permissions from connected representations gives later changes a way to preserve their agreement.
 
+The originating obligations are that intended service calls remain available and that unauthorized calls remain prohibited. Generated wiring and grants must be judged against both: making a call succeed is insufficient if the repair grants unnecessary access.
+
 ## Conceptual Design
 
 [ref:handbook-derived-iam] shows the arrangement to construct. Follow the current deployment dependency map through environment-specific identity, grant planning, and application results. The typed architectural model is checked against that map while it remains a verified mirror. The figure keeps this correspondence relationship separate from the cloud permissions that actually admit calls.

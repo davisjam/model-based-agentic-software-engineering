@@ -8,7 +8,7 @@ The book source is a Chapter/section filesystem hierarchy — the directory tree
 the ordering so CHAPTER.SECTION is explicit in the path. (Internally the code still calls
 the top-level unit "part" — the dirs are `book/partN/` and the record field is `part`,
 frozen so no published URL or stem ever moves — but the READER-FACING labels are
-"Chapter N" for the 7 top-level units and "§N.M" for the 41 N.M sections; the former
+"Chapter N" for the 8 top-level units and "§N.M" for the 41 N.M sections; the former
 Part level and the former global "Chapter {seq}" ordinal are retired.)
 
     book/frontmatter/0.4-preface.md            -> Front matter, order 0.4
@@ -532,10 +532,9 @@ def _collect_glossary(chapters: list[dict]) -> None:
                 _GLOSSARY[term] = m.group("def").strip()
 
 # Part number → the source subdirectory that holds its chapters. Front matter is part 0, the
-# numbered parts run contiguously 1–7 (Part 2 is Modeling, Part 3 is Alignment, Part 4 is MAGE in
-# Motion — the Ch4/Ch5 merger absorbed the old Part 5, "The MAGE Method", into it, and the 260922
-# renumber closed the resulting 4 → 6 gap — Part 5 is DocAble Among Other Software Factories, Part 6 is The
-# Theory, Part 7 is The Profession), true back matter (the top-level Conclusion) is part 9. Appendix parts follow.
+# numbered parts run contiguously 1–8: Engineering precedes the agentic problem,
+# Modeling, Alignment, practice, factories, theory, and profession. The top-level
+# Conclusion remains unnumbered matter at part 9. Appendix parts follow.
 _PART_DIRS = {
     0: "frontmatter",
     1: "part1",
@@ -545,6 +544,7 @@ _PART_DIRS = {
     5: "part5",
     6: "part6",
     7: "part7",
+    8: "part8",
     9: "conclusion",   # the top-level Conclusion — an unnumbered MATTER part, parallel to the Preface
     # The back-matter apparatus (Colophon, About-the-Author) is NOT discovered here: it is a synthetic
     # post-appendix tail assembled by `build_backmatter_chapters` (mirrors `build_appendix_chapters`).
@@ -559,13 +559,14 @@ _MATTER_PARTS = frozenset({0, 9})
 # chapters still names correctly, and so the TOC/index label is authoritative from one place).
 _PART_TITLES = {
     0: "Orientation and Reference",
-    1: "The New Engineering Problem",
-    2: "Modeling",
-    3: "Alignment",
-    4: "MAGE in Motion: Engineering Through Models",
-    5: "DocAble Among Other Software Factories",
-    6: "The Theory",
-    7: "The Profession",
+    1: "Engineering",
+    2: "The New Engineering Problem",
+    3: "Modeling",
+    4: "Alignment",
+    5: "MAGE in Motion: Engineering Through Models",
+    6: "DocAble Among Other Software Factories",
+    7: "The Theory",
+    8: "The Profession",
     9: "Conclusion",   # the top-level Conclusion — its sole page is titled "Conclusion" too (subtitle dropped 260909), so the header/TOC/divider dedup branches suppress the double print
 }
 
@@ -578,13 +579,14 @@ _PART_TITLES = {
 # label is frozen (survives the promotion) and now resolves to a numbered part like every other. "One
 # Problem, Many Models" was promoted from an unnumbered interlude to Chapter 4 (Engineering Through Models).
 _CHAPTER_LABELS: "dict[str, int | float]" = {
-    "problem": 1,
-    "modeling": 2,
-    "alignment": 3,
-    "one-problem-many-models": 4,   # promoted from the interlude to Chapter 4; absorbed Chapter 5 ("method") in the Ch4/Ch5 merger
-    "software-factories": 5,
-    "theory": 6,
-    "profession": 7,
+    "engineering": 1,
+    "problem": 2,
+    "modeling": 3,
+    "alignment": 4,
+    "one-problem-many-models": 5,
+    "software-factories": 6,
+    "theory": 7,
+    "profession": 8,
 }
 
 
@@ -614,13 +616,14 @@ _assert_chapter_label_parity()
 _PART_OPENER_QUESTION_LABEL = "Question this Chapter answers"
 _PART_OPENER_IDEAS_LABEL = "Key Ideas"
 _PART_OPENER_QUESTIONS = {
-    1: "What engineering problems arise when software implementation becomes cheap?",
-    2: "What should we abstract from a system, and how should we represent it?",
-    3: "How can I enforce the obligations expressed in engineering models?",
-    4: "How does MAGE work as systems change?",
-    5: "How should we organize software production when agents do much of the implementation?",
-    6: "How does MAGE turn agentic capacity into durable engineering progress?",
-    7: "What becomes of engineering when agents do more of the work?",
+    1: "What distinguishes an engineered product from a constructed one?",
+    2: "What engineering problems arise when software implementation becomes cheap?",
+    3: "What should we abstract from a system, and how should we represent it?",
+    4: "How can I enforce the obligations expressed in engineering models?",
+    5: "How does MAGE work as systems change?",
+    6: "How should we organize software production when agents do much of the implementation?",
+    7: "How does MAGE turn agentic capacity into durable engineering progress?",
+    8: "What becomes of engineering when agents do more of the work?",
 }
 
 # Per-Part epigraph map — EMPTY by author's call: the per-Part opener epigraphs (once (quote,
@@ -2528,7 +2531,7 @@ def _chap_ref(c: dict) -> str:
     """The '§N.M' reference for a numbered section, or '' for front/back matter, the appendix, a
     chapter landing page (the chapter opener carries no section number), and the unnumbered in-chapter
     coda. The former GLOBAL sequential ordinal (`c["seq"]`, "Chapter 24") is retired: chapters are the
-    7 top-level units; every N.M unit is a §section."""
+    8 top-level units; every N.M unit is a §section."""
     return ("" if c.get("is_matter") or c.get("is_appendix") or c.get("is_part_page")
             or c.get("is_appendix_divider") or c.get("is_coda")
             else f'§{c["part"]}.{c["chapter"]}')
@@ -2671,9 +2674,9 @@ def _roadmap_nav_html(current_part: int) -> str:
 
 def _part_label(c: dict) -> str:
     """The heading a top-level unit gets in the TOC / index. Front and back matter and the appendix name
-    themselves; the numbered chapters (1-7, the former Parts) get 'Chapter N — Title'. Front matter
+    themselves; the numbered chapters (1-8, the former Parts) get 'Chapter N — Title'. Front matter
     (internal part 0) is unnumbered matter — its label is its own title, with no 'Chapter 0' prefix
-    (there are seven chapters; matter carries no number)."""
+    (there are eight chapters; matter carries no number)."""
     if c.get("is_appendix") or c.get("is_appendix_divider"):
         return c["part_title"]
     if c["part"] == 0:
@@ -5757,6 +5760,9 @@ def _collect_floats(chapters: list[dict], page_anchor_maps: dict) -> "tuple[list
     for c in chapters:
         if _floats_unnumbered(c):
             continue  # divider-page floats are unnumbered — no list entry, no [ref:] target
+        # Gallery captions retain the source page's citation numbers and namespace.
+        # Auxiliary renders must not leak whichever chapter last set the global state.
+        _number_citations(c["slug"], c["body_md"], end_references=True)
         body = md_to_html(c["body_md"], anchor_map=page_anchor_maps.get(c["slug"]))
         # Chapter-relative: counters reset to 1 at EACH chapter; the label carries the chapter id.
         _number_floats(body, _chapter_id(c), 1, 1, collect=entries, slug=c["slug"], label_sink=labels)
@@ -5858,6 +5864,11 @@ def build_figures_page(chapters: list[dict], entries: list[dict]) -> str:
         src = title_by_slug.get(e["slug"])
         anchor = _float_id("fig", e["num"])
         fig_html = _namespace_element_ids(e["html"], anchor)
+        # The gallery has no Works Cited of its own. Follow a caption citation
+        # to the reference on the page whose numbering produced it.
+        source_page = html.escape(e["slug"], quote=True) + ".html"
+        fig_html = re.sub(r'href="(#wc-[^"]+)"',
+                          lambda m: f'href="{source_page}{m[1]}"', fig_html)
         from_label = _pager_label(src) if src else e["slug"]
         from_link = (
             f'<p class="gallery-source">From <a href="{html.escape(e["slug"], quote=True)}.html#{anchor}">'
@@ -6466,7 +6477,7 @@ def verify_pdf(pdf_path: pathlib.Path) -> int:
         problems.append(f"{len(missing_titles)} section title(s) missing from PDF: {missing_titles[:5]}")
 
     # Every rendered Part title: front matter (0) emits no divider; every other top-level group DOES —
-    # the numbered Parts 1–6, the top-level Conclusion (7, matter), the appendix families, and the synthetic
+    # the numbered Parts 1–8, the top-level Conclusion (9, matter), the appendix families, and the synthetic
     # back matter (matter). A matter part's divider text is its own `part_title` ("Conclusion" / "Back Matter").
     rendered_parts = sorted({c["part"] for c in full if c["part"] != 0})
     for p in rendered_parts:
@@ -6594,7 +6605,7 @@ def verify_pdf(pdf_path: pathlib.Path) -> int:
               f"not clean: {listing}.", file=sys.stderr)
         problems.append(f"chapter-opener spread(s) not clean: {len(spread_fails)} — {listing}")
     else:
-        print(f"PDF CHAPTER-OPENER SPREAD SENSOR: BLOCKING PASS — all 7 chapter opener spreads clean"
+        print(f"PDF CHAPTER-OPENER SPREAD SENSOR: BLOCKING PASS — all {len(spread_results)} chapter opener spreads clean"
               f"{' (incl. facing parity)' if _facing else ''}.")
 
     # Detailed contents span the pages between Acknowledgments and the Author's Note.
@@ -6848,7 +6859,7 @@ def build_pdf() -> int:
 def _pdf_split_sections(doc: "object") -> "list[tuple[str, list[str]]]":
     """The ONE canonical grouping of the book's ordered chapters into the review sections, keyed off the
     same `part` field the whole-book render iterates:
-      part 0 → FrontMatter · parts 1-7 → Chapter1…Chapter7 · part 9 → Conclusion · parts ≥ 10 → Appendices
+      part 0 → FrontMatter · parts 1-8 → Chapter1…Chapter8 · part 9 → Conclusion · parts ≥ 10 → Appendices
     (the appendices front-door divider plus every appendix chapter) · the synthetic matter tail → BackMatter.
     It reuses the IR chapter order, so each
     section is a contiguous slice of the whole-book reading order — there is no second section model that
@@ -7246,11 +7257,11 @@ def build_pages() -> "tuple[list[dict], list[dict]]":
             num_label = c["chapter_title"]  # the unnumbered coda's kicker is its title, not "§N.M"
         else:
             # The §N.M section locator — the former GLOBAL "Chapter {seq}" ordinal (1-41, web/ePub-only)
-            # is retired: chapters are the 7 top-level units, and an N.M unit is a §section.
+            # is retired: chapters are the 8 top-level units, and an N.M unit is a §section.
             num_label = f'§{c["part"]}.{c["chapter"]}'
         kicker = _kicker_html(chapters, i, num_label)
         # `part.chapter` heading number — numbered body chapters (Parts 1-6) get it; front-matter
-        # apparatus (part 0), true back matter (part 7 — about-the-author, colophon), and the appendix
+        # apparatus (part 0), true back matter (post-appendix part — about-the-author, colophon), and the appendix
         # (its own A/B/C locators) stay unnumbered. Display-only: it prefixes the chapter H1 here and, as
         # `section_prefix` below, each `## ` section — and never touches a heading's `{#slug}` id anchor,
         # so cross-refs, index-defs, and glossary pointers keep resolving.

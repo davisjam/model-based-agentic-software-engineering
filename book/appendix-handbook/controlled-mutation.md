@@ -4,6 +4,8 @@
 
 A repairer may know that a document needs better alternative text without being entitled to change every part of its internal structure. Giving each producer unrestricted write access also makes it difficult to preserve the same restrictions, attribution, and failure behavior as reasoning strategies change. The engineering need is a common application boundary: producers express supported changes, and the machinery that performs them can resolve targets, refuse selected requests, and report what occurred.
 
+Preservation and accountability determine that boundary: the permitted edit must leave unrelated content intact, and the resulting mutation must remain attributable to the work that caused it. These obligations justify the restricted operation vocabulary and its result records.
+
 ## Conceptual Design
 
 [ref:handbook-typed-changeset] follows one proposal through that boundary. The arrangement permits flexible reasoning about what to change while concentrating supported mutations in a controlled writer. The governed artifact must be writable only through the intended boundary for those restrictions to hold. Semantic adequacy remains an obligation beyond successful application.

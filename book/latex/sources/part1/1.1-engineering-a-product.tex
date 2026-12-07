@@ -1,0 +1,45 @@
+% <!-- part-title: Engineering -->
+% <!-- chapter-title: Engineering a Product -->
+\chapter{Engineering a Product}\label{chapter:1.1-engineering-a-product}
+
+Constructing a product and engineering it are distinct accomplishments. The pump's fabricator must produce the specified parts and assemble them correctly. Someone must also decide which operating conditions matter, establish the required capacity, account for wear, and determine whether the evidence supports delivery. These responsibilities may belong to different people, and the same person may perform several of them.
+
+% Author's working conception, relocated verbatim from Preface.
+% <!-- box-family: definition -->
+% mage-box-prefix: Definition —
+\begin{bookbox}{Definition}{Engineering and engineering judgment}
+\label{definition-engineering}
+\textbf{Engineering} is the discipline of exercising informed control over consequential systems and accepting responsibility for their outcomes.
+
+\textbf{Engineering judgment} is the exercise of relevant knowledge and evidence to decide what should be done under the obligations, alternatives, and uncertainty of an engineering situation.
+\end{bookbox}
+
+This is the book's working conception of engineering. Engineers need not personally perform every act required to realize a system. They must understand and direct the work, evaluate evidence for the properties that matter, and intervene when necessary. They remain answerable for the consequential decisions made under their authority. Informed control therefore requires more than the ability to request a change. It requires enough understanding to judge what the change might affect and enough evidence to decide whether the result is acceptable.
+
+% Relocated from Preface, Why MAGE? Why Models?
+Conventional engineering has long separated the engineering of an artifact from its physical realization. The familiar inscription ``\textit{Designed by Apple in California, Made in China}'' is an everyday example: the people who establish a product's architecture, requirements, and tolerances need not be the people---or machines---that realize it. Drawings, specifications, and other representations preserve consequential decisions across that separation.
+
+Engineering a product involves several kinds of work. Engineers investigate its intended purpose, establish requirements, specify what the product must do, organize its parts, and choose mechanisms by which those parts fulfill their responsibilities. \emph{Realization} embodies those decisions in a product; software implementation is one instance. Evaluation examines the decisions and their realization, while operation supplies further evidence about the product in its environment. Systems engineering treats these activities across the product's life, including support and eventual retirement~\citep{iso15288-2023}.
+
+The progression in \autoref{engineering-activities} helps explain what engineers must accomplish. It does not require them to finish all requirements before making any design decisions. A prototype can reveal a missing requirement. Detailed design can establish that a proposed architecture is infeasible. A field observation can invalidate an assumption that years of laboratory testing left unchallenged. Each discovery has a destination: the decision whose adequacy the new evidence calls into question.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.93\linewidth]{book/latex/assets/engineering-activities.pdf}
+\caption{\emph{Engineering a product.} The progression identifies logical dependencies among engineering activities. Evaluation can examine intermediate decisions as well as the realized product; discoveries can reopen earlier work. Neither the size of an increment nor the order and frequency of these activities is fixed.}
+\label{engineering-activities}
+\end{figure}
+
+The organization of these activities is itself an engineering choice. Software engineers commonly call their arrangement across development and operation the \emph{software development life cycle} (SDLC). Familiar process families differ partly in how much of the product they consider at once and when they revisit commitments.
+
+% <!-- box-family: inset -->
+% mage-box-prefix: Inset —
+% <!-- print-keep-with-next: 20 -->
+\begin{bookbox}{inset}{Engineering Activities Are Not Engineering Phases}
+\label{inset-engineering-activities}
+A strongly plan-driven process partitions work primarily by engineering activity. An incremental process partitions work more strongly by product increment. In the first, substantial requirements work may precede substantial design. In the second, a smaller capability passes through requirements, design, realization, and evaluation before the next capability follows. Projects can combine these arrangements~\citep{sommerville2016}.
+
+Three questions help choose the arrangement: What can we know before we build? How expensive is it to change our minds? Can a partial system produce useful evidence or value? An interface experiment may answer a software question cheaply; reopening a finished foundation may be prohibitively expensive. ``Waterfall'' and ``Agile'' name familiar approaches, but neither label settles these questions. Consequence of failure influences the assurance demanded before proceeding; it does not by itself determine how work should be partitioned.
+\end{bookbox}
+
+Whatever process engineers choose, they need a basis for deciding which outcomes and properties matter. That basis begins with requirements.

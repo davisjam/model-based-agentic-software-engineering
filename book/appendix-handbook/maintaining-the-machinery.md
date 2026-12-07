@@ -12,6 +12,8 @@ The graph’s analysis computes a declared order and detects cycles; tests inclu
 
 Correspondence has a similarly concrete boundary. The anchor check compares modeled commands, lifecycle events, scripts, and entry symbols with configured wiring. It can detect a missing command or a mismatched firing event within its inspected population. Finding the expected function name does not establish that its behavior remains suitable. When a control’s meaning changes, review the represented requirements as well as its address.
 
+Traceability relationships need the same semantic maintenance. A requirement may still link to an existing test after the requirement changes beyond what that test evaluates. A control may still link to a requirement that no longer justifies its restriction. Review the relationship’s meaning, the evidence’s applicable revision and assumptions, and the decision it supports. Repairing a broken reference and re-establishing the justification are different maintenance tasks.
+
 ## Reuse Machinery Across Obligations {#handbook-reusable-evaluation}
 
 A recurring class of obligations can justify a common representation and evaluator. DocAble’s component model declares permitted imports for selected Python components; one checker applies those declarations to the corresponding source files. An additional boundary extends the checked population without another checker. Construct such a mechanism around explicit identities, the meaning of each declaration, and a rule for selecting its population. Test both a forbidden import and an allowed one, and distinguish a component with no declared boundary from one whose imports satisfy its boundary.

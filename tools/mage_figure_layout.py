@@ -112,19 +112,19 @@ def reading_guide_columns(latex: str) -> str:
     paragraphs = prose.split('\n\n')
     if len(paragraphs) != 4:
         raise ValueError('Reading guide requires its inventory, two signposts, and overview')
-    introduction = '\n\n'.join(paragraphs[:3])
-    navigation = paragraphs[3] + '\n\n' + routes
+    introduction = '\n\n'.join(paragraphs[:2])
+    navigation = '\n\n'.join(paragraphs[2:]) + '\n\n' + routes
     navigation = re.sub(r'\bChapter (\d+)', r'Chapter~\1', navigation)
     artwork = re.sub(r'^\\begin\{figure\}(?:\[[^]]*\])?', '', figure[0])
     artwork = artwork.removesuffix(r'\end{figure}')
-    alt = ('The Preface and seven chapters lead to the Conclusion. '
-           'Chapters 2--5 form the software-engineering case. '
+    alt = ('The Preface and eight chapters lead to the Conclusion. '
+           'Chapter 1 establishes engineering foundations; Chapters 3--6 form the software-engineering case. '
            'Two separate reference destinations are Appendix A, Engineering Blueprints, '
            'and Appendix B, Practicing MAGE.')
     return (prefix + marker + '\n\n' + introduction + '\n\n' +
-            r'\noindent\begin{minipage}[t]{.53\linewidth}\vspace{0pt}' +
+            r'\noindent\begin{minipage}[t]{.52\linewidth}\vspace{0pt}' +
             r'\raggedright\setlength{\parskip}{0.25\baselineskip}' + '\n' + navigation + '\n' +
-            r'\end{minipage}\hfill\begin{minipage}[t]{.45\linewidth}\vspace{0pt}' + '\n' +
+            r'\end{minipage}\hfill\begin{minipage}[t]{.46\linewidth}\vspace{0pt}' + '\n' +
             r'\begin{bookinlinefigure}{' + alt + '}' + artwork +
             r'\end{bookinlinefigure}\end{minipage}\par' + '\n')
 

@@ -1,0 +1,39 @@
+{
+  "source": "book/assets/engineering-determination.svg",
+  "candidate": "book/tikz/figures/engineering-determination.tex",
+  "source_sha256": "1a6ca989a2c372960b353b37f68fffe5742c90067d3125267686bcf3cea69d9d",
+  "candidate_sha256": "0a9c0425cb0265a865689bb6e63da37daab544fb89467948541e5d1795fce1b7",
+  "decision": "new",
+  "reviewed_visually": true,
+  "reason": "Original nested-set graphic distinguishes admissibility from successive design commitments. Points A through D expose exactly which boundary a realization violates.",
+  "validation": {
+    "date": "2026-12-06",
+    "status": "passed",
+    "proof": "book/_design/drafts/engineering-foundations-20261206/new-chapter/figures/four-figures-reviewed.pdf",
+    "proof_sha256": "c9c9b07b9b2a19a1a83cba0f4df98697e8ec8656efb978dd6cd5dd8e474f8ca8",
+    "page": 2,
+    "width_bp": 346.733,
+    "height_bp": 168.15,
+    "minimum_prose_font_pt": 9.96,
+    "geometry_findings": 0,
+    "monochrome_pixels": true,
+    "reviewed_visually": true,
+    "scope": "Standalone four-figure native proof; final whole-book placement is a separate integration check.",
+    "typography_findings": 0,
+    "semantic_typography_checks": 5
+  },
+  "revision_date": "2026-12-06",
+  "claim": "Original nested-set graphic distinguishes admissibility from successive design commitments. Points A through D expose exactly which boundary a realization violates.",
+  "topology": "Nested regions represent possible realizations, those allowed by specification, those selected by architecture, and those selected by design. Point A lies in all regions, B outside design, C outside architecture, and D outside specification.",
+  "alt": "Nested regions represent possible realizations, those allowed by specification, those selected by architecture, and those selected by design. Point A lies in all regions, B outside design, C outside architecture, and D outside specification.",
+  "required_terms": [
+    "Possible realizations",
+    "Specification: acceptable realizations",
+    "Architecture",
+    "Design",
+    "A"
+  ],
+  "bw_encoding": "Black connectors and outlines, white backgrounds; dashed edges distinguish correspondence or an unresolved link. Meaning never depends on color.",
+  "questions": [],
+  "review_scope": "Four native figures rendered and visually reviewed; local geometry audit has zero findings and semantic typography checks pass. Final whole-book placement remains parent integration check."
+}

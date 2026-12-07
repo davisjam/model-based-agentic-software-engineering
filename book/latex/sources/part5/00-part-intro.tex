@@ -1,6 +1,6 @@
 % Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
 
-% <!-- part-foreshadows: modeling-principle, alignment-principle, seat-moves -->
+% <!-- part-foreshadows: modeling-principle, alignment-principle, govern-the-environment, failures-become-machinery -->
 
 % <!-- principlebox -->
 
@@ -8,15 +8,22 @@
 
 \begin{quote}
 \mbox{}%
-\subsection{Key Ideas}\label{heading:depth-and-breadth}
+\subsection{Key Ideas}\label{heading:the-mage-cycle}
 
-A software factory organizes how changes are produced and determines which resulting changes are acceptable. Process design and tolerance allow implementation to proceed without requiring continuous human supervision.
+Engineering rarely proceeds from a complete model to a finished implementation. Engineers learn as they work: implementations reveal missing requirements, analyses challenge assumptions, and failures expose decisions that should have been made explicit. Models and controls must therefore evolve with the system. What we learn while engineering one change can help us engineer the next.
 
-As agents increase implementation capacity, the factory must also develop the means to direct, evaluate, and admit their work. Those arrangements differ across organizations, depending on the engineering knowledge, controls, and human judgment already available.
+\emph{Model, Realize, Evaluate---in whatever order the engineering problem calls for.}
 \end{quote}
 
-\magevalue{chapter:one-problem-many-models} followed Modeling and Alignment through individual engineering episodes, showing how representations and controls changed as DocAble evolved. We now widen the view from those episodes to the production system that made them possible. An agent may implement a change, but the surrounding factory determines how work is selected, what knowledge reaches the agent, which decisions remain open, how results are evaluated, and when a change may be accepted.
+\magevalue{chapter:engineering} distinguished engineering activities from the phases in which we organize work. Here we examine how those activities interleave as we learn. Chapters \magevalue{chapter:modeling|num} and \magevalue{chapter:alignment|num} developed a repertoire of engineering models and governance mechanisms. But knowing how to construct a model or enforce an obligation does not tell us when to do so. An engineer rarely has the luxury of attending to just one property of a system. A change that improves performance may threaten correctness; a model that helps us understand the architecture may reveal a better design. Rather than prescribe a development process, I will show you how I chose among these engineering activities as I developed DocAble, drawing out lessons that may be useful in your own engineering.
 
-The Industrial Revolution offers a useful comparison. It did more than increase the power available to fabricate things. It changed how production was organized and controlled. As machinery increased the rate of fabrication, engineers developed production processes, standards, and measurements that allowed work to proceed without continuous supervision of every operation. The factory became an engineered system in its own right.
+The episodes in this chapter come from my efforts to build and operate DocAble, not from exercises designed to illustrate MAGE. In many cases, I could have developed more precise models, undertaken more extensive analyses, or established stronger guarantees. But I was building a system for people to use, and I had a limited amount of time in which to do so. I had to decide which engineering questions warranted further investigation, how much evidence was sufficient, and when to turn my attention to another problem. These decisions are as much a part of engineering as the construction of the models and mechanisms themselves.
 
-\magevalue{sec:the-software-factory} develops the software-factory concept from the history of manufacturing, distinguishing process design from tolerance. \magevalue{sec:inside-docables-software-factory} examines DocAble's factory from the inside: how it developed, what engineering structures it acquired, and how those structures changed the work I could delegate. \magevalue{sec:evaluating-docable} evaluates the resulting product and factory, including remediation quality, cost, and maintenance obligations. \magevalue{sec:mage-in-the-wild} compares independently developed factories through their reported mechanisms and operating decisions. The coda returns to process design, tolerance, and engineering authority, preparing the theoretical questions developed in \magevalue{chapter:theory}.
+We will examine these interactions through several engineering episodes. \cref{chapter:5.1-the-dynamics-of-mage} examines how Modeling, Realization, and Evaluation interact as a system evolves. \cref{chapter:5.2-one-problem-many-models} follows one engineering problem through several related models, while \cref{chapter:5.3-brownfield-engineering} examines how to recover and govern knowledge in existing systems. Finally, \cref{chapter:5.4-engineering-the-environment} follows the modeling of engineering work, improvements to its execution, and revisions to its controls and requirements. \autoref{mage-in-practice-map} provides a map of these activities.
+
+\begin{figure}[!htb]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/mage-in-practice-map.pdf}
+\caption{\emph{MAGE in practice.} Modeling, Realization, and Evaluation recur throughout engineering, without a prescribed order. This chapter examines their interaction in developing new designs, recovering knowledge from existing systems, and improving the environment in which agents work.}
+\label{mage-in-practice-map}
+\end{figure}

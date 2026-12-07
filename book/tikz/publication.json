@@ -5,7 +5,7 @@
   "approved_monochrome": {
     "book/assets/book-map.svg": {
       "approved_date": "2026-11-20",
-      "reason": "Author requested two subordinate appendix reference destinations below the main argument: Appendix A Engineering Blueprints and Appendix B Practicing MAGE. Existing chapter order, chapter geometry, shaded Chapters 2–5 group, opening/closing questions, and 10pt print type remain. Dashed connectors have no arrowheads and do not extend the central argument sequence.",
+      "reason": "Author requested two subordinate appendix reference destinations below the main argument: Appendix A Engineering Blueprints and Appendix B Practicing MAGE. Existing chapter order, chapter geometry, shaded Chapters 2\u20135 group, opening/closing questions, and 10pt print type remain. Dashed connectors have no arrowheads and do not extend the central argument sequence.",
       "candidate_sha256": "193d646c67e5696d3fd235e8235714b019571fb4dd5ab3c6914d081c16b6a454"
     },
     "book/assets/mage-method.svg": {
@@ -13,32 +13,39 @@
       "reason": "Author approved black-and-white-only artwork for the merged six-claims verso/recto spread; retire the color variant."
     },
     "book/assets/nav-subway-p1.svg": {
-      "approved_date": "2026-11-09",
-      "reason": "Author approved one black-and-white navigation map per chapter, removing the color companion from the PDF."
+      "approved_date": "2026-12-06",
+      "reason": "Existing approved monochrome navigation convention extended to eight author-directed chapters; current-station emphasis and labels visually reviewed.",
+      "candidate_sha256": "cae78d2faea94b9a1421dfacea305eeedc2ec7d6149851cf7052938804efda46"
     },
     "book/assets/nav-subway-p2.svg": {
-      "approved_date": "2026-11-09",
-      "reason": "Author approved one black-and-white navigation map per chapter, removing the color companion from the PDF."
+      "approved_date": "2026-12-06",
+      "reason": "Existing approved monochrome navigation convention extended to eight author-directed chapters; current-station emphasis and labels visually reviewed.",
+      "candidate_sha256": "c38266a75ab72b351b353bf0b86787ac3eff8791199c6f7e79a4e92f2194f320"
     },
     "book/assets/nav-subway-p3.svg": {
-      "approved_date": "2026-11-09",
-      "reason": "Author approved one black-and-white navigation map per chapter, removing the color companion from the PDF."
+      "approved_date": "2026-12-06",
+      "reason": "Existing approved monochrome navigation convention extended to eight author-directed chapters; current-station emphasis and labels visually reviewed.",
+      "candidate_sha256": "0b6d543af0ec4dd14384fe0e9c9bdab1b70c45a4c087a97b55f56e65f88260d1"
     },
     "book/assets/nav-subway-p4.svg": {
-      "approved_date": "2026-11-09",
-      "reason": "Author approved one black-and-white navigation map per chapter, removing the color companion from the PDF."
+      "approved_date": "2026-12-06",
+      "reason": "Existing approved monochrome navigation convention extended to eight author-directed chapters; current-station emphasis and labels visually reviewed.",
+      "candidate_sha256": "50ea85f11b6d903dd8ad2929b996969cf1a23afeb135dec57b01c1d45fbe1c4d"
     },
     "book/assets/nav-subway-p5.svg": {
-      "approved_date": "2026-11-09",
-      "reason": "Author approved one black-and-white navigation map per chapter, removing the color companion from the PDF."
+      "approved_date": "2026-12-06",
+      "reason": "Existing approved monochrome navigation convention extended to eight author-directed chapters; current-station emphasis and labels visually reviewed.",
+      "candidate_sha256": "c99198c65d9dd637e7d02c40446176c45524a562cce3ea632caa80343a297ba3"
     },
     "book/assets/nav-subway-p6.svg": {
-      "approved_date": "2026-11-09",
-      "reason": "Author approved one black-and-white navigation map per chapter, removing the color companion from the PDF."
+      "approved_date": "2026-12-06",
+      "reason": "Existing approved monochrome navigation convention extended to eight author-directed chapters; current-station emphasis and labels visually reviewed.",
+      "candidate_sha256": "f422c54a00abf111dc36af54a3d5af5259b302af048fe60cae59173c180c584d"
     },
     "book/assets/nav-subway-p7.svg": {
-      "approved_date": "2026-11-09",
-      "reason": "Author approved one black-and-white navigation map per chapter, removing the color companion from the PDF."
+      "approved_date": "2026-12-06",
+      "reason": "Existing approved monochrome navigation convention extended to eight author-directed chapters; current-station emphasis and labels visually reviewed.",
+      "candidate_sha256": "f89347b83f01e7c015be84e94bda8df68bda517f784159c56fe4da99bdafd003"
     },
     "book/assets/engineering-leverage.svg": {
       "approved_date": "2026-11-09",
@@ -182,7 +189,7 @@
     },
     "book/assets/build-stages-timeline.svg": {
       "approved_date": "2026-11-11",
-      "reason": "Author approved Figure 5.2 after removing the retrospective-stages footer. Plain headings and July–October dates retained.",
+      "reason": "Author approved Figure 5.2 after removing the retrospective-stages footer. Plain headings and July\u2013October dates retained.",
       "candidate_sha256": "d66e73899666fd61657c222e06a879b4128cd23c10604f357135af4a58561a16"
     },
     "book/assets/docable-seip-longitudinal-261109.svg": {
@@ -273,7 +280,7 @@
       "approved_date": "2026-11-24",
       "reason": "Author-directed Chapter 4 revision: Author-directed terminology simplification; retain full geometry, classifications, model-building sequence, enforcement, and next-pass loop.",
       "candidate_sha256": "f975880affbdc9072f4e2ef75e662e1519c21e3b118a291984d7fd90c6e0301c",
-      "refinement_20261124": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from 344.08bp to 262bp with unchanged 9–10pt labels.",
+      "refinement_20261124": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from 344.08bp to 262bp with unchanged 9\u201310pt labels.",
       "terminology_20261124": "Replace Codemod with Refactor or clean up and component / boundary view with component and boundary analysis. The detector consumes component registries and boundary classifications. Both longer labels fit the existing boxes at their original 9pt and 10pt sizes; no geometry changes."
     },
     "book/assets/active-passive-alignment.svg": {
@@ -345,7 +352,7 @@
     },
     "book/assets/established-traditions-new-composition.svg": {
       "approved_date": "2026-11-14",
-      "reason": "Author approved Figure 7.3 with the PL / compilers label Types · DSLs."
+      "reason": "Author approved Figure 7.3 with the PL / compilers label Types \u00b7 DSLs."
     },
     "book/assets/mage-dynamic-model.svg": {
       "approved_date": "2026-11-24",
@@ -390,7 +397,7 @@
     "book/assets/mage-in-practice-map.svg": {
       "approved_date": "2026-11-24",
       "reason": "Author-directed Chapter 4 revision: Author-directed compact four-quadrant map with a bidirectional Model/Realize/Evaluate triangle. Remove redundant captions, circle and central title. Natural text heights replace excessive blank space; all labels retain9.5pt and activity names11.5pt. Diagonals encode the deliberately triangular, unordered relationship.",
-      "candidate_sha256": "7facbe391aa4d0c112c74eeb1c1fa2b3c90d8fe9b7b11e444b9b4c72434f829f",
+      "candidate_sha256": "b99e5c63667f1278bd763e5c42dce2face7b4923606afb6e2dc848d41200520e",
       "refinement_20261124": "Add a deliberate outlined white enclosure around the unordered bidirectional motif; keep quadrant borders clean and separate headings from the enclosure. Add Modeling before, during, and after realization. Preserve overall dimensions and type sizes."
     },
     "book/assets/handbook-computation-architecture.svg": {
@@ -423,6 +430,31 @@
         }
       ],
       "refinement_20261124": "Broaden the branch labels to Construct a realization and Construct evaluation machinery; retain realization examples and add Verification requirements. Keep 10pt type, extend the three operation boxes by 24bp for the wrapped heading and added bullet, and translate downstream rows by 24bp. Preserve widths, topology, and evidence distinctions."
+    },
+    "book/assets/engineering-activities.svg": {
+      "approved_date": "2026-12-06",
+      "reason": "Author requested these new foundations teaching figures in monochrome. Native proof passes geometry and semantic typography review.",
+      "candidate_sha256": "bad0221de5112300ddf4efbdfd18a130dd57fcf16c8b45b90c2643836d6d908b"
+    },
+    "book/assets/engineering-determination.svg": {
+      "approved_date": "2026-12-06",
+      "reason": "Author requested these new foundations teaching figures in monochrome. Native proof passes geometry and semantic typography review.",
+      "candidate_sha256": "0a9c0425cb0265a865689bb6e63da37daab544fb89467948541e5d1795fce1b7"
+    },
+    "book/assets/engineering-v.svg": {
+      "approved_date": "2026-12-06",
+      "reason": "Author requested these new foundations teaching figures in monochrome. Native proof passes geometry and semantic typography review.",
+      "candidate_sha256": "2be9e87438b9c72e218def33bdb8d94d547fa9acdd685b8f1c3165ffba000df3"
+    },
+    "book/assets/engineering-traceability.svg": {
+      "approved_date": "2026-12-06",
+      "reason": "Author requested these new foundations teaching figures in monochrome. Native proof passes geometry and semantic typography review.",
+      "candidate_sha256": "28ffbf38fc3cb6c222eb44e4948f42e6a0ff60ca7db272fed3199baf32499f03"
+    },
+    "book/assets/nav-subway-p8.svg": {
+      "approved_date": "2026-12-06",
+      "reason": "Existing approved monochrome navigation convention extended to eight author-directed chapters; current-station emphasis and labels visually reviewed.",
+      "candidate_sha256": "a82a5c5ac8a205b097b0a5539ab65883453bfeaec989fac4ec41051a6f04717d"
     }
   }
 }

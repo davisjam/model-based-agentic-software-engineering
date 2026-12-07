@@ -1,0 +1,37 @@
+{
+  "source": "book/assets/engineering-activities.svg",
+  "candidate": "book/tikz/figures/engineering-activities.tex",
+  "source_sha256": "b25edfe04c149f0d661150c057ddf07b7f9f5f1c3b14c2edc318d7f13f4795c2",
+  "candidate_sha256": "bad0221de5112300ddf4efbdfd18a130dd57fcf16c8b45b90c2643836d6d908b",
+  "decision": "new",
+  "reviewed_visually": true,
+  "reason": "Original engineering-activities overview with explicit recurring evaluation and return from operation; the sequence identifies kinds of work rather than prescribing a waterfall lifecycle.",
+  "validation": {
+    "date": "2026-12-06",
+    "status": "passed",
+    "proof": "book/_design/drafts/engineering-foundations-20261206/new-chapter/figures/four-figures-reviewed.pdf",
+    "proof_sha256": "c9c9b07b9b2a19a1a83cba0f4df98697e8ec8656efb978dd6cd5dd8e474f8ca8",
+    "page": 1,
+    "width_bp": 320.397,
+    "height_bp": 251.879,
+    "minimum_prose_font_pt": 8.97,
+    "geometry_findings": 0,
+    "monochrome_pixels": true,
+    "reviewed_visually": true,
+    "scope": "Standalone four-figure native proof; final whole-book placement is a separate integration check.",
+    "typography_findings": 0,
+    "semantic_typography_checks": 3
+  },
+  "revision_date": "2026-12-06",
+  "claim": "Original engineering-activities overview with explicit recurring evaluation and return from operation; the sequence identifies kinds of work rather than prescribing a waterfall lifecycle.",
+  "topology": "Engineering activities in a downward sequence: purpose and needs, requirements, specification, architecture, design, realization, evaluation, and product in use. A return arrow shows that discoveries reopen decisions, and a note states that evaluation accompanies the work throughout.",
+  "alt": "Engineering activities in a downward sequence: purpose and needs, requirements, specification, architecture, design, realization, evaluation, and product in use. A return arrow shows that discoveries reopen decisions, and a note states that evaluation accompanies the work throughout.",
+  "required_terms": [
+    "Purpose and needs",
+    "Requirements",
+    "Evaluation accompanies the work throughout."
+  ],
+  "bw_encoding": "Black connectors and outlines, white backgrounds; dashed edges distinguish correspondence or an unresolved link. Meaning never depends on color.",
+  "questions": [],
+  "review_scope": "Four native figures rendered and visually reviewed; local geometry audit has zero findings and semantic typography checks pass. Final whole-book placement remains parent integration check."
+}

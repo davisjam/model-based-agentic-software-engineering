@@ -79,8 +79,8 @@ class DanglingRef:
 # ---- the valid-target universe ----------------------------------------------------------------------
 
 def _source_chapter_dirs() -> "list[str]":
-    dirs = [os.path.join(_BOOK, "frontmatter")]
-    for n in range(1, 8):
+    dirs = [os.path.join(_BOOK, "frontmatter"), os.path.join(_BOOK, "conclusion")]
+    for n in range(1, 9):
         d = os.path.join(_BOOK, f"part{n}")
         if os.path.isdir(d):
             dirs.append(d)
@@ -99,8 +99,8 @@ def valid_chapter_slugs() -> "set[str]":
 
 
 def valid_parts() -> "set[int]":
-    """The numbered Parts a `{{part:N}}` token may name — a `book/partN/` dir that exists (1..6 in the book)."""
-    return {n for n in range(1, 8) if os.path.isdir(os.path.join(_BOOK, f"part{n}"))}
+    """The numbered Parts a `{{part:N}}` token may name — a `book/partN/` dir that exists (1..8 in the book)."""
+    return {n for n in range(1, 9) if os.path.isdir(os.path.join(_BOOK, f"part{n}"))}
 
 
 # ---- the scan ---------------------------------------------------------------------------------------
@@ -152,7 +152,7 @@ def findings() -> "list[DanglingRef]":
 #: Engineer's Day section. The former bound stopped at '## The Engineer', which SILENTLY skipped the
 #: Engineer's Day card refs (that is where the `[Daily Review]` label drifted from its card's 'Daily Operator
 #: Review' title unchecked); widening to EOF label-checks every named card/appendix destination in Part IV's tail.
-_CLOSE_FILE = "part4/4.4-engineering-the-environment.md"
+_CLOSE_FILE = "part5/5.4-engineering-the-environment.md"
 _CLOSE_START = "## Portable Moves"
 _CLOSE_END = None  # None ⇒ scan to end-of-file (the close is Part IV's last region)
 #: A `[label](slug.html[#anchor])` link whose slug is a numbered chapter stem or an appendix-D card page.

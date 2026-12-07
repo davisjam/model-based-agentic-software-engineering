@@ -6,6 +6,8 @@ As agents produce changes faster, the cost of evaluating those changes can becom
 
 Selecting fewer checks requires evidence that the reduced set is adequate. An omitted dependency can cause a relevant check to be skipped, allowing a regression to escape. Moreover, selecting checks is not the same as executing them: the validation machinery must actually honor the selection, and the acceptance decision must interpret the corresponding results.
 
+The evidence needed after a change comes from the product requirements and internal obligations it may affect. Selecting a test because it covers changed code is useful only insofar as that coverage supports the relevant claims. Missing requirement-to-check relationships can therefore invalidate an otherwise correct impact calculation.
+
 ## Conceptual Design
 
 The engineering opportunity is to derive validation from models of change impact. A component model identifies the implementation elements involved; relationships among components identify potentially affected subsystems; declarations of validation coverage identify the checks to run. This arrangement can reduce repeated validation without requiring the engineer or agent to choose tests manually. The design below uses DocAble’s change-impact selector as a concrete example.
@@ -120,7 +122,7 @@ The models require maintenance as component boundaries, dependencies, and valida
 
 ## Adaptation and Limits
 
-Reduced repeated validation must justify the costs of maintaining impact relationships, evaluating the selector, investigating omissions, and running broader checks. The lifecycle account in [ref:6.1-toward-a-theory-of-mage:heading:cost-and-failure-separately] supports that comparison while preserving the required quality of acceptance evidence.
+Reduced repeated validation must justify the costs of maintaining impact relationships, evaluating the selector, investigating omissions, and running broader checks. The lifecycle account in [ref:7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately] supports that comparison while preserving the required quality of acceptance evidence.
 
 The comparison depends on actual work executed, including validation latency, computing cost, omitted-check findings, and model maintenance. A small selected set offers little saving if its executor still runs broad checks; a cheap run can also defer detection or permit a defect to escape.
 

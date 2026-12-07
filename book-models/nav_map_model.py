@@ -3,8 +3,8 @@
 Projects the book-level transit-map SVGs from ONE declared model (`nav-model.json`) plus the book's
 Part-sequence single source of truth (`build_book._PART_TITLES`):
 
-  * `assets/nav-subway-p{1..7}.svg` — the BOOK-LEVEL "subway map": the seven numbered Chapters as a line of
-    stations (The Problem → Modeling → Alignment → MAGE in Motion → Factories → Theory → Profession), one
+  * `assets/nav-subway-p{1..8}.svg` — the BOOK-LEVEL "subway map": the eight numbered Chapters as a line of
+    stations (Engineering → The Problem → Modeling → Alignment → MAGE in Motion → Factories → Theory → Profession), one
     variant per Part with THAT Part's station highlighted. Answers "where am I in the book?" The top-level
     Conclusion is unnumbered matter, so it is not a station and mints no map.
 
@@ -19,7 +19,7 @@ run, so a renumber or a retitle cannot leave those stale. This is the book's own
 on its navigation art.
 
 WHAT THE PROJECTION DOES NOT DERIVE — the STATION LABELS come from the hand-authored `subway_label` field,
-not from `_PART_TITLES`, because a full title does not fit a seven-stop horizontal strip and no rule derives
+not from `_PART_TITLES`, because a full title does not fit a eight-stop horizontal strip and no rule derives
 a good abbreviation (prefix-before-colon, drop-the-article, and last-word each fail on some Part). The
 abbreviations stay editorial. Keep a label under ~14 characters — the stations sit 135 user-units apart at
 the 1000-unit reference width, so two adjacent labels whose half-widths sum past that will collide.
@@ -41,7 +41,7 @@ Every emitted SVG carries an AUTO-GEN provenance header (a hand-edit is meant to
 and a `<!-- semantic-families: neutral -->` budget marker (these are orientation art, not role-coloured
 figures). Stdlib-only, clone-and-run, like `catalog.py`.
 
-    python3 book-models/nav_map_model.py            # re-project all 7 subway SVGs into book/assets/
+    python3 book-models/nav_map_model.py            # re-project all 8 subway SVGs into book/assets/
     python3 book-models/nav_map_model.py --check     # both drift legs: exit 1 on a stale SVG or a stale label
 """
 from __future__ import annotations
@@ -107,7 +107,7 @@ def _header(label: str, view_h: int) -> str:
 def _station_xs(n: int, x0: int = 80, x1: int = 920) -> "list[float]":
     """Evenly spaced station centres. The span is set by the two things that bound it: the END labels
     (centred on the terminal stations, so half a label hangs past `x0` / `x1` and must stay inside the
-    1000-unit canvas) and the NEIGHBOUR labels (the 140-unit pitch a seven-stop strip gets must exceed the
+    1000-unit canvas) and the NEIGHBOUR labels (the 120-unit pitch an eight-stop strip gets must exceed the
     half-widths of any two adjacent names combined)."""
     if n == 1:
         return [(x0 + x1) / 2]

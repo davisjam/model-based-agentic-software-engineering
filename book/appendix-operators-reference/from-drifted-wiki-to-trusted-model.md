@@ -2,7 +2,7 @@
 
 Most organizations already possess fragments of a Governed Engineering Environment: documentation, tests, review rules, CI checks, ownership files, runbooks, deployment policy, and expert knowledge. Brownfield migration asks three questions: Which engineering knowledge needs stronger representation? Which obligations are already effectively enforced? Where do gaps still force people to reconstruct what the environment should know?
 
-When a wiki carries important system knowledge, link its claims to the implementation and evidence they concern. Check mechanically decidable claims automatically. Give stronger structure only to knowledge whose future use justifies the cost. [{{sec:brownfield-engineering}}](4.3-brownfield-engineering.html) gives the full treatment.
+When a wiki carries important system knowledge, link its claims to the implementation and evidence they concern. Check mechanically decidable claims automatically. Give stronger structure only to knowledge whose future use justifies the cost. [{{sec:brownfield-engineering}}](5.3-brownfield-engineering.html) gives the full treatment.
 
 ### Joining the wiki to the code
 
@@ -46,4 +46,4 @@ Classify each unlinked region into one of three states so coverage reflects the 
 
 3.  **Below the grain** — implementation too fine-grained or generic to warrant its own representation, such as typed-ID aliases, configuration loaders, or enums.
 
-See [{{sec:brownfield-engineering}}](4.3-brownfield-engineering.html) for recovering latent models, reconciling a recovered representation against the territory, and Audit → Drain → Promote.
+See [{{sec:brownfield-engineering}}](5.3-brownfield-engineering.html) for recovering latent models, reconciling a recovered representation against the territory, and Audit → Drain → Promote.

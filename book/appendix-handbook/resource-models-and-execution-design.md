@@ -4,11 +4,13 @@
 
 A document-processing service can exhaust worker memory even when its individual transformations are correct. Dividing work by page may reduce intermediate allocations while leaving large media payloads resident. Increasing concurrency can then improve latency on small inputs and worsen failure on large ones. The engineering problem is to choose a representation and execution policy that preserve resource bounds while allowing useful parallel work.
 
+Choose the resource bounds from the required operating envelope: supported inputs, available worker capacity, and acceptable completion time. A bound that holds only after excluding required documents does not satisfy the service requirement. The envelope and the evidence for each term must therefore accompany the execution policy.
+
 ## Conceptual Design
 
 DocAble’s media-separation design distinguishes document structure from aggregate media residency. A streaming transformation extracts media into external storage and retains references in a smaller structural skeleton. Operations that need only the structure can use the skeleton; media consumers resolve the references or require a representation with the media restored. Recombination must also stream: buffering the complete payload on output recreates the memory problem. [ref:interlude-execution-unit] contrasts this arrangement with whole-document and page-partitioned processing.
 
-Including baseline resident memory, the whole-worker residency requirement uses the same bound as [ref:4.2-one-problem-many-models:heading:remove-media-from-the-working-set]:
+Including baseline resident memory, the whole-worker residency requirement uses the same bound as [ref:5.2-one-problem-many-models:heading:remove-media-from-the-working-set]:
 
 <!-- eq: \begin{aligned} \operatorname{RSS}_{\mathrm{peak}} &\le C,\\ C &= M_{\mathrm{base}} + M_{\mathrm{stream}} + M_{\mathrm{skeleton}} + M_{\mathrm{handles}} + M_{\mathrm{work}}. \end{aligned} -->
 

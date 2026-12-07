@@ -1,6 +1,6 @@
 {
   "_provenance": "HAND-AUTHORED declared source for the INDUSTRY-CASES model — the book's external-evidence base as a mechanically-checkable model (not prose accumulated ad hoc). This file IS edited by hand; it is the single source of truth for the industry cases the book reads MAGE against: the reconciled correspondence taxonomy, the declared ordered CONSTRUCT UNIVERSE (the matrix column set), the fixed DocAble row-0 correspondence, the six-site ROSTER (declared intent), and the case RECORDS (all six sites authored: Cloudflare + Spotify + Shopify + Siemens + Uber + GitLab). Sibling in the book-models declared->generated idiom (see theory_of_mage_declared.json / metrics-dashboard.json). WIRED: industry_cases_model.py derives a typed model, projects the DocAble+authored correspondence matrix (render_matrix_md), runs the live queries (constructs / bears-on / only-docable / coverage / roster), and checks the joins IC1-IC6 status-aware. Lands AUDIT-ONLY-first in catalog.py validate (rule-#55 blocking-lint landing discipline); a later follow-up flips IC1-IC6 to BLOCKING after a clean session confirms the drain. Regen discipline: edit HERE; the queries and matrix compute live at CLI time (NO materialized industry-cases.json — page-parity + compute-at-CLI only, per the design's REVISE-2).",
-  "_intent": "Track the current Chapter 5 case roster, source-backed chapter footprints, and explicitly assessed construct/proposition joins. Preserve the superseded six-site comparison separately as historical metadata; do not infer current correspondence strengths from its matrices.",
+  "_intent": "Track the current Chapter 6 case roster, source-backed chapter footprints, and explicitly assessed construct/proposition joins. Preserve the superseded six-site comparison separately as historical metadata; do not infer current correspondence strengths from its matrices.",
   "hedge": "These cases are practitioner reports, not replications of MAGE and not causal tests. A correspondence cell states how cleanly the source's described behavior maps onto a MAGE construct as the BOOK reads it — never a claim Cloudflare (or any site) makes about MAGE, and never proof. `not-described` means the SOURCE is silent; absence from a report is NOT evidence the company lacks the practice.",
   "_taxonomy": {
     "_note": "The controlled vocabularies. The CORRESPONDENCE set is the reconciled closed set (author's 5-value set): Phase-1's `directly-observed` folds into `strong`; Phase-1's `contrary` is renamed to the author's `counterexample`; `tension` is adopted from the author's set. A strength outside this set reddens (IC1). The `not-described` != absent gloss is load-bearing and reproduced in the Ch-6 matrix caption when the prose wave places it.",
@@ -237,7 +237,7 @@
     }
   },
   "roster": {
-    "_note": "Current Chapter 5 organization headings, in authored order. IC6 checks these records; IC8 checks their heading, point, and citation footprints. Historical comparison membership is preserved separately.",
+    "_note": "Current Chapter 6 organization headings, in authored order. IC6 checks these records; IC8 checks their heading, point, and citation footprints. Historical comparison membership is preserved separately.",
     "sites": [
       {
         "id": "cloudflare-codex",

@@ -141,25 +141,27 @@
     "typography_findings": 0,
     "scope": "Native and font-loaded Chromium SVG proofs. Final chapter placement remains a parent integration check."
   },
-  "source_sha256": "df9dc852fdb4daa8aafc2f0edf800355290b995edb4554d5140f9645269d752b",
-  "candidate_sha256": "7facbe391aa4d0c112c74eeb1c1fa2b3c90d8fe9b7b11e444b9b4c72434f829f",
+  "source_sha256": "bc4a4df5cf067798f25bcb85b7e705735d20dd78581d4d1c5fe2571ff89616fd",
+  "candidate_sha256": "b99e5c63667f1278bd763e5c42dce2face7b4923606afb6e2dc848d41200520e",
   "layout_review": {
     "source": "book/assets/mage-in-practice-map.svg",
     "candidate": "book/tikz/figures/mage-in-practice-map.tex",
-    "source_sha256": "df9dc852fdb4daa8aafc2f0edf800355290b995edb4554d5140f9645269d752b",
-    "candidate_sha256": "7facbe391aa4d0c112c74eeb1c1fa2b3c90d8fe9b7b11e444b9b4c72434f829f",
+    "source_sha256": "bc4a4df5cf067798f25bcb85b7e705735d20dd78581d4d1c5fe2571ff89616fd",
+    "candidate_sha256": "b99e5c63667f1278bd763e5c42dce2face7b4923606afb6e2dc848d41200520e",
     "reason": "Add a deliberate outlined white enclosure around the unordered bidirectional motif; keep quadrant borders clean and separate headings from the enclosure. Add Modeling before, during, and after realization. Preserve overall dimensions and type sizes.",
     "validation": {
-      "date": "2026-11-24",
-      "proof": "book/_design/drafts/ch4-refinement-20261124/figures/mage-in-practice-map.pdf",
-      "proof_sha256": "acf32b2271d3f644ef6f093a241fbb34e48cb949309bb1db172360615b28040f",
+      "date": "2026-12-06",
+      "status": "passed",
+      "proof": "latex/build/tikz/candidates.pdf",
+      "proof_sha256": "8b206e887bf966dd5789d4ea283d29778198d0811eadd9561ad5fc9a472a7250",
+      "page": 134,
       "width_bp": 445.9729919433594,
       "height_bp": 235.97500610351562,
-      "reviewed_visually": true,
       "geometry_findings": 0,
+      "reviewed_visually": true,
       "semantic_typography_checks": 21,
       "typography_findings": 0,
-      "scope": "Native and font-loaded Chromium SVG proofs. Final chapter placement remains a parent integration check."
+      "scope": "Current full-pool page 134 inspected after chapter renumbering; parent full-pool geometry gate passed."
     },
     "reviewed_visually": true,
     "contracts": {}
@@ -167,25 +169,27 @@
   "typography_review": {
     "source": "book/assets/mage-in-practice-map.svg",
     "candidate": "book/tikz/figures/mage-in-practice-map.tex",
-    "source_sha256": "df9dc852fdb4daa8aafc2f0edf800355290b995edb4554d5140f9645269d752b",
-    "candidate_sha256": "7facbe391aa4d0c112c74eeb1c1fa2b3c90d8fe9b7b11e444b9b4c72434f829f",
+    "source_sha256": "bc4a4df5cf067798f25bcb85b7e705735d20dd78581d4d1c5fe2571ff89616fd",
+    "candidate_sha256": "b99e5c63667f1278bd763e5c42dce2face7b4923606afb6e2dc848d41200520e",
     "reason": "Add a deliberate outlined white enclosure around the unordered bidirectional motif; keep quadrant borders clean and separate headings from the enclosure. Add Modeling before, during, and after realization. Preserve overall dimensions and type sizes.",
     "validation": {
-      "date": "2026-11-24",
-      "proof": "book/_design/drafts/ch4-refinement-20261124/figures/mage-in-practice-map.pdf",
-      "proof_sha256": "acf32b2271d3f644ef6f093a241fbb34e48cb949309bb1db172360615b28040f",
+      "date": "2026-12-06",
+      "status": "passed",
+      "proof": "latex/build/tikz/candidates.pdf",
+      "proof_sha256": "8b206e887bf966dd5789d4ea283d29778198d0811eadd9561ad5fc9a472a7250",
+      "page": 134,
       "width_bp": 445.9729919433594,
       "height_bp": 235.97500610351562,
-      "reviewed_visually": true,
       "geometry_findings": 0,
+      "reviewed_visually": true,
       "semantic_typography_checks": 21,
       "typography_findings": 0,
-      "scope": "Native and font-loaded Chromium SVG proofs. Final chapter placement remains a parent integration check."
+      "scope": "Current full-pool page 134 inspected after chapter renumbering; parent full-pool geometry gate passed."
     },
     "reviewed_visually": true,
     "checks": [
       {
-        "text": "\u00a74.1 The Dynamics of MAGE",
+        "text": "\u00a75.1 The Dynamics of MAGE",
         "bold": true,
         "italic": false
       },
@@ -210,7 +214,7 @@
         "italic": false
       },
       {
-        "text": "\u00a74.2 One Problem, Many Models",
+        "text": "\u00a75.2 One Problem, Many Models",
         "bold": true,
         "italic": false
       },
@@ -235,7 +239,7 @@
         "italic": false
       },
       {
-        "text": "\u00a74.3 Brownfield Engineering",
+        "text": "\u00a75.3 Brownfield Engineering",
         "bold": true,
         "italic": false
       },
@@ -255,7 +259,7 @@
         "italic": false
       },
       {
-        "text": "\u00a74.4 Engineering the Environment",
+        "text": "\u00a75.4 Engineering the Environment",
         "bold": true,
         "italic": false
       },
@@ -290,5 +294,19 @@
         "italic": false
       }
     ]
+  },
+  "validation": {
+    "date": "2026-12-06",
+    "status": "passed",
+    "proof": "latex/build/tikz/candidates.pdf",
+    "proof_sha256": "8b206e887bf966dd5789d4ea283d29778198d0811eadd9561ad5fc9a472a7250",
+    "page": 134,
+    "width_bp": 445.9729919433594,
+    "height_bp": 235.97500610351562,
+    "geometry_findings": 0,
+    "reviewed_visually": true,
+    "semantic_typography_checks": 21,
+    "typography_findings": 0,
+    "scope": "Current full-pool page 134 inspected after chapter renumbering; parent full-pool geometry gate passed."
   }
 }

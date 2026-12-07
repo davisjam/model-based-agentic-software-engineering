@@ -1,112 +1,50 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!-- Hand-authored SVG (label: book-map). Three movements: the engineering question,
-     the software-engineering case in Chapters 2–5, and its theory and implications.
-     The centered main argument remains a sequence; two subordinate appendix destinations follow as reference material. -->
-<!-- semantic-families: agent, governance, modeling, neutral -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 1038" width="920" height="1038"
-     role="group" aria-labelledby="bmTitle bmDesc"
-     font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
-  <title id="bmTitle">The book's argument in three movements — the engineering question, the nested software-engineering case, and the engineering argument it substantiates, from the Preface's question to the Conclusion's answer</title>
-  <desc id="bmDesc">A single descent through the book's argument, in three movements. The Preface poses the opening
-    question: how do we safely grant autonomy to commodity intelligence? It leads to Chapter 1, The New Engineering
-    Problem — changed economics. A subtly shaded region then nests the software-engineering case — the chapters that
-    develop the mechanisms and supply the evidence. Inside it: Chapter 2, Modeling — make knowledge and intent
-    explicit. Then Chapter 3, Alignment — enforce selected obligations. Then Chapter 4, MAGE in Motion — the mechanisms
-    put in motion on a worked problem: model, align, work, convert. Then Chapter 5, Agentic Software Factories — the
-    production system that supplies the evidence: a deep case, industrial variation, and what the factories show. The descent leaves the case region at Chapter 6, The Theory — the abstraction from
-    those factories: dynamics, economics, predictions, and scope conditions. Then Chapter 7, The Profession — how
-    software work reorganizes, agentic engineering beyond software, and the responsibility that remains the engineer's.
-    The descent ends at the Conclusion, which returns to the Preface's question and asks its converse: what cannot be
-    delegated? Responsibility. Dashed branches beneath the main argument lead to Appendix A, Engineering Blueprints, and Appendix B, Practicing MAGE; these are reference destinations rather than steps in the central sequence.</desc>
-
-  <defs>
-    <marker id="bm-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0,0 L10,5 L0,10 z" fill="#1c1917"/>
-    </marker>
-  </defs>
-
-  <rect x="0" y="0" width="920" height="1038" fill="#fdfcf9"/>
-
-  <g transform="translate(192 0)">
-  <!-- THE SOFTWARE ENGINEERING CASE — the shaded region nesting Chapters 2-5 (renders beneath
-       the nodes; its header renders AFTER the Ch1->Ch2 arrow, on a region-colored halo, so the descent passes
-       under the label instead of striking through it) -->
-  <rect x="12" y="238" width="512" height="412" rx="10" fill="#eef2f6"/>
-
-  <!-- top framing kicker -->
-  <text x="268" y="30" text-anchor="middle" font-size="18.4" font-style="italic" fill="#57534e"
-        letter-spacing="0.05em">question&#8201;&#8594;&#8201;worked case&#8201;&#8594;&#8201;theory&#8201;&#8594;&#8201;implications&#8201;&#8594;&#8201;answer</text>
-
-  <!-- PREFACE — the opening question (unnumbered matter; generous vertical padding: it frames, it doesn't march) -->
-  <rect id="preface" x="24" y="48" width="488" height="84" rx="8" fill="#f4efe6" stroke="#1c1917" stroke-width="2.2"/>
-  <text x="268" y="80" text-anchor="middle" font-size="21" font-weight="700" fill="#1c1917">Preface</text>
-  <text x="268" y="104" text-anchor="middle" font-size="18.4" font-style="italic" fill="#1c1917">&#8220;How do we safely grant autonomy</text>
-  <text x="268" y="122" text-anchor="middle" font-size="18.4" font-style="italic" fill="#1c1917">to commodity intelligence?&#8221;</text>
-  <line x1="268" y1="132" x2="268" y2="162" stroke="#1c1917" stroke-width="2.2" marker-end="url(#bm-ah)"/>
-
-  <!-- CHAPTER 1 -->
-  <rect id="part-1" x="24" y="162" width="488" height="56" rx="8" fill="#f6f4ef" stroke="#1c1917" stroke-width="2.2"/>
-  <text x="268" y="187" text-anchor="middle" font-size="19" font-weight="700" fill="#1c1917">Chapter 1 · The New Engineering Problem</text>
-  <text x="268" y="207" text-anchor="middle" font-size="18.4" font-style="italic" fill="#57534e">changed economics</text>
-  <line x1="268" y1="218" x2="268" y2="304" stroke="#1c1917" stroke-width="2.2" marker-end="url(#bm-ah)"/>
-  <rect x="30" y="246" width="428" height="44" rx="4" fill="#eef2f6"/>
-  <text x="36" y="264" text-anchor="start" font-size="18.4" font-weight="700" letter-spacing="0.08em" fill="#2f5169">THE SOFTWARE ENGINEERING CASE</text>
-  <text x="36" y="284" text-anchor="start" font-size="18.4" font-style="italic" fill="#57534e">mechanisms · practice · evidence</text>
-
-  <!-- CHAPTER 2 — Modeling (green) -->
-  <rect id="part-2" x="24" y="304" width="488" height="56" rx="8" fill="#e3f0e7" stroke="#1f7a4d" stroke-width="2.4"/>
-  <text x="268" y="329" text-anchor="middle" font-size="21" font-weight="700" fill="#1c1917">Chapter 2 · Modeling</text>
-  <text x="268" y="349" text-anchor="middle" font-size="18.4" font-style="italic" fill="#1f7a4d">make knowledge + intent explicit</text>
-  <line x1="268" y1="360" x2="268" y2="376" stroke="#1c1917" stroke-width="2.2" marker-end="url(#bm-ah)"/>
-
-  <!-- CHAPTER 3 — Alignment (rust) -->
-  <rect id="part-3" x="24" y="376" width="488" height="56" rx="8" fill="#faf1e6" stroke="#9a3f12" stroke-width="2.4"/>
-  <text x="268" y="401" text-anchor="middle" font-size="21" font-weight="700" fill="#1c1917">Chapter 3 · Alignment</text>
-  <text x="268" y="421" text-anchor="middle" font-size="18.4" font-style="italic" fill="#9a3f12">enforce selected obligations</text>
-  <line x1="268" y1="432" x2="268" y2="464" stroke="#1c1917" stroke-width="2.2" marker-end="url(#bm-ah)"/>
-  <!-- Interlude air (above): flanking rules mark the static->dynamic pause -->
-  <line x1="100" y1="448" x2="236" y2="448" stroke="#cec8bd" stroke-width="1"/>
-  <line x1="300" y1="448" x2="436" y2="448" stroke="#cec8bd" stroke-width="1"/>
-
-  <!-- CHAPTER 4 — MAGE in Motion (the mechanisms put in motion: dynamics + worked problem + environment) -->
-  <rect id="part-4" x="24" y="464" width="488" height="84" rx="8" fill="#f4efe6" stroke="#1c1917" stroke-width="2.4"/>
-  <text x="268" y="500" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Chapter 4 · MAGE in Motion</text>
-  <text x="268" y="526" text-anchor="middle" font-size="18.4" font-weight="600" fill="#1c1917">model · align · work · convert</text>
-  <line x1="268" y1="548" x2="268" y2="564" stroke="#1c1917" stroke-width="2.2" marker-end="url(#bm-ah)"/>
-
-  <!-- CHAPTER 5 — Agentic Software Factories (fleet blue; the production system that supplies the evidence) -->
-  <rect id="part-5" x="24" y="564" width="488" height="56" rx="8" fill="#e7edf3" stroke="#2f5169" stroke-width="2.4"/>
-  <text x="268" y="589" text-anchor="middle" font-size="19" font-weight="700" fill="#1c1917">Chapter 5 · Agentic Software Factories</text>
-  <text x="268" y="609" text-anchor="middle" font-size="18.4" font-weight="600" fill="#2f5169">deep case · industrial variation · production systems</text>
-
-  <!-- The descent leaves the case region: factories -> theory (the crossing gets its own air + label) -->
-  <line x1="268" y1="620" x2="268" y2="682" stroke="#1c1917" stroke-width="2.2" marker-end="url(#bm-ah)"/>
-  <text x="284" y="672" text-anchor="start" font-size="18.4" font-style="italic" fill="#57534e">abstract from the factories</text>
-
-  <!-- CHAPTER 6 — The Theory (purple) -->
-  <rect id="part-6" x="24" y="682" width="488" height="56" rx="8" fill="#efeaf4" stroke="#5b4a72" stroke-width="2.4"/>
-  <text x="268" y="707" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Chapter 6 · The Theory</text>
-  <text x="268" y="727" text-anchor="middle" font-size="18.4" font-style="italic" fill="#5b4a72">dynamics · economics · predictions · scope</text>
-  <line x1="268" y1="738" x2="268" y2="754" stroke="#1c1917" stroke-width="2.2" marker-end="url(#bm-ah)"/>
-
-  <!-- CHAPTER 7 — The Profession (deeper purple) -->
-  <rect id="part-7" x="24" y="754" width="488" height="56" rx="8" fill="#e8e0f2" stroke="#4a3d5e" stroke-width="2.4"/>
-  <text x="268" y="779" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Chapter 7 · The Profession</text>
-  <text x="268" y="799" text-anchor="middle" font-size="18.4" font-style="italic" fill="#4a3d5e">software work · broader engineering · responsibility</text>
-  <line x1="268" y1="810" x2="268" y2="826" stroke="#1c1917" stroke-width="2.2" marker-end="url(#bm-ah)"/>
-
-  <!-- CONCLUSION — the answer + its converse (unnumbered matter; generous vertical padding closes the frame) -->
-  <rect id="conclusion" x="24" y="826" width="488" height="86" rx="8" fill="#f4efe6" stroke="#1c1917" stroke-width="2.4"/>
-  <text x="268" y="858" text-anchor="middle" font-size="21" font-weight="700" fill="#1c1917">Conclusion</text>
-  <text x="268" y="882" text-anchor="middle" font-size="18.4" font-style="italic" fill="#9a3f12">returns to the question, and asks its converse:</text>
-  <text x="268" y="901" text-anchor="middle" font-size="18.4" fill="#1c1917">&#8220;What cannot be delegated?&#8221; — <tspan font-weight="700" fill="#9a3f12">RESPONSIBILITY</tspan></text>
-  <!-- REFERENCE DESTINATIONS — dashed relationships, not further argument steps -->
-  <path d="M268,912 V934 H140 V952 M268,934 H396 V952" fill="none" stroke="#57534e" stroke-width="1.5" stroke-dasharray="5 4"/>
-  <rect id="appendix-a" x="24" y="952" width="232" height="64" rx="6" fill="white" stroke="#57534e" stroke-width="1.5"/>
-  <text x="140" y="977" text-anchor="middle" font-size="19" fill="#1c1917">Appendix A</text>
-  <text x="140" y="1001" text-anchor="middle" font-size="19" fill="#1c1917">Engineering Blueprints</text>
-  <rect id="appendix-b" x="280" y="952" width="232" height="64" rx="6" fill="white" stroke="#57534e" stroke-width="1.5"/>
-  <text x="396" y="977" text-anchor="middle" font-size="19" fill="#1c1917">Appendix B</text>
-  <text x="396" y="1001" text-anchor="middle" font-size="19" fill="#1c1917">Practicing MAGE</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="467" viewBox="0 0 200 467" role="img" aria-labelledby="title desc">
+<title id="title">The book argument</title>
+<desc id="desc">The Preface leads to Chapter 1 Engineering and Chapter 2 The New Engineering Problem. Chapters 3 through 6, Modeling, Alignment, MAGE in Motion, and DocAble Among Other Software Factories, form the software-engineering case. Chapters 7 The Theory and 8 The Profession lead to the Conclusion. The appendices are separate reference destinations.</desc>
+<defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="black"/></marker></defs>
+<rect x="16" y="132" width="182" height="167" rx="4" fill="rgb(235,235,235)" stroke="black" stroke-width=".65"/>
+<text x="7" y="218.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="700" font-style="normal" transform="rotate(-90 7 215.0)">SOFTWARE-ENGINEERING CASE</text>
+<rect x="22" y="1" width="170" height="35" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="13.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">Preface</text>
+<text x="107" y="21.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">How do we safely grant autonomy</text>
+<text x="107" y="33.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">to commodity intelligence?</text>
+<rect x="22" y="49" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="63.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">1  Engineering</text>
+<path d="M107,36 L107,49" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="84" width="170" height="32" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="97.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">2  The New Engineering</text>
+<text x="107" y="109.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">Problem</text>
+<path d="M107,71 L107,84" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="145" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="159.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">3  Modeling</text>
+<path d="M107,116 L107,145" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="180" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="194.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">4  Alignment</text>
+<path d="M107,167 L107,180" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="215" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="229.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">5  MAGE in Motion</text>
+<path d="M107,202 L107,215" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="250" width="170" height="38" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="266.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">6  DocAble Among Other</text>
+<text x="107" y="278.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">Software Factories</text>
+<path d="M107,237 L107,250" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="315" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="329.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">7  The Theory</text>
+<path d="M107,288 L107,315" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="350" width="170" height="22" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="364.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">8  The Profession</text>
+<path d="M107,337 L107,350" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<rect x="22" y="385" width="170" height="30" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="107" y="397.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.8" font-weight="700" font-style="normal">Conclusion</text>
+<text x="107" y="410.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="italic">What cannot be delegated?</text>
+<path d="M107,372 L107,385" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M107,415 L107,423 L60,423 L60,429" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="3 2"/>
+<path d="M107,423 L153,423 L153,429" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="3 2"/>
+<rect x="18" y="429" width="84" height="36" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="60.0" y="438.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Appendix A</text>
+<text x="60.0" y="450.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Engineering</text>
+<text x="60.0" y="462.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Blueprints</text>
+<rect x="111" y="429" width="84" height="36" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
+<text x="153.0" y="444.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Appendix B</text>
+<text x="153.0" y="456.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Practicing MAGE</text>
 </svg>

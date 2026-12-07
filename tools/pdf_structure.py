@@ -21,7 +21,7 @@ def numbered_sections(records, slugs=None):
             continue
         if record.get('is_part_page') or record.get('is_matter'):
             continue
-        if 1 <= record['part'] <= 7:
+        if 1 <= record['part'] <= 8:
             numbers.append(f"{record['part']}.{record['chapter']}")
         else:
             appendix = re.match(r'^([A-Z]\.\d+)\s', record['chapter_title'])

@@ -164,7 +164,7 @@ def _pool_stamp_write(key:str)->None:
 
 def inventory():
     records=json.loads((BASE/'inventory.json').read_text())
-    for i in range(1,8):records.append({'source':f'assets/nav-subway-p{i}.svg','chapter':f'Chapter {i}','caption':'Book chapter navigation'})
+    for i in sorted(mage_latex.bb._CHAPTER_LABELS.values()):records.append({'source':f'assets/nav-subway-p{i}.svg','chapter':f'Chapter {i}','caption':'Book chapter navigation'})
     return records
 
 def candidates():

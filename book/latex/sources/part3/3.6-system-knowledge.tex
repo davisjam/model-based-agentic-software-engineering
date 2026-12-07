@@ -1,0 +1,232 @@
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-title: Modeling -->
+
+% <!-- chapter-title: System Knowledge: Connecting the Models -->
+
+\chapter{System Knowledge: Connecting the Models}
+
+% <!-- point: different-questions-drew-different-models-joined-where-needed | Different questions require different models of one system; shared identity and explicit correspondence connect them where a question crosses views. | terms: system-knowledge -->
+
+Different questions require different views of the same system. Following Fairbanks, we understand software architecture as the structures needed to reason about a system, including the software elements, the relations among them, and properties of both~\citep{fairbanks2010}. A component view exposes decomposition, a behavioral view shows legal transitions, a deployment view records allocation, and a quantitative view can supply a resource bound. An architectural decision can draw on several of these views. To decide whether two workers can share a host within its memory budget, for example, an engineer needs to know which workers may run together, how much memory each needs, and how much the host provides.
+
+The views need to agree on the identities and relationships that their questions cross. A deployment record and a memory budget can each serve its own purpose if the engineer can identify the workers and host in both. MBSE methods likewise connect requirements, design models, analyses, and verification results so that engineers can follow a decision across representations~\citep{estefan2008mbse}~\citep{madni2018mbse}. When these views are cheap to derive, maintain, and query, more of that knowledge can remain explicit between tasks.
+
+\section{Connecting Models to Answer Engineering Questions}\label{heading:connecting-models-to-answer-engineering-questions}
+
+% <!-- section-terms: system-knowledge, join-key -->
+
+Connecting models lets us answer questions that no individual representation can settle. Sometimes the connection brings together facts about the same entity. Other times it lets us evaluate relationships between representations, or investigate the behavior of components that interact. The question determines what information must be shared and what analyses become possible. \autoref{model-connection-analyses} distinguishes three common analytical uses; these can overlap, and the first two may both use relational joins.
+
+{\footnotesize
+\begin{longtable}[]{@{}
+>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.16}}
+>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.25}}
+>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.36}}
+>{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.23}}@{}}
+\caption[Analytical uses of model connections]{\emph{Analytical uses of model connections.} The engineering question determines whether we need to collect facts, evaluate relationships, or explore interacting behavior.}\label{model-connection-analyses}\\
+\toprule
+Connection & What it enables & Example & Analysis \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Combine facts & Bring together attributes of the same entity recorded separately. & Connect a service's deployment configuration to its latency measurements. & Join, aggregation \\
+Relate representations & Evaluate a relationship or derive a fact across models. & Derive invocation grants from permitted service calls and deployment identities. & Join, graph comparison, constraint checking \\
+Compose behavior & Investigate executions of interacting components. & Can a former worker's completion be accepted after its lease expires and the job is reassigned? & State exploration, temporal model checking \\
+\end{longtable}
+}
+
+Suppose users report that a service is responding slowly. Its owner, deployment configuration, and performance measurements are recorded separately. Without connecting those records, an engineer may struggle to identify who should investigate, which resources the service has, and whether its current configuration explains the observed performance.
+
+\textbf{Question.} How can we bring these representations together to investigate the problem?
+
+% <!-- point: the-unity-that-matters-is-semantic-not-syntactic | Shared identities let different representations refer to the same service, work item, or operation without requiring a common file format or metamodel. | terms: join-key -->
+
+The service catalog identifies the owner, the deployment model records the resources assigned to the service, and a measurement record supplies recent response times. Using a shared service identifier, an engineer or agent can bring these facts together to investigate the slowdown. If the service has been redeployed, we also need to know which deployment produced the measurements.
+
+% <!-- point: join-static-and-runtime-only-when-a-question-pays | A static model and a history answer different questions; stable task identity permits a join when observations help answer a structural question. | terms: derive-and-join, join-key -->
+
+Why not combine all these representations into one comprehensive description? Taken to its extreme, that description would read like the implementation itself, with all the detail that modeling was intended to suppress. Separate models preserve the distinctions needed for different questions; their connections let engineers reason across those distinctions without carrying every detail into every analysis.
+
+% <!-- point: an-agent-enters-through-the-object-its-task-names-and-traverses-outward | An engineer or agent can begin at the entity named by a task and follow the modeled relationships required by its engineering question. | terms: join-key -->
+
+An engineer or agent can therefore enter through the object named by a task and follow the relations its question requires: from service to owner, from service to deployment, from deployment to measurement. A query interface makes these connections traversable. The agent needs the connected slice that answers the question, rather than every model in the project.
+
+% <!-- point: joining-models-makes-cross-representation-properties-available | Joining models makes properties that cross individual representations available for reasoning. | terms: derive-and-join, join-key -->
+
+Other connections derive a fact that neither representation records alone. Suppose the policy allows a report service to invoke a renderer. The policy names the two services, while the deployment model records the runtime identity under which the report service runs. Joining the permitted call to that identity determines which principal needs permission to invoke the renderer. Neither model contains that complete answer by itself: the policy does not name the environment\textquotesingle s principal, and the deployment record does not decide which calls should be permitted.
+
+A model can also connect an obligation to its evidence. A latency requirement might identify the workload and response-time bound, while a test catalog identifies the measurement that evaluates them. Linking the requirement to that test makes a missing measurement visible. SysML represents this relationship through verification cases that identify the subject and the requirements to be evaluated~\citep{omg2025sysml}. Whether the test supplies adequate evidence, and whether its result should block release, remain further engineering decisions.
+
+Behavioral models can also be connected, but sharing identifiers does not determine their combined behavior. Suppose one model describes a worker completing a job while another describes lease expiry and reassignment. To determine whether a former owner's completion can be accepted after another worker acquires the job, we must specify how their events interact: which synchronize, which can interleave, and how completion messages are delivered. A composed model exposes interleavings and interactions that neither model represents in isolation. Properties established for each component separately do not necessarily establish a property of their interaction. State exploration can search for an unsafe sequence; temporal model checking can investigate requirements over complete executions.
+
+% <!-- point: joins-are-also-where-information-is-lost | A join can preserve entity identity while losing a distinction needed by the decision; shared identity does not establish semantic adequacy. | terms: derive-and-join, model-drift -->
+
+% Evidence: E11 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E11.md | kind: dated-case-evidence
+A join only works if it preserves the distinctions the decision needs. A record may use the correct user identifier and still reduce an unlimited entitlement to a finite-credit balance. Shared identity makes the connection explicit; it does not guarantee that the information passed across it is adequate.
+
+Models can be connected across different concerns or across levels of abstraction. A service catalog, deployment model, and measurement record provide different views of the same service; joining them connects information that no individual view contains. A service-level architecture and a module-level dependency graph instead describe related structure at different levels of detail. The latter introduces classes, interfaces, and dependencies omitted from the former, but must preserve any architectural boundaries established by the higher-level model.
+
+The relationship between abstraction levels recalls the classical technique of \textbf{stepwise refinement}~\citep{wirth1971program}: progressively transforming an abstract description into a more detailed realization while preserving its required properties. In agentic engineering, an agent can perform much of this refinement, choosing algorithms, data structures, and internal organization within the freedom left by the higher-level model. The engineer remains responsible for deciding which properties must survive that translation. Explicit relationships between abstraction levels make those obligations available for analysis and checking rather than relying on the agent to infer them correctly.
+
+These connections depend on more than finding records with matching names. The representations must identify the intended entities, preserve the distinctions needed for the analysis, and remain related as the system changes. The next question is how to maintain that correspondence.
+
+\section{Maintaining Correspondence}\label{heading:maintaining-correspondence}
+
+% <!-- section-terms: map-and-territory, traceability, drift-gate -->
+
+% <!-- point: derive-and-join-do-not-repeat | Prefer shared identity and derivation over independently maintained copies of the same fact; where duplication is unavoidable, make the correspondence explicit and checkable. | terms: derive-and-join, join-key -->
+
+% <!-- index-def: derive-and-join -->
+
+A connection remains useful only while the participating representations refer to the intended entities and preserve the relationships the analysis depends on. Shared identifiers help establish those relationships, but do not prevent the representations from drifting apart. Record a fact once. Refer to it wherever it is needed. Don't repeat yourself. A deployment record can refer to the service catalog\textquotesingle s identifier rather than copying the service\textquotesingle s description and owner. A report can join the two records when it needs their combined information. Where a second representation must contain a copy, make its source and correspondence check explicit. Otherwise every copy becomes another fact engineers must remember to update.
+
+% <!-- point: a-family-of-models-risks-a-second-system-of-record-that-diverges | Multiple models can diverge from the system or one another; the correspondence mechanism depends on which representation owns each fact. | terms: map-and-territory, drift-gate -->
+
+% <!-- index-def: map-and-territory -->
+
+Models and implementations can fall out of correspondence as a system changes. Maintaining their relationships requires deciding which representation is authoritative for each property and how correspondence with other representations should be established and checked. \autoref{derive-generate-trace} distinguishes three arrangements:
+
+% <!-- point: name-the-direction-of-derivation-up-front | Maintain correspondence according to the source of truth: derive a view from implementation, generate an artifact from a model or read the model during execution, or maintain traceability where neither side fully determines the other. | terms: derivation-direction, model-from-code, model-to-code -->
+
+% <!-- index-def: derivation-direction -->
+
+% <!-- index-def: model-from-code -->
+
+% <!-- index-def: model-to-code -->
+
+% <!-- point: where-neither-is-fully-derivable-maintain-traceability-and-check-decidable-predicates | Where neither model nor implementation fully determines the other, traceability records a defined relationship between model elements and current implementation targets so engineers and agents can inspect correspondence and assess the impact of changes. | terms: map-and-territory, traceability, drift-gate -->
+
+% <!-- index-def: traceability -->
+
+\begin{itemize}
+\item \textbf{Derive from implementation.} A dependency graph extracted from call sites describes the connections found in the code. A drift check can repeat the extraction and compare the result with a maintained view. Agreement covers the relationships the extraction observes.
+\item \textbf{Generate from models.} An authoritative schema can generate the types used by interface clients. A freshness check compares the checked-in types with the current generator output. The schema determines those types while leaving the client’s algorithms open.
+\item \textbf{Trace and check correspondence.} A behavioral model might specify permitted transitions while leaving their implementation to an agent. Traceability links each modeled transition to the functions that implement it. A check can establish that a referenced function still exists; whether it implements the transition correctly requires further evidence.
+\end{itemize}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/derive-generate-trace-43fdd6c901.pdf}
+\caption{\emph{Three correspondence patterns.} Derivation extracts models from implementation; generation produces implementation artifacts from models; traceability connects representations maintained independently. Each relationship covers selected properties or artifacts rather than necessarily determining the entire implementation.}
+\label{derive-generate-trace}
+\end{figure}
+
+% <!-- point: the-computation-model-is-the-generate-case-execution-follows-it | A runner can read a task model to determine dependency order and readiness without generating a separate artifact. | terms: map-and-territory, derive-and-join -->
+
+An authoritative model can also be interpreted directly during execution. Consider the build with two independent compilations and one link task. The runner reads the declared dependencies to start each compilation when it is ready and to delay linking until both object files exist. Nothing has to generate a schedule in advance. An engineer can query those same dependencies to find which task a changed object file could affect.
+
+The third arrangement is particularly useful when agents implement systems whose models specify only selected properties. The models preserve engineering decisions while leaving other implementation choices open. The three arrangements can coexist within one system, and their coverage can change as engineers learn which properties need explicit representation. These correspondence patterns apply between models at different abstraction levels as well as between models and implementation; a refinement relationship identifies which higher-level properties a more detailed representation must preserve.
+
+These arrangements also affect how much engineering work we can mechanize. A model may determine part of an implementation, supply the rules for checking it, or require an engineer or agent to interpret its meaning. \magevalue{chapter:alignment} examines how these choices affect the construction of governance mechanisms.
+
+The following DocAble examples show how shared identities, derived dependencies, and checked correspondence connect models used for different engineering purposes.
+
+\section{DocAble: Connecting Engineering Models}\label{heading:docable-connecting-engineering-models}
+
+DocAble uses connections among engineering models to answer questions about its remediation pipeline and deployed services. Its computation identities connect dependency information to execution and measurement, while service relationships and deployment identities determine which invocation permissions are needed. These examples show how combining facts and relating representations can support engineering decisions without requiring one comprehensive model of the system.
+
+% <!-- point: a-heterogeneous-substrate-of-structured-records | DocAble's models differ in shape on purpose: roughly 130 structured model records plus data dialects share identities, derivations, query surfaces, and traceability where useful, are represented as data so map and territory stay separable, and nothing forces them into a single representation. | terms: representation-form, map-and-territory -->
+
+% Evidence: E12 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E12.md | kind: measurement
+DocAble uses different representations for different engineering questions. A September 2026 census counted roughly 130 structured models in \texttt{system-models/}; these records and several data dialects describe components, deployment, data flow, behavior, and governance.
+
+Shared identities let an engineer move among these records as a question requires (\autoref{modeling-substrate}).
+
+The models are represented as data rather than importing the implementation they describe. Keeping the representations separate lets engineers check their correspondence. Where a model is intended to provide independent evidence about an artifact, the model must remain distinguishable from that artifact. \magevalue{chapter:software-factories} shows how these models are maintained and used in the governed engineering environment.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/modeling-substrate-e3cfa6ca10.pdf}
+\caption{\emph{Connecting models---service identity, deployment, and measurements.} Suppose a service is responding slowly. Which service is affected, where is it deployed, what resources does that deployment have, and which measurements describe its performance? The highlighted traversal follows the service registry through deployment topology to performance measurements. Shared identities connect the representations, but measurements must correspond to the relevant deployment revision; a service identifier alone is insufficient.}
+\label{modeling-substrate}
+\end{figure}
+
+\subsection{Connecting Requirements to Engineering Models}\label{heading:connecting-requirements-to-engineering-models}
+
+\magevalue{chapter:engineering} introduced traceability as a way to follow the relationships among requirements, engineering decisions, and evidence. Here we can make selected relationships part of the models themselves. The engineering question is no longer only ``What does this component depend on?'' We can also ask ``Why does this modeled property matter, and where should I look for evidence that it holds?''
+
+% Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: implementation
+Consider DocAble's contrast requirement. Its record names a WCAG checkpoint, identifies the color-related models associated with its realization, and records test and lint references. The requirement connects an external accessibility concern to internal engineering machinery. Starting from the requirement, I can inspect the proposed means of satisfying it and the associated evidence. Starting from a color model, I can investigate which requirements a proposed change may affect. These relationships have different meanings: a standard supplies an obligation, a model helps describe a design intended to satisfy it, and a test produces evidence about selected behavior. Their names alone do not establish satisfaction.
+
+% Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: implementation
+The registry stores these declared references in ordinary typed records. Its lint resolves selected identifiers and requires evidence references for active requirements. This is enough to find some missing or broken connections, while the engineering meaning of a connection still warrants review. For example, the contrast row requests an adjustment toward the specified threshold; it does not establish that every resulting document meets all accessibility requirements. When a requirement or design changes, the links identify what should be reconsidered. To find internal mechanisms with no corresponding requirement, we must also enumerate those mechanisms independently and trace in the reverse direction. \magevalue{chapter:alignment} examines how such relationships can support coverage checks.
+
+\subsection{One Dependency for Execution and Analysis}
+
+% Evidence: E13 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E13.md | kind: mechanism
+Suppose we change a remediation pass. Which later computations depend on its output, and will they still execute in the required order? The computation model introduced in \autoref{3.3-structural:heading:what-computations-depend-on-one-another} also connects execution with analysis. Connecting those dependencies to the execution declarations lets us examine their scheduling consequences without reconstructing the pipeline from code. For a DOCX job with table-header repair enabled, one pass marks table headers and another checks the table\textquotesingle s structure. The registry declares that the repair pass writes table-header information and that the structure check reads it.
+
+% Evidence: E13 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E13.md | kind: mechanism
+Matching that write to that read gives a dependency: repair must precede the check. The scheduler uses the dependency to order the work, so the check examines the table after the header pass has run.
+
+% <!-- point: a-separate-python-view-projects-the-model-for-analysis | The Office analytical graph projects resource edges from the same registry read/write metadata used by scheduling; the PDF projection uses parallel typed declarations held in correspondence by blocking checks. -->
+
+% Evidence: E13 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E13.md | kind: mechanism
+The Office registry also emits its resource dependencies for a separate Python graph view. The edge from table-header repair to the structure check therefore comes from the same read/write metadata used by scheduling. An engineer can inspect which computations depend on table-header information, or join their identities to measurements, without executing the remediation pipeline. The Python graph provides the analytical view; the execution machinery does not schedule from it.
+
+% Evidence: E13 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E13.md | kind: mechanism
+PDF uses a different connection. Its analytical edges are projected from parallel typed declarations of what each pass produces and consumes, including information consulted only to decide whether a pass runs. Blocking checks hold those declared relationships in correspondence with the executable pipeline.
+
+% <!-- point: one-source-of-truth-supports-both-directions | One set of Office read/write declarations supplies both scheduling and analysis; PDF analytical relations instead depend on checked correspondence with parallel declarations. -->
+
+% Evidence: E13 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E13.md | kind: mechanism
+Office derives execution and analytical dependencies from shared registry declarations; PDF maintains parallel declarations whose correspondence is checked. In either arrangement, the engineering obligation is to identify the authority for each relationship and preserve agreement among its consumers. The resulting graph can support analysis without becoming the scheduler itself. \autoref{chapter:appendix-a-remediation-computation-graph} describes the declarations, consumers, and checks needed to maintain this arrangement.
+
+\subsection{What One Document Run Changed}
+
+% Evidence: E14 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E14.md | kind: implementation
+% <!-- point: event-grain-is-part-of-the-provenance-model | Remediation-pass stamps and typed editor-session operations are distinct records whose selected grain supports audit, debugging, and derived history. -->
+
+% Evidence: E06 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E06.md | kind: dated-case-evidence
+% Evidence: E14 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E14.md | kind: implementation
+A static computation graph does not record the mutations performed during a particular run. DocAble retains different records for different consumers: remediation-pass stamps identify the pass responsible for a recorded change, while typed editor operations identify their targets and requested mutations. The derived changelog and editor-session history support audit and debugging, but they are distinct records. Recording only ``document modified'' would lose the distinctions those uses need.
+
+% Evidence: E14 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E14.md | kind: implementation
+% <!-- point: a-typed-edit-record-replays-deterministically | The applied-operation history and the lower-level PDF edit log are distinct; the replay engine applies supported pending edits, while both records omit the reasoning that produced them. -->
+
+% Evidence: E14 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E14.md | kind: implementation
+During a PDF editing session, successful operations are recorded when a session identifier is present. That applied-operation history is distinct from the PDF model's lower-level edit log, whose replay engine applies supported pending edits in dependency order and rejects unsupported pending edit types. These records preserve mutation information while omitting the reasoning, analyses, control decisions, and retries that produced it. The computation graph asks what may compose; the edit record asks what happened to this artifact. \autoref{two-reductions-static-realized} contrasts these two reductions.
+
+% <!-- point: proposed-edits-and-applied-history-are-different-representations | A typed changeset represents intended PDF mutations before application; per-operation results and attribution distinguish proposed changes from what was actually applied, independently of the producer's reasoning strategy. -->
+
+% Evidence: E06 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E06.md | kind: dated-case-evidence
+% Evidence: E15 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E15.md | kind: dated-case-evidence
+DocAble's PDF changeset interface also represents edits before they happen. A changeset is an ordered collection of typed operations, each naming a target and a supported mutation, such as assigning alternative text or changing a structural tag. The proposing computation does not manipulate PDF objects directly. An applier resolves the targets against the current document and returns a result for each operation. The proposal expresses intended mutations; the results and attribution record show what was actually applied.
+
+% Evidence: E06 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E06.md | kind: dated-case-evidence
+% Evidence: E15 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E15.md | kind: dated-case-evidence
+A specialized remediation pass, a general-purpose agent, or a human editor can propose operations using the same vocabulary. The interface preserves the information needed to apply and inspect the change while leaving its producer's reasoning unspecified. \magevalue{chapter:alignment} examines the constraints on applying such proposals; \magevalue{chapter:software-factories} returns to the reasoning strategies that can produce them.
+
+% <!-- point: record-and-replay-separate-three-questions | Declared computations, recorded mutations, and replay answer what may compose, what happened in a run, and whether its recorded mutations can be reproduced. -->
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/two-reductions-static-realized-a3b7edfa06.pdf}
+% Evidence: E14 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E14.md | kind: design-and-implementation-scope
+\caption{\emph{Computation structure versus recorded history.} Declared computations and a run's actual mutations answer different questions. A shared computation identity can join the recorded edits to the static model when needed, while preserving the distinction between what was declared and what happened.}
+\label{two-reductions-static-realized}
+\end{figure}
+
+% Evidence: E14 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E14.md | kind: implementation
+% <!-- point: provenance-boundary-model-records-a-lint-guarantees-every-mutator-stamps | Structural checks examine selected mutator populations for attribution wiring; they do not establish universal coverage or the semantic correctness of records. | terms: soft-vs-hard-governance -->
+
+% Evidence: E14 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E14.md | kind: implementation
+% Evidence: E16 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E16.md | kind: measurement
+DocAble joins staged-run latency and cost to stable computation identities, so measurements can be queried alongside the static graph. The per-session edit log remains a separate provenance record; it is not a per-run execution graph over computation nodes. Recording attribution is also distinct from ensuring that every mutation records it. A structural check examines selected production mutators for recognized attribution wiring, with blocking and advisory populations. It cannot establish that every mutation is covered or that the semantic explanation inside a record is correct.
+
+\subsection{Joining a Call to Its Deployment Permission}
+
+% Evidence: E10 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E10.md | kind: implementation
+% <!-- point: the-interservice-edge-is-a-worked-join | The deployment dependency map joins to runtime identity and deployed service names to derive invocation grants; typed call declarations are checked against that map, and shared principals can collapse several logical callers into one binding. | terms: derive-and-join, join-key -->
+
+% Evidence: E10 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E10.md | kind: implementation
+A permitted interservice call requires several models to agree. The typed edge model records that one service may call another and is checked against the deployment dependency map. Deployment configuration identifies the environment variable carrying the callee\textquotesingle s URL. The caller\textquotesingle s runtime identity determines which invocation grant the cloud\textquotesingle s access-control configuration must contain. The grant planner joins the deployment dependency to the runtime identity and deployed callee name. Several logical callers can require the same binding when they share a runtime identity. No single source artifact contains that deployment plan.
+
+% Evidence: E10 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E10.md | kind: implementation
+DocAble introduced the join after service URLs were wired correctly but the matching invocation grant was absent, taking staging down with authorization errors. The repair made URL wiring and authorization two consumers of the same deployment dependency, so a later change could derive them together rather than requiring another bespoke grant.
+
+% Evidence: E13 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E13.md | kind: mechanism
+% Evidence: E16 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E16.md | kind: measurement
+Each connection has a specific purpose. Resource declarations supply a dependency, computation identities connect measured cost to a pass, an edit record explains a document change, and a call joined to a deployment identity determines a permission. Keeping these relationships explicit lets engineers inspect the evidence behind each analysis and detect disagreements between representations.

@@ -1,0 +1,147 @@
+{
+  "source": "assets/nav-subway-p8.svg",
+  "claim": "Book chapter orientation.",
+  "topology": "Eight ordered chapter stations; current chapter filled.",
+  "required_terms": [],
+  "bw_encoding": "Explicit labels, distinct markers and monochrome patterns; no color-only distinction.",
+  "redesign": "Current chapter 8 emphasized with larger solid station and bold label; ordered spine retained; full chapter heading restored.",
+  "questions": [],
+  "alt": "Eight chapters in order, with current chapter marked.",
+  "data": [],
+  "style_review": {
+    "source": "book/assets/nav-subway-p8.svg",
+    "candidate": "book/tikz/figures/nav-subway-p8.tex",
+    "source_sha256": "b1007f6d8e342e6e9728439dd17dd218a0a4de102f5202753f544f0529b2ccb0",
+    "candidate_sha256": "a82a5c5ac8a205b097b0a5539ab65883453bfeaec989fac4ec41051a6f04717d",
+    "decision": "new",
+    "reviewed_visually": true,
+    "reason": "Eight ordered chapter stations after the new Engineering chapter insertion; station 8 (Profession) is bold with a filled marker, and the chapter heading names the same chapter.",
+    "validation": {
+      "date": "2026-12-06",
+      "status": "passed",
+      "proof": "book/_design/drafts/engineering-foundations-20261206/new-chapter/figures/navigation-reviewed.pdf",
+      "proof_sha256": "69027954725ca3b92a0635abd873beb792bda22ef623f58f5e043fb6a1b32455",
+      "page": 8,
+      "width_bp": 443.485,
+      "height_bp": 75.709,
+      "geometry_findings": 0,
+      "monochrome_pixels": true,
+      "reviewed_visually": true,
+      "scope": "Eight regenerated chapter navigation figures in an isolated native proof.",
+      "typography_findings": 0,
+      "semantic_typography_checks": 8
+    },
+    "fill": "Current chapter marker filled black; peer markers white.",
+    "bold": "Current station and full chapter heading bold; other stations regular.",
+    "routing": "Straight ordered chapter spine.",
+    "shape": "Circular stations encode ordered chapters.",
+    "book_references": [
+      "part:8"
+    ],
+    "receipt": "book/tikz/receipts/nav-subway-p8.json",
+    "status": "passed"
+  },
+  "typography_review": {
+    "source": "book/assets/nav-subway-p8.svg",
+    "candidate": "book/tikz/figures/nav-subway-p8.tex",
+    "source_sha256": "b1007f6d8e342e6e9728439dd17dd218a0a4de102f5202753f544f0529b2ccb0",
+    "candidate_sha256": "a82a5c5ac8a205b097b0a5539ab65883453bfeaec989fac4ec41051a6f04717d",
+    "decision": "new",
+    "reviewed_visually": true,
+    "reason": "Eight ordered chapter stations after the new Engineering chapter insertion; station 8 (Profession) is bold with a filled marker, and the chapter heading names the same chapter.",
+    "validation": {
+      "date": "2026-12-06",
+      "status": "passed",
+      "proof": "book/_design/drafts/engineering-foundations-20261206/new-chapter/figures/navigation-reviewed.pdf",
+      "proof_sha256": "69027954725ca3b92a0635abd873beb792bda22ef623f58f5e043fb6a1b32455",
+      "page": 8,
+      "width_bp": 443.485,
+      "height_bp": 75.709,
+      "geometry_findings": 0,
+      "monochrome_pixels": true,
+      "reviewed_visually": true,
+      "scope": "Eight regenerated chapter navigation figures in an isolated native proof.",
+      "typography_findings": 0,
+      "semantic_typography_checks": 8
+    },
+    "checks": [
+      {
+        "text": "Engineering",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "The Problem",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "Modeling",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "Alignment",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "MAGE in Motion",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "Factories",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "Theory",
+        "bold": false,
+        "italic": false
+      },
+      {
+        "text": "Profession",
+        "bold": true,
+        "italic": false
+      }
+    ],
+    "evidence": [
+      {
+        "source_text": "Profession",
+        "source_style": "bold current station, regular peers",
+        "semantic_role": "Current chapter locator",
+        "candidate_text": "Profession",
+        "candidate_style": "bold current station, regular peers"
+      }
+    ]
+  },
+  "layout_review": {
+    "source": "book/assets/nav-subway-p8.svg",
+    "candidate": "book/tikz/figures/nav-subway-p8.tex",
+    "source_sha256": "b1007f6d8e342e6e9728439dd17dd218a0a4de102f5202753f544f0529b2ccb0",
+    "candidate_sha256": "a82a5c5ac8a205b097b0a5539ab65883453bfeaec989fac4ec41051a6f04717d",
+    "decision": "new",
+    "reviewed_visually": true,
+    "reason": "Eight ordered chapter stations after the new Engineering chapter insertion; station 8 (Profession) is bold with a filled marker, and the chapter heading names the same chapter.",
+    "validation": {
+      "date": "2026-12-06",
+      "status": "passed",
+      "proof": "book/_design/drafts/engineering-foundations-20261206/new-chapter/figures/navigation-reviewed.pdf",
+      "proof_sha256": "69027954725ca3b92a0635abd873beb792bda22ef623f58f5e043fb6a1b32455",
+      "page": 8,
+      "width_bp": 443.485,
+      "height_bp": 75.709,
+      "geometry_findings": 0,
+      "monochrome_pixels": true,
+      "reviewed_visually": true,
+      "scope": "Eight regenerated chapter navigation figures in an isolated native proof.",
+      "typography_findings": 0,
+      "semantic_typography_checks": 8
+    },
+    "contracts": {
+      "peer_groups": [],
+      "terminal_exceptions": []
+    }
+  }
+}

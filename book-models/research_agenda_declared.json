@@ -1,5 +1,5 @@
 {
-  "_provenance": "Hand-authored index of the four proposition-testing directions in Chapter 6 Testing the Theory; related_propositions resolves only to active P1–P4 records. Source headings and joins are checked against the chapter.",
+  "_provenance": "Hand-authored index of the four proposition-testing directions in Chapter 7 Testing the Theory; related_propositions resolves only to active P1–P4 records. Source headings and joins are checked against the chapter.",
   "_intent": "Index the four empirical tests, supported by shared measurement and experimental design and culminating in engineering routing, without reproducing proposition text.",
   "kinds": [
     {
@@ -44,7 +44,7 @@
       "kind": "frontier",
       "status": "open",
       "one_line": "Distinguish representation form from obligation completeness, and compare designed, recovered, and invented representations.",
-      "source_section": "6.4-research-agenda",
+      "source_section": "7.4-research-agenda",
       "related_propositions": [
         "P1-representation-leverage"
       ]
@@ -55,7 +55,7 @@
       "kind": "measurement",
       "status": "open",
       "one_line": "Cross producer access to models with independent enforcement; measure escaped violations, false rejection, repair, and correct delivery.",
-      "source_section": "6.4-research-agenda",
+      "source_section": "7.4-research-agenda",
       "related_propositions": [
         "P2-representation-enabled-enforcement"
       ]
@@ -66,7 +66,7 @@
       "kind": "dynamics",
       "status": "open",
       "one_line": "Track reuse of models, procedures, instructions, and controls, including originator independence, maintenance, retirement, and full cost.",
-      "source_section": "6.4-research-agenda",
+      "source_section": "7.4-research-agenda",
       "related_propositions": [
         "P3-governance-conversion-and-engineering-capital"
       ]
@@ -77,7 +77,7 @@
       "kind": "measurement",
       "status": "open",
       "one_line": "Cross agentic capacity with specified environmental investments and assess durable delivery and review under fixed human attention.",
-      "source_section": "6.4-research-agenda",
+      "source_section": "7.4-research-agenda",
       "related_propositions": [
         "P4-governable-acceleration"
       ]

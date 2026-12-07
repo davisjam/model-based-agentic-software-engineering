@@ -8,6 +8,8 @@ Recovery creates additional problems. A worker may crash after producing an arti
 
 This blueprint concerns runtime document-remediation jobs. [ref:chapter:appendix-a-governed-delegation] addresses coding-agent assignments, whose lifecycle and acceptance mechanisms differ.
 
+Integrity and recoverability justify these distinctions. An ownership protocol must protect the effects that require exclusive authority, while recovery must preserve completed results and determine which interrupted effects may safely be repeated.
+
 ## Conceptual Design
 
 [ref:handbook-recovery-architecture] separates three commitments.
@@ -101,7 +103,7 @@ The authority of an atomic operation therefore depends on its actual predicate. 
 
 ### Publish Results and Recover Interrupted Work {.unnumbered}
 
-DocAble’s fallback path preserves the original document when remediation cannot safely produce a changed artifact. It first stages the fallback, then finalizes the artifact in storage, and only afterward records completion in the database. The ordering prevents this path from announcing a completed output before it is available. Its publication states are: `FALLBACK_STAGED` \(\rightarrow\) `FALLBACK_UPLOADED` \(\rightarrow\) `DB_UPDATED`. These are local recovery states, not one transaction spanning storage and the database. Finalization uploads the artifact when the store is remote; the subsequent database update conditionally changes `REMEDIATING` to `COMPLETED_UNMODIFIED`. A crash can interrupt the sequence between any two steps. [ref:2.4-behavioral:heading:publishing-a-recovered-result] explains the ordering obligation.
+DocAble’s fallback path preserves the original document when remediation cannot safely produce a changed artifact. It first stages the fallback, then finalizes the artifact in storage, and only afterward records completion in the database. The ordering prevents this path from announcing a completed output before it is available. Its publication states are: `FALLBACK_STAGED` \(\rightarrow\) `FALLBACK_UPLOADED` \(\rightarrow\) `DB_UPDATED`. These are local recovery states, not one transaction spanning storage and the database. Finalization uploads the artifact when the store is remote; the subsequent database update conditionally changes `REMEDIATING` to `COMPLETED_UNMODIFIED`. A crash can interrupt the sequence between any two steps. [ref:3.4-behavioral:heading:publishing-a-recovered-result] explains the ordering obligation.
 
 [ref:handbook-job-recovery-failures] identifies the consequential interruption points. An artifact may exist while the job row remains nonterminal, so recovery cannot infer its absence from the row alone. Conversely, a merge claim may survive its worker’s crash, so another notification cannot safely repeat the effect merely because the lease expires.
 

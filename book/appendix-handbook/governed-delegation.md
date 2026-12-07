@@ -4,6 +4,8 @@
 
 Delegating engineering work requires more than assigning a task to an agent. The assignment must identify its authorized scope, supply relevant engineering knowledge, preserve durable results, and establish what evidence permits acceptance. Without these arrangements, an agent may work from stale context, repeat completed work, or leave useful changes stranded when its conversation ends.
 
+The work order must connect the intended product change to the properties it must preserve and the process obligations governing its production. Authorized scope and required evidence belong in that assignment; decisions still requiring investigation need an escalation path.
+
 ## Conceptual Design
 
 [ref:handbook-model-guided-delegation] organizes delegated work around three boundaries. Dispatch checks whether an assignment may proceed, using the work order, relevant engineering knowledge, and lifecycle state. Execution gives the agent freedom within the assignment while preserving commits and other durable artifacts. Completion evaluates the resulting work against its acceptance obligations and determines whether it can be accepted or must be reconciled. Recovery uses the durable artifacts to resume interrupted work without discarding completed changes.

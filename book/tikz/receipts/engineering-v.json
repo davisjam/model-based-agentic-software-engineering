@@ -1,0 +1,39 @@
+{
+  "source": "book/assets/engineering-v.svg",
+  "candidate": "book/tikz/figures/engineering-v.tex",
+  "source_sha256": "c9dc3a5322733a478c849e7ab8c682459016ed2ce92ea7c0983f8dc440d88e41",
+  "candidate_sha256": "2be9e87438b9c72e218def33bdb8d94d547fa9acdd685b8f1c3165ffba000df3",
+  "decision": "new",
+  "reviewed_visually": true,
+  "reason": "Adaptation of the author's Handbook models-down/evidence-up teaching diagram. Horizontal dashed correspondences compare scope; the caption and italic note reject a mandatory sequential lifecycle.",
+  "validation": {
+    "date": "2026-12-06",
+    "status": "passed",
+    "proof": "book/_design/drafts/engineering-foundations-20261206/new-chapter/figures/four-figures-reviewed.pdf",
+    "proof_sha256": "c9c9b07b9b2a19a1a83cba0f4df98697e8ec8656efb978dd6cd5dd8e474f8ca8",
+    "page": 3,
+    "width_bp": 339.04,
+    "height_bp": 187.892,
+    "minimum_prose_font_pt": 8.97,
+    "geometry_findings": 0,
+    "monochrome_pixels": true,
+    "reviewed_visually": true,
+    "scope": "Standalone four-figure native proof; final whole-book placement is a separate integration check.",
+    "typography_findings": 0,
+    "semantic_typography_checks": 5
+  },
+  "revision_date": "2026-12-06",
+  "claim": "Adaptation of the author's Handbook models-down/evidence-up teaching diagram. Horizontal dashed correspondences compare scope; the caption and italic note reject a mandatory sequential lifecycle.",
+  "topology": "A V connects requirements, specification, architecture, and design down to realization and back up through local properties, composition, boundary behavior, and world outcomes. Dashed horizontal lines connect corresponding scopes. A note states that decisions and evidence can recur at any scope.",
+  "alt": "A V connects requirements, specification, architecture, and design down to realization and back up through local properties, composition, boundary behavior, and world outcomes. Dashed horizontal lines connect corresponding scopes. A note states that decisions and evidence can recur at any scope.",
+  "required_terms": [
+    "Engineering decisions",
+    "Evidence about",
+    "Realization",
+    "World outcomes",
+    "Decisions and evidence can recur at any scope."
+  ],
+  "bw_encoding": "Black connectors and outlines, white backgrounds; dashed edges distinguish correspondence or an unresolved link. Meaning never depends on color.",
+  "questions": [],
+  "review_scope": "Four native figures rendered and visually reviewed; local geometry audit has zero findings and semantic typography checks pass. Final whole-book placement remains parent integration check."
+}

@@ -1918,5 +1918,57 @@
     "conversion": "Paired SVG/TikZ from one geometry; author-supplied visual target.",
     "svg_title": "Resource-aware remediation execution",
     "svg_description": "Streaming extraction separates an input document into a structural skeleton and external media payloads. The central execution path uses a computation graph, configured concurrency limits, active computations, and streamed recombination to produce an output document. Payload references resolve for active consumers and recombination, not for the graph itself. Measurements test the resource and performance models; a side table distinguishes residency, dependency, performance, and measurement roles."
+  },
+  {
+    "chapter": "1.1-engineering-a-product",
+    "source": "assets/engineering-activities.svg",
+    "caption": "Engineering activities and recurring evaluation. Engineering activities in a downward sequence: purpose and needs, requirements, specification, architecture, design, realization, evaluation, and product in use. A return arrow shows that discoveries reopen decisions, and a note states that evaluation accompanies the work throughout.",
+    "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
+    "receipt": "book/tikz/receipts/engineering-activities.json",
+    "generator": null,
+    "data": [],
+    "conversion": "New author-directed conceptual figure; SVG exported from the same native TikZ geometry.",
+    "svg_title": "Engineering activities and recurring evaluation",
+    "svg_description": "Engineering activities in a downward sequence: purpose and needs, requirements, specification, architecture, design, realization, evaluation, and product in use. A return arrow shows that discoveries reopen decisions, and a note states that evaluation accompanies the work throughout.",
+    "native_source": "book/tikz/figures/engineering-activities.tex"
+  },
+  {
+    "chapter": "1.3-specification",
+    "source": "assets/engineering-determination.svg",
+    "caption": "Progressive determination of a realization. Nested regions represent possible realizations, those allowed by specification, those selected by architecture, and those selected by design. Point A lies in all regions, B outside design, C outside architecture, and D outside specification.",
+    "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
+    "receipt": "book/tikz/receipts/engineering-determination.json",
+    "generator": null,
+    "data": [],
+    "conversion": "New author-directed conceptual figure; SVG exported from the same native TikZ geometry.",
+    "svg_title": "Progressive determination of a realization",
+    "svg_description": "Nested regions represent possible realizations, those allowed by specification, those selected by architecture, and those selected by design. Point A lies in all regions, B outside design, C outside architecture, and D outside specification.",
+    "native_source": "book/tikz/figures/engineering-determination.tex"
+  },
+  {
+    "chapter": "1.5-verification-and-validation",
+    "source": "assets/engineering-v.svg",
+    "caption": "Engineering decisions and corresponding evidence. A V connects requirements, specification, architecture, and design down to realization and back up through local properties, composition, boundary behavior, and world outcomes. Dashed horizontal lines connect corresponding scopes. A note states that decisions and evidence can recur at any scope.",
+    "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
+    "receipt": "book/tikz/receipts/engineering-v.json",
+    "generator": null,
+    "data": [],
+    "conversion": "New author-directed conceptual figure; SVG exported from the same native TikZ geometry.",
+    "svg_title": "Engineering decisions and corresponding evidence",
+    "svg_description": "A V connects requirements, specification, architecture, and design down to realization and back up through local properties, composition, boundary behavior, and world outcomes. Dashed horizontal lines connect corresponding scopes. A note states that decisions and evidence can recur at any scope.",
+    "native_source": "book/tikz/figures/engineering-v.tex"
+  },
+  {
+    "chapter": "1.6-traceability",
+    "source": "assets/engineering-traceability.svg",
+    "caption": "Traceability as explicit relationships. Requirements A and B derive from needs and external obligations and are addressed by internal models X and Y. X links to realization elements; Y has a dashed realization link marked as a question. Evidence connects directly to claims about X and requirement B as well as to realization elements. Requirements-facing and realization-facing relationships are marked separately.",
+    "native_context": "book/latex/sources (resolve chapter via native-sources.json)",
+    "receipt": "book/tikz/receipts/engineering-traceability.json",
+    "generator": null,
+    "data": [],
+    "conversion": "New author-directed conceptual figure; SVG exported from the same native TikZ geometry.",
+    "svg_title": "Traceability as explicit relationships",
+    "svg_description": "Requirements A and B derive from needs and external obligations and are addressed by internal models X and Y. X links to realization elements; Y has a dashed realization link marked as a question. Evidence connects directly to claims about X and requirement B as well as to realization elements. Requirements-facing and realization-facing relationships are marked separately.",
+    "native_source": "book/tikz/figures/engineering-traceability.tex"
   }
 ]

@@ -1,0 +1,26 @@
+% Teaching question: How can an engineer follow justification and evidence?
+% New conceptual figure, not a DocAble implementation assertion.
+\begin{tikzpicture}[font=\fontsize{10}{12}\selectfont,>=Stealth,
+n/.style={draw,rounded corners=2pt,fill=white,align=center,minimum height=.62cm,text width=3.3cm},
+edge/.style={-Stealth,line width=.6pt},
+lab/.style={fill=white,inner sep=2pt,font=\fontsize{9}{11}\selectfont,align=center}]
+\node[n,text width=3.7cm] (need) at (0,5.6) {Needs and external\\obligations};
+\node[n] (r1) at (-2.8,4) {Requirement A};
+\node[n] (r2) at (2.8,4) {Requirement B};
+\node[n] (m1) at (-2.8,1.9) {Internal model X};
+\node[n] (m2) at (2.8,1.9) {Internal model Y};
+\node[n] (i1) at (-2.8,-.2) {Realization elements};
+\node[n] (i2) at (2.8,-.2) {Realization elements};
+\node[n] (e) at (0,-2) {Evidence};
+\draw[edge] (r1.north)--node[lab,left]{derives\\from}(-2.8,5.6)--(need.west);
+\draw[edge] (r2.north)--node[lab,right]{derives\\from}(2.8,5.6)--(need.east);
+\draw[edge] (r1)--node[lab]{addressed by}(m1);
+\draw[edge] (r2)--node[lab]{addressed by}(m2);
+\draw[edge] (m1)--node[lab]{realized by}(i1);
+\draw[edge,dashed] (m2)--node[lab]{realization link?}(i2);
+\draw[edge] (e.west)-|node[lab,near end,left]{supports\\claim about}(-5.05,1.9)--(m1.west);
+\draw[edge] (e.east)-|node[lab,near end,right]{supports\\claim about}(5.05,4)--(r2.east);
+\draw[edge] (e.north)--node[lab]{obtained from}(0,-.2)--(i1.east);
+\node[lab] at (0,3) {Requirements-facing\\relationships};
+\node[lab] at (0,.9) {Realization-facing\\relationships};
+\end{tikzpicture}

@@ -30,10 +30,10 @@
     "outcomes_with_elaborative_units": 8,
     "elaborative_links": 11,
     "units_serving_as_elaborative": 10,
-    "sections_total": 208,
+    "sections_total": 214,
     "sections_primary_of_an_outcome": 8,
-    "modules": 8,
-    "lessons": 37
+    "modules": 9,
+    "lessons": 40
   },
   "taxonomy": {
     "know": [
@@ -114,18 +114,41 @@
       {
         "module": "part-1",
         "number": 1,
-        "title": "The New Engineering Problem",
-        "own_outcomes": [
-          "part-1::judge-which-tasks-warrant-the-book-s-machinery"
-        ],
+        "title": "Engineering",
+        "own_outcomes": [],
         "lessons": [
           {
-            "lesson": "1.1-the-printer",
+            "lesson": "1.2-requirements",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "1.2-the-engineering-object",
+            "lesson": "1.3-specification",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "1.5-verification-and-validation",
+            "own_outcomes": [],
+            "section_outcomes": []
+          }
+        ]
+      },
+      {
+        "module": "part-2",
+        "number": 2,
+        "title": "The New Engineering Problem",
+        "own_outcomes": [
+          "part-2::judge-which-tasks-warrant-the-book-s-machinery"
+        ],
+        "lessons": [
+          {
+            "lesson": "2.1-the-printer",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "2.2-the-engineering-object",
             "own_outcomes": [],
             "section_outcomes": [
               "engineering-the-environment::author-a-lifecycle-and-a-runbook-that-splits-th",
@@ -135,62 +158,17 @@
             ]
           },
           {
-            "lesson": "1.3-mage-by-example",
+            "lesson": "2.3-mage-by-example",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "1.4-the-agentic-substrate",
+            "lesson": "2.4-the-agentic-substrate",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "1.5-the-new-engineering-problem",
-            "own_outcomes": [],
-            "section_outcomes": []
-          }
-        ]
-      },
-      {
-        "module": "part-2",
-        "number": 2,
-        "title": "Modeling",
-        "own_outcomes": [
-          "part-2::model-engineering-questions-with-purposeful-re"
-        ],
-        "lessons": [
-          {
-            "lesson": "2.1-context-is-the-first-modeling-problem",
-            "own_outcomes": [],
-            "section_outcomes": []
-          },
-          {
-            "lesson": "2.2-constructing-and-using-engineering-models",
-            "own_outcomes": [],
-            "section_outcomes": []
-          },
-          {
-            "lesson": "2.3-structural",
-            "own_outcomes": [],
-            "section_outcomes": []
-          },
-          {
-            "lesson": "2.4-behavioral",
-            "own_outcomes": [],
-            "section_outcomes": []
-          },
-          {
-            "lesson": "2.5-decision",
-            "own_outcomes": [],
-            "section_outcomes": []
-          },
-          {
-            "lesson": "2.6-system-knowledge",
-            "own_outcomes": [],
-            "section_outcomes": []
-          },
-          {
-            "lesson": "2.7-modeling-summary",
+            "lesson": "2.5-the-new-engineering-problem",
             "own_outcomes": [],
             "section_outcomes": []
           }
@@ -199,44 +177,43 @@
       {
         "module": "part-3",
         "number": 3,
-        "title": "Alignment",
+        "title": "Modeling",
         "own_outcomes": [
-          "part-3::construct-the-governed-environment-its-layers-its"
+          "part-3::model-engineering-questions-with-purposeful-re"
         ],
         "lessons": [
           {
-            "lesson": "3.1-from-engineering-models-to-enforcement",
+            "lesson": "3.1-context-is-the-first-modeling-problem",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "3.2-governance-mechanisms",
-            "own_outcomes": [],
-            "section_outcomes": [
-              "semantic-commitment-and-mechanization::recall-the-discussion-of-semantic-commitment-in",
-              "analyzing-models-or-testing-implementations::model-checking-and-model-based-testing-answer",
-              "where-enforcement-stops::identify-the-residual-goals-no-mechanism-reaches"
-            ]
-          },
-          {
-            "lesson": "3.3-where-obligations-can-be-enforced",
-            "own_outcomes": [],
-            "section_outcomes": [
-              "the-semantic-gap::define-the-semantic-gap-between-a-model-and-the"
-            ]
-          },
-          {
-            "lesson": "3.4-governance-conversion",
+            "lesson": "3.2-constructing-and-using-engineering-models",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "3.5-when-guardrails-collide",
+            "lesson": "3.3-structural",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "3.6-alignment-summary",
+            "lesson": "3.4-behavioral",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "3.5-decision",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "3.6-system-knowledge",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "3.7-modeling-summary",
             "own_outcomes": [],
             "section_outcomes": []
           }
@@ -245,28 +222,44 @@
       {
         "module": "part-4",
         "number": 4,
-        "title": "MAGE in Motion: Engineering Through Models",
-        "own_outcomes": [],
+        "title": "Alignment",
+        "own_outcomes": [
+          "part-4::construct-the-governed-environment-its-layers-its"
+        ],
         "lessons": [
           {
-            "lesson": "4.1-the-dynamics-of-mage",
+            "lesson": "4.1-from-engineering-models-to-enforcement",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "4.2-one-problem-many-models",
-            "own_outcomes": [],
-            "section_outcomes": []
-          },
-          {
-            "lesson": "4.3-brownfield-engineering",
+            "lesson": "4.2-governance-mechanisms",
             "own_outcomes": [],
             "section_outcomes": [
-              "reconcile-the-map-and-the-territory::recall-the-distinction-between-correspondence-a"
+              "semantic-commitment-and-mechanization::recall-the-discussion-of-semantic-commitment-in",
+              "analyzing-models-or-testing-implementations::model-checking-and-model-based-testing-answer",
+              "where-enforcement-stops::identify-the-residual-goals-no-mechanism-reaches"
             ]
           },
           {
-            "lesson": "4.4-engineering-the-environment",
+            "lesson": "4.3-where-obligations-can-be-enforced",
+            "own_outcomes": [],
+            "section_outcomes": [
+              "the-semantic-gap::define-the-semantic-gap-between-a-model-and-the"
+            ]
+          },
+          {
+            "lesson": "4.4-governance-conversion",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "4.5-when-guardrails-collide",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "4.6-alignment-summary",
             "own_outcomes": [],
             "section_outcomes": []
           }
@@ -275,33 +268,28 @@
       {
         "module": "part-5",
         "number": 5,
-        "title": "DocAble Among Other Software Factories",
-        "own_outcomes": [
-          "part-5::trace-what-happens-to-the-software-factory-whe"
-        ],
+        "title": "MAGE in Motion: Engineering Through Models",
+        "own_outcomes": [],
         "lessons": [
           {
-            "lesson": "5.1-software-factory",
+            "lesson": "5.1-the-dynamics-of-mage",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "5.2-inside-docables-software-factory",
+            "lesson": "5.2-one-problem-many-models",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "5.3-evaluating-docable",
+            "lesson": "5.3-brownfield-engineering",
             "own_outcomes": [],
-            "section_outcomes": []
+            "section_outcomes": [
+              "reconcile-the-map-and-the-territory::recall-the-distinction-between-correspondence-a"
+            ]
           },
           {
-            "lesson": "5.4-other-agentic-software-factories",
-            "own_outcomes": [],
-            "section_outcomes": []
-          },
-          {
-            "lesson": "5.5-engineering-the-factory",
+            "lesson": "5.4-engineering-the-environment",
             "own_outcomes": [],
             "section_outcomes": []
           }
@@ -310,26 +298,33 @@
       {
         "module": "part-6",
         "number": 6,
-        "title": "The Theory",
-        "own_outcomes": [],
+        "title": "DocAble Among Other Software Factories",
+        "own_outcomes": [
+          "part-6::trace-what-happens-to-the-software-factory-whe"
+        ],
         "lessons": [
           {
-            "lesson": "6.1-toward-a-theory-of-mage",
+            "lesson": "6.1-software-factory",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "6.2-what-the-theory-predicts",
+            "lesson": "6.2-inside-docables-software-factory",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "6.3-scope-conditions",
+            "lesson": "6.3-evaluating-docable",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "6.4-research-agenda",
+            "lesson": "6.4-other-agentic-software-factories",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "6.5-engineering-the-factory",
             "own_outcomes": [],
             "section_outcomes": []
           }
@@ -338,33 +333,61 @@
       {
         "module": "part-7",
         "number": 7,
+        "title": "The Theory",
+        "own_outcomes": [],
+        "lessons": [
+          {
+            "lesson": "7.1-toward-a-theory-of-mage",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "7.2-what-the-theory-predicts",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "7.3-scope-conditions",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "7.4-research-agenda",
+            "own_outcomes": [],
+            "section_outcomes": []
+          }
+        ]
+      },
+      {
+        "module": "part-8",
+        "number": 8,
         "title": "The Profession",
         "own_outcomes": [
-          "part-7::evaluate-what-the-method-changes-for-how-software"
+          "part-8::evaluate-what-the-method-changes-for-how-software"
         ],
         "lessons": [
           {
-            "lesson": "7.1-reorganization-of-se",
+            "lesson": "8.1-reorganization-of-se",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "7.2-software-rejoins-engineering",
+            "lesson": "8.2-software-rejoins-engineering",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "7.3-agentic-engineering-beyond-software",
+            "lesson": "8.3-agentic-engineering-beyond-software",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "7.4-the-engineer",
+            "lesson": "8.4-the-engineer",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "7.5-what-cannot-be-delegated",
+            "lesson": "8.5-what-cannot-be-delegated",
             "own_outcomes": [],
             "section_outcomes": []
           }
@@ -434,9 +457,9 @@
       "gap_note": null
     },
     {
-      "outcome_id": "part-1::judge-which-tasks-warrant-the-book-s-machinery",
+      "outcome_id": "part-2::judge-which-tasks-warrant-the-book-s-machinery",
       "granularity": "part",
-      "primary_unit": "part-1",
+      "primary_unit": "part-2",
       "secondary_units": [],
       "verb": "judge",
       "obj": "which tasks warrant the book's machinery, given that implementation is abundant and judgment scarce, and how to read an agent as a loop conditioned by the model you give it",
@@ -447,9 +470,9 @@
       "gap_note": null
     },
     {
-      "outcome_id": "part-2::model-engineering-questions-with-purposeful-re",
+      "outcome_id": "part-3::model-engineering-questions-with-purposeful-re",
       "granularity": "part",
-      "primary_unit": "part-2",
+      "primary_unit": "part-3",
       "secondary_units": [],
       "verb": "model",
       "obj": "engineering questions with purposeful reductions and connected views",
@@ -460,9 +483,9 @@
       "gap_note": null
     },
     {
-      "outcome_id": "part-3::construct-the-governed-environment-its-layers-its",
+      "outcome_id": "part-4::construct-the-governed-environment-its-layers-its",
       "granularity": "part",
-      "primary_unit": "part-3",
+      "primary_unit": "part-4",
       "secondary_units": [],
       "verb": "construct",
       "obj": "the governed environment — its layers, its up-front and learned mechanisms, its lifecycles, and its metrics",
@@ -473,9 +496,9 @@
       "gap_note": null
     },
     {
-      "outcome_id": "part-5::trace-what-happens-to-the-software-factory-whe",
+      "outcome_id": "part-6::trace-what-happens-to-the-software-factory-whe",
       "granularity": "part",
-      "primary_unit": "part-5",
+      "primary_unit": "part-6",
       "secondary_units": [],
       "verb": "trace",
       "obj": "what happens to the software factory when agents substantially increase its capacity for realization",
@@ -486,9 +509,9 @@
       "gap_note": null
     },
     {
-      "outcome_id": "part-7::evaluate-what-the-method-changes-for-how-software",
+      "outcome_id": "part-8::evaluate-what-the-method-changes-for-how-software",
       "granularity": "part",
-      "primary_unit": "part-7",
+      "primary_unit": "part-8",
       "secondary_units": [
         "conclusion",
         "mage-in-the-wild"
@@ -985,7 +1008,7 @@
       "statement": "After this section, the reader can recall the distinction between correspondence and conformance introduced in ….",
       "bloom": "know",
       "provenance": "derived",
-      "anchor": "ts: Recall the distinction between correspondence and conformance introduced in [ref:3.1-from-",
+      "anchor": "ts: Recall the distinction between correspondence and conformance introduced in [ref:4.1-from-",
       "gap_note": null
     },
     {
@@ -998,7 +1021,7 @@
       "statement": "After this section, the reader can recall the discussion of semantic commitment in ….",
       "bloom": "know",
       "provenance": "derived",
-      "anchor": "ts: Recall the discussion of semantic commitment in [ref:2.2-constructing-and-using-engineerin",
+      "anchor": "ts: Recall the discussion of semantic commitment in [ref:3.2-constructing-and-using-engineerin",
       "gap_note": null
     },
     {

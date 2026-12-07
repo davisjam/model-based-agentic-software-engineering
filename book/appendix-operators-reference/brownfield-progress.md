@@ -10,4 +10,4 @@ Strong local enforcement can exist with thin explicit modeling when permissions 
 
 Apply Audit → Synchronize → Govern → Extend to a selected surface rather than to the organization as a whole. Appendix H records the observed DocAble measurements.
 
-See [{{sec:brownfield-engineering}}](4.3-brownfield-engineering.html) for the full treatment.
+See [{{sec:brownfield-engineering}}](5.3-brownfield-engineering.html) for the full treatment.
