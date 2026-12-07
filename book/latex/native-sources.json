@@ -779,8 +779,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex",
       "projection": "book/frontmatter/0.1-how-to-read-this-book.md",
-      "source_hash": "5d82cfe16a8e9c6b218a48e8623f3e57ab7b49cdabeb0fbccf8b287127024918",
-      "projection_hash": "98a5cc31219f111d6e303d610c464c0522a1d54a420facbb9743d38dcb81acfb"
+      "source_hash": "fd383aed978714ec2b8e316941efa32c3f3418482fd52efe4ceda5853272f65a",
+      "projection_hash": "f67e24e97323fbdf18f170700e995840f2e966cf63148413a5f72d4a5808dc47"
     },
     {
       "source": "book/latex/sources/frontmatter/0.2-what-this-book-argues.tex",
@@ -803,8 +803,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.5-preface.tex",
       "projection": "book/frontmatter/0.5-preface.md",
-      "source_hash": "f6f02d3f8628697e4c075549a018a02ff147f989b08ddef91ee00084e89a5aa0",
-      "projection_hash": "d2fa51a9b459d50b09a8b6f4b65fd44818b6c3ec930f2ad7b30b1dd1efbc7b16"
+      "source_hash": "ecf87104e63c3b9104bbd73687c8d022b73c626c6c36c933bf8e20a64e8e567f",
+      "projection_hash": "b63a272dc8aa41b1c38aa6e62cffc988bdcd1a4c59b77363d20a3c364be22453"
     },
     {
       "source": "book/latex/sources/part1/00-part-intro.tex",
@@ -1115,8 +1115,8 @@
     {
       "source": "book/latex/sources/part8/8.4-the-engineer.tex",
       "projection": "book/part8/8.4-the-engineer.md",
-      "source_hash": "e284ffa20f4878600620fbd3c4a93ffcba74bfeef11b7422e02ff2f29ae76bed",
-      "projection_hash": "174174ec57514f8be1a021519e164aa8cd4abda1c7e2425eae1327be5b683a85"
+      "source_hash": "432438506c4594718b8f889c948649f70aafe93c48d9e2a16df70b45b79bfa05",
+      "projection_hash": "c6c14859e564f82807c2d7244f98ab6be7316935c35c6e89539b8e69d9edfc26"
     },
     {
       "source": "book/latex/sources/part8/8.5-what-cannot-be-delegated.tex",
