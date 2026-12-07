@@ -79,7 +79,7 @@ A repair intended to improve accessibility may inadvertently change the document
 \begin{itemize}
 \tightlist
 \item
-  \textbf{Engineering justification} --- preserve document content and appearance while accounting for mutations; the boundary supports architectural integrity and modifiability.
+  \textbf{Engineering justification} --- document preservation and accountability are product requirements. Routing mutations through sanctioned interfaces is a derived architectural obligation that lets us establish these protections in one place. Modifiability is an additional benefit.
 \end{itemize}
 
 % <!-- point: a-structural-model-names-the-sanctioned-seam-for-document-mutation | The model draws one architectural relation — remediation reaches format-specific mutation through a structured-document seam, implemented per format — and leaves queues, retries, sessions, and repair mechanics out. -->

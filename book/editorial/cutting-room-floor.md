@@ -41451,3 +41451,390 @@ Structural completeness still leaves substantive work. A link may reach a model 
 ```latex
 Engineering connects a product's purpose to the decisions and evidence that justify putting it to use. Requirements establish obligations. Specification allocates responsibility and bounds acceptable behavior. Architecture and design progressively determine the product while preserving justified freedom. Verification and validation examine conformance and fitness for use; acceptance judges whether the resulting evidence warrants proceeding. Traceability preserves the relationships needed to understand and reconsider those judgments.
 ```
+
+
+# 2026-12-07 — Chapter 1 process and evidence revision
+
+Source revision: `b70682461491c435a37701c171f40e9da3c40ace`. User-directed distinction between chronology and explicitness; cross-disciplinary evaluation table. Existing citation keys are retained at their new sites.
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:19
+
+Ground professional authority in the existing ethics source.
+
+```latex
+An engineer may delegate the investigation or realization of a decision without delegating the authority to accept its result.
+```
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:32
+
+Connect process choice to systems engineering beyond software.
+
+```latex
+The organization of these activities is itself an engineering choice. Software engineers commonly call their arrangement across development and operation the \emph{software development life cycle} (SDLC). Familiar process families differ partly in how much of the product they consider at once and when they revisit commitments.
+```
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:39
+
+Retain process literature with the process comparison.
+
+```latex
+Projects can combine these arrangements~\citep{sommerville2016,beck1999xp}.
+```
+
+## book/latex/sources/part1/1.1-engineering-a-product.tex:41
+
+Separate chronology from formality; replace methodology slogans with the engineering distinction.
+
+```latex
+Three questions help choose the arrangement: What can we know before we build? How expensive is it to change our minds? Can a partial system produce useful evidence or value? An interface experiment may answer a software question cheaply; reopening a finished foundation may be prohibitively expensive. ``Waterfall'' and ``Agile'' name familiar approaches~\citep{royce1970,agile-manifesto2001}, but neither label settles these questions~\citep{boehm2003balancing}. Consequence of failure influences the assurance demanded before proceeding; it does not by itself determine how work should be partitioned.
+```
+
+## book/latex/sources/part1/1.5-verification-and-validation.tex:46
+
+Add the classic empirical precedent on independence without altering the evidence-quality account.
+
+```latex
+Ten thousand tests derived from one mistaken interpretation can repeat that mistake ten thousand times~\citep{barr2015oracle}.
+```
+
+## book/latex/sources/part2/2.4-the-agentic-substrate.tex:63
+
+Connect the classic independence result to the assurance question without presenting it as an LLM experiment.
+
+```latex
+Asking another foundation model to review the work can improve reliability, but the errors of the producer and evaluator may be correlated. Engineering assurance therefore cannot rest solely on the judgment that produced the result.
+```
+
+
+# 2026-12-07 — Chapter 1 implications, foundations
+
+Source revision: `b70682461491c435a37701c171f40e9da3c40ace`. User packet `ch1-implications-1.md`; final conversational revisions take precedence.
+
+## book/latex/sources/part1/1.7-summary.tex:5
+
+Reflect the broadened engineering-knowledge account in the summary.
+
+```latex
+Verification and validation supply evidence for acceptance, while traceability preserves the relationships needed to reconsider these decisions as the product changes.
+```
+
+## book/latex/sources/part2/2.1-the-printer.tex:27
+
+Use the final three-paragraph revision in the packet to motivate sustained production engineering, preserving the transition from delegated judgment.
+
+```latex
+Working with agents therefore means delegating judgment as well as implementation. The engineering challenge is deciding how much judgment to delegate.
+```
+
+## book/latex/sources/part2/2.2-the-engineering-object.tex:27
+
+Introduce the GEE as an extension of established knowledge and engineering machinery, not an isolated AI category.
+
+```latex
+Engineers can externalize those decisions by shaping the environment in which agents work. As with printers, making productive machinery useful requires developing forms and ways of working around it. An engineering environment includes the representations, tools, processes, permissions, evidence, and mechanisms surrounding the agents’ work. Requirements and their relationships to design decisions belong here, as do the observations needed to judge whether the product serves its intended purpose.
+```
+
+## book/latex/sources/part2/2.4-the-agentic-substrate.tex:77
+
+Judge iterative natural-language development by the properties and evidence, rather than system size.
+
+```latex
+\textbf{For simple systems, the initial specification may need little precision: a human can observe the result, recognize what is missing or wrong, and refine the request iteratively.} For prototypes, this may be enough.
+```
+
+## book/latex/sources/part2/2.4-the-agentic-substrate.tex:79
+
+Make the FlowCheck transition consistent with the property-based distinction.
+
+```latex
+On more complex systems, a change must also preserve requirements that nobody thought to repeat in the latest request.
+```
+
+## book/latex/sources/part2/2.5-the-new-engineering-problem.tex:11
+
+Present classical engineering problems under changed economics, rather than deriving their entire justification from contemporary agent limitations.
+
+```latex
+Commodity intelligence changes the cost of implementation, but it does not remove the engineer's responsibility for deciding what the system must do or establishing that it does so. The properties discussed in \magevalue{sec:reasoning-horizon} suggest two complementary engineering problems. Bounded working state makes it costly to recover and maintain system knowledge across tasks, while probabilistic judgment makes an agent's own assessment insufficient evidence that important obligations have been met.
+```
+
+
+## Chapter 1.6 — Traceability introduction
+
+2026-12-07; source revision b70682461491c435a37701c171f40e9da3c40ace. Broadened to engineering knowledge, retaining concrete traceability examples.
+
+```latex
+Engineering decisions and evidence are more useful when their relationships to the obligations they serve are explicit and traversable. If a service's response-time requirement changes, engineers need to identify the affected architectural budgets, design decisions, and performance measurements. If a test becomes expensive to maintain, they need to recover the claim it supports before deciding whether to retire it. Requirements traceability has long addressed this need to follow obligations from their origins through development, deployment, and change~\citep{gotel1994traceability}.
+```
+
+
+# Chapter 1 implications: Chapters 3–5 source replacements
+
+Source HEAD: `b70682461491c435a37701c171f40e9da3c40ace`. Worktree: `/tmp/mage-ch1-middle`.
+
+These original passages are retained for editorial recovery. Additive edits are also recorded for completeness.
+
+## book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex:56
+
+Reason: Distinguish engineering activity from modeling notation.
+
+```latex
+We will organize our study of these models around three kinds of engineering question: how a system is organized, how it behaves, and how we should choose among alternatives. These are not mutually exclusive classes of representation. A quantitative model, for example, might describe a system’s resource requirements, predict its behavior, or help us choose a design. We will use such models alongside the structural, behavioral, and decision models developed in the following sections.
+```
+
+## book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex:143
+
+Reason: Connect semantic commitment to explicitness independently of chronology.
+
+```latex
+The choice also has consequences for Alignment. A representation with sufficiently defined semantics may allow us to derive implementation artifacts and checks mechanically, rather than ask an engineer or agent to interpret its meaning each time.
+```
+
+## book/latex/sources/part3/3.3-structural.tex:82
+
+Reason: Separate originating requirements, derived architectural obligation, and additional benefit.
+
+```latex
+\textbf{Engineering justification} --- preserve document content and appearance while accounting for mutations; the boundary supports architectural integrity and modifiability.
+```
+
+## book/latex/sources/part4/4.1-from-engineering-models-to-enforcement.tex:69
+
+Reason: Connect verification and validation to the consequence imposed by Alignment.
+
+```latex
+\magevalue{chapter:modeling} distinguished descriptive models from models that are authoritative for a property. The distinction matters when we want to evaluate an implementation.
+```
+
+## book/latex/sources/part4/4.1-from-engineering-models-to-enforcement.tex:83
+
+Reason: Distinguish inadequacy of the obligation or oracle from correlated errors in independently developed realizations; preserve the sorting example and add Knight–Leveson antecedent.
+
+```latex
+The problem is particularly important when implementation and evaluation are delegated separately. An independently constructed check can still be inadequate if it expresses only part of the intended obligation. The engineer must determine which properties constitute acceptable evidence, not merely whether the checks execute successfully.
+```
+
+## book/latex/sources/part4/4.2-governance-mechanisms.tex:502
+
+Reason: Explain that admission can enforce a requirement for human evaluation.
+
+```latex
+\textbf{Judgment required.} The obligation is explicit, but available mechanisms cannot evaluate it adequately. The decision still requires human judgment.
+```
+
+## book/latex/sources/part4/4.4-governance-conversion.tex:74
+
+Reason: Requirements already express obligations; distinguish derived obligations and environmental assumptions.
+
+```latex
+Specification or obligation & Had we established what behavior would satisfy that need?
+```
+
+## book/latex/sources/part4/4.5-when-guardrails-collide.tex:15
+
+Reason: Make the recursive application of engineering explicit.
+
+```latex
+These are engineering questions about the GEE itself. We can apply the modeling techniques of \magevalue{chapter:modeling} to answer them.
+```
+
+## book/latex/sources/part5/5.2-one-problem-many-models.tex:10
+
+Reason: Interpret the memory episode through the engineering decisions already taught while preserving first-person voice.
+
+```latex
+Let us see how these ideas work together. While building DocAble, I encountered a problem processing large PowerPoint presentations. I had a working system, but I had neglected to model one of its resource requirements. Satisfying that requirement led me to reconsider the architecture and, in turn, to ask further engineering questions.
+```
+
+## book/latex/sources/part5/5.2-one-problem-many-models.tex:142
+
+Reason: Give the existing lesson its explicit traceability payoff.
+
+```latex
+A design decision that was appropriate under one set of constraints may become inappropriate when those constraints change. Understanding why a design was chosen helps us decide when to reconsider it.
+```
+
+## book/latex/sources/part5/5.4-engineering-the-environment.tex:103
+
+Reason: Strengthen the lesson about retaining the requirements behind controls.
+
+```latex
+Accumulating engineering machinery does not establish that it covers the requirements. Preserve the relationships that explain why the machinery exists, and use those relationships to investigate what is missing, redundant, or obsolete.
+```
+
+
+# Chapter 8 conceptual integration — displaced prose
+
+Source HEAD: `b70682461491c435a37701c171f40e9da3c40ace`. Originals below are archived before localized replacements.
+
+
+## 00-part-intro.tex, line 5
+
+Path: `book/latex/sources/part8/00-part-intro.tex`
+
+Reason: Open with the established engineering activity and develop the changed means of performing it, preparing the professional argument.
+
+```latex
+A software engineer who delegates implementation to agents does not stop being an engineer. But the work changes. Time once spent writing and debugging code can instead be spent deciding what a system must do, examining alternative designs, establishing evidence, and governing delegated work. Some of these activities are familiar; others become more important when implementation can proceed much faster than a person can inspect it.
+```
+
+
+## 8.1-reorganization-of-se.tex, line 79
+
+Path: `book/latex/sources/part8/8.1-reorganization-of-se.tex`
+
+Reason: Replace an inventory of activities with developed implications for requirements, engineering freedom, architecture, and evidence; no synthesis table.
+
+```latex
+The engineering activities established at the beginning of this book make the comparison broader than human design versus machine implementation. Agents may help discover requirements, formulate specifications, explore architectures, develop designs, and assess evidence. Each activity has its own costs, reliability, and means of evaluation. The organizational question is which work can be delegated under acceptable conditions, and where doing so creates new demands on the other activities.
+```
+
+
+## 8.1-reorganization-of-se.tex, line 142
+
+Path: `book/latex/sources/part8/8.1-reorganization-of-se.tex`
+
+Reason: Preserve the fixed-encoding-probability condition required by the mathematical limit, matching Chapter 7.
+
+```latex
+As \magevalue{chapter:theory} showed, when conditional realization approaches certainty, faithful production approaches the probability that the representation encoded the right obligations.
+```
+
+
+## 8.1-reorganization-of-se.tex, line 168
+
+Path: `book/latex/sources/part8/8.1-reorganization-of-se.tex`
+
+Reason: Develop Chapter 1 knowledge-management antecedent into the new economic opportunity while retaining the DevOps precedent.
+
+```latex
+DevOps offers a particularly close precedent. Infrastructure as Code and Policy as Code moved knowledge that once lived in operating practice into executable artifacts. MAGE generalizes the move without insisting on code as the form: an engineering decision might become a type, model, schema, validator, permission, workflow, or documented review obligation. Useful engineering knowledge increasingly becomes structure later work can inherit; residual semantic judgment remains with people.
+```
+
+
+## 8.2-software-rejoins-engineering.tex, line 13
+
+Path: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`
+
+Reason: Rely on Chapter 1 and the worked episodes for chronology versus explicitness; focus this section on changed economics.
+
+```latex
+MAGE asks engineers to invest deliberately in models, specifications, and controls while delegating more implementation to agents. Does that mean software engineering is returning to waterfall: specifying the system in advance, then handing the specification to a fabricator? The resemblance is understandable. Much of software engineering\textquotesingle s history has involved moving away from the expectation that a sufficiently complete design could precede implementation. Yet the iterative development examined in \magevalue{chapter:one-problem-many-models} showed the opposite of a fixed handoff: implementation exposed missing knowledge, models were revised, and recurring failures changed the engineering environment inherited by later work.
+
+The distinction is between working through models and requiring models to settle the implementation before work begins. Software engineering developed a distinctive relationship between engineering representations and implementation because code itself served as an unusually powerful representation, while maintaining additional models imposed costs. Commodity intelligence changes those costs.
+```
+
+
+## 8.2-software-rejoins-engineering.tex, line 33
+
+Path: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`
+
+Reason: Remove repeated lifecycle explanation here; retain both citations with the existing test-driven-development illustration later in the section.
+
+```latex
+Software engineering did not reject models in favor of iteration. Its economics made implementation itself an unusually attractive surface for engineering reasoning.
+
+Test-driven development illustrates that specifying an obligation before implementing it is compatible with rapid iteration~\citep{beck2003tdd}. Agile methods similarly favor delivering useful results, learning from them, and revising plans as evidence accumulates~\citep{agile-principles2001}.
+
+
+```
+
+
+## 8.2-software-rejoins-engineering.tex, line 78
+
+Path: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`
+
+Reason: Shorten the repeated chronology lesson and give the example an economic implication; preserve citations and first-person case voice.
+
+```latex
+A project need not occupy a fixed point on this spectrum. \magevalue{chapter:one-problem-many-models} traced how DocAble\textquotesingle s engineering representations developed alongside implementation. Some models were constructed before particular changes to guide realization; others emerged when implementation exposed missing abstractions, recurring failures, or obligations worth enforcing. Test-driven development provides a familiar precedent: expected behavior is specified before implementation, but tests and implementation evolve together through repeated cycles~\citep{beck2003tdd}. The important requirement is not that every model precede implementation, but that consequential properties, design decisions, and their rationales become explicit before an implementation is accepted as satisfactory.
+```
+
+
+## 8.3-agentic-engineering-beyond-software.tex, line 27
+
+Path: `book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex`
+
+Reason: Replace a broad physical/digital comparison with Chapter 1 property-based dimensions and examples, retaining the controlled-change claim and citation.
+
+```latex
+Software offers unusually favorable conditions for this approach. It is a symbolic artifact whose consequential properties can often be represented precisely. Its behavior remains revisable after construction, frequently at low realization cost. Version control, tests, static analysis, permissions, admission gates, deployment controls, and telemetry provide mature machinery for controlling those changes. Software engineering is the engineering discipline of \textbf{controlled change}~\citep{davis2026sehandbook}: the artifact must remain acceptable as both it and its environment evolve. Representability, revisability, and this controlled-change machinery help explain why software is a promising setting for MAGE.
+
+The evidence in this book comes primarily from software; transfer beyond it remains a hypothesis. Which of software's favorable conditions survive when the result is a physical artifact, a financial commitment, a legal argument, or a scientific claim? The comparison must concern the properties and actions that can be governed, not simply the presence of capable agents in another profession.
+```
+
+
+## 8.4-the-engineer.tex, line 29
+
+Path: `book/latex/sources/part8/8.4-the-engineer.tex`
+
+Reason: Connect the judgment/authority distinction without implying that agents merely perform techniques and cannot participate in judgment.
+
+```latex
+As agents acquire more of the engineering repertoire, the competence required of the engineer changes. An agent can recognize a modeling opportunity, construct a state machine, propose an invariant, or suggest that recurring inspection become machinery. But performing these moves is not the same as judging where they apply or accepting responsibility for their consequences. An agent\textquotesingle s command of the repertoire does not establish that a chosen abstraction captures what matters, that a proposed invariant expresses the intended property, or that the resulting tradeoff is acceptable.
+```
+
+
+## 8.4-the-engineer.tex, line 208
+
+Path: `book/latex/sources/part8/8.4-the-engineer.tex`
+
+Reason: Distinguish engineering judgment foundations from competence to construct supporting machinery; retain the Handbook connection.
+
+```latex
+That competence must span the engineering activities, even where students will increasingly delegate their execution. Requirements judgment, specification, design evaluation, verification, validation, and evidence assessment give students ways to challenge a plausible result. A useful exercise asks them to justify a requirement, compare designs against it, and explain what their evidence leaves unresolved. The software-engineering foundations developed in my Handbook provide one basis for such teaching~\citep{davis2026sehandbook}.
+```
+
+
+## 8.5-what-cannot-be-delegated.tex, line 12
+
+Path: `book/latex/sources/part8/8.5-what-cannot-be-delegated.tex`
+
+Reason: Return to the new Chapter 1 framing, preserving the responsibility argument.
+
+```latex
+This returns us to what distinguishes an engineered product from a constructed one.
+```
+
+
+# Chapter 6 displaced prose
+
+Source revision: b70682461491c435a37701c171f40e9da3c40ace
+Date: 2026-12-07
+Reason: develop the product/factory application of Chapter 1 without losing the original account.
+
+## book/latex/sources/part6/6.2-inside-docables-software-factory.tex:36
+
+```latex
+The factory therefore developed models, procedures, tools, and controls that carried selected decisions into later work. Failures often required two repairs: correcting the product and changing the factory to prevent or reject the same class of failure in subsequent agentic work.
+```
+
+## book/latex/sources/part6/6.3-evaluating-docable.tex:14
+
+```latex
+The engineering machinery described in the preceding section made substantial delegation possible. Its value, however, depends on the software it produces and the cost of producing and maintaining it. \autoref{docable-evaluation-questions} summarizes the questions we will examine.
+```
+
+## book/latex/sources/part6/6.3-evaluating-docable.tex:142
+
+```latex
+The value of this case lies in the history of the engineering: which problems arose, how I addressed them, and how the resulting machinery changed the work I could delegate.
+```
+
+## book/latex/sources/part6/6.4-other-agentic-software-factories.tex:181
+
+```latex
+The factories differ in the products they support, the work they delegate, and the engineering machinery through which they govern production. Several comparisons are particularly instructive.
+```
+
+## book/latex/sources/part6/6.5-engineering-the-factory.tex:12
+
+```latex
+The software factory is itself an object of engineering. DocAble developed its production arrangements as implementation outpaced my ability to supervise individual changes; established organizations introduced agents into processes and controls they already possessed. In either setting, increasing implementation capacity requires reconsidering how work is directed, evaluated, and admitted.
+```
+
+
+## Requirements population scope
+Source: `book/latex/sources/part6/6.2-inside-docables-software-factory.tex` line 298, revision `b70682461491c435a37701c171f40e9da3c40ace`
+
+The requirements registry gives the factory a population against which to examine the support its machinery provides. At the December 6, 2026 snapshot, it contains 22 active requirements associated with six user stories.

@@ -1,0 +1,27 @@
+{
+  "ref": "25d950e607327d3bf78597b90df6a0f3ac3271d0",
+  "date": "2026-12-07T09:53:17-05:00",
+  "counts": {
+    "requirements": 22,
+    "active": 22,
+    "stories": 6,
+    "user_class_counts": {
+      "AT_READER": 4,
+      "PROCUREMENT_BUYER": 2,
+      "ADMIN_OPERATOR": 16
+    },
+    "model_links": 39,
+    "external_obligation_links": 6,
+    "verifier_refs": 25,
+    "enforcer_refs": 7,
+    "requirements_with_enforcer_refs": 6,
+    "requirements_with_verifier_refs": 20,
+    "active_without_grounding": 0,
+    "active_without_evidence_refs": 0
+  },
+  "common_census_cutoff": "2026-12-06",
+  "common_census_ref": "84221cc017fed196d442ab6718301ecd0d899fe8",
+  "scope": "Requirements-only spot-check; counts describe declared registry relationships, not execution or semantic adequacy. Does not extend the common longitudinal census.",
+  "prior_source_files_unchanged": 26,
+  "new_report_count": 1
+}

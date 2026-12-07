@@ -10,9 +10,9 @@
 
 \chapter{Back to Models, but Not Back to Waterfall}
 
-MAGE asks engineers to invest deliberately in models, specifications, and controls while delegating more implementation to agents. Does that mean software engineering is returning to waterfall: specifying the system in advance, then handing the specification to a fabricator? The resemblance is understandable. Much of software engineering\textquotesingle s history has involved moving away from the expectation that a sufficiently complete design could precede implementation. Yet the iterative development examined in \magevalue{chapter:one-problem-many-models} showed the opposite of a fixed handoff: implementation exposed missing knowledge, models were revised, and recurring failures changed the engineering environment inherited by later work.
+\magevalue{chapter:engineering} distinguished engineering activities from the processes through which we organize them. Engineers can make decisions through prior analysis, experimentation, or feedback from successive realizations. The appropriate process depends partly on the costs of realization, representation, evaluation, and revision.
 
-The distinction is between working through models and requiring models to settle the implementation before work begins. Software engineering developed a distinctive relationship between engineering representations and implementation because code itself served as an unusually powerful representation, while maintaining additional models imposed costs. Commodity intelligence changes those costs.
+Software engineering developed its characteristic practices under a particular balance of these costs. Commodity intelligence changes that balance. We can now reconsider engineering practices that were previously impractical, including more extensive use of explicit models. The question is when those representations help us engineer, rather than whether their use commits us to a particular sequence of activities.
 
 \section{Engineering Through Representations}\label{heading:engineering-through-representations}
 
@@ -29,10 +29,6 @@ Software engineers have developed representations suited to their medium: requir
 Salado treats engineering as disciplined decision-making under uncertainty and competing objectives~\citep{salado2026}. A model earns its place when it helps an engineer make such a decision.
 
 \section{Why Software Often Modeled Differently}\label{heading:why-software-often-modeled-differently}
-
-Software engineering did not reject models in favor of iteration. Its economics made implementation itself an unusually attractive surface for engineering reasoning.
-
-Test-driven development illustrates that specifying an obligation before implementing it is compatible with rapid iteration~\citep{beck2003tdd}. Agile methods similarly favor delivering useful results, learning from them, and revising plans as evidence accumulates~\citep{agile-principles2001}.
 
 \textbf{Software realization was extraordinarily cheap; detailed design and implementation labor were not.} Once source code existed, another compilation, execution, or copy of the program could usually be produced at negligible marginal cost. Producing, understanding, debugging, and changing that source consumed skilled engineering labor. The source was already a precise, executable representation through which engineers reasoned about the system.
 
@@ -75,7 +71,7 @@ Several other factories in \magevalue{chapter:software-factories} start from exi
 
 % Evidence: E25 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E25.md | kind: author-account
 % Evidence: E26 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E26.md | kind: dated-case-evidence
-A project need not occupy a fixed point on this spectrum. \magevalue{chapter:one-problem-many-models} traced how DocAble\textquotesingle s engineering representations developed alongside implementation. Some models were constructed before particular changes to guide realization; others emerged when implementation exposed missing abstractions, recurring failures, or obligations worth enforcing. Test-driven development provides a familiar precedent: expected behavior is specified before implementation, but tests and implementation evolve together through repeated cycles~\citep{beck2003tdd}. The important requirement is not that every model precede implementation, but that consequential properties, design decisions, and their rationales become explicit before an implementation is accepted as satisfactory.
+DocAble's episodes in \magevalue{chapter:one-problem-many-models} show why a project need not occupy a fixed point on this spectrum. I constructed some models to guide proposed changes and others to investigate problems exposed by implementation. Test-driven development offers a familiar combination: expected behavior is specified before implementation, while tests and implementation evolve together; Agile methods likewise make learning through successive results part of the process~\citep{beck2003tdd,agile-principles2001}. As the costs of modeling and realization change, engineers can reconsider which decisions to investigate through each, while preserving the obligations already established.
 
 % <!-- point: mage-includes-model-first-organization-without-privileging-it | Degrees of Freedom and Tolerance help engineers decide which choices to settle through models and which to leave to realization; the balance depends on the engineering question and the costs and benefits of available representations. | terms: degrees-of-freedom, tolerance -->
 

@@ -7,7 +7,7 @@
 \chapter{One Problem, Many Models}
 
 % Evidence: E26 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E26.md | kind: dated-case-evidence
-Let us see how these ideas work together. While building DocAble, I encountered a problem processing large PowerPoint presentations. I had a working system, but I had neglected to model one of its resource requirements. Satisfying that requirement led me to reconsider the architecture and, in turn, to ask further engineering questions.
+Let us see how the engineering decisions introduced in \magevalue{chapter:engineering} can reopen one another. While building DocAble, I encountered a problem processing large PowerPoint presentations. I had a working system, but I had neglected to model one of its resource requirements. Addressing that inadequately specified requirement led me to reconsider the architecture and created new opportunities for improving execution.
 
 I began by modeling what DocAble retained in memory. I then developed models of execution, latency, and cost to investigate alternative designs. Notice how the questions change as the episode proceeds. Each model helped answer a question, but the answer could give me reason to ask another. I also had to decide which of the properties I discovered should constrain subsequent changes to the system. As you follow the episode, consider the questions we developed in \magevalue{chapter:modeling} and \magevalue{chapter:alignment}: what I needed to know, what I chose to model, and which of the resulting properties I wanted subsequent engineering to preserve.
 
@@ -139,7 +139,7 @@ A frontier executor can repeatedly schedule computations whose prerequisites hav
 
 I also did not need to implement every scheduling policy I could imagine. The dependency model let me investigate alternative policies before committing to their implementation. I could retain the execution model while constructing other representations of the same computations for analysis.
 
-\engineeringlesson{A design decision that was appropriate under one set of constraints may become inappropriate when those constraints change. Understanding why a design was chosen helps us decide when to reconsider it.}
+\engineeringlesson{A design decision that was appropriate under one set of constraints may become inappropriate when those constraints change. Traceability helps us recover its justification and decide whether it should survive.}
 
 \subsection{Using the Graph to Find and Remove Bottlenecks}\label{heading:analyze-before-you-build}
 

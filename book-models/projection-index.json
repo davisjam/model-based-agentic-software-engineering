@@ -3,10 +3,10 @@
   "_counts": {
     "tracked_slugs": 30,
     "slugs_rendered": 24,
-    "total_sites": 652,
+    "total_sites": 654,
     "by_projection": {
       "book-pdf": 16,
-      "book-web": 317,
+      "book-web": 319,
       "website-catalogue": 219,
       "website-industry-cases": 44,
       "website-landing": 14,
@@ -45,7 +45,7 @@
           },
           {
             "file": "book/web/docs/2.4-the-agentic-substrate.md",
-            "occ": 31
+            "occ": 32
           },
           {
             "file": "book/web/docs/2.5-the-new-engineering-problem.md",
@@ -108,6 +108,10 @@
             "occ": 10
           },
           {
+            "file": "book/web/docs/6.1-software-factory.md",
+            "occ": 1
+          },
+          {
             "file": "book/web/docs/6.2-inside-docables-software-factory.md",
             "occ": 38
           },
@@ -117,7 +121,7 @@
           },
           {
             "file": "book/web/docs/6.4-other-agentic-software-factories.md",
-            "occ": 29
+            "occ": 30
           },
           {
             "file": "book/web/docs/6.5-engineering-the-factory.md",
@@ -157,7 +161,7 @@
           },
           {
             "file": "book/web/docs/8.4-the-engineer.md",
-            "occ": 8
+            "occ": 7
           },
           {
             "file": "book/web/docs/9.1-the-part-that-stays-yours.md",
@@ -243,7 +247,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 55
+            "occ": 56
           }
         ]
       },
@@ -921,15 +925,15 @@
           },
           {
             "file": "book/web/docs/1.1-engineering-a-product.md",
-            "occ": 40
+            "occ": 63
           },
           {
             "file": "book/web/docs/1.2-requirements.md",
-            "occ": 24
+            "occ": 29
           },
           {
             "file": "book/web/docs/1.3-specification.md",
-            "occ": 11
+            "occ": 12
           },
           {
             "file": "book/web/docs/1.4-architecture-design-and-realization.md",
@@ -937,23 +941,23 @@
           },
           {
             "file": "book/web/docs/1.5-verification-and-validation.md",
-            "occ": 22
+            "occ": 24
           },
           {
             "file": "book/web/docs/1.6-traceability.md",
-            "occ": 16
+            "occ": 29
           },
           {
             "file": "book/web/docs/1.7-summary.md",
-            "occ": 9
+            "occ": 11
           },
           {
             "file": "book/web/docs/2.1-the-printer.md",
-            "occ": 8
+            "occ": 11
           },
           {
             "file": "book/web/docs/2.2-the-engineering-object.md",
-            "occ": 27
+            "occ": 29
           },
           {
             "file": "book/web/docs/2.3-mage-by-example.md",
@@ -961,7 +965,7 @@
           },
           {
             "file": "book/web/docs/2.4-the-agentic-substrate.md",
-            "occ": 37
+            "occ": 38
           },
           {
             "file": "book/web/docs/2.5-the-new-engineering-problem.md",
@@ -973,7 +977,7 @@
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
-            "occ": 55
+            "occ": 58
           },
           {
             "file": "book/web/docs/3.3-structural.md",
@@ -997,7 +1001,7 @@
           },
           {
             "file": "book/web/docs/4.1-from-engineering-models-to-enforcement.md",
-            "occ": 23
+            "occ": 25
           },
           {
             "file": "book/web/docs/4.2-governance-mechanisms.md",
@@ -1013,7 +1017,7 @@
           },
           {
             "file": "book/web/docs/4.5-when-guardrails-collide.md",
-            "occ": 13
+            "occ": 14
           },
           {
             "file": "book/web/docs/4.6-alignment-summary.md",
@@ -1041,11 +1045,11 @@
           },
           {
             "file": "book/web/docs/6.1-software-factory.md",
-            "occ": 32
+            "occ": 41
           },
           {
             "file": "book/web/docs/6.2-inside-docables-software-factory.md",
-            "occ": 48
+            "occ": 49
           },
           {
             "file": "book/web/docs/6.3-evaluating-docable.md",
@@ -1053,11 +1057,11 @@
           },
           {
             "file": "book/web/docs/6.4-other-agentic-software-factories.md",
-            "occ": 86
+            "occ": 87
           },
           {
             "file": "book/web/docs/6.5-engineering-the-factory.md",
-            "occ": 11
+            "occ": 12
           },
           {
             "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
@@ -1085,7 +1089,7 @@
           },
           {
             "file": "book/web/docs/8.2-software-rejoins-engineering.md",
-            "occ": 52
+            "occ": 47
           },
           {
             "file": "book/web/docs/8.3-agentic-engineering-beyond-software.md",
@@ -1093,11 +1097,11 @@
           },
           {
             "file": "book/web/docs/8.4-the-engineer.md",
-            "occ": 112
+            "occ": 111
           },
           {
             "file": "book/web/docs/8.5-what-cannot-be-delegated.md",
-            "occ": 4
+            "occ": 5
           },
           {
             "file": "book/web/docs/9.1-the-part-that-stays-yours.md",
@@ -1177,7 +1181,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 166
+            "occ": 169
           },
           {
             "file": "book/web/docs/book-index.md",
@@ -1189,23 +1193,23 @@
           },
           {
             "file": "book/web/docs/contents.md",
-            "occ": 17
+            "occ": 19
           },
           {
             "file": "book/web/docs/figures.md",
-            "occ": 168
+            "occ": 170
           },
           {
             "file": "book/web/docs/index.md",
-            "occ": 23
+            "occ": 25
           },
           {
             "file": "book/web/docs/list-of-figures.md",
-            "occ": 33
+            "occ": 35
           },
           {
             "file": "book/web/docs/part-1-intro.md",
-            "occ": 30
+            "occ": 31
           },
           {
             "file": "book/web/docs/part-2-intro.md",
@@ -1374,6 +1378,10 @@
             "occ": 1
           },
           {
+            "file": "book/web/docs/5.4-engineering-the-environment.md",
+            "occ": 1
+          },
+          {
             "file": "book/web/docs/6.2-inside-docables-software-factory.md",
             "occ": 1
           },
@@ -1417,7 +1425,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 16
+            "occ": 17
           }
         ]
       },
@@ -1517,7 +1525,7 @@
           },
           {
             "file": "book/web/docs/1.2-requirements.md",
-            "occ": 2
+            "occ": 4
           },
           {
             "file": "book/web/docs/1.6-traceability.md",
@@ -1541,7 +1549,7 @@
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
-            "occ": 53
+            "occ": 54
           },
           {
             "file": "book/web/docs/3.3-structural.md",
@@ -1609,7 +1617,7 @@
           },
           {
             "file": "book/web/docs/6.1-software-factory.md",
-            "occ": 1
+            "occ": 2
           },
           {
             "file": "book/web/docs/6.2-inside-docables-software-factory.md",
@@ -1645,7 +1653,7 @@
           },
           {
             "file": "book/web/docs/8.2-software-rejoins-engineering.md",
-            "occ": 5
+            "occ": 4
           },
           {
             "file": "book/web/docs/8.3-agentic-engineering-beyond-software.md",
@@ -2223,7 +2231,7 @@
         "book-web": [
           {
             "file": "book/web/docs/2.1-the-printer.md",
-            "occ": 9
+            "occ": 10
           },
           {
             "file": "book/web/docs/2.2-the-engineering-object.md",
@@ -2387,11 +2395,11 @@
           },
           {
             "file": "book/web/docs/1.5-verification-and-validation.md",
-            "occ": 8
+            "occ": 9
           },
           {
             "file": "book/web/docs/1.6-traceability.md",
-            "occ": 2
+            "occ": 4
           },
           {
             "file": "book/web/docs/2.3-mage-by-example.md",
@@ -2399,7 +2407,7 @@
           },
           {
             "file": "book/web/docs/2.4-the-agentic-substrate.md",
-            "occ": 3
+            "occ": 4
           },
           {
             "file": "book/web/docs/3.1-context-is-the-first-modeling-problem.md",
@@ -2411,7 +2419,7 @@
           },
           {
             "file": "book/web/docs/4.1-from-engineering-models-to-enforcement.md",
-            "occ": 2
+            "occ": 3
           },
           {
             "file": "book/web/docs/4.2-governance-mechanisms.md",
@@ -2463,7 +2471,7 @@
           },
           {
             "file": "book/web/docs/8.2-software-rejoins-engineering.md",
-            "occ": 8
+            "occ": 5
           },
           {
             "file": "book/web/docs/8.3-agentic-engineering-beyond-software.md",
@@ -2495,7 +2503,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 53
+            "occ": 56
           },
           {
             "file": "book/web/docs/figures.md",

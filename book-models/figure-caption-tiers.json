@@ -1452,6 +1452,18 @@
       "kind": "comparison-table",
       "location": "part1",
       "rationale": "Compact examples distinguish conformance from fitness for intended use."
+    },
+    "engineering-a-product::Engineering properties across disciplines": {
+      "tier": "C",
+      "kind": "comparison-table",
+      "location": "part1",
+      "rationale": "Identifies the cross-disciplinary comparison; the surrounding prose explains the role of experimentation."
+    },
+    "the-software-factory::Engineering the product and its factory": {
+      "tier": "C",
+      "kind": "comparison-table",
+      "location": "part6",
+      "rationale": "Identifies how the same engineering activities apply to product and factory; the table supplies concrete examples."
     }
   },
   "historical_tiers": {

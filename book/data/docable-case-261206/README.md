@@ -20,3 +20,9 @@ python3 tests/test_mine_factory_work.py
 The full private reproduction scripts, verbatim evidence, and hash manifest are retained in the book repository's ignored `book/data/local-evidence/factory-refresh-20261206/` directory. Public aggregates do not expose the underlying private source inventory.
 
 Publication CSVs use LF line endings; the private evidence retains the original extraction bytes. Normalization changes no field values.
+
+## Later requirements spot-check
+
+`requirements-spotcheck-261207.json` records a requirements-only check at DocAble revision `25d950e607327d3bf78597b90df6a0f3ac3271d0` (December 7, 2026, 09:53:17 -05:00). The registry and requirements-specific checks are unchanged. Twenty of the 22 active requirements declare verifier references and six declare enforcer references; these populations overlap. The counts describe declarations, not execution, enforcement effectiveness, or semantic adequacy. A new source report is preserved privately with the pinned registry and checks under evidence record FS-01.
+
+The common longitudinal and source-size census remains pinned to December 6. This spot-check does not extend those series or replace their denominators.

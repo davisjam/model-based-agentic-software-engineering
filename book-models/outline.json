@@ -7,7 +7,7 @@
     "derived_ids": 81,
     "missing_topic_sentence": 8,
     "sections_drained": 140,
-    "paragraph_points": 478
+    "paragraph_points": 479
   },
   "chapters": [
     {
@@ -199,7 +199,7 @@
           "section_id": "engineering-the-environment",
           "level": 2,
           "heading_text": "Engineering the Environment",
-          "topic_sentence": "Engineers can externalize those decisions by shaping the environment in which agents work.",
+          "topic_sentence": "Engineering organizations have long maintained knowledge and machinery to support subsequent engineering work.",
           "id_source": "derived",
           "block_index": 6,
           "points": [
@@ -592,12 +592,12 @@
             {
               "slug": "read-the-repertoire-as-available-moves-not-a-taxonomy",
               "text": "What matters is not a representation's graphical shape but the engineering question its entities and relations preserve.",
-              "block_index": 23
+              "block_index": 24
             },
             {
               "slug": "shape-does-not-distinguish-a-model-semantics-do",
               "text": "Shape does not distinguish representations, semantics do; semantic commitment decides how much of that meaning is declared rather than understood.",
-              "block_index": 24
+              "block_index": 25
             }
           ]
         },
@@ -607,7 +607,7 @@
           "heading_text": "Semantic Commitment and Analysis",
           "topic_sentence": null,
           "id_source": "derived",
-          "block_index": 34,
+          "block_index": 35,
           "points": []
         },
         {
@@ -616,52 +616,52 @@
           "heading_text": "Semantic Commitment",
           "topic_sentence": "Engineering models range from whiteboard sketches to specifications written in a programming language.",
           "id_source": "derived",
-          "block_index": 36,
+          "block_index": 37,
           "points": [
             {
               "slug": "a-model-can-preserve-distinctions-without-defining-them",
               "text": "A representation can preserve the right distinctions while its interpreters supply most of its meaning.",
-              "block_index": 37
+              "block_index": 38
             },
             {
               "slug": "agents-make-the-semantics-tradeoff-newly-consequential",
               "text": "Explicit semantics preserve meanings that later agents would otherwise have to infer without the shared context of the original team.",
-              "block_index": 38
+              "block_index": 39
             },
             {
               "slug": "semantic-commitment-names-the-second-axis",
               "text": "Semantic commitment: how much meaning the representation itself carries explicitly.",
-              "block_index": 40
+              "block_index": 41
             },
             {
               "slug": "semantic-commitment-is-distinct-from-purposeful-reduction",
               "text": "Purposeful reduction determines which distinctions to preserve; semantic commitment determines how precisely the representation defines them.",
-              "block_index": 41
+              "block_index": 42
             },
             {
               "slug": "semantic-precision-is-not-generative-completeness",
               "text": "Semantic precision and generative completeness are different properties.",
-              "block_index": 46
+              "block_index": 47
             },
             {
               "slug": "stronger-semantics-buy-capabilities-and-create-obligations",
               "text": "Stronger semantics buy capabilities and create obligations; they are not inherently better.",
-              "block_index": 47
+              "block_index": 48
             },
             {
               "slug": "the-spectrum-in-concrete-artifacts",
               "text": "Concrete artifacts illustrate the range; the rows are examples, not maturity levels.",
-              "block_index": 48
+              "block_index": 49
             },
             {
               "slug": "the-columns-are-not-one-progression",
               "text": "Stronger commitment aids mechanical interpretation; it moves interpretation burden rather than removing it.",
-              "block_index": 49
+              "block_index": 50
             },
             {
               "slug": "state-machine-semantics-make-path-properties-checkable",
               "text": "An explicit transition relation allows a path property to be checked; composing machines also requires a choice of communication semantics.",
-              "block_index": 52
+              "block_index": 53
             }
           ]
         },
@@ -671,22 +671,22 @@
           "heading_text": "Representing and Interacting with Models",
           "topic_sentence": "Models can be maintained in ordinary project files, databases, or specialized modeling environments.",
           "id_source": "derived",
-          "block_index": 56,
+          "block_index": 57,
           "points": [
             {
               "slug": "structured-is-the-word-doing-the-work",
               "text": "Structure — an explicit declared shape a machine can read — is what lets a representation be traversed, checked, and joined.",
-              "block_index": 57
+              "block_index": 58
             },
             {
               "slug": "the-simplest-useful-form-is-a-graph",
               "text": "The simplest useful form of externalized knowledge is a graph of engineering entities and their relations; graph names the structure, not the storage.",
-              "block_index": 58
+              "block_index": 59
             },
             {
               "slug": "capability-comes-in-rungs",
               "text": "Increasing semantic commitment can make additional capabilities possible — not a required sequence or maturity model.",
-              "block_index": 62
+              "block_index": 63
             }
           ]
         },
@@ -696,17 +696,17 @@
           "heading_text": "From Analysis to Engineering Decisions",
           "topic_sentence": "[ref:question-to-consequence-progression] follows an engineering question from model selection through analysis to a decision.",
           "id_source": "derived",
-          "block_index": 65,
+          "block_index": 66,
           "points": [
             {
               "slug": "validate-the-model-for-its-question",
               "text": "Validation examines whether the model represents the distinctions, assumptions, and behaviors needed for the question.",
-              "block_index": 66
+              "block_index": 67
             },
             {
               "slug": "analysis-produces-evidence-for-an-engineering-decision",
               "text": "A model's semantics determine which analyses can produce evidence for a design decision. Implementation conformance requires separate evidence.",
-              "block_index": 67
+              "block_index": 68
             }
           ]
         }
@@ -1420,12 +1420,12 @@
             {
               "slug": "proof-strength-applies-to-the-proposition-proved-not-to-its-adequacy",
               "text": "Proofs and model checks evaluate stated properties under their assumptions; they do not establish that the chosen properties capture the engineering requirement.",
-              "block_index": 42
+              "block_index": 43
             },
             {
               "slug": "docable-requested-temporal-checking-for-an-obligation-its-models-already-carried",
               "text": "Fix the required behavior before choosing an analysis; independence concerns the source of the obligation and the implementation judged against it.",
-              "block_index": 43
+              "block_index": 44
             }
           ]
         },
@@ -1435,22 +1435,22 @@
           "heading_text": "Connecting Models to Evidence",
           "topic_sentence": "Traceability helps us locate the evidence associated with an obligation.",
           "id_source": "explicit",
-          "block_index": 46,
+          "block_index": 47,
           "points": [
             {
               "slug": "software-engineering-has-a-traceability-heritage-alignment-builds-on",
               "text": "Requirements traceability connects intent, implementation, and evidence to support evaluation and change analysis.",
-              "block_index": 47
+              "block_index": 48
             },
             {
               "slug": "traceability-connects-intent-realization-evidence-without-enforcement",
               "text": "Traceability can relate an obligation, its realization, and its evidence without any mechanism enforcing the obligation — a requirement can trace cleanly to a test whose failure is merely reported, and a permission boundary can enforce firmly without a rich traceability model.",
-              "block_index": 48
+              "block_index": 49
             },
             {
               "slug": "those-requirements-produce-the-two-lessons-agreement-not-correctness-and-placement-follows-semantics",
               "text": "Correspondence evidence is limited by what references and traces establish and by the operations they cover.",
-              "block_index": 50
+              "block_index": 51
             }
           ]
         },
@@ -1460,17 +1460,17 @@
           "heading_text": "DocAble: From Correspondence to Enforcement",
           "topic_sentence": "[ref:3.6-system-knowledge:heading:docable-connecting-engineering-models] described how I developed DocAble’s computation model by examining the computations and dependencies in its different document engines.",
           "id_source": "explicit",
-          "block_index": 54,
+          "block_index": 55,
           "points": [
             {
               "slug": "execution-consumes-the-computation-model-so-it-governs-composition",
               "text": "DocAble's execution machinery consumes a computation model, while an analytical view supports separate analysis and checks; the representation's governing role follows from its consumers.",
-              "block_index": 55
+              "block_index": 56
             },
             {
               "slug": "the-chapter-supplied-both-requirements-next-question-is-what-the-mechanism-does",
               "text": "Independent obligations and adequate evidence prepare the reader to choose enforcement mechanisms.",
-              "block_index": 63
+              "block_index": 64
             }
           ]
         }
@@ -2570,6 +2570,11 @@
               "slug": "commodity-intelligence-changes-the-tradeoff",
               "text": "Engineers can preserve selected consequential judgments while leaving agents substantial implementation freedom.",
               "block_index": 30
+            },
+            {
+              "slug": "engineering-applies-to-product-and-factory",
+              "text": "Requirements, specification, architecture, design, realization, verification, validation, and traceability apply to both the product and the factory that changes it.",
+              "block_index": 32
             }
           ]
         },
@@ -2579,17 +2584,17 @@
           "heading_text": "Comparing Software Factories",
           "topic_sentence": "If we are to adopt the metaphor of a software factory, we must consider how such factories might be organized.",
           "id_source": "derived",
-          "block_index": 32,
+          "block_index": 35,
           "points": [
             {
               "slug": "four-questions-orient-a-walkthrough",
               "text": "Four questions guide comparison: what the factory produces, what people do, how production is organized, and which product tolerances must be satisfied.",
-              "block_index": 33
+              "block_index": 36
             },
             {
               "slug": "the-four-questions-are-broader-than-mage",
               "text": "A longitudinal case explains development and mechanisms, while public industrial accounts expose variation in the allocation of work, authority, and control.",
-              "block_index": 39
+              "block_index": 42
             }
           ]
         }
@@ -4122,57 +4127,57 @@
             {
               "slug": "where-displaced-effort-settles-depends-on-what-becomes-cheaper",
               "text": "Where displaced effort settles depends on which parts of the production system become cheaper and more reliable, and the theory of Chapter 6 names the quantities those improvements act on.",
-              "block_index": 33
+              "block_index": 34
             },
             {
               "slug": "four-trajectories-are-the-independent-variables-behind-the-uncertainty",
               "text": "Technological progress can move those terms independently: reasoners, representation machinery, realization machinery, and governance machinery can each improve at their own rate, and they are the independent variables that prevent a single confident forecast.",
-              "block_index": 35
+              "block_index": 36
             },
             {
               "slug": "better-reasoners-move-effort-toward-choosing-distinctions-not-away-from-encoding-them",
               "text": "Better reasoners leave more legitimate freedom unresolved; even perfect realization does not establish that the encoding captures the right obligations, so capability does not retire engineering responsibility.",
-              "block_index": 39
+              "block_index": 40
             },
             {
               "slug": "cheap-representation-machinery-makes-externalizing-consequential-knowledge-economical",
               "text": "If explicit representations become cheap to construct, maintain, and reconcile, engineers can profitably externalize more consequential knowledge — choosing, creating, maintaining, and connecting the representations through which humans and machines reason about the system.",
-              "block_index": 40
+              "block_index": 41
             },
             {
               "slug": "representation-engineering-broader-than-context-engineering",
               "text": "Retrieval selects information for a reasoner; representation engineering chooses the form in which the engineering question is expressed. The distinction concerns access and representation, which can be combined.",
-              "block_index": 41
+              "block_index": 42
             },
             {
               "slug": "cheap-reliable-realization-moves-effort-upstream",
               "text": "If realization from a sufficiently complete representation becomes cheap and reliable, engineering effort moves further upstream, toward specifying and validating what should be realized rather than supervising how it is implemented.",
-              "block_index": 42
+              "block_index": 43
             },
             {
               "slug": "cabot-is-one-plausible-equilibrium-not-the-prediction",
               "text": "Model-driven engineering is one plausible destination, reached when representation and realization machinery improve together; MAGE includes that equilibrium without predicting it, and the opposite combination would make separately maintained models less attractive.",
-              "block_index": 43
+              "block_index": 44
             },
             {
               "slug": "cheap-controls-let-engineering-tolerate-freedom-without-granting-it-authority",
               "text": "If strong controls become cheap, engineers can tolerate more freedom in realization without granting that freedom equal authority over consequences; effort then moves toward choosing which obligations deserve enforcement, placing the controls, and judging the residual risk.",
-              "block_index": 44
+              "block_index": 45
             },
             {
               "slug": "combinations-land-differently-for-different-properties-of-one-system",
               "text": "Real environments combine the trajectories, often differently for different properties of the same system, so the unit of analysis is usually the engineering question or obligation rather than the development methodology.",
-              "block_index": 49
+              "block_index": 50
             },
             {
               "slug": "more-modeling-need-not-mean-more-permanently-maintained-models",
               "text": "More modeling need not mean more permanently maintained models: construction cost can be repaid through repeated reuse or one consequential answer; cheap machine reasoning expands the one-off questions for which a purposeful reduction pays.",
-              "block_index": 52
+              "block_index": 53
             },
             {
               "slug": "recurring-judgment-becomes-engineering-capital-under-any-trajectory",
               "text": "Recurring judgment remains an opportunity for governance conversion; conversion and ratcheteering let later work inherit it while keeping the resulting structure open to correction.",
-              "block_index": 54
+              "block_index": 55
             }
           ]
         },
@@ -4182,17 +4187,17 @@
           "heading_text": "Engineering the Production System",
           "topic_sentence": "Chapter 6 distinguished two places engineering attention can go as realization becomes abundant.",
           "id_source": "derived",
-          "block_index": 56,
+          "block_index": 57,
           "points": [
             {
               "slug": "two-places-engineering-attention-can-go",
               "text": "Chapter 5 distinguished two places engineering attention can go as realization becomes abundant: operating agentic machinery, and engineering the production system around it so selected knowledge, evidence, and controls persist across acts of realization.",
-              "block_index": 57
+              "block_index": 58
             },
             {
               "slug": "not-a-new-lifecycle-phase-but-a-new-means-of-exercising-it",
               "text": "This is not a new lifecycle phase: requirements, design, validation, operation, and maintenance remain, but engineers increasingly exercise those responsibilities through the production system in which agents work.",
-              "block_index": 64
+              "block_index": 65
             }
           ]
         }
@@ -4222,24 +4227,24 @@
           "section_id": "why-software-often-modeled-differently",
           "level": 2,
           "heading_text": "Why Software Often Modeled Differently",
-          "topic_sentence": "Software engineering did not reject models in favor of iteration.",
+          "topic_sentence": "**Software realization was extraordinarily cheap; detailed design and implementation labor were not.** Once source code existed, another compilation, execution, or copy of the program could usually be produced at negligible marginal cost.",
           "id_source": "derived",
           "block_index": 9,
           "points": [
             {
               "slug": "code-carried-representation-and-realization-at-once",
               "text": "Software design and implementation have historically been tightly coupled: the artifact handed to the compiler is itself the product of an iterative design process, so code served as realization, executable specification, and the primary surface for further reasoning.",
-              "block_index": 13
+              "block_index": 11
             },
             {
               "slug": "commodity-intelligence-moves-the-price-ratio",
               "text": "Commodity intelligence lowers the labor of realizing software and parts of the labor of deriving, updating, reconciling, and checking additional representations, so implementation and live modeling become cheaper together and model-mediated software engineering reaches surfaces the synchronization tax once excluded.",
-              "block_index": 17
+              "block_index": 15
             },
             {
               "slug": "the-separation-is-not-absolute",
               "text": "Deployed software determines realized behavior; models can express intent, constrain implementation, or supply executable abstractions without displacing implementation as an engineering artifact.",
-              "block_index": 19
+              "block_index": 17
             }
           ]
         },
@@ -4249,7 +4254,7 @@
           "heading_text": "Model-Based Engineering at Smaller Scales",
           "topic_sentence": "Model-based engineering has long required investment in modeling languages, editors, analyses, simulation, transformations, and verification tools.",
           "id_source": "derived",
-          "block_index": 21,
+          "block_index": 19,
           "points": []
         },
         {
@@ -4258,12 +4263,12 @@
           "heading_text": "Model-First Engineering as One Point in the Methodological Spectrum",
           "topic_sentence": "If engineers can economically introduce modeling machinery for individual engineering problems, when should they construct the models themselves?",
           "id_source": "derived",
-          "block_index": 24,
+          "block_index": 22,
           "points": [
             {
               "slug": "mage-includes-model-first-organization-without-privileging-it",
               "text": "Degrees of Freedom and Tolerance help engineers decide which choices to settle through models and which to leave to realization; the balance depends on the engineering question and the costs and benefits of available representations.",
-              "block_index": 30
+              "block_index": 28
             }
           ]
         }
@@ -4369,13 +4374,13 @@
           "section_id": "competence-authority-and-the-judgment-frontier",
           "level": 2,
           "heading_text": "Competence, Authority, and the Judgment Frontier",
-          "topic_sentence": "As agents acquire more of the engineering repertoire, the competence required of the engineer changes.",
+          "topic_sentence": "Chapter 1 distinguished engineering judgment from the authority to act on it.",
           "id_source": "derived",
           "block_index": 4,
           "points": [
             {
               "slug": "agent-carries-repertoire-engineer-judges-application",
-              "text": "An agent can carry the method's repertoire; the engineer is distinguished by judging where the moves apply.",
+              "text": "Agents can contribute technical judgment; engineers need evaluative competence to exercise authority responsibly.",
               "block_index": 5
             },
             {

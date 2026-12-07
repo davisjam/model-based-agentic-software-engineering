@@ -747,6 +747,10 @@ def _prepare_record(task):
     latex = bold_table_headers(plain_table_bodies(latex, preserve_labels=frozenset({'docable-evaluation-questions', 'theory-perspectives'})))
     from mage_figure_layout import theory_perspectives_columns
     latex = theory_perspectives_columns(latex)
+    latex = layout_selected_table(latex, 'engineering-evaluation-properties',
+                                  (.16, .18, .28, .38), row_gap_bp=3, row_stretch=1.05)
+    latex = layout_selected_table(latex, 'engineering-product-and-factory',
+                                  (.18, .39, .43), row_gap_bp=3, row_stretch=1.05)
     latex = layout_selected_table(latex, 'engineering-questions-and-candidate-models',
                                   (.18, .54, .28), row_gap_bp=3, row_stretch=1.05)
     latex = layout_selected_table(latex, 'phenomena-amplification', (.25, .27, .48),
