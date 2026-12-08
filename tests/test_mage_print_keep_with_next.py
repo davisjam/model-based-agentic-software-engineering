@@ -3,7 +3,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'tools'))
-from mage_latex import apply_print_keep_with_next
+from mage_latex import apply_print_keep_with_next, keep_opening_with_heading
 
 
 class PrintKeepWithNextTests(unittest.TestCase):
@@ -16,6 +16,24 @@ class PrintKeepWithNextTests(unittest.TestCase):
         actual = apply_print_keep_with_next(source)
         self.assertEqual(actual, source.replace('% <!-- print-keep-with-next: 8 -->', r'\Needspace{8\baselineskip}'))
         self.assertEqual(apply_print_keep_with_next(actual), actual)
+
+    def test_float_boundary_preserves_reading_order_and_literal_examples(self):
+        marker = '% <!-- print-flush-floats -->'
+        source = 'Figure.\n\n' + marker + '\n\nNext discussion.\n'
+        self.assertEqual(apply_print_keep_with_next(source),
+                         source.replace(marker, r'\FloatBarrier'))
+        literal = '\\begin{verbatim}\n' + marker + '\n\\end{verbatim}'
+        self.assertEqual(apply_print_keep_with_next(literal), literal)
+
+    def test_opening_reservation_includes_heading_but_later_requests_stay_local(self):
+        heading = r'\section{Engineering}\label{engineering}'
+        gap = '\n\n% Editorial marker\n'
+        request = r'\Needspace{12\baselineskip}'
+        source = heading + gap + request + '\nOpening.\n'
+        self.assertEqual(keep_opening_with_heading(source, heading),
+                         request + '\n' + heading + gap + '\nOpening.\n')
+        later = heading + '\nOpening.\n' + request + '\nLater paragraph.'
+        self.assertEqual(keep_opening_with_heading(later, heading), later)
 
     def test_invalid_space_request_is_rejected(self):
         for value in ['0', '1', '21', '-1', 'eight', '8pt']:

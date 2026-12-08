@@ -106,7 +106,7 @@
           "heading_text": "Engineering Activities",
           "topic_sentence": "What must engineers know and decide to exercise informed control over a product?",
           "id_source": "explicit",
-          "block_index": 7,
+          "block_index": 8,
           "points": []
         },
         {
@@ -115,7 +115,7 @@
           "heading_text": "Organizing Engineering Work",
           "topic_sentence": "How should engineers organize these activities?",
           "id_source": "derived",
-          "block_index": 12,
+          "block_index": 14,
           "points": []
         }
       ],
@@ -131,7 +131,7 @@
           "heading_text": "What Makes a Distinction Consequential?",
           "topic_sentence": "Whether a distinction matters depends on the requirements applicable to the engineering effort.",
           "id_source": "derived",
-          "block_index": 8,
+          "block_index": 9,
           "points": []
         }
       ],

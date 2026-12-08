@@ -599,3 +599,7 @@ Failures report physical page numbers and locations. This checks the assembled
 result, including embedded artwork, rather than trusting source color names.
 `tools/test_pdf_monochrome.py` exercises a colored cover, neutral interiors, and
 negative controls for colored text, vectors, raster images, and annotations.
+
+### Local print flow
+
+Use `% <!-- print-keep-with-next: N -->` in native sources to reserve 2–20 baseline lines for a heading and its opening, a paragraph, or a compact inset. Use `% <!-- print-flush-floats -->` before a new discussion when preceding figures or tables must appear first. These directives remain inert comments in HTML and EPUB; the native PDF projector applies the layout rules without changing the reading or tagging sequence.

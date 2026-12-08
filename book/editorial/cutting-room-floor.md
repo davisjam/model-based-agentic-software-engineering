@@ -44072,3 +44072,11 @@ The three responsibilities described above are the means by which engineers esta
 ## Former post-figure paragraph
 
 These dependencies do not require engineers to finish all requirements before making any design decisions. A prototype can reveal a missing requirement. Detailed design can establish that a proposed architecture is infeasible. A field observation can invalidate an assumption that years of laboratory testing left unchallenged. Each discovery has a destination: the decision whose adequacy the new evidence calls into question~\citep{parnas1986rational}.
+
+## 2026-12-07 — Chapter 1 process-selection wording
+
+Source: `book/latex/sources/part1/1.1-engineering-a-product.tex`, §1.1, revision `450b61af15b22680fd2349fb96ee3de60fcb1912`, line 44.
+
+> The organization of these activities is itself an engineering choice.
+
+Replaced at the author’s request with “Choosing an engineering process therefore requires engineering judgment.” The following explanation remains intact.

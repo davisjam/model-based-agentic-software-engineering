@@ -609,6 +609,7 @@ def apply_print_keep_with_next(text):
     The HTML-comment directive survives native/Markdown projection, is inert on
     the web, and reserves enough line-height space for a lead-in and next block.
     The `page` request reserves one full text page for a reviewed inset.
+    A print-flush-floats marker keeps preceding figures before a new discussion.
     Content stays in the normal reading and tagging sequence.
     """
     def replace(match):
@@ -620,8 +621,20 @@ def apply_print_keep_with_next(text):
         return r'\Needspace{' + str(int(value)) + r'\baselineskip}'
     directive = r'(?m)^% <!-- print-keep-with-next: ([^\n]*?) -->[ \t]*$'
     literal = r'(\\begin\{(?:verbatim|Verbatim|lstlisting|minted)\}.*?\\end\{(?:verbatim|Verbatim|lstlisting|minted)\})'
-    return ''.join(part if i % 2 else re.sub(directive, replace, part)
+    def apply(part):
+        part = re.sub(r'(?m)^% <!-- print-flush-floats -->[ \t]*$',
+                      lambda _: r'\FloatBarrier', part)
+        return re.sub(directive, replace, part)
+    return ''.join(part if i % 2 else apply(part)
                    for i, part in enumerate(re.split(literal, text, flags=re.S)))
+
+
+
+def keep_opening_with_heading(latex, heading):
+    """Apply an opening space reservation to its heading as well as its prose."""
+    pattern = (re.escape(heading) + r'((?:\s|%[^\n]*\n)*?)'
+               r'(\\Needspace\{(?:[0-9]+\\baselineskip|\\textheight)\})')
+    return re.sub(pattern, lambda m: m[2] + '\n' + heading + m[1], latex, count=1)
 
 
 def _prepare_record(task):
@@ -869,6 +882,8 @@ def _prepare_record(task):
         # page, instead of stranding the transition's last lines on a new page.
         heading = r'\Needspace{.65\textheight}' + '\n' + heading
     latex = latex.replace(source_heading, heading, 1)
+    if section_page:
+        latex = keep_opening_with_heading(latex, heading)
     counters = r'\setcounter{chapter}{' + str(record['part'] if isinstance(record['part'], int) else 0) + '}\n'
     counters += r'\renewcommand{\thechapter}{' + (chapter_letter[1] if chapter_letter else r'\arabic{chapter}') + '}\n'
     counters += r'\setcounter{section}{' + str(section_number) + '}\n' + r'\setcounter{subsection}{0}' + '\n'
