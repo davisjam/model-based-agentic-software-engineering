@@ -361,6 +361,7 @@ def _link_glossary_sites(body_html: str, gloss_link_map: "dict[str, tuple[str, s
 # `glossary-auto` is the arg-less generated-glossary directive; the rest take a `:`-delimited argument.
 MARKER_KEYWORDS = (
     "print-keep-with-next",  # local PDF spacing; no web structure
+    "print-flush-floats",  # local PDF float boundary; no web structure
     # Paired local print boundaries consumed by tools/mage_figure_layout.py.
     # Web and EPUB preserve the ordinary prose/figure sequence and omit the markers.
     "print-columns-start", "print-columns-end",

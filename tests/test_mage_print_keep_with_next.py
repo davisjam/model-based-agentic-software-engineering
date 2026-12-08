@@ -25,6 +25,16 @@ class PrintKeepWithNextTests(unittest.TestCase):
         literal = '\\begin{verbatim}\n' + marker + '\n\\end{verbatim}'
         self.assertEqual(apply_print_keep_with_next(literal), literal)
 
+    def test_float_boundary_is_registered_and_inert_in_web(self):
+        from tests.test_native_site_boundaries import lint
+        import build_book
+        self.assertIn('print-flush-floats', lint.RECOGNIZED)
+        self.assertNotIn('print-flush-float', lint.RECOGNIZED)
+        html = build_book.md_to_html('Before.\n\n<!-- print-flush-floats -->\n\nAfter.')
+        self.assertNotIn('print-flush-floats', html)
+        self.assertEqual(html.count('Before.'), 1)
+        self.assertEqual(html.count('After.'), 1)
+
     def test_opening_reservation_includes_heading_but_later_requests_stay_local(self):
         heading = r'\section{Engineering}\label{engineering}'
         gap = '\n\n% Editorial marker\n'
