@@ -6,8 +6,9 @@
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***1.2 Key obligations:** Identify at least two software-relevant obligations. For each, provide:*
 
 - *The source of the obligation*
@@ -20,14 +21,16 @@ Type your answer here.
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***1.3 Ambiguity*** ***(3-4 sentences):** Identify one place where the regulation leaves room for interpretation or engineering judgment, and explain its effect on the project your team may decide to pursue.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 2. Modeling the Regulatory Challenge
 
 *Develop models that make the important parts of the regulatory challenge explicit.*
@@ -51,8 +54,9 @@ Explain what the model helped you understand, and connect the model to an obliga
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 3. Existing-Solution Analysis
 
 *Describe and compare two existing approaches that address (or could be used to address) aspects of this regulation. Look for existing:*
@@ -85,14 +89,16 @@ Type your answer here.
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***3.2 - Solution 2***
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 4. Candidate Problem Statements
 
 *Describe two candidate problems for which software could help satisfy, operationalize, or provide evidence about the regulatory obligations you studied. (3-4 sentences each)*
@@ -101,24 +107,28 @@ Type your answer here.
 
 ***4.1 - Candidate Problem 1***
 
-> **\[Stakeholder\]** must **\[satisfy regulatory obligation / accomplish required outcome\]**, as required by **\[obligation from Section 1\]**.\
-> Today, they **\[describe the current workflow or approach\]**.\
-> However, **\[describe a specific limitation, difficulty, risk, or gap in that approach\]**.\
-> Software could **\[describe what software could improve\]**; success would be observable if **\[measurable or otherwise observable outcome\]**.
+> - **[Stakeholder]** must **[satisfy regulatory obligation / accomplish required outcome]**, as required by **[obligation from Section 1]**.\
+> - Today, they **[describe the current workflow or approach]**.\
+> - However, **[describe a specific limitation, difficulty, risk, or gap in that approach]**.\
+> - Software could **[describe what software could improve]**; success would be observable if **[measurable or otherwise observable outcome]**.
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 ***4.2 - Candidate Problem 2***
 
-> **\[Stakeholder\]** must **\[satisfy regulatory obligation / accomplish required outcome\]**, as required by **\[obligation from Section 1\]**.\
-> Today, they **\[describe the current workflow or approach\]**.\
-> However, **\[describe a specific limitation, difficulty, risk, or gap in that approach\]**.\
-> Software could **\[describe what software could improve\]**; success would be observable if **\[measurable or otherwise observable outcome\]**.
+> - **[Stakeholder]** must **[satisfy regulatory obligation / accomplish required outcome]**, as required by **[obligation from Section 1]**.\
+> - Today, they **[describe the current workflow or approach]**.\
+> - However, **[describe a specific limitation, difficulty, risk, or gap in that approach]**.\
+> - Software could **[describe what software could improve]**; success would be observable if **[measurable or otherwise observable outcome]**.
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 # 5. Concepts for candidate systems
@@ -129,76 +139,88 @@ Type your answer here.
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***Responsibilities and scope (2–3 sentences):** Explain the candidate system’s main responsibilities and the limits of its scope (Explain how it improves the current approach identified in Section 4).*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***Inputs and outputs (1–2 sentences):** Describe what information it receives and what result it produces, using domain language.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***Evaluation (2 sentences):** Give one example use case and its expected observable result. Explain how another team could check that result (Refine/Reuse the observable outcome from section 4).*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***Engineering risk (2–3 sentences):** Identify the main technical uncertainty that could prevent the candidate system from working as intended. Explain its potential effect and one investigation or prototype that could reduce the uncertainty.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***Potential reuse (1–2 sentences):** Identify an existing tool, component, or service that could provide part of the system’s functionality, and explain what you would reuse. If no suitable option has been identified, state that.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***5.2 - Concept 2***
 
 ***Name and purpose (1–2 sentences):** Name the candidate system and identify its intended users. Reference the problem and key obligation (from section 1.2) it addresses.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***Responsibilities and scope (2–3 sentences):** Explain the candidate system’s main responsibilities and the limits of its scope.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***Inputs and outputs (1–2 sentences):** Describe what information it receives and what result it produces, using domain language.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***Evaluation (2 sentences):** Give one example use case and its expected observable result. Explain how another team could check that result.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***Engineering risk (2–3 sentences):** Identify the main technical uncertainty that could prevent the candidate system from working as intended. Explain its potential effect and one investigation or prototype that could reduce the uncertainty.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***Potential reuse (1–2 sentences):** Identify an existing tool, component, or service that could provide part of the system’s functionality, and explain what you would reuse. If no suitable option has been identified, state that.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 6. Pod Findings
 
 *After your team completes Sections 1–5, meet with the other teams in your pod. Record the meeting date and participating team and attendees, then write a 150–200-word summary in two paragraphs. Each pod-team should write its own independent summary.*
@@ -209,26 +231,29 @@ Type your answer here.
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 7. References
 
 *Include 5–8 distinct, relevant sources. Number sources in the order they first appear in your report, and reuse the same number whenever you cite that source again.*
 
 *Place citations immediately after the supported claim. For a regulation, include the specific provision:*
 
-- *General claim: “The tool supports component inventory analysis \[2\].”*
+- *General claim: “The tool supports component inventory analysis [2].”*
 
-- *Regulatory claim: “The obligation includes documenting product components \[1, Annex I, Part II(1)\].”*
+- *Regulatory claim: “The obligation includes documenting product components [1, Annex I, Part II(1)].”*
 
 *Format each reference as follows:*
 
-> ***\[Number\] Author or issuing organization. “Title.” Publication date or version, if available. URL. Accessed: YYYY-MM-DD.***
+> ***[Number] Author or issuing organization. “Title.” Publication date or version, if available. URL. Accessed: YYYY-MM-DD.***
 
 *Example:*
 
-> *\[1\] European Parliament and Council of the European Union. “Regulation (EU) 2024/2847 (Cyber Resilience Act).” October 23, 2024.* *[https://eur-lex.europa.eu/eli/reg/2024/2847/oj](https://eur-lex.europa.eu/eli/reg/2024/2847/oj). Accessed: 2026-09-08.*
+> *[1] European Parliament and Council of the European Union. “Regulation (EU) 2024/2847 (Cyber Resilience Act).” October 23, 2024.* *[https://eur-lex.europa.eu/eli/reg/2024/2847/oj](https://eur-lex.europa.eu/eli/reg/2024/2847/oj). Accessed: 2026-09-08.*
 
 ```
 Type your answer here.
+ 
+ 
 ```

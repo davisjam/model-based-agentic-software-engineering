@@ -82,13 +82,13 @@ For example, A’s tester setup is https://team-a.example.edu/tester/test/setup,
 
 Yongjae, a student from Team A, uses Team A's tester to test Team B's system:
 
-1\. Yongjae calls A’s tester setup with B’s system base URL in target_url.
+1. Yongjae calls A’s tester setup with B’s system base URL in target_url.
 
-2\. A’s tester generates a unique session ID and sends it with starting data to B’s system setup. B prepares resources and returns the same ID when ready. A returns that ID only after preparation succeeds. If setup fails, A returns the failure to Yongjae and no tests begin.
+2. A’s tester generates a unique session ID and sends it with starting data to B’s system setup. B prepares resources and returns the same ID when ready. A returns that ID only after preparation succeeds. If setup fails, A returns the failure to Yongjae and no tests begin.
 
-3\. Yongjae calls A’s tester run. A executes its test sequence in its own code, calls B’s regular project API, compares responses with expectations, and records the outcomes. After the project calls finish, it reads B’s system report for code coverage and returns one suite report with results and coverage.
+3. Yongjae calls A’s tester run. A executes its test sequence in its own code, calls B’s regular project API, compares responses with expectations, and records the outcomes. After the project calls finish, it reads B’s system report for code coverage and returns one suite report with results and coverage.
 
-4\. If the tester run response is lost or the tester aborts, retrieve its stored report using tester report with the session ID. This lookup does not start or repeat tests.
+4. If the tester run response is lost or the tester aborts, retrieve its stored report using tester report with the session ID. This lookup does not start or repeat tests.
 
 # Required calls
 
@@ -270,13 +270,13 @@ These are example addresses, not working services. Provide reachable HTTP(S) bas
 
 We will:
 
-1\. Select a tester and a target system from the same pod in the registry, including the team's own system.
+1. Select a tester and a target system from the same pod in the registry, including the team's own system.
 
-2\. Call tester setup with the target system’s base URL. Wait for 201 and the returned session ID within the registered setup limit. If setup fails, inspect the message and source.
+2. Call tester setup with the target system’s base URL. Wait for 201 and the returned session ID within the registered setup limit. If setup fails, inspect the message and source.
 
-3\. Call tester run with returned session ID and inspect the report in its response. If the response is lost or run returns 500, retrieve the stored tester report.
+3. Call tester run with returned session ID and inspect the report in its response. If the response is lost or run returns 500, retrieve the stored tester report.
 
-4\. Inspect outcomes, coverage, and failure sources. For independent tests, staff supply a unique ID to system setup, call the project endpoints defined by the pod, and compare their responses with the pod specification. Read system report for code coverage.
+4. Inspect outcomes, coverage, and failure sources. For independent tests, staff supply a unique ID to system setup, call the project endpoints defined by the pod, and compare their responses with the pod specification. Read system report for code coverage.
 
 To test another team or repeat a suite, create a new tester session with the selected target_url.
 

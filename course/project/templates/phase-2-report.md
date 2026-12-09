@@ -1,12 +1,12 @@
 # Phase 2 Report Template
 
-Team identifier: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Pod identifier: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-Assigned regulation: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-System name: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
-
-Team GitHub repository: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+```
+Team identifier: 
+Pod identifier: 
+Assigned regulation: 
+System name: 
+Team GitHub repository: 
+```
 
 **Citations and references:** Cite sources throughout your report, immediately after the claims they support. Number sources in the order they first appear, and reuse the same number whenever you cite the same source again. For regulatory claims or references to a specific part of a source, identify the relevant section or provision. Provide the full reference entries in Section 10. (See section 10 for examples.)
 
@@ -20,27 +20,32 @@ Team GitHub repository: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ***1.1 Selected problem (3-4 sentences):** Identify the users, the task they need to accomplish, and the limitation in the current approaches. Explain how software could improve the outcome and connect the problem to specific regulatory obligations. Cite the relevant provisions.*
 
-> *\[Stakeholder\] needs to \[required outcome\], because \[regulatory connection\].*
-> *Today, \[current approach and limitation\]. Our common system will \[improvement\], with success observable through \[result\].*
+> - *[Stakeholder] needs to [required outcome], because [regulatory connection].*
+> - *Today, [current approach and limitation]. Our common system will [improvement], with success observable through [result].*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 ***1.2 Selection rationale (3-5 sentences):** Name the Phase 1 alternatives considered and explain why the pod selected or combined these ideas. Explain why the problem involves meaningful engineering work, fits the semester, and permits independent implementations whose outputs can be compared.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***1.3 Pod agreement:** Record the meeting date, participating teams and representatives, and the agreed specification version or date. State any remaining disagreement that affects the common scope or testing behavior and how the pod will resolve it. If no disagreement remains, state that.*
 
-> *Meeting date: \[date\] Participating teams and representatives: \[names\]*
-> *Shared specification version/date: \[version\]*
-> *Remaining issue and resolution plan: \[issue/plan, or none\]*
+> - *Meeting date: [date] Participating teams and representatives: [names]*
+> - *Shared specification version/date: [version]*
+> - *Remaining issue and resolution plan: [issue/plan, or none]*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 # 2. Common Scope and Cost Estimate
@@ -54,20 +59,23 @@ Type your answer here.
 
 ***2.2 Included and excluded scope (3-5 bullets each):** State the capabilities every team will implement and the capabilities explicitly **excluded**. Identify limits on supported data, users, formats, or operating conditions where they constrain the project. Reference the regulatory obligations the included capabilities support.*
 
-> *Included: \[capabilities and limits; supported regulatory obligations\]*
-> *Excluded: \[capabilities outside the common scope\]*
-> *Operating assumptions: \[data availability, external services, or environment\]*
+> - *Included: [capabilities and limits; supported regulatory obligations]*
+> - *Excluded: [capabilities outside the common scope]*
+> - *Operating assumptions: [data availability, external services, or environment]*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 ***2.3 Cost and feasibility estimate:** Estimate the cost (number of person-hours) for each team to deliver this scope through Phase 6. Break the estimate into major work areas; include design, implementation, integration, validation, and deployment. State the available GenAI tools or licenses, expected use, and how they affect the estimate. Use ranges where uncertain; explain differences between teams.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 3. Common Specification
 
 ***Shared work - complete with your pod.***
@@ -76,18 +84,20 @@ Type your answer here.
 
 *Be careful about scope. If there are only a few requirements, you are likely missing important capability. If your list is too long, each requirement may be too narrowly written, or your spec may be too ambitious for a semester project. Cover the main successful behavior, invalid inputs and failures, important data or state, and applicable security, regulatory, and quality requirements. State measurable limits where needed. Identify categories that do not apply and explain why. Interface details may be defined once in Section 5 and referenced here.*
 
-***Wording:** Choose a pattern that fits. The examples below are optional. (Eg. For state-dependent behavior, use “While \[state\], the system shall \[response\].”) See the EARS resource for other patterns: [https://alistairmavin.com/ears/](https://alistairmavin.com/ears/)*
+***Wording:** Choose a pattern that fits. The examples below are optional. (Eg. For state-dependent behavior, use “While [state], the system shall [response].”) See the EARS resource for other patterns: [https://alistairmavin.com/ears/](https://alistairmavin.com/ears/)*
 
-> *REQ-01 - \[short name\]*
-> *When \[condition/input\], the system shall \[observable behavior or constraint\].*
-> *Source or rationale: \[regulatory provision or stakeholder need\]*
-> *REQ-02 - \[short name\]*
-> *When \[condition/input\], the system shall \[observable behavior or constraint\].*
-> *Source or rationale: \[regulatory provision or stakeholder need\]*
-> *...*
+> - *REQ-01 - [short name]*
+> - *When [condition/input], the system shall [observable behavior or constraint].*
+> - *Source or rationale: [regulatory provision or stakeholder need]*
+> - *REQ-02 - [short name]*
+> - *When [condition/input], the system shall [observable behavior or constraint].*
+> - *Source or rationale: [regulatory provision or stakeholder need]*
+> - *...*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 ***3.2 Behavioral and information models:** Provide models precise enough to guide independent implementations. Show the main behavior, important data or state, and relevant failure paths. Suitable models include workflows, state machines, schemas, invariants, or structured examples. Use the views your system needs; do not reproduce the same information in multiple forms. Beside each model, list the requirement identifiers from Section 3.1 that it helps describe or clarify.*
@@ -99,8 +109,9 @@ Type your answer here.
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 4. Acceptance Criteria
 
 ***Shared work - complete with your pod.***
@@ -109,29 +120,33 @@ Type your answer here.
 
 *For each criterion, specify the setup or input, action or check, expected result, and method of evaluation. Include relevant failure or boundary cases. Quantify thresholds and tolerances when they affect acceptance. Identify which checks can run automatically and which require inspection, analysis, or human judgment.*
 
-> *AC-01 \| Requirement(s): \[REQ-...\]*
-> *Setup/input: \[starting state and test data\]*
-> *Action or check: \[what the evaluator does\]*
-> *Pass/fail rule: \[expected observable result or threshold\]*
-> *Method and evidence: \[automated test, analysis, inspection, etc.; resulting artifact\]*
-> *\[Repeat until every consequential requirement is covered. Use AC-02, AC-03, and so on.\]*
+> - *AC-01 | Requirement(s): [REQ-...]*
+> - *Setup/input: [starting state and test data]*
+> - *Action or check: [what the evaluator does]*
+> - *Pass/fail rule: [expected observable result or threshold]*
+> - *Method and evidence: [automated test, analysis, inspection, etc.; resulting artifact]*
+> - *[Repeat until every consequential requirement is covered. Use AC-02, AC-03, and so on.]*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 ***4.2 Test data and expected outputs (3-4 sentences):** Explain where representative valid, invalid, and boundary-case data will come from and how the pod will establish trustworthy expected outputs. Explain how the evaluation will remain repeatable if external services, changing datasets, or nondeterministic AI behavior are involved.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***4.3 Independent evaluation (2-3 sentences):** Explain which criteria another team can evaluate through the common web service interface (which we will define in section 5) without knowing your internal design. For criteria requiring other forms of evidence, identify the artifact and how it will be checked. A credible evaluation plan is required here; completed tests and results are not yet required.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 5. Cross-Team Testing Interface
 
 ***Shared work - complete with your pod.***
@@ -140,16 +155,18 @@ Type your answer here.
 
 ***5.1 Interface contract:** Provide an OpenAPI document or an equivalent structured HTTP specification covering every operation needed for cross-team testing. For each operation, state its purpose and related requirement identifiers, HTTP method and path, request format, successful response, and error responses with status codes. Define relevant state changes and behavior needed to interpret results.*
 
-> *Contract filename or attachment: \[name and version\]*
-> *Operation: \[purpose\] \| Requirement(s): \[REQ-...\]*
-> *Method and path: \[HTTP method /path\]*
-> *Request: \[headers, parameters/body, and schema reference\]*
-> *Success: \[status code, response schema, and observable state changes\]*
-> *Errors: \[condition, status code, and response schema\]*
-> *\[Repeat for all required operations, or supply equivalent detail in the attached contract.\]*
+> - *Contract filename or attachment: [name and version]*
+> - *Operation: [purpose] | Requirement(s): [REQ-...]*
+> - *Method and path: [HTTP method /path]*
+> - *Request: [headers, parameters/body, and schema reference]*
+> - *Success: [status code, response schema, and observable state changes]*
+> - *Errors: [condition, status code, and response schema]*
+> - *[Repeat for all required operations, or supply equivalent detail in the attached contract.]*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 ***5.2 Data schemas and examples:** Define the fields, types, required/optional status, and allowed values or constraints for the inputs and outputs. Specify units and formats where relevant. Include at least one valid request/response example for each core operation and one invalid-input example with its expected error. Cross-reference definitions in the contract rather than duplicating them.*
@@ -161,8 +178,9 @@ Type your answer here.
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 6. Milestones for Phases 3-5
 
 ***Shared work - complete with your pod.***
@@ -171,46 +189,53 @@ Type your answer here.
 
 ***6.1 Phase 3:** Complete each field with a short statement.*
 
-> *Capability and requirement(s): \[what will work\]*
-> *Artifacts: \[implementation, models, interface, documentation, etc.\]*
-> *Risk or uncertainty addressed: \[mitigation explanation\]*
-> *Completion demonstration: \[observable result and AC identifiers\]*
-> *Automated validation: \[baseline checks and relevant regression tests\]*
+> - *Capability and requirement(s): [what will work]*
+> - *Artifacts: [implementation, models, interface, documentation, etc.]*
+> - *Risk or uncertainty addressed: [mitigation explanation]*
+> - *Completion demonstration: [observable result and AC identifiers]*
+> - *Automated validation: [baseline checks and relevant regression tests]*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 ***6.2 Phase 4:** Complete each field with a short statement.*
 
-> *Capability and requirement(s): \[what will work\]*
-> *Artifacts: \[implementation, models, interface, documentation, etc.\]*
-> *Risk or uncertainty addressed: \[issue\]*
-> *Completion demonstration: \[observable result and AC identifiers\]*
-> *Automated validation: \[new checks and relevant regression tests\]*
+> - *Capability and requirement(s): [what will work]*
+> - *Artifacts: [implementation, models, interface, documentation, etc.]*
+> - *Risk or uncertainty addressed: [issue]*
+> - *Completion demonstration: [observable result and AC identifiers]*
+> - *Automated validation: [new checks and relevant regression tests]*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 ***6.3 Phase 5:** Complete each field with a short statement.*
 
-> *Capability and requirement(s): \[what will work\]*
-> *Artifacts: \[implementation, models, interface, documentation, etc.\]*
-> *Risk or uncertainty addressed: \[issue\]*
-> *Completion demonstration: \[observable result and AC identifiers\]*
-> *Automated validation: \[new checks and relevant regression tests\]*
+> - *Capability and requirement(s): [what will work]*
+> - *Artifacts: [implementation, models, interface, documentation, etc.]*
+> - *Risk or uncertainty addressed: [issue]*
+> - *Completion demonstration: [observable result and AC identifiers]*
+> - *Automated validation: [new checks and relevant regression tests]*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 ***6.4 Sequencing rationale (4-5 sentences):** Explain why this order is feasible and how early milestones reduce risks or establish dependencies for later work. Identify any scope reduction the pod would make if progress falls behind.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # Within Your Team
 
 *Describe your team’s current thinking, explain why the approaches you are considering seem promising, and identify what remains uncertain. Final architecture, technology selections, and detailed implementation plans are not expected at this stage. Where you have not reached a decision, explain what you need to investigate. As you and your team work through these sections, you may need to update the pod / shared decisions above.*
@@ -226,25 +251,29 @@ Type your answer here.
 
 ***7.2 Design decisions (two decisions, 3-4 sentences each):** For each consequential design decision, state your choice, an alternative considered, and the tradeoff that led to your choice. Reference the requirement or quality attribute affected. Your initial design may evolve as you learn.*
 
-> *Decision 1: \[choice, alternative, and rationale\]*
-> *Decision 2: \[choice, alternative, and rationale\]*
+> - *Decision 1: [choice, alternative, and rationale]*
+> - *Decision 2: [choice, alternative, and rationale]*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 ***7.3 Operation and observability (3-5 sentences):** Explain how your team plans to deploy and run the web service, manage persistent data and required secrets/access, and detect failures. Identify the logs, metrics, or other signals needed to diagnose incorrect behavior. If the system stores no persistent data, state that.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***7.4 Validation strategy (3-4 sentences):** Describe a small prototype, experiment, or test your team could try first to validate its components and integrated system against Section 4. Identify the static checks, dynamic tests, or other analyses appropriate to the design and when they will run. Explain how failures will be investigated and regressions prevented.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 8. Build Buy and Reuse
 
 ***Individual team work - complete within your team.***
@@ -257,14 +286,16 @@ Type your answer here.
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 ***8.2 GenAI use (3-4 sentences):** State how your team expects to use GenAI during engineering and whether AI is part of the running system. Identify available tools/licenses, work delegated, and how outputs will be checked. Describe any effect on data handling, cost, or reliability. If you do not plan to use GenAI for a category, state that.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 9. Major Risks and Investigation Plan
 
 ***Individual team work - complete within your team.***
@@ -273,52 +304,59 @@ Type your answer here.
 
 ***9.1 Priority risks:** Describe two major risks, ordered by priority. For each, state the uncertainty , the effect if your team’s assumptions are wrong, and a concrete investigation proposal. Identify who will investigate, when it must be resolved, and the evidence that would support a decision. Link to a milestone in Section 6 and include a fallback if the risk cannot be reduced.*
 
-> *Risk 1: \[uncertainty and priority rationale\]*
-> *Consequence: \[effect on scope, quality, cost, or schedule\]*
-> *Investigation and decision evidence: \[action and result needed\]*
-> *Owner and timing: \[team member; date/milestone\]*
-> *Fallback: \[scope change or alternative\]*
+> - *Risk 1: [uncertainty and priority rationale]*
+> - *Consequence: [effect on scope, quality, cost, or schedule]*
+> - *Investigation and decision evidence: [action and result needed]*
+> - *Owner and timing: [team member; date/milestone]*
+> - *Fallback: [scope change or alternative]*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
-> *Risk 2: \[uncertainty and priority rationale\]*
-> *Consequence: \[effect on scope, quality, cost, or schedule\]*
-> *Investigation and decision evidence: \[action and result needed\]*
-> *Owner and timing: \[team member; date/milestone\]*
-> *Fallback: \[scope change or alternative\]*
+> - *Risk 2: [uncertainty and priority rationale]*
+> - *Consequence: [effect on scope, quality, cost, or schedule]*
+> - *Investigation and decision evidence: [action and result needed]*
+> - *Owner and timing: [team member; date/milestone]*
+> - *Fallback: [scope change or alternative]*
 
 ```
 Type your answer here.
+ 
+ 
 ```
 
 ***9.2 Risks requiring pod agreement (2-3 sentences):** From Section 9.1, identify the risks that could require a change to the shared scope, requirements, acceptance criteria, or interface. Explain what the pod needs to decide and when. If none is currently identified, state that. Keep the common specification consistent when decisions change.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
-
 # 10. References
 
 *Include 5–8 distinct, relevant sources. Number sources in the order they first appear in your report, and reuse the same number whenever you cite that source again.*
 
 *Place citations immediately after the supported claim and identify a section or provision when needed:*
 
-- *Regulatory claim: “The obligation includes documenting product components \[1, Annex I, Part II(1)\].”*
+- *Regulatory claim: “The obligation includes documenting product components [1, Annex I, Part II(1)].”*
 
-- *Interface description: “OpenAPI provides a structured description of an HTTP API \[1\].”*
+- *Interface description: “OpenAPI provides a structured description of an HTTP API [1].”*
 
-- *Protocol behavior: “A 400 response indicates a perceived client error \[2, Section 15.5.1\].”*
+- *Protocol behavior: “A 400 response indicates a perceived client error [2, Section 15.5.1].”*
 
 *Format each reference as follows:*
 
-> ***\[Number\] Author or issuing organization. “Title.” Publication date or version, if available. URL. Accessed: YYYY-MM-DD.***
+> ***[Number] Author or issuing organization. “Title.” Publication date or version, if available. URL. Accessed: YYYY-MM-DD.***
 
 *Example:*
 
-> *\[1\] European Parliament and Council of the European Union. “Regulation (EU) 2024/2847 (Cyber Resilience Act).” October 23, 2024.* *[https://eur-lex.europa.eu/eli/reg/2024/2847/oj](https://eur-lex.europa.eu/eli/reg/2024/2847/oj). Accessed: 2026-09-08.*
+> *[1] European Parliament and Council of the European Union. “Regulation (EU) 2024/2847 (Cyber Resilience Act).” October 23, 2024.* *[https://eur-lex.europa.eu/eli/reg/2024/2847/oj](https://eur-lex.europa.eu/eli/reg/2024/2847/oj). Accessed: 2026-09-08.*
 
 ```
 Type your answer here.
+ 
+ 
 ```
