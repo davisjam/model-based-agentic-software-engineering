@@ -147,6 +147,7 @@ from tests.course import (
     check_course_mage_tokens_resolve,
     check_course_module_schema,
     check_course_nav_titles,
+    check_course_project_templates_are_pure_markdown,
     check_course_reading_citations,
     check_course_rel_targets_resolve_all_forms,
     check_course_reveal_not_leaked,
@@ -295,6 +296,12 @@ CHECKS = [
     # reached the published site on 261029-30 with every other gate green. See tests/course.py.
     Check("course: FRONT-MATTER — parses (no unquoted colon-space in a scalar)", 1,
           lambda strict: check_course_front_matter_parses()),
+    # The project report templates are published twice from one source — inlined into the phase page
+    # and served raw for download — so Word-conversion residue is visible to a reader and editable by
+    # none. Three rounds of it reached the page in Dec 2026, each found by the author reading a
+    # screenshot; all three are well-formed Markdown of the wrong shape. See tests/course.py.
+    Check("course: TEMPLATES — pure Markdown, no docx residue, fill-in boxes 3 lines", 1,
+          lambda strict: check_course_project_templates_are_pure_markdown()),
     # The two unit manifests (`labs:`, `exercises:`) render one declaration into a section heading, a nav
     # child, and the prose's inline pointers, with the NUMBER derived from the entry's position. The hooks
     # that do it run only in CI's teach-site mkdocs step, so an authored number, a repeated slug, or a

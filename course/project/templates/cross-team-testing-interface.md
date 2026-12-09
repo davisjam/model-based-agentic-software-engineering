@@ -20,7 +20,7 @@ Every team builds two things:
 
 Suppose Team A writes a suite containing these two tests:
 
-T-01: Beef patty with cheese → expect cheeseburger.\
+T-01: Beef patty with cheese → expect cheeseburger.
 T-02: Vegetable patty without cheese → expect veggie_burger.
 
 **1. Set up a test session for Team B.**

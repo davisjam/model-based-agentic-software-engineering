@@ -35,8 +35,7 @@ Type your answer here.
 
 *Develop models that make the important parts of the regulatory challenge explicit.*
 
-***2.1 Workflow and boundary models*** ***\**
-Create one or two diagrams showing the main participants, their responsibilities, and the major activities involved in addressing those obligations identified in Section 1.*
+***2.1 Workflow and boundary models:** Create one or two diagrams showing the main participants, their responsibilities, and the major activities involved in addressing those obligations identified in Section 1.*
 
 *Show decision points where a condition changes what happens next. State the condition as a question, label the possible outcomes, and show the action that follows each outcome. Include important exceptions—for example, missing information, a missed deadline, or a review finding that an obligation has not been met.*
 
@@ -49,8 +48,7 @@ Create one or two diagrams showing the main participants, their responsibilities
 | *Upload diagram(s) here:* |
 |---------------------------|
 
-***2.2 Explanation (3–4 sentences)\**
-Explain what the model helped you understand, and connect the model to an obligation or the regulatory challenge. State any important assumptions about how responsibilities are assigned or activities are performed.*
+***2.2 Explanation (3–4 sentences):** Explain what the model helped you understand, and connect the model to an obligation or the regulatory challenge. State any important assumptions about how responsibilities are assigned or activities are performed.*
 
 ```
 Type your answer here.
@@ -107,9 +105,9 @@ Type your answer here.
 
 ***4.1 - Candidate Problem 1***
 
-> - **[Stakeholder]** must **[satisfy regulatory obligation / accomplish required outcome]**, as required by **[obligation from Section 1]**.\
-> - Today, they **[describe the current workflow or approach]**.\
-> - However, **[describe a specific limitation, difficulty, risk, or gap in that approach]**.\
+> - **[Stakeholder]** must **[satisfy regulatory obligation / accomplish required outcome]**, as required by **[obligation from Section 1]**.
+> - Today, they **[describe the current workflow or approach]**.
+> - However, **[describe a specific limitation, difficulty, risk, or gap in that approach]**.
 > - Software could **[describe what software could improve]**; success would be observable if **[measurable or otherwise observable outcome]**.
 
 ```
@@ -120,9 +118,9 @@ Type your answer here.
 
 ***4.2 - Candidate Problem 2***
 
-> - **[Stakeholder]** must **[satisfy regulatory obligation / accomplish required outcome]**, as required by **[obligation from Section 1]**.\
-> - Today, they **[describe the current workflow or approach]**.\
-> - However, **[describe a specific limitation, difficulty, risk, or gap in that approach]**.\
+> - **[Stakeholder]** must **[satisfy regulatory obligation / accomplish required outcome]**, as required by **[obligation from Section 1]**.
+> - Today, they **[describe the current workflow or approach]**.
+> - However, **[describe a specific limitation, difficulty, risk, or gap in that approach]**.
 > - Software could **[describe what software could improve]**; success would be observable if **[measurable or otherwise observable outcome]**.
 
 ```

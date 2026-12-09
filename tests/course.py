@@ -326,6 +326,66 @@ def check_course_front_matter_parses():
     return (FAIL if issues else PASS), issues
 
 
+def check_course_project_templates_are_pure_markdown():
+    """The downloadable project report templates carry no residue from their Word conversion.
+
+    WHY THIS EXISTS. The five templates under `course/project/templates/` were converted from the
+    author's `.docx` originals. They are published two ways from one source — inlined into the phase
+    page through a snippet, and served raw from GitHub for students to download — so residue is
+    visible to a reader in both places and editable in neither.
+
+    Three separate rounds of residue reached the published page in December 2026, and each was found
+    the same expensive way: the author read a rendered screenshot and reported it. Round 1 was HTML
+    tables and pipe-drawn fill-in boxes; round 2 escaped brackets and underscore rules; round 3 an
+    emphasis span split across two lines and a stray `*\\*` that rendered as a literal `**`. Every
+    round passed validate, the full tier1 suite and CI, because none of them is malformed Markdown —
+    they are well-formed Markdown of the wrong shape.
+
+    The fill-in boxes are also pinned at three lines. Python-Markdown strips trailing blank lines
+    inside a fence, so the two blank lines under "Type your answer here." are non-breaking spaces;
+    an editor who "tidies" that whitespace away collapses every box to one line and nothing else
+    would notice."""
+    templates = sorted(glob.glob(os.path.join(ROOT, "course", "project", "templates", "*.md")))
+    if not templates:
+        return FAIL, ["course templates: no templates matched — tree moved"]
+
+    issues: list[str] = []
+    for path in templates:
+        body = open(path, encoding="utf-8").read()
+        lines = body.split("\n")
+        in_fence = False
+        for n, line in enumerate(lines, start=1):
+            if line.startswith("```"):
+                in_fence = not in_fence
+                continue
+            if in_fence:
+                continue
+            if re.search(r"</?(?:table|thead|tbody|tr|td|th|br|p|div|span|u|b|i)\b[^>]*>", line, re.I):
+                issues.append(f"{rel(path)}:{n}: HTML tag — these templates are pure Markdown. "
+                              f"Line: {line.strip()[:70]}")
+            if re.search(r"\\[\[\]_*]", line):
+                issues.append(f"{rel(path)}:{n}: backslash-escaped character left by the docx "
+                              f"conversion. Line: {line.strip()[:70]}")
+            # A trailing backslash is pandoc's hard line break. Python-Markdown has no such syntax
+            # (it wants two trailing spaces), so the backslash renders literally on the page.
+            if line.endswith("\\") and not line.endswith("\\\\"):
+                issues.append(f"{rel(path)}:{n}: trailing backslash — pandoc's hard line break, "
+                              f"which Python-Markdown renders as a literal character. "
+                              f"Line: {line.strip()[:70]}")
+            if re.fullmatch(r"\*\\?\*?|\\\*|_{3,}", line.strip()):
+                issues.append(f"{rel(path)}:{n}: orphan emphasis/rule marker {line.strip()!r} — "
+                              f"renders as literal punctuation on the page")
+
+        # The fill-in boxes are a fixed shape the author chose: a prompt line plus two blank lines,
+        # held open by non-breaking spaces because Markdown discards trailing blank lines in a fence.
+        for box in re.findall(r"```\n(Type your answer here\.\n(?:.*\n)*?)```", body):
+            rows = box.rstrip("\n").split("\n")
+            if len(rows) != 3 or any(r.strip("\u00a0 ") for r in rows[1:]):
+                issues.append(f"{rel(path)}: a fill-in box is {len(rows)} line(s), not the "
+                              f"3 the author specified (prompt + two non-breaking-space lines)")
+    return (FAIL if issues else PASS), issues
+
+
 def check_course_nav_titles():
     """Every lecture module directory must carry a `.pages` file whose nav `title:` is capitalized.
 
