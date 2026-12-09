@@ -36,3 +36,14 @@ Your submission must include the completed collection of engineering artifacts a
     - a description of any known limitations or deviations from the specification.
 
 The submission will constitute the final version of the team's project documentation and engineering artifacts.
+
+## Phase 6 Report Template
+
+[Download the phase 6 report template (Markdown)](https://raw.githubusercontent.com/davisjam/model-based-agentic-software-engineering/main/course/project/templates/phase-6-report.md){ download } — fill it in, or adapt it for your own course.
+
+<details markdown="1">
+<summary>Read the template without downloading it</summary>
+
+--8<-- "course/project/templates/phase-6-report.md"
+
+</details>

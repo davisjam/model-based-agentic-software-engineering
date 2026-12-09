@@ -139,3 +139,14 @@ Each team will submit a Phase 1 report containing:
 7. **References.** Sources used to support your analysis.
 
 Your Phase 1 work should establish what matters and what might be worth building. Phase 2 will turn that understanding into a shared specification and a project that every team in the pod can independently realize and test.
+
+## Phase 1 Report Template
+
+[Download the phase 1 report template (Markdown)](https://raw.githubusercontent.com/davisjam/model-based-agentic-software-engineering/main/course/project/templates/phase-1-report.md){ download } — fill it in, or adapt it for your own course.
+
+<details markdown="1">
+<summary>Read the template without downloading it</summary>
+
+--8<-- "course/project/templates/phase-1-report.md"
+
+</details>

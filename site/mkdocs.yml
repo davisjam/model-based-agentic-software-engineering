@@ -37,6 +37,7 @@ exclude_docs: |
   README.md
   LICENSE
   AGENTS.md
+  project/templates/*
   reading-annotation-style.md
   lectures/act-3-software-in-the-world/archived/*
   interactive/*/tests/*
@@ -109,6 +110,13 @@ hooks:
   - hooks/course_nav_numbering.py  # prepend each lecture unit's ordinal to its nav label, derived from the NN- directory prefix
 
 markdown_extensions:
+  # The project report templates are ONE file each, served two ways: a raw Markdown download from
+  # the repo, and the same bytes inlined into the phase page inside a collapsed <details>. Snippets
+  # is what makes that one file rather than two — an inlined copy maintained by hand drifts from the
+  # downloadable one silently, and the student submitting against the stale copy is the one who pays.
+  - pymdownx.snippets:
+      base_path: [..]
+      check_paths: true
   - admonition
   - attr_list
   - tables

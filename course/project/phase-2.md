@@ -204,3 +204,25 @@ These might include:
 - Dependencies outside your control
 
 For each major risk, identify how you intend to reduce the uncertainty. High-risk assumptions should generally be investigated earlier rather than later.
+
+## Phase 2 Report Template
+
+[Download the phase 2 report template (Markdown)](https://raw.githubusercontent.com/davisjam/model-based-agentic-software-engineering/main/course/project/templates/phase-2-report.md){ download } — fill it in, or adapt it for your own course.
+
+<details markdown="1">
+<summary>Read the template without downloading it</summary>
+
+--8<-- "course/project/templates/phase-2-report.md"
+
+</details>
+
+## Cross-Team Testing Interface
+
+[Download the cross-team testing interface (Markdown)](https://raw.githubusercontent.com/davisjam/model-based-agentic-software-engineering/main/course/project/templates/cross-team-testing-interface.md){ download } — fill it in, or adapt it for your own course.
+
+<details markdown="1">
+<summary>Read the template without downloading it</summary>
+
+--8<-- "course/project/templates/cross-team-testing-interface.md"
+
+</details>

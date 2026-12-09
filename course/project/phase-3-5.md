@@ -55,3 +55,14 @@ Apply the shared delivery template above, delivering the next coherent increment
 *Starts Nov 9, 2026*
 
 Apply the shared delivery template above, delivering your final development increment, including appropriate automated testing and validation.
+
+## Phase 3 Report Template
+
+[Download the phase 3 report template (Markdown)](https://raw.githubusercontent.com/davisjam/model-based-agentic-software-engineering/main/course/project/templates/phase-3-report.md){ download } — fill it in, or adapt it for your own course.
+
+<details markdown="1">
+<summary>Read the template without downloading it</summary>
+
+--8<-- "course/project/templates/phase-3-report.md"
+
+</details>
