@@ -115,7 +115,11 @@ markdown_extensions:
   # is what makes that one file rather than two — an inlined copy maintained by hand drifts from the
   # downloadable one silently, and the student submitting against the stale copy is the one who pays.
   - pymdownx.snippets:
-      base_path: [..]
+      # BOTH entries are load-bearing: snippets resolves base_path against the WORKING DIRECTORY,
+      # not the config file. CI builds from the repo root (`mkdocs -f site/mkdocs.yml`) where `.`
+      # is the root; a local `cd site && mkdocs build` needs `..` to reach the same place. Listing
+      # one alone builds green in whichever directory you happened to test and red in the other.
+      base_path: ['.', '..']
       check_paths: true
   - admonition
   - attr_list
