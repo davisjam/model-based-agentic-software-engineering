@@ -1,6 +1,7 @@
-# Phase 3 Report Template
+# Phase 3–5 Report Template
 
 ```
+Phase (3, 4 or 5): 
 Team identifier: 
 Pod identifier: 
 Assigned regulation: 
@@ -34,7 +35,7 @@ Type your answer here.
  
 ```
 
-***1.2 Comparison with the Phase 2 plan (3-4 sentences):** Compare what you delivered with the Phase 3 milestone in Phase 2, Section 6.1. State which planned items were delivered, and which were not. Instructor-required scope changes are rare — note them with their date if they occurred. A pod may not unilaterally reduce shared scope because one team fell behind; if your pod believes a shared requirement needs to change, both teams must agree and get instructor sign-off before recording it here.*
+***1.2 Comparison with the Phase 2 plan (3-4 sentences):** Compare what you delivered with this phase's milestone in Phase 2, Section 6.1. State which planned items were delivered, and which were not. Instructor-required scope changes are rare — note them with their date if they occurred. A pod may not unilaterally reduce shared scope because one team fell behind; if your pod believes a shared requirement needs to change, both teams must agree and get instructor sign-off before recording it here.*
 
 ```
 Type your answer here.
@@ -189,7 +190,7 @@ Type your answer here.
 
 ***Pod work - coordinate with the other team in your pod; each team writes its own section.***
 
-***6.1 Cross-team test (2-3 sentences + one entry per direction):** Phase 3 makes your service available for cross-team testing. Before submitting, run your full test suite at least once against each podmate's service, and have at least one podmate run their full suite against yours. In Phase 3, the goal is only to confirm that the common interface works and that you get back well-formed reports. You are not expected to have fixed every mismatch yet. Starting Phase 4, this will be factored into grading. Record the results, what happened when something did not work, and report coverage (code, component, and system-model coverage) for each direction.*
+***6.1 Cross-team test (2-3 sentences + one entry per direction):** Each delivery makes your service available for cross-team testing. Before submitting, run your full test suite at least once against each podmate's service, and have at least one podmate run their full suite against yours. In Phase 3, the goal is only to confirm that the common interface works and that you get back well-formed reports. You are not expected to have fixed every mismatch yet. Starting Phase 4, this will be factored into grading. Record the results, what happened when something did not work, and report coverage (code, component, and system-model coverage) for each direction.*
 
 > - *Our tests → [team] service │ Date: […] │ Run/passed: [#/#] │ Main problem and owner: […, or none]*
 > - *[Team] tests → our service │ Date: […] │ Run/passed: [#/#] │ Main problem and owner: […, or none]*
@@ -239,7 +240,7 @@ Type your answer here.
  
 ```
 
-***7.3 Adjustments to next phase milestone (3-4 sentences):** Based on what you learned, state whether the Phase 4 milestone (Phase 2, Section 6.2) still holds. Describe any change to its capability, sequencing or risks, and whether it requires pod agreement. Update your priority risks from Phase 2, Section 9.1: which were reduced, which remain, and any new risk.*
+***7.3 Adjustments to next phase milestone (3-4 sentences):** Based on what you learned, state whether the next phase milestone (Phase 2, Section 6.2 or 6.3) still holds. Describe any change to its capability, sequencing or risks, and whether it requires pod agreement. Update your priority risks from Phase 2, Section 9.1: which were reduced, which remain, and any new risk.*
 
 ```
 Type your answer here.

@@ -56,13 +56,15 @@ Apply the shared delivery template above, delivering the next coherent increment
 
 Apply the shared delivery template above, delivering your final development increment, including appropriate automated testing and validation.
 
-## Phase 3 Report Template
+## Phase 3–5 Report Template
 
-[Download the phase 3 report template (Markdown)](https://raw.githubusercontent.com/davisjam/model-based-agentic-software-engineering/main/course/project/templates/phase-3-report.md){ download } — fill it in, or adapt it for your own course.
+One template serves all three phases, which ask for the same report at different levels of maturity. State which phase you are submitting on the cover sheet.
+
+[Download the Phase 3–5 report template (Markdown)](https://raw.githubusercontent.com/davisjam/model-based-agentic-software-engineering/main/course/project/templates/phase-3-5-report.md){ download } — fill it in, or adapt it for your own course.
 
 <details markdown="1">
 <summary>Read the template without downloading it</summary>
 
---8<-- "course/project/templates/phase-3-report.md"
+--8<-- "course/project/templates/phase-3-5-report.md"
 
 </details>
