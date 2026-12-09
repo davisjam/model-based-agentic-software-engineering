@@ -27,7 +27,7 @@ T-02: Vegetable patty without cheese → expect veggie_burger.
 
 Send Team A’s tester this target address:
 
-> {"target_url": "https://team-b.example.edu/system"}
+{"target_url": "https://team-b.example.edu/system"}
 
 A’s tester creates run-123 (use a unique ID, such as a UUID, for each session) and passes it to B’s system setup. B prepares the target and returns that ID when ready. One session covers one batch (suite): both tests share run-123. Keep the tester’s ID, target URL, and report until the tester instance stops.
 
@@ -37,24 +37,30 @@ Call A’s POST /test/run once with {"session_id":"run-123"}.
 
 In this example, A’s tester sends two separate POST /classify requests to B in order, using run-123 for both:
 
-> {"session_id":"run-123","patty":"beef","cheese":true}\
-> {"session_id":"run-123","patty":"vegetable","cheese":false}
+```
+{"session_id":"run-123","patty":"beef","cheese":true}
+{"session_id":"run-123","patty":"vegetable","cheese":false}
+```
 
 B returns one response to each request, in the same order:
 
-> {"classification":"cheeseburger"}\
-> {"classification":"veggie_burger"}
+```
+{"classification":"cheeseburger"}
+{"classification":"veggie_burger"}
+```
 
 **3. A’s tester returns one report for the whole batch.**
 
 A stores and returns one suite report with both outcomes and coverage. Results excerpt (coverage omitted; see the complete format below):
 
-> {"session_id":"run-123","results":\[\
-> {"test_id":"T-01","outcome":"pass",\
-> "message":"Expected cheeseburger; received cheeseburger."},\
-> {"test_id":"T-02","outcome":"pass",\
-> "message":"Expected veggie_burger; received veggie_burger."}\
-> \]}
+```
+{"session_id":"run-123","results":[
+{"test_id":"T-01","outcome":"pass",
+"message":"Expected cheeseburger; received cheeseburger."},
+{"test_id":"T-02","outcome":"pass",
+"message":"Expected veggie_burger; received veggie_burger."}
+]}
+```
 
 **4. To repeat the batch or test Team C, create a new session with a new ID and the chosen target URL.**
 
@@ -94,77 +100,51 @@ Use JSON request and response bodies for the calls below. A base URL is the depl
 
 Generates a unique session ID, retains it with the target URL, and passes the same ID with starting data to system setup. Waits for the system to be ready. Does not run tests.
 
-> **Request body:** {"target_url":"https://team-b.example.edu/system"}
->
-> **Response**: 201 with {"session_id":"run-123"} after system setup succeeds. If system setup returns an error, return the same status, message, and source. Failed setup does not create a runnable tester session.
+**Request body:** {"target_url":"https://team-b.example.edu/system"}
+**Response**: 201 with {"session_id":"run-123"} after system setup succeeds. If system setup returns an error, return the same status, message, and source. Failed setup does not create a runnable tester session.
 
 **POST /test/run**
 
 Executes its test sequence in tester code through the prepared target’s regular project API. Evaluates responses and collects code coverage from system report. Stores and returns one complete report. Keeps available results if the tester aborts.
 
-> **Request body**: {"session_id":"run-123"}
->
-> **Response:**
+**Request body**: {"session_id":"run-123"}
+**Response:**
 
 - 200 with the complete suite report when the tester finishes, **including failed tests and reported system errors**.
 
 - 500 with a message and source "tester" if the tester aborts. Retrieve its stored report through /test/report.
 
-> **Example response:**
->
-> {
->
-> "session_id": "run-123",
->
-> "target_url": "https://team-b.example.edu/system",
->
-> "results": \[
->
-> {"test_id":"T-01","outcome":"pass",
->
-> "message":"Expected cheeseburger; received cheeseburger."},
->
-> {"test_id":"T-02","outcome":"fail",
->
-> "message":"Expected veggie_burger; received hamburger."}
->
-> \],
->
-> "coverage": {
->
-> "code": {
->
-> "covered": null,
->
-> "total": null,
->
-> "basis": "Source lines; target instrumentation unavailable"
->
-> },
->
-> "component": {
->
-> "covered": 2,
->
-> "total": 3,
->
-> "basis": "Components listed in the pod specification"
->
-> },
->
-> "system": {
->
-> "covered": 3,
->
-> "total": 5,
->
-> "basis": "Acceptance criteria listed in the pod specification"
->
-> }
->
-> }
->
-> }
+**Example response:**
+
+```
+{
+"session_id": "run-123",
+"target_url": "https://team-b.example.edu/system",
+"results": [
+{"test_id":"T-01","outcome":"pass",
+"message":"Expected cheeseburger; received cheeseburger."},
+{"test_id":"T-02","outcome":"fail",
+"message":"Expected veggie_burger; received hamburger."}
+],
+"coverage": {
+"code": {
+"covered": null,
+"total": null,
+"basis": "Source lines; target instrumentation unavailable"
+},
+"component": {
+"covered": 2,
+"total": 3,
+"basis": "Components listed in the pod specification"
+},
+"system": {
+"covered": 3,
+"total": 5,
+"basis": "Acceptance criteria listed in the pod specification"
+}
+}
+}
+```
 
 Include every planned test exactly once. Each result must have a unique, nonempty test_id and a nonempty message.
 
@@ -184,17 +164,14 @@ For **error** results, also include source: tester, system, communication, or un
 
 For example, if a project API request times out and the tester receives no response to evaluate:
 
-> {
->
-> "test_id": "T-03",
->
-> "outcome": "error",
->
-> "source": "communication",
->
-> "message": "The /classify request timed out. No response was available to evaluate."
->
-> }
+```
+{
+"test_id": "T-03",
+"outcome": "error",
+"source": "communication",
+"message": "The /classify request timed out. No response was available to evaluate."
+}
+```
 
 ## **Coverage fields**
 
@@ -218,9 +195,8 @@ Each entry contains covered, total, and a nonempty basis explaining the measure 
 
 Retrieves the stored suite report after a timeout, lost response, or abort. Does not start or repeat tests.
 
-> **Request body:** No body.
->
-> **Response:** 200 with the stored suite report, using the same format as a successful run response; 409 before the suite ends. After an abort, the report includes available results and identifies tests that could not be evaluated or executed.
+**Request body:** No body.
+**Response:** 200 with the stored suite report, using the same format as a successful run response; 409 before the suite ends. After an abort, the report includes available results and identifies tests that could not be evaluated or executed.
 
 # System
 
@@ -230,11 +206,11 @@ The system implements the pod’s project API. The tester owns test order and as
 
 Prepares resources and initial state for the supplied session ID. Returns the same ID when ready. Does not run tests.
 
-> Request body: {"session_id":"run-123","setup":{}}.
->
-> Use the tester’s session ID, or a unique ID supplied by staff for direct testing; setup contains pod-defined starting data. Use {} if none is needed.
->
-> **Response:**
+```
+Request body: {"session_id":"run-123","setup":{}}.
+Use the tester’s session ID, or a unique ID supplied by staff for direct testing; setup contains pod-defined starting data. Use {} if none is needed.
+```
+**Response:**
 
 - 201 with {"session_id":"run-123"} when resources and initial state are ready.
 
@@ -248,19 +224,16 @@ System setup is the prepare-for-test step. It may start resources or initialize 
 
 Returns code coverage measured for this prepared session so far. The tester reads it after its project API calls finish and includes the measurements in the suite report. Does not execute project operations.
 
-> **Request body:** No body.
->
-> **Response:** 200 with the coverage response below; 409 while preparation is still in progress.
->
-> Example response:
->
-> {"session_id":"run-123","coverage":{"code":{
->
-> "covered":null,"total":null,
->
-> "basis":"Source lines; target instrumentation unavailable"
->
-> }}}
+**Request body:** No body.
+**Response:** 200 with the coverage response below; 409 while preparation is still in progress.
+
+```
+Example response:
+{"session_id":"run-123","coverage":{"code":{
+"covered":null,"total":null,
+"basis":"Source lines; target instrumentation unavailable"
+}}}
+```
 
 Include coverage.code using the covered, total, and basis fields defined in the tester section. Measurements cover the project requests made in this session since setup. Reading the report does not change them; later project requests may update them. The tester records test outcomes and computes component and system coverage.
 
@@ -276,7 +249,7 @@ Include coverage.code using the covered, total, and basis fields defined in the 
 
 • **Timing**: Setup waits for preparation. Tester run waits for the suite and returns its report. Register limits for tester setup/run and system setup; tester limits include all target calls. The pod defines project-call time limits and retry rules. After a tester run timeout or lost response, retrieve the tester report; if lookup returns 409, try it again later. Do not resend tester run. Use a new tester session to repeat the suite.
 
-> • **Session state and concurrency:** The pod decides whether sessions may run concurrently and whether tests share state or start from a reset baseline. Teams choose the implementation, but must prevent unintended interference between tests and sessions. For example, systems allowing only one active session at a time may return 409 for conflicting setup requests. Consider resets and cleanup behavior, including what happens after interruptions.
+• **Session state and concurrency:** The pod decides whether sessions may run concurrently and whether tests share state or start from a reset baseline. Teams choose the implementation, but must prevent unintended interference between tests and sessions. For example, systems allowing only one active session at a time may return 409 for conflicting setup requests. Consider resets and cleanup behavior, including what happens after interruptions.
 
 • **Access:** Use test data and approved pod service URLs. If authentication is required, document how graders and podmates obtain access, including the tester's access to the target. Use 401/403 where appropriate; do not put credentials in URLs or the shared spreadsheet.
 
@@ -319,146 +292,78 @@ Use this OpenAPI starter to describe your tester’s three endpoints. Replace th
 
 Your system needs its own API description covering /test/setup, /test/report, and the project endpoints your pod agreed on.
 
-> openapi: 3.1.1
->
-> info:
->
-> title: Team Tester Interface
->
-> version: 0.4.2
->
-> servers:
->
-> \# Replace with the tester base URL.
->
-> \- url: "https://team.example.edu/tester"
->
-> paths:
->
-> /test/setup:
->
-> post:
->
-> summary: Create a session and wait for system setup to succeed
->
-> requestBody:
->
-> required: true
->
-> content:
->
-> application/json:
->
-> \# Request: target_url.
->
-> schema:
->
-> type: object
->
-> required: \[target_url\]
->
-> properties:
->
-> target_url:
->
-> type: string
->
-> format: uri
->
-> responses:
->
-> '201':
->
-> description: System ready; same session ID returned by tester and system
->
-> content:
->
-> application/json:
->
-> schema:
->
-> type: object
->
-> required: \[session_id\]
->
-> properties:
->
-> session_id: {type: string, minLength: 1}
->
-> default:
->
-> description: Setup failed; body contains message and source
->
-> content: {application/json: {schema: {type: object}}}
->
-> /test/run:
->
-> post:
->
-> summary: Run the tester sequence and return the complete report
->
-> requestBody:
->
-> required: true
->
-> content:
->
-> application/json:
->
-> \# Request: session_id.
->
-> schema:
->
-> type: object
->
-> required: \[session_id\]
->
-> properties:
->
-> session_id:
->
-> type: string
->
-> minLength: 1
->
-> responses:
->
-> '200':
->
-> description: Complete tester suite report with results and coverage
->
-> content: {application/json: {schema: {type: object}}}
->
-> /test/report:
->
-> get:
->
-> summary: Retrieve the stored report without running tests
->
-> parameters:
->
-> \- name: session_id
->
-> in: query
->
-> required: true
->
-> schema: {type: string, minLength: 1}
->
-> responses:
->
-> '200':
->
-> description: Stored tester suite report with results and coverage
->
-> content:
->
-> application/json:
->
-> schema: {type: object}
->
-> '409':
->
-> description: Execution has not ended; retry the lookup later
+```
+openapi: 3.1.1
+info:
+title: Team Tester Interface
+version: 0.4.2
+servers:
+# Replace with the tester base URL.
+- url: "https://team.example.edu/tester"
+paths:
+/test/setup:
+post:
+summary: Create a session and wait for system setup to succeed
+requestBody:
+required: true
+content:
+application/json:
+# Request: target_url.
+schema:
+type: object
+required: [target_url]
+properties:
+target_url:
+type: string
+format: uri
+responses:
+'201':
+description: System ready; same session ID returned by tester and system
+content:
+application/json:
+schema:
+type: object
+required: [session_id]
+properties:
+session_id: {type: string, minLength: 1}
+default:
+description: Setup failed; body contains message and source
+content: {application/json: {schema: {type: object}}}
+/test/run:
+post:
+summary: Run the tester sequence and return the complete report
+requestBody:
+required: true
+content:
+application/json:
+# Request: session_id.
+schema:
+type: object
+required: [session_id]
+properties:
+session_id:
+type: string
+minLength: 1
+responses:
+'200':
+description: Complete tester suite report with results and coverage
+content: {application/json: {schema: {type: object}}}
+/test/report:
+get:
+summary: Retrieve the stored report without running tests
+parameters:
+- name: session_id
+in: query
+required: true
+schema: {type: string, minLength: 1}
+responses:
+'200':
+description: Stored tester suite report with results and coverage
+content:
+application/json:
+schema: {type: object}
+'409':
+description: Execution has not ended; retry the lookup later
+```
 
 References: [Phase 2 testing interface](https://davisjam.github.io/model-based-agentic-software-engineering/teach/project/phase-2/#step-5-establish-a-cross-team-testing-interface) · [OpenAPI 3.1.1](https://spec.openapis.org/oas/v3.1.1.html)
