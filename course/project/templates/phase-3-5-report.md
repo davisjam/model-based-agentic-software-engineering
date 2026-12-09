@@ -11,7 +11,11 @@ Team GitHub repository:
 
 **Citations and references:** Cite sources throughout your report, immediately after the claims they support. Number sources in the order they first appear, and reuse the same number whenever you cite the same source again. For regulatory claims or references to a specific part of a source, identify the relevant section or provision. Provide the full reference entries in Section 9 (which also has examples).
 
-*Phase 3 – Initial Delivery delivers the first coherent increment of functionality from the pod's planned scope (Phase 2, Section 6.1). Phase 4 – Intermediate Delivery delivers the next coherent increment. Phase 5 – Mature Delivery delivers your final development increment, including appropriate automated testing and validation. In each phase: implement your increment, integrate it with the existing system, and make it available in the deployed system for cross-team testing within your pod. The expectation is not simply that more code exists; the system should become meaningfully more capable while remaining deployable and testable.*
+- ***Phase 3 – Initial Delivery:** the first coherent increment of functionality from the pod's planned scope (Phase 2, Section 6.1).*
+- ***Phase 4 – Intermediate Delivery:** the next coherent increment.*
+- ***Phase 5 – Mature Delivery:** your final development increment, including appropriate automated testing and validation.*
+
+*In each phase: implement your increment, integrate it with the existing system, and make it available in the deployed system for cross-team testing within your pod. The expectation is not simply that more code exists; the system should become meaningfully more capable while remaining deployable and testable.*
 
 ***Traceability:** Reuse the identifiers from your Phase 2 specification throughout this report: requirements (REQ-01, REQ-02, …), acceptance criteria (AC-01, AC-02, …) and interface operations. Every claim about delivered functionality should name the identifiers it covers. Where you are asked for a URL, path or command, graders will try it.*
 
@@ -289,8 +293,7 @@ Type your answer here.
  
 ```
 
-*\
-Agentic principles: Discuss the extent to which you adhered to the principles of agentic software engineering described in the course, or deviated (honesty please!).*
+*Agentic principles: Discuss the extent to which you adhered to the principles of agentic software engineering described in the course, or deviated (honesty please!).*
 
 > - *Team member 1: …*
 > - *Team member 2: …*
@@ -301,8 +304,6 @@ Type your answer here.
  
  
 ```
-
-*\*
 
 # 9. References
 
