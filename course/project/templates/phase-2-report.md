@@ -23,18 +23,25 @@ Team GitHub repository: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 > *\[Stakeholder\] needs to \[required outcome\], because \[regulatory connection\].*
 > *Today, \[current approach and limitation\]. Our common system will \[improvement\], with success observable through \[result\].*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***1.2 Selection rationale (3-5 sentences):** Name the Phase 1 alternatives considered and explain why the pod selected or combined these ideas. Explain why the problem involves meaningful engineering work, fits the semester, and permits independent implementations whose outputs can be compared.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***1.3 Pod agreement:** Record the meeting date, participating teams and representatives, and the agreed specification version or date. State any remaining disagreement that affects the common scope or testing behavior and how the pod will resolve it. If no disagreement remains, state that.*
 
 > *Meeting date: \[date\] Participating teams and representatives: \[names\]*
 > *Shared specification version/date: \[version\]*
 > *Remaining issue and resolution plan: \[issue/plan, or none\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 2. Common Scope and Cost Estimate
 
@@ -51,11 +58,16 @@ _Type your answer here._
 > *Excluded: \[capabilities outside the common scope\]*
 > *Operating assumptions: \[data availability, external services, or environment\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***2.3 Cost and feasibility estimate:** Estimate the cost (number of person-hours) for each team to deliver this scope through Phase 6. Break the estimate into major work areas; include design, implementation, integration, validation, and deployment. State the available GenAI tools or licenses, expected use, and how they affect the estimate. Use ranges where uncertain; explain differences between teams.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 3. Common Specification
 
 ***Shared work - complete with your pod.***
@@ -74,7 +86,9 @@ _Type your answer here._
 > *Source or rationale: \[regulatory provision or stakeholder need\]*
 > *...*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***3.2 Behavioral and information models:** Provide models precise enough to guide independent implementations. Show the main behavior, important data or state, and relevant failure paths. Suitable models include workflows, state machines, schemas, invariants, or structured examples. Use the views your system needs; do not reproduce the same information in multiple forms. Beside each model, list the requirement identifiers from Section 3.1 that it helps describe or clarify.*
 
@@ -83,7 +97,10 @@ _Type your answer here._
 
 ***3.3 Model explanation (4-5 sentences):** Explain how your models fit together, and clarify any relationships or decisions that may not be so obvious when looking at your models. Additionally, explain any assumptions that, if left open, could cause teams to implement different behavior. (Record significant unresolved questions in Section 9.*)
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 4. Acceptance Criteria
 
 ***Shared work - complete with your pod.***
@@ -99,14 +116,22 @@ _Type your answer here._
 > *Method and evidence: \[automated test, analysis, inspection, etc.; resulting artifact\]*
 > *\[Repeat until every consequential requirement is covered. Use AC-02, AC-03, and so on.\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***4.2 Test data and expected outputs (3-4 sentences):** Explain where representative valid, invalid, and boundary-case data will come from and how the pod will establish trustworthy expected outputs. Explain how the evaluation will remain repeatable if external services, changing datasets, or nondeterministic AI behavior are involved.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***4.3 Independent evaluation (2-3 sentences):** Explain which criteria another team can evaluate through the common web service interface (which we will define in section 5) without knowing your internal design. For criteria requiring other forms of evidence, identify the artifact and how it will be checked. A credible evaluation plan is required here; completed tests and results are not yet required.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 5. Cross-Team Testing Interface
 
 ***Shared work - complete with your pod.***
@@ -123,7 +148,9 @@ _Type your answer here._
 > *Errors: \[condition, status code, and response schema\]*
 > *\[Repeat for all required operations, or supply equivalent detail in the attached contract.\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***5.2 Data schemas and examples:** Define the fields, types, required/optional status, and allowed values or constraints for the inputs and outputs. Specify units and formats where relevant. Include at least one valid request/response example for each core operation and one invalid-input example with its expected error. Cross-reference definitions in the contract rather than duplicating them.*
 
@@ -132,7 +159,10 @@ _Type your answer here._
 
 ***5.3 Repeatable test setup (3-5 sentences):** Explain how tests initialize or reset data, obtain any required authentication, and run against a selected team's base URL. Identify any shared fixtures, external-service assumptions, or ordering constraints. If the service is stateless or needs no authentication/reset, explicitly say so. Keep internal architectures and implementation technologies independent.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 6. Milestones for Phases 3-5
 
 ***Shared work - complete with your pod.***
@@ -147,7 +177,9 @@ _Type your answer here._
 > *Completion demonstration: \[observable result and AC identifiers\]*
 > *Automated validation: \[baseline checks and relevant regression tests\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***6.2 Phase 4:** Complete each field with a short statement.*
 
@@ -157,7 +189,9 @@ _Type your answer here._
 > *Completion demonstration: \[observable result and AC identifiers\]*
 > *Automated validation: \[new checks and relevant regression tests\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***6.3 Phase 5:** Complete each field with a short statement.*
 
@@ -167,11 +201,16 @@ _Type your answer here._
 > *Completion demonstration: \[observable result and AC identifiers\]*
 > *Automated validation: \[new checks and relevant regression tests\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***6.4 Sequencing rationale (4-5 sentences):** Explain why this order is feasible and how early milestones reduce risks or establish dependencies for later work. Identify any scope reduction the pod would make if progress falls behind.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # Within Your Team
 
 *Describe your team’s current thinking, explain why the approaches you are considering seem promising, and identify what remains uncertain. Final architecture, technology selections, and detailed implementation plans are not expected at this stage. Where you have not reached a decision, explain what you need to investigate. As you and your team work through these sections, you may need to update the pod / shared decisions above.*
@@ -190,14 +229,22 @@ _Type your answer here._
 > *Decision 1: \[choice, alternative, and rationale\]*
 > *Decision 2: \[choice, alternative, and rationale\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***7.3 Operation and observability (3-5 sentences):** Explain how your team plans to deploy and run the web service, manage persistent data and required secrets/access, and detect failures. Identify the logs, metrics, or other signals needed to diagnose incorrect behavior. If the system stores no persistent data, state that.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***7.4 Validation strategy (3-4 sentences):** Describe a small prototype, experiment, or test your team could try first to validate its components and integrated system against Section 4. Identify the static checks, dynamic tests, or other analyses appropriate to the design and when they will run. Explain how failures will be investigated and regressions prevented.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 8. Build Buy and Reuse
 
 ***Individual team work - complete within your team.***
@@ -208,10 +255,16 @@ _Type your answer here._
 
 ***8.1 Capability decisions:** For each major capability or dependency, identify the selected approach and candidate tool/service, explain why it fits, and describe the integration work your team must do. Address the cost, licensing, security, reliability, and maintenance implications that matter to the decision. Cite technical documentation or other supporting evidence.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***8.2 GenAI use (3-4 sentences):** State how your team expects to use GenAI during engineering and whether AI is part of the running system. Identify available tools/licenses, work delegated, and how outputs will be checked. Describe any effect on data handling, cost, or reliability. If you do not plan to use GenAI for a category, state that.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 9. Major Risks and Investigation Plan
 
 ***Individual team work - complete within your team.***
@@ -226,7 +279,9 @@ _Type your answer here._
 > *Owner and timing: \[team member; date/milestone\]*
 > *Fallback: \[scope change or alternative\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 > *Risk 2: \[uncertainty and priority rationale\]*
 > *Consequence: \[effect on scope, quality, cost, or schedule\]*
@@ -234,11 +289,16 @@ _Type your answer here._
 > *Owner and timing: \[team member; date/milestone\]*
 > *Fallback: \[scope change or alternative\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***9.2 Risks requiring pod agreement (2-3 sentences):** From Section 9.1, identify the risks that could require a change to the shared scope, requirements, acceptance criteria, or interface. Explain what the pod needs to decide and when. If none is currently identified, state that. Keep the common specification consistent when decisions change.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 10. References
 
 *Include 5–8 distinct, relevant sources. Number sources in the order they first appear in your report, and reuse the same number whenever you cite that source again.*
@@ -259,4 +319,6 @@ _Type your answer here._
 
 > *\[1\] European Parliament and Council of the European Union. “Regulation (EU) 2024/2847 (Cyber Resilience Act).” October 23, 2024.* *[https://eur-lex.europa.eu/eli/reg/2024/2847/oj](https://eur-lex.europa.eu/eli/reg/2024/2847/oj). Accessed: 2026-09-08.*
 
-_Type your answer here._
+```
+Type your answer here.
+```

@@ -28,11 +28,16 @@ Team GitHub repository: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 > *If partial: \[what is still missing\]*
 > *\[Repeat for every requirement worked on in this phase.\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***1.2 Comparison with the Phase 2 plan (3-4 sentences):** Compare what you delivered with the Phase 3 milestone in Phase 2, Section 6.1. State which planned items were delivered, and which were not. Instructor-required scope changes are rare — note them with their date if they occurred. A pod may not unilaterally reduce shared scope because one team fell behind; if your pod believes a shared requirement needs to change, both teams must agree and get instructor sign-off before recording it here.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 2. Deployment and Operation
 
 ***Complete within your team.***
@@ -41,18 +46,25 @@ _Type your answer here._
 
 > *Health or status endpoint: \[full URL\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***2.2 Registry and team documentation:** Confirm that the class registry of deployed services (https://docs.google.com/spreadsheets/d/1bTCN3IdCcOPDYIAh7nG7WKNnv9WaAfbdkWfnnK97HL4/edit?gid=508969597#gid=508969597) and your team's project documentation were updated in this phase. The registry entry must identify the deployed web service and the automated test runner. The team documentation must describe the system as delivered, including relevant models, interfaces, functionality and known limitations.*
 
 > *Registry entry: \[location\] │ Updated on: \[date\]*
 > *Team documentation: \[location\] │ Updated on: \[date\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***2.3 Operational experience supported by Observability evidence (3-5 sentences):** Report how your Phase 2 plan (Section 7.3) played out in practice. Explain how persistent data is stored and reset, how secrets and credentials are managed, and which logs or metrics you use to detect failures. Include one short excerpt (log lines, dashboard screenshot or metric) showing that these signals exist in the deployed system.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 3. Implementation and Interface Conformance
 
 ***Team work - complete within your team.***
@@ -66,7 +78,9 @@ _Type your answer here._
 > *\[Repeat for every operation in the common contract.\]*
 > *Integration: \[components changed and how requests flow through them\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***3.2 Contract changes and pod communication (2-4 sentences):** State whether your pod's common interface contract (Phase 2, Section 5.1) changed during this phase. For each change, give the new version, what changed, why, and when and how the pod agreed to it. If your implementation intentionally deviates from the contract, identify the deviation and the plan to resolve it. If nothing changed, state that explicitly.*
 
@@ -75,7 +89,9 @@ _Type your answer here._
 > *Pod agreement: \[date and channel\]*
 > *Intentional deviations and resolution plan: \[deviation/plan, or none\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 4. Automated Validation
 
@@ -83,7 +99,10 @@ _Type your answer here._
 
 ***4.1 Test runner and execution instructions:** Since you've been given an OpenAPI spec for the common interface contract, you do not need to write instructions for building or running your own test suite. Instead, confirm that your deployed service is reachable and conforms to that spec.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***4.2 Tests for new functionality (one entry per AC + 2-3 sentences):** Map each acceptance criterion addressed in this phase to the automated tests that check it. Include at least one failure-path test for each core operation delivered. Then explain, in 2-3 sentences, how the expected outputs (test oracles) were established and why you trust them.*
 
 > *AC-.. │ Requirement(s): \[REQ-..\]*
@@ -91,19 +110,25 @@ _Type your answer here._
 > *\[Repeat for every AC addressed in this phase.\]*
 > *Oracles: \[how expected outputs were established and why they are trustworthy\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***4.3 Regression and static checks (3-4 sentences):*** *Explain how you prevent regressions in functionality that already existed (e.g., re-running prior automated tests in CI, contract tests across phases).*
 
 > *CI run: \[link\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***4.4 Static checks (2-3 sentences)***: *Identify the static checks you run (linting, type checking, security or dependency scanning, contract validation) and when they run (pre-commit, CI on pull request, before deployment). Link to a recent CI run. If these haven't changed since the last phase, state that explicitly instead of repeating the same answer.*
 
 > *CI run: \[link\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***4.5 Test results against the deployed system:** Report the results of running your full suite against your own deployed service, at the version on the cover page. Explain each failing test: its cause, whether it is a defect in the system, the test or the specification, and the plan to resolve it.*
 
@@ -112,7 +137,9 @@ _Type your answer here._
 > *Failure: \[test\] │ Classification: \[system / test / specification\] │ Cause: \[…\] │ Plan: \[fix and target phase\]*
 > *\[Repeat for every failure, or write “all tests passed”.\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 5. Updated System Models
 
@@ -124,11 +151,16 @@ _Type your answer here._
 > *\[Repeat for every Phase 2 model.\]*
 > *Insert updated diagram(s) here, or identify the attached artifact and the pages/sections to review.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***5.2 Model-implementation consistency (3-4 sentences):** Explain how you checked that the models match the implementation (e.g., generated from code, reviewed against the contract, walked through by a teammate). Identify at least one place where the implementation diverged from a Phase 2 model and state which one you corrected: the model or the code.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 6. Pod Cross-Team Readiness
 
 ***Pod work - coordinate with the other team in your pod; each team writes its own section.***
@@ -138,7 +170,9 @@ _Type your answer here._
 > *Our tests → \[team\] service │ Date: \[…\] │ Run/passed: \[#/#\] │ Main problem and owner: \[…, or none\]*
 > *\[Team\] tests → our service │ Date: \[…\] │ Run/passed: \[#/#\] │ Main problem and owner: \[…, or none\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***6.2 Specification issues discovered (3-4 sentences):** Implementation and cross-testing may expose ambiguities in the shared specification. Identify at least one requirement, acceptance criterion or interface detail that teams interpreted differently or found underspecified. Explain its effect and the pod’s plan to resolve it. Keep the common specification up to date.*
 
@@ -146,7 +180,9 @@ _Type your answer here._
 > *Effect: \[how implementations or tests diverged\]*
 > *Pod decision or plan: \[decision and date, or plan and deadline\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 7. Status, Limitations and next phase Adjustments
 
@@ -157,7 +193,9 @@ _Type your answer here._
 > *Changed since Phase 2: \[changes, with REQ/AC identifiers\]*
 > *Remaining incomplete: \[scope items, with REQ/AC identifiers\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***7.2 Known limitations and defects:** List known limitations and defects of the deployed system that podmates or users could encounter: unsupported inputs, performance limits, missing error handling, security gaps or failing tests. A limitation you disclose here is less costly than one a podmate discovers.*
 
@@ -165,11 +203,16 @@ _Type your answer here._
 > *Workaround for podmates: \[…, or none\] │ Target phase: \[4 / 5 / 6\]*
 > *\[Repeat with LIM-02, LIM-03, and so on.\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***7.3 Adjustments to next phase milestone (3-4 sentences):** Based on what you learned, state whether the Phase 4 milestone (Phase 2, Section 6.2) still holds. Describe any change to its capability, sequencing or risks, and whether it requires pod agreement. Update your priority risks from Phase 2, Section 9.1: which were reduced, which remain, and any new risk.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 8. GenAI Use in This Phase
 
 ***Team work - complete within your team.***
@@ -182,7 +225,9 @@ _Type your answer here._
 > *Team member 2: …*
 > *\[Repeat for every team member.\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 *Verification: Explain how outputs were verified before being merged or submitted.*
 
@@ -190,7 +235,9 @@ _Type your answer here._
 > *Team member 2: …*
 > *\[Repeat for every team member.\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 *Correction example: Give one concrete example where GenAI output was wrong or needed correction, and how you caught it.*
 
@@ -198,7 +245,9 @@ _Type your answer here._
 > *Team member 2: …*
 > *\[Repeat for every team member.\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 *\
 Agentic principles: Discuss the extent to which you adhered to the principles of agentic software engineering described in the course, or deviated (honesty please!).*
@@ -207,7 +256,9 @@ Agentic principles: Discuss the extent to which you adhered to the principles of
 > *Team member 2: …*
 > *\[Repeat for every team member.\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 *\*
 
@@ -229,4 +280,6 @@ _Type your answer here._
 
 *\[1\] European Parliament and Council of the European Union. “Regulation (EU) 2024/2847 (Cyber Resilience Act).” October 23, 2024. https://eur-lex.europa.eu/eli/reg/2024/2847/oj. Accessed: 2026-09-08.*
 
-_Type your answer here._
+```
+Type your answer here.
+```

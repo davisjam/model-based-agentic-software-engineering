@@ -4,7 +4,10 @@
 
 ***1.1 Scope*** ***(2+ stakeholders, 2-3 sentences each):** Identify who must comply with the regulation, what activities or information are regulated, and which part(s) of the regulation your team is studying.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***1.2 Key obligations:** Identify at least two software-relevant obligations. For each, provide:*
 
 - *The source of the obligation*
@@ -15,10 +18,16 @@ _Type your answer here._
 
 - *The consequences of failing to meet the selected obligation*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***1.3 Ambiguity*** ***(3-4 sentences):** Identify one place where the regulation leaves room for interpretation or engineering judgment, and explain its effect on the project your team may decide to pursue.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 2. Modeling the Regulatory Challenge
 
 *Develop models that make the important parts of the regulatory challenge explicit.*
@@ -40,7 +49,10 @@ Create one or two diagrams showing the main participants, their responsibilities
 ***2.2 Explanation (3–4 sentences)\**
 Explain what the model helped you understand, and connect the model to an obligation or the regulatory challenge. State any important assumptions about how responsibilities are assigned or activities are performed.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 3. Existing-Solution Analysis
 
 *Describe and compare two existing approaches that address (or could be used to address) aspects of this regulation. Look for existing:*
@@ -71,10 +83,16 @@ _Type your answer here._
 
 ***3.1 - Solution 1***
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***3.2 - Solution 2***
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 4. Candidate Problem Statements
 
 *Describe two candidate problems for which software could help satisfy, operationalize, or provide evidence about the regulatory obligations you studied. (3-4 sentences each)*
@@ -88,7 +106,9 @@ _Type your answer here._
 > However, **\[describe a specific limitation, difficulty, risk, or gap in that approach\]**.\
 > Software could **\[describe what software could improve\]**; success would be observable if **\[measurable or otherwise observable outcome\]**.
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***4.2 - Candidate Problem 2***
 
@@ -97,7 +117,9 @@ _Type your answer here._
 > However, **\[describe a specific limitation, difficulty, risk, or gap in that approach\]**.\
 > Software could **\[describe what software could improve\]**; success would be observable if **\[measurable or otherwise observable outcome\]**.
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 5. Concepts for candidate systems
 
@@ -105,42 +127,78 @@ _Type your answer here._
 
 ***Name and purpose (1–2 sentences):** Name the candidate system and identify its intended users. Reference the problem and key obligation (from section 1.2) it addresses.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***Responsibilities and scope (2–3 sentences):** Explain the candidate system’s main responsibilities and the limits of its scope (Explain how it improves the current approach identified in Section 4).*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***Inputs and outputs (1–2 sentences):** Describe what information it receives and what result it produces, using domain language.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***Evaluation (2 sentences):** Give one example use case and its expected observable result. Explain how another team could check that result (Refine/Reuse the observable outcome from section 4).*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***Engineering risk (2–3 sentences):** Identify the main technical uncertainty that could prevent the candidate system from working as intended. Explain its potential effect and one investigation or prototype that could reduce the uncertainty.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***Potential reuse (1–2 sentences):** Identify an existing tool, component, or service that could provide part of the system’s functionality, and explain what you would reuse. If no suitable option has been identified, state that.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***5.2 - Concept 2***
 
 ***Name and purpose (1–2 sentences):** Name the candidate system and identify its intended users. Reference the problem and key obligation (from section 1.2) it addresses.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***Responsibilities and scope (2–3 sentences):** Explain the candidate system’s main responsibilities and the limits of its scope.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***Inputs and outputs (1–2 sentences):** Describe what information it receives and what result it produces, using domain language.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***Evaluation (2 sentences):** Give one example use case and its expected observable result. Explain how another team could check that result.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***Engineering risk (2–3 sentences):** Identify the main technical uncertainty that could prevent the candidate system from working as intended. Explain its potential effect and one investigation or prototype that could reduce the uncertainty.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 ***Potential reuse (1–2 sentences):** Identify an existing tool, component, or service that could provide part of the system’s functionality, and explain what you would reuse. If no suitable option has been identified, state that.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 6. Pod Findings
 
 *After your team completes Sections 1–5, meet with the other teams in your pod. Record the meeting date and participating team and attendees, then write a 150–200-word summary in two paragraphs. Each pod-team should write its own independent summary.*
@@ -149,7 +207,10 @@ _Type your answer here._
 
 ***Paragraph 2:** Describe an important disagreement or unresolved question. Explain what further investigation is needed to help resolve this issue, and the alternatives worth considering in Phase 2. If there was no disagreement, that would be a miracle. However, in that case,identify a remaining uncertainty.*
 
-_Type your answer here._
+```
+Type your answer here.
+```
+
 # 7. References
 
 *Include 5–8 distinct, relevant sources. Number sources in the order they first appear in your report, and reuse the same number whenever you cite that source again.*
@@ -168,4 +229,6 @@ _Type your answer here._
 
 > *\[1\] European Parliament and Council of the European Union. “Regulation (EU) 2024/2847 (Cyber Resilience Act).” October 23, 2024.* *[https://eur-lex.europa.eu/eli/reg/2024/2847/oj](https://eur-lex.europa.eu/eli/reg/2024/2847/oj). Accessed: 2026-09-08.*
 
-_Type your answer here._
+```
+Type your answer here.
+```

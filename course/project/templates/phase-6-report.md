@@ -24,7 +24,9 @@ Team GitHub repository: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 > *Release and specification versions: \[Answer\]*
 > *Requirement ID → delivered / partial / missing → implementation or validation reference: \[Repeat for each requirement\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***1.2 Final scope, deviations, and known limitations (short comparison + one entry per gap):*** *Compare the final delivery with your Phase 2 plan. Identify incomplete work, known limitations, and deviations from the shared specification. For each gap, give its requirement or workflow, user impact, and current workaround or remaining corrective work. Identify any scope changes your team reported and distinguish them from work that remains incomplete. If no gaps are known, state that explicitly and identify the evidence and coverage limits behind that conclusion.*
 
@@ -33,7 +35,9 @@ _Type your answer here._
 > *Gap → affected requirement/workflow → user impact → workaround or remaining work: \[Repeat\]*
 > *Basis and coverage limits for any “no known gaps” conclusion: \[Answer, if applicable\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 2. Final models and engineering documentation
 
@@ -45,7 +49,9 @@ _Type your answer here._
 > *Consistency check and supporting references: \[Answer\]*
 > *Remaining mismatches, or none: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***2.2 Completed design and engineering records (artifact index + short closure statement):** Identify the final design documentation, engineering decision records, and build/deployment/maintenance/operations instructions and runbooks appropriate to the project. At minimum, the documentation should explain how to deploy the system and monitor its health, including customer-facing metrics and internal metrics that afford interpretability. State w hat each document covers and ensure that it reflects the final system. Explain what changed since Phase 5, or why no change was needed. Identify unresolved technical debt and its consequence for future maintenance, or explain the basis for reporting none.*
 
@@ -53,7 +59,9 @@ _Type your answer here._
 > *Updates since Phase 5, or reason none were needed: \[Answer\]*
 > *Remaining technical debt → maintenance consequence, or basis for none: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 3. Implementation and interface conformance
 
@@ -66,14 +74,18 @@ _Type your answer here._
 > *Major dependencies / versions or lockfile reference: \[Answer\]*
 > *Design choice → engineering record → changes in the final implementation, or unchanged: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***3.2 Interface conformance (one entry per specified operation):*** *Identify the final shared interface contract, such as the OpenAPI specification. For each operation, report conformance of inputs, outputs, status/error behavior, and relevant state effects. Link the checks supporting that report and identify discrepancies or unverified behavior. Cross-reference limitations in 1.2 and validation evidence in Q4 rather than duplicating them.*
 
 > *Shared interface contract / version: \[Answer\]*
 > *Operation → input/output conformance → status/error behavior → state effects → check/evidence → discrepancy or unverified behavior: \[Repeat\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 4. Automated validation
 
@@ -86,7 +98,9 @@ _Type your answer here._
 > *Run command and target-URL configuration: \[Answer\]*
 > *Data preparation/reset, results interpretation, and conformance to the required output format: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***4.2 Final functional and system validation (one entry per acceptance criterion + run summary):*** *Map every acceptance criterion in the final specification to automated tests or an explicit coverage gap. Cover normal behavior and at least one relevant failure path for each core operation. Identify tests that exercise the assembled system. Report final-release execution context, counts of passed/failed/skipped tests, and evidence references. Explain failures, skipped tests, and coverage gaps, including their effect on the conclusions.*
 
@@ -95,7 +109,9 @@ _Type your answer here._
 > *Passed / failed / skipped counts and run evidence: \[Answer\]*
 > *Failures, skips, and gaps → explanation → effect on conclusions: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***4.3 Regression validation (2–4 sentences + evidence):*** *Which tests preserve previously delivered behavior? Identify the regression suite and its coverage of earlier phases, report its execution against the final release, and explain any regression failures or relevant coverage gaps. If no failures or gaps were identified, state the basis for that conclusion.*
 
@@ -103,7 +119,9 @@ _Type your answer here._
 > *Final-release run and evidence: \[Answer\]*
 > *Failures or gaps / conclusion: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***4.4 Static validation (one entry per check):*** *Identify appropriate static checks used for this implementation, their scope, and their configuration. Report final-release results and explain unresolved findings or analysis limitations. If a check category is not applicable, justify that decision based on the implementation.*
 
@@ -121,7 +139,9 @@ _Type your answer here._
 > *Startup or redeployment procedure: \[Answer or exact documentation section\]*
 > *Health and diagnostics / deployment identity evidence: \[Answer and references\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***5.2 Resource-limit inventory (one entry per applicable limit):*** *What resource limits apply to this deployment? Explicitly address memory, storage, and cloud time limits. For cloud time limits, report any maximum runtime per request or function and any quota on total runtime hours. Also identify other relevant constraints, such as CPU, concurrency, database connections, API quotas, or bandwidth. For each limit, what is its value in the applicable units, which component does it apply to, and where is it documented? What enforces it, and when does the quota reset, if applicable? Distinguish hard limits from soft quotas, alerts, or budgets. Explain any category marked not applicable; an unknown limit must be labeled unknown rather than unlimited.*
 
@@ -131,7 +151,9 @@ _Type your answer here._
 > *Enforcement and reset period, if applicable: \[Mechanism and hard limit / soft quota / alert / budget / unknown\]*
 > *Required category not applicable or unresolved: \[Category and reason, if applicable\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***5.3 Behavior at each limit and supporting evidence (one entry for every limit in 5.2):*** *When the service reaches this limit, what happens to the next request or operation? Can the service continue under its current configuration? If so, explain how and whether extra charges apply. Describe the expected user-visible response and effects on in-flight work, stored data, and recovery, as applicable.*
 
@@ -144,7 +166,9 @@ _Type your answer here._
 > *Setup and boundary exercised / observed result: \[Answer, or “not exercised” with reason\]*
 > *Conclusion and evidence limitations: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 6. Pod cross-testing
 
@@ -155,14 +179,18 @@ _Type your answer here._
 > *Pod teams / agreed specification version: \[Answer\]*
 > *Suite owner/version → service team/release → date → passed/failed/skipped → evidence, or not run and blocker: \[Repeat for each pair\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***6.2 Cross-team findings and disposition (one entry per finding + short conclusion):*** *What did cross-testing reveal? For each mismatch, identify the violated contract clause, determine whether it arose from the implementation, test, or specification ambiguity, and report its disposition and retest evidence where a fix is claimed. Summarize remaining interoperability limits. If no mismatches were found, state the coverage supporting that conclusion and its limits.*
 
 > *Finding → contract clause → cause/classification → disposition → retest evidence: \[Repeat\]*
 > *Remaining interoperability limits / basis and limits of a no-mismatch conclusion: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 7. Reliability: FMEA and fault-tree analysis
 
@@ -175,7 +203,9 @@ _Type your answer here._
 > *For each mode: severity / occurrence / detectability → basis or uncertainty: \[Answer\]*
 > *Priority failure modes and rationale: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***7.2 Fault-tree analysis (FTA) (readable tree + assumptions):** Choose a representative request and define successful completion. Use the top event “The system cannot produce a successful response within N seconds,” with N taken from your system’s latency requirement. If no latency requirement is specified, choose and justify an analysis threshold.*
 
@@ -186,7 +216,9 @@ _Type your answer here._
 > *Fault tree: \[Insert figure with descriptive labels\]*
 > *Main assumptions, including relevant recovery mechanisms and shared dependencies: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***7.3 Reliability decision and validation (3–5 sentences + references):** Select one inadequately controlled failure path from your fault tree. Propose a mitigation and explain which failure or system effect it addresses. Where relevant, connect it to the corresponding failure mode and effect in your FMEA. Explain the mechanism, assumptions, and relevant tradeoffs. State whether the mitigation is implemented. Describe evidence that would demonstrate its effectiveness; provide results if already evaluated, and label any remaining proposal as untested.*
 
@@ -194,7 +226,9 @@ _Type your answer here._
 > *Mitigation / mechanism / assumptions / tradeoffs: \[Answer\]*
 > *Implementation status / validation method / results or untested status: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 8. Regulatory compliance case
 
@@ -206,7 +240,9 @@ _Type your answer here._
 > *Obligation and regulatory provision → requirement → controls or design decisions that address this obligation → evidence → supported / partial / unresolved: \[Repeat\]*
 > *Remaining gaps and their consequences: \[Answer\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 9. Cybersecurity case
 
@@ -218,7 +254,9 @@ _Type your answer here._
 > *Assets / entry points / trust boundaries / attacker capabilities: \[Answer\]*
 > *Threat → affected asset and path → security requirement → control or gap → rationale/assumptions: \[Repeat\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 ***9.2 Security evidence and residual risk (one evidence entry per claimed control + conclusion):*** *What evidence supports the cybersecurity case? Map each claimed control to relevant tests, configuration checks, code review, or analysis. Identify the method and its scope, report results, and explain limitations and residual risk. Distinguish implemented and verified controls from proposed or untested controls. For unresolved risks, state their consequences and proposed treatment. Cross-reference Q4, Q5, or Q7 evidence where applicable.*
 
@@ -226,7 +264,9 @@ _Type your answer here._
 > *Unresolved risk → consequence → proposed treatment: \[Repeat, or support a no-known-unresolved-risk conclusion\]*
 > *Security conclusion: \[Supported claims, assumptions, and remaining uncertainty\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 10. GenAI use and verification
 
@@ -239,7 +279,9 @@ _Type your answer here._
 > *Output → verification → acceptance/correction/rejection → human judgment: \[Repeat\]*
 > *If no correction/rejection occurred: \[State this and explain the checks performed\]*
 
-_Type your answer here._
+```
+Type your answer here.
+```
 
 # 11. References
 
