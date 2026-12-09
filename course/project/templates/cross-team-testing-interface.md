@@ -282,7 +282,7 @@ Include coverage.code using the covered, total, and basis fields defined in the 
 
 # Register your services
 
-Fill your team's row in [**<u>the endpoint registry spreadsheet</u>**](https://docs.google.com/spreadsheets/d/1bTCN3IdCcOPDYIAh7nG7WKNnv9WaAfbdkWfnnK97HL4/edit?usp=sharing):
+Fill your team's row in [**the endpoint registry spreadsheet**](https://docs.google.com/spreadsheets/d/1bTCN3IdCcOPDYIAh7nG7WKNnv9WaAfbdkWfnnK97HL4/edit?usp=sharing):
 
 | **Field** | **What to enter** |
 |----|----|
@@ -461,4 +461,4 @@ Your system needs its own API description covering /test/setup, /test/report, an
 >
 > description: Execution has not ended; retry the lookup later
 
-References: [<u>Phase 2 testing interface</u>](https://davisjam.github.io/model-based-agentic-software-engineering/teach/project/phase-2/#step-5-establish-a-cross-team-testing-interface) · [<u>OpenAPI 3.1.1</u>](https://spec.openapis.org/oas/v3.1.1.html)
+References: [Phase 2 testing interface](https://davisjam.github.io/model-based-agentic-software-engineering/teach/project/phase-2/#step-5-establish-a-cross-team-testing-interface) · [OpenAPI 3.1.1](https://spec.openapis.org/oas/v3.1.1.html)
