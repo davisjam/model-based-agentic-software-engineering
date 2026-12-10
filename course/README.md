@@ -52,6 +52,9 @@ The nav follows the tree (the `awesome-pages` plugin), so **adding a Markdown fi
 edit `mkdocs.yml` for routine additions. A directory's `.pages` file sets its nav title and (optionally) the
 order of its children. Instructor Resources and Downloads are intentionally not present in this release.
 
+The left navigation lists course pages. Individual labs and exercises appear in each page's own
+table of contents, alongside its other sections, rather than repeating in the course navigation.
+
 ## Local preview
 
 The teaching site uses a small pinned toolchain, separate from the stdlib-only `catalog.py`:

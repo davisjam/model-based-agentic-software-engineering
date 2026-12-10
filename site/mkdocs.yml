@@ -102,8 +102,8 @@ hooks:
   # section on every unit page. Verify a reordering on a BUILT page — the source order and the rendered
   # order are easy to get out of step. The stdlib twin that pins this order is
   # `check_course_exercises_hook_invariants` in tests/course.py.
-  - hooks/labs.py        # render a "Labs" section + nest each lab under its unit in the nav, from `labs:` front matter
-  - hooks/exercises.py   # render an "Exercises" section + nest each exercise under its unit in the nav, from `exercises:` front matter
+  - hooks/labs.py        # render a "Labs" section in the page and its local table of contents, from `labs:` front matter
+  - hooks/exercises.py   # render an "Exercises" section in the page and its local table of contents, from `exercises:` front matter
   - hooks/materials.py   # render a "Materials" section (links to pptx / typst / pdf) from `materials:` front matter
   - hooks/readings.py    # render per-module "Readings" from `readings:` front matter + the auto-gen Reading Guide
   - hooks/modules.py     # resolve {module:Title} tokens (e.g. on the Calendar) to links, derived from module front matter

@@ -1,52 +1,18 @@
-"""MkDocs build hook — render a unit's "Labs" section and nest each lab under that unit in the nav.
+"""MkDocs build hook — render a unit's Labs section and resolve its inline lab pointers.
 
-The course ships in-browser teaching instruments under `course/interactive/<slug>/index.html`, served
-verbatim at `/teach/interactive/<slug>/`. Reaching one used to require finding the sentence in a lander
-that mentioned it, and nothing in the sidebar said it existed. This hook makes a unit's labs a declared
-property of the unit, rendered twice from one manifest: as a **Labs** section on the page, and as nav
-children indented under the unit.
+Labs are declared in front matter as {title, slug, about}. Their position supplies the number;
+{lab:<slug>} links to the corresponding heading. Each heading appears in the page's own table of
+contents, and its entry links to the instrument under course/interactive/<slug>/index.html.
+The course-wide left navigation lists pages only; it does not repeat individual labs.
 
-The section leads the page's appended tail sections — Labs, then Exercises, then Materials, then Readings.
-That order is the hook REGISTRATION order in `site/mkdocs.yml`, since all four append; this hook is listed
-first there and the comment at that site says so.
-
-Front-matter shape (`labs:` on a lecture-unit page):
-
-    labs:
-      - title: The Cost of Storing Information
-        slug: storage-cost            # the course/interactive/<slug>/ directory
-        about: >
-          What the student does and what it shows.
-
-A lab's NUMBER is never authored. It is the entry's position in this list, so the section heading, the
-nav label, and the inline pointer all read the same number and reordering the manifest moves all three.
-The inline pointer is a `{lab:<slug>}` token — the same resolved-reference idiom the readings use for
-book sections — expanding to a link to that lab's entry on the same page:
-
-    To practice this, see {lab:storage-cost}.      ->   To practice this, see [Lab 1](#lab-storage-cost).
-
-So a lander body carries one short sentence and the description lives once, in the manifest.
-
-Each lab entry renders as an `###` heading with an explicit `{#lab-<slug>}` anchor. The heading earns its
-level: it puts the lab in the page's table of contents (discoverability is the point of this hook), and
-the authored anchor means the token resolves without reimplementing the toc extension's slugifier.
-
-An unknown slug fails the build loud, matching the readings resolver — a rotted reference must stop the
-build rather than ship as literal `{lab:…}` text or a nav link to nothing. The stdlib twin of that gate
-is `check_course_unit_manifests` in `tests/course.py`, which runs where this toolchain does not. (That
-twin arrived with the EXERCISES hook; the name recorded here when the section landed named a check that
-did not exist, which is why the manifest shipped unpinned for its first two hours.)
+This hook precedes exercises, materials, and readings in site/mkdocs.yml, establishing the order
+of the appended sections. Missing instruments or undeclared pointer slugs fail the build.
 """
 from __future__ import annotations
-import logging
 import os
 import re
 
-from mkdocs.structure.nav import Link
-
-from _common import front_matter, manifest, nest_under_units
-
-log = logging.getLogger(f"mkdocs.hooks.{__name__}")
+from _common import manifest
 
 #: The served directory holding the instruments, relative to docs_dir. One spelling, consumed by both
 #: renderings, so the published `/teach/interactive/<slug>/` URL cannot drift between them.
@@ -114,25 +80,3 @@ def on_page_markdown(markdown: str, *, page, config, files):
     if not labs:
         return md
     return md + _labs_section(labs, os.path.dirname(page.file.abs_src_path), docs_dir)
-
-
-def _nest(index, section, docs_dir: str) -> int:
-    """Append one nav Link per declared lab to this unit's section, so the labs render indented under the
-    unit and expand with it. Links are added AFTER mkdocs wired parents, so set the parent explicitly.
-
-    The href is site-root-relative: the `url` filter rewrites it per rendered page, which is what makes
-    one authored value correct in a sidebar that appears on every page of the site."""
-    labs = labs_of(front_matter(index.file.abs_src_path), index.file.src_uri)
-    for n, lab in enumerate(labs, start=1):
-        _require_instrument(docs_dir, lab["slug"], index.file.src_uri)
-        link = Link(f"Lab {n} — {lab['title']}", f"{INTERACTIVE_DIR}/{lab['slug']}/")
-        link.parent = section
-        section.children.append(link)
-    return len(labs)
-
-
-def on_nav(nav, *, config, files):
-    docs_dir = config["docs_dir"]
-    nested = nest_under_units(nav, lambda index, section: _nest(index, section, docs_dir))
-    log.info("labs: nested %d lab link(s) under their lecture units in the nav", nested)
-    return nav
