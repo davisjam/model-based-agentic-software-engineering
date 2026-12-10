@@ -12,7 +12,7 @@ status: draft
 
 # Calendar
 
-This reference course uses a 16-week sequence in three acts. The [Syllabus](syllabus.md) defines the learning goals and assessment; this page shows one way to sequence the curriculum.
+The course is organized into three acts over 16 weeks.
 
 ## Act I — Foundations
 
