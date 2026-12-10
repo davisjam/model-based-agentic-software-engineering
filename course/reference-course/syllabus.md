@@ -123,6 +123,7 @@ Delegating work to an agent does not delegate professional responsibility. Nor d
 **Primary**
 
 - James C. Davis, *Model-Based Agentic Engineering*, 2026.
+- James C. Davis, [*The Software Engineering Handbook: A Judgment and Decision-Making Approach*](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/software-engineering-handbook.pdf), 2026.
 - Titus Winters, Tom Manshreck, and Hyrum Wright, *Software Engineering at Google*, 2020.
 
 **Additional references**

@@ -18,8 +18,6 @@ Chapter 1 of MAGE provides a starting point for students taking their first soft
 
 Each unit includes slides and associated readings.
 
-The lectures are accompanied by **[The Software Engineering Handbook: A Judgment and Decision-Making Approach](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/software-engineering-handbook.pdf)**, a concise written treatment of the engineering ideas developed in the course.
-
 The **[example calendar](../reference-course/calendar.md)** shows how the lectures and project were coordinated in a 16-week course at Purdue.
 
 Units are published as their teaching materials are completed.
