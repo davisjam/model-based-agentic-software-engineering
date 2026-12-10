@@ -43,17 +43,17 @@ readings:
         a design from constructing models that let the engineer investigate its consequences.
       target: '{mage:5.2}'
 exercises:
-- title: Two plausible organizations for one specification
-  slug: two-organizations
-  about: 'You receive the specification for a sleep-advice service and sketch an architecture for it: the major
-    parts, the boundaries between them, and the interactions across those boundaries. Produce TWO plausible
-    organizations, and do not converge on one yet. Five obligations constrain the sketch — advice returns within
-    two seconds, raw sleep data is never disclosed to sharing recipients, the illness model is expected to
-    change independently, a sharing failure must not prevent local advice, and a weekly summary must reflect
-    a consistent seven-night window. One specification admits more than one machine, and those obligations
-    are what let you argue between them.
+  - title: Two plausible organizations for one specification
+    slug: two-organizations
+    about: 'You receive the specification for a sleep-advice service and sketch an architecture for it: the major
+      parts, the boundaries between them, and the interactions across those boundaries. Produce TWO plausible
+      organizations, and do not converge on one yet. Five obligations constrain the sketch — advice returns within
+      two seconds, raw sleep data is never disclosed to sharing recipients, the illness model is expected to
+      change independently, a sharing failure must not prevent local advice, and a weekly summary must reflect
+      a consistent seven-night window. One specification admits more than one machine, and those obligations
+      are what let you argue between them.
 
-    '
+      '
 instructor_materials: []
 student_materials: []
 assignments: []

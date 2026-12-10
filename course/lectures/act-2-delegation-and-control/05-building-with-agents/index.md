@@ -18,7 +18,7 @@ readings:
         in developer effort and workflow, and what the study can establish about delegation.
   - heading: Designing the harness
     items:
-    - cite: anthropic2026harnesses
+    - cite: young-anthropic2025
       annotation: Describes progress records, incremental work, and tests that support agents across sessions. Examine
         how the harness preserves continuity and detects premature completion.
   - heading: Kiro's specification and checking workflow
