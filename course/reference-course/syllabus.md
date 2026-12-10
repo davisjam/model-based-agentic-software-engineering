@@ -8,6 +8,29 @@ student_materials: []
 assignments: []
 instructor_notes: ""
 status: ready
+readings:
+  groups:
+    - heading: Engineering foundations
+      note: Individual lecture pages identify topic-specific reading selections.
+      items:
+        - cite: davis2026mage
+          annotation: MAGE connects engineering models, evidence, and controls to the practical work of directing agents.
+        - cite: davis2026sehandbook
+          annotation: The handbook develops the engineering decisions behind requirements, design, verification, and the evolution of software systems.
+        - cite: sommerville2016
+          annotation: Sommerville provides a broad reference for the software engineering concepts used throughout the course.
+    - heading: Engineering practice
+      items:
+        - cite: winters2020
+          annotation: Google's engineering practices illustrate how teams manage change, testing, and collaboration over a system's lifetime.
+        - cite: brooks1995
+          annotation: Brooks examines the coordination and design problems that make software projects difficult. Consider which observations depend on the cost of implementation and which remain relevant when it is delegated.
+    - heading: Design and construction
+      items:
+        - cite: gof1994
+          annotation: Design patterns give names to recurring design problems and their solutions. Attend to the tradeoffs and circumstances that make a pattern useful.
+        - cite: mcconnell2004codecomplete
+          annotation: McConnell connects everyday construction decisions to software quality, covering design, defensive programming, debugging, and refactoring.
 materials:
   - title: Syllabus slides (first-day framing)
     src: materials/0-1-Syllabus.pptx
@@ -117,23 +140,6 @@ Generative AI makes it possible to complete engineering tasks without acquiring 
 Students are expected to use generative AI in ways that advance both the project and their own education. This includes identifying gaps in their understanding, studying unfamiliar concepts and mechanisms, and developing the ability to reason independently about their engineering decisions. When an agent performs work that would otherwise have been a learning opportunity, students should consider what they need to learn from that work.
 
 Delegating work to an agent does not delegate professional responsibility. Nor does it relieve students of responsibility for their own learning.
-
-## Readings
-
-**Primary**
-
-- James C. Davis, *Model-Based Agentic Engineering*, 2026.
-- James C. Davis, [*The Software Engineering Handbook: A Judgment and Decision-Making Approach*](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/software-engineering-handbook.pdf), 2026.
-- Titus Winters, Tom Manshreck, and Hyrum Wright, *Software Engineering at Google*, 2020.
-
-**Additional references**
-
-- Ian Sommerville, *Software Engineering*, 10th ed.
-- Frederick P. Brooks Jr., *The Mythical Man-Month*.
-- Erich Gamma et al., *Design Patterns*.
-- Steve McConnell, *Code Complete*, 2nd ed.
-
-Individual lecture pages provide topic-specific readings.
 
 ## Technology
 
