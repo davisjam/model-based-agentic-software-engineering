@@ -2,22 +2,26 @@
 title: Engineering Knowledge
 readings:
   groups:
-    - heading: Distributed cognition
-      items:
-        - cite: hutchins1995cockpit
-          annotation: '["How a Cockpit Remembers Its Speeds."](https://doi.org/10.1207/s15516709cog1903_1) Hutchins, 1995. Examines how pilots, procedures, instruments, and representations together allow a cockpit to "remember" information that need not reside in any one memory. Read it as an analogy for a software engineering organization. Focus on the idea that cognition can be distributed across people and artifacts, then ask: what does an engineering organization know that no individual engineer needs to know?'
-    - heading: Knowledge management in software engineering
-      items:
-        - cite: rus2002km
-          annotation: '["Knowledge Management in Software Engineering."](https://doi.org/10.1109/MS.2002.1003450) Rus and Lindvall, 2002. Brings the knowledge-management problem directly into software engineering. Focus on why software organizations depend heavily on knowledge held by people and on the mechanisms by which engineering knowledge can be created, shared, and preserved. Compare its account of knowledge management with the broader idea in this lecture that engineering knowledge may also become part of models, tools, and the engineering environment.'
-    - heading: People and representations
-      items:
-        - cite: hansen1999knowledge
-          annotation: '["What''s Your Strategy for Managing Knowledge?"](https://hbr.org/1999/03/whats-your-strategy-for-managing-knowledge) Hansen, Nohria, and Tierney, 1999. Contrasts approaches centered on codifying knowledge with approaches centered on connecting the people who possess it. The specific management strategies matter less here than the underlying tradeoff. Ask which kinds of engineering knowledge benefit from explicit representation, which depend on human expertise and interaction, and why attempting to encode everything would be neither practical nor desirable.'
-    - heading: Machine-readable knowledge
-      items:
-        - cite: hogan2021knowledgegraphs
-          annotation: '["Knowledge Graphs."](https://doi.org/10.1145/3447772) Hogan et al., 2021. A survey of knowledge graphs as structured representations in which entities and their relationships are explicit and processable. Read the introductory material and selected sections on representation rather than attempting the entire survey. Focus on what becomes possible when relationships that would otherwise stay scattered across prose and artifacts become explicit. Then consider the contemporary engineering question: what changes when both humans and software agents need to recover and reason over engineering knowledge?'
+  - heading: Distributed cognition
+    items:
+    - cite: hutchins1995cockpit
+      annotation: Pilots, procedures, and instruments jointly retain information. Ask what a software engineering
+        organization can know without any individual remembering all of it.
+  - heading: Knowledge management in software engineering
+    items:
+    - cite: rus2002km
+      annotation: Examines how software organizations create, share, and preserve knowledge. Compare its account
+        with knowledge embodied in models, tools, and the engineering environment.
+  - heading: People and representations
+    items:
+    - cite: hansen1999knowledge
+      annotation: Contrasts codifying knowledge with connecting people who possess it. Identify knowledge suited
+        to explicit representation and knowledge that still depends on expertise and interaction.
+  - heading: Machine-readable knowledge
+    items:
+    - cite: hogan2021knowledgegraphs
+      annotation: Read the introduction and selected representation sections. Examine what explicit, processable
+        relationships enable when engineers and agents must reason across scattered information.
 instructor_materials: []
 student_materials: []
 assignments: []

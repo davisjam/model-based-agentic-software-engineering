@@ -2,36 +2,44 @@
 title: "Technical Debt in Agentic Software Engineering"
 readings:
   groups:
-    - heading: Three forms of debt in the age of AI
-      items:
-        - cite: storey2026
-          annotation: 'Storey, ["From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI"](https://queue.acm.org/doi/10.1145/3807966) (*ACM Queue* 24:2, June 2026). Storey argues that two kinds of deterioration deserve names alongside technical debt: cognitive debt, the erosion of a team''s shared understanding of its system, and intent debt, the missing record of goals, constraints and rationale a later engineer or agent would need. The three reside in different places, the software, the people and the written record, and each needs different repair. Which of them does cheap agent-generated implementation grow fastest, and which can a test suite see at all?'
-        - cite: storey2026cognitivedebtessay
-          annotation: 'Storey, ["How Generative and Agentic AI Shift Concern from Technical Debt to Cognitive Debt"](https://margaretstorey.com/blog/2026/02/09/cognitive-debt/) (February 2026). The shorter essay that precedes the *Queue* article, and the source of the student-team example this unit uses: a team built software rapidly with AI and, several weeks later, could no longer explain why its design decisions had been made or how the parts were meant to work together. Read next to the article, it shows the argument before it hardened into the triple-debt model.'
-        - cite: tavantzis2026cognitivedebt
-          locator: 'the findings on how cognitive debt manifests and what practitioners do about it'
-          annotation: 'Tavantzis et al., ["Cognitive Debt in the GenAI Era: Listening to Practitioners'' Voices on the Loss of Understanding"](https://arxiv.org/abs/2610.37888) (preprint, 27 October 2026; under review at ICSE-SEIP). Reviewing 76 grey-literature sources, the authors report cognitive debt accumulating behind working code and passing tests, wherever an AI-generated change is accepted without the reviewer understanding enough to predict its consequences. The contribution is empirical rather than conceptual: practitioners already name this failure, and they name it surfacing only once something must be changed or explained. Skim the method section; the findings carry the lecture.'
-    - heading: How architectural disorder emerges
-      items:
-        - cite: foote1999bigballofmud
-          locator: 'introduction and the sections Big Ball of Mud, Throwaway Code, and Piecemeal Growth'
-          annotation: 'Foote and Yoder, ["Big Ball of Mud"](https://www.laputan.org/mud/) (1999). The introduction and the sections *Big Ball of Mud*, *Throwaway Code* and *Piecemeal Growth* carry the argument; browse the remaining patterns as a repertoire. Under schedule pressure and shifting requirements each local decision can be individually reasonable while the accumulated structure loses its comprehensible boundaries, so architectural disorder is usually the product of rational economics rather than incompetence, which is why this unit prices restructuring instead of condemning the mess. Consider whether inexpensive agent-generated code strengthens or weakens the pressures the authors describe.'
-    - heading: Technical debt as engineering judgment
-      items:
-        - cite: fowler2009debtquadrant
-          annotation: 'Fowler, ["Technical Debt Quadrant"](https://martinfowler.com/bliki/TechnicalDebtQuadrant.html) (2009). Two axes, deliberate against inadvertent and prudent against reckless, turn a single pejorative into four situations an engineer can tell apart. Debt taken deliberately and prudently is an economically defensible choice rather than evidence of poor engineering, which is the reading the lecture needs before it can price anything. Ask how cheaper agent-generated implementation changes the cost of both taking debt on and repaying it.'
-    - heading: Dividing a system into services
-      items:
-        - cite: fowler2014microservices
-          locator: 'introduction and Componentization via Services'
-          annotation: 'Lewis and Fowler, ["Microservices: A Definition of This New Architectural Term"](https://martinfowler.com/articles/microservices.html) (2014). The introduction and *Componentization via Services* supply the service side of the lecture''s modular-monolith-versus-services comparison in greater depth. The authors decline to present microservices as universally preferable, acknowledging the substantial costs of distributed coordination and the difficulty of changing service boundaries once established, which is the judgment the lecture asks you to exercise. Notice that their case rests on independent deployment, a constraint, rather than on implementation cost.'
-    - heading: Evaluating inherited software
-      items:
-        - cite: openssf2025evaluating
-          annotation: 'OpenSSF Best Practices Working Group, ["Concise Guide for Evaluating Open Source Software"](https://best.openssf.org/Concise-Guide-for-Evaluating-Open-Source-Software.html) (2025). The guide supplies an engineering procedure for deciding whether to adopt a dependency, organized around necessity, authenticity, maintenance, dependency management and security practices, rather than simply telling you to scan for known vulnerabilities. Its sharpest move is to separate evaluating a project''s security practices from evaluating its suitability for your application. Apply it to one dependency your agent added without being asked.'
-        - cite: spdx2025licenseinfo
-          locator: 'the SPDX License List, identifiers, and license expressions'
-          annotation: 'SPDX, ["Handling License Info"](https://spdx.dev/learn/handling-license-info/). The introductory material on the SPDX License List, short identifiers and license expressions, including combinations using AND, OR and WITH, explains how a license is identified and represented in machine-readable form. That representation is what lets a build check a license obligation instead of a person re-reading the terms each time. It supports the lecture''s treatment of permissive and copyleft licensing without substituting for the obligations of any particular license.'
+  - heading: Three forms of debt in the age of AI
+    items:
+    - cite: storey2026
+      annotation: Distinguishes deterioration in software, shared understanding, and recorded intent. Which forms
+        of debt can passing tests reveal, and which need other evidence?
+    - cite: storey2026cognitivedebtessay
+      annotation: A shorter account of a student team losing understanding of rapidly generated software. Compare
+        its explanation with the later article’s distinction among technical, cognitive, and intent debt.
+    - cite: tavantzis2026cognitivedebt
+      locator: the findings on how cognitive debt manifests and what practitioners do about it
+      annotation: Skim the method and read the findings. Examine how practitioners recognize loss of understanding
+        behind working code and what they do to address it.
+  - heading: How architectural disorder emerges
+    items:
+    - cite: foote1999bigballofmud
+      locator: introduction and the sections Big Ball of Mud, Throwaway Code, and Piecemeal Growth
+      annotation: Read the introduction and the three named patterns; browse the rest. Consider how reasonable local
+        decisions accumulate into architectural disorder and how cheaper implementation changes those pressures.
+  - heading: Technical debt as engineering judgment
+    items:
+    - cite: fowler2009debtquadrant
+      annotation: Distinguishes deliberate from inadvertent debt and prudent from reckless decisions. Ask how cheaper
+        implementation changes both the cost of accepting debt and the cost of repayment.
+  - heading: Dividing a system into services
+    items:
+    - cite: fowler2014microservices
+      locator: introduction and Componentization via Services
+      annotation: Read the introduction and “Componentization via Services.” Weigh independent deployment against
+        coordination costs and the difficulty of changing established service boundaries.
+  - heading: Evaluating inherited software
+    items:
+    - cite: openssf2025evaluating
+      annotation: Evaluates dependencies beyond known vulnerabilities, including authenticity, maintenance, and
+        suitability. Apply the guide to one dependency your agent added.
+    - cite: spdx2025licenseinfo
+      locator: the SPDX License List, identifiers, and license expressions
+      annotation: Introduces license identifiers and expressions, including AND, OR, and WITH. Examine how machine-readable
+        obligations support build checks without replacing interpretation of the license terms.
 labs:
   - title: The Architecture Workbench
     slug: architecture-workbench

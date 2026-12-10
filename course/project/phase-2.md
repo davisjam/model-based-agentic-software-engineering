@@ -4,11 +4,13 @@ week:
 mage_readings: []
 readings:
   groups:
-    - heading: MAGE and the project
-      items:
-        - cite: davis2026mage
-          locator: "Chapters 1, 3–5"
-          annotation: "Chapter 1 connects requirements, specification, architecture, and design; Chapter 3 helps select representations for the questions that arise. Chapter 4 examines how selected obligations become enforceable, while Chapter 5 shows engineers revising models and controls during development. Use these distinctions when agreeing on shared behavior without unnecessarily prescribing each team’s implementation."
+  - heading: MAGE and the project
+    items:
+    - cite: davis2026mage
+      locator: Chapters 1, 3–5
+      annotation: Connect requirements, architecture, models, and controls when agreeing on shared behavior. Preserve
+        implementation freedom where it does not threaten those agreements.
+      target: '[MAGE, Chapters 1, 3–5](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/index.html)'
 objectives: []
 instructor_materials: []
 student_materials: []

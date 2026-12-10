@@ -21,3 +21,14 @@
 [data-md-color-scheme="slate"][data-md-color-scheme] {
   --family-rule-color: var(--purdue-gold);
 }
+
+/* Readings remain grouped lists. Bibliography is quieter than the assigned target. */
+.md-typeset .course-readings h3 { font-size: 1.15em; }
+.md-typeset .course-readings li { margin-bottom: 1.4em; }
+.md-typeset .course-readings li > p { margin: .45em 0; }
+.md-typeset .course-readings li > p:first-child { font-size: 1em; }
+.md-typeset .course-readings .reading-citation {
+  font-size: .85em;
+  color: var(--md-default-fg-color--light);
+  overflow-wrap: anywhere;
+}

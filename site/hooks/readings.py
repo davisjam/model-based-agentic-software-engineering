@@ -5,15 +5,13 @@ lecture/module page (Act → Module → {readings, slides}) rather than in a par
 Front-matter shape:
 
     readings:
-      before:
-        - "MAGE — Part 1: The new engineering problem"
-      groups:                       # named subheadings, for topics with several readings
+      groups:
         - heading: "Process models"
           items:
-            - "Royce (1970), Managing the Development of Large Software Systems"
-          note: "An optional contextual note rendered after this group's list."
-      optional:
-        - "Boehm, A Spiral Model of Software Development and Enhancement"
+            - cite: royce1970
+              annotation: "Compare the feedback paths with your project's uncertainties."
+              # Optional target overrides the bibliography title/link for a specific excerpt.
+              target: "[Assigned chapter](https://publisher.example/chapter)"
 
 A reading may cite a MAGE book section with a `{mage:N.M}` token (e.g. `{mage:7.1} Davis, 2026. …`); the
 token expands at build time to `[MAGE §N.M, "<chapter title>."](<book url>)`, with the title and URL read
@@ -23,7 +21,7 @@ book section mid-argument writes the same token and gets the same drift-proof li
 token shipped literally as `{mage:5.1}`, because the resolver only ran over reading items.)
 
 Two renderings:
-- On any page that declares `readings:`, append a **Readings** section (Before class / Optional).
+- On any page that declares `readings:`, append a **Readings** section with subject headings and bulleted entries.
 - A `<!-- READING-GUIDE -->` marker (on the Calendar) is replaced with an auto-generated
   Module | Readings table, aggregated from every module's front matter — so an
   adopter can see what to assign from the book without readings competing with lectures as the backbone.
@@ -113,73 +111,66 @@ def _citations() -> dict:
     return json.load(open(_CITATIONS_PATH, encoding="utf-8"))["citations"]
 
 
-def _render_reading(item) -> str:
-    """Render one reading item. Two authored forms:
-
-    - a plain string — a reading with no backend record (e.g. a one-line optional entry); `{mage:}`
-      tokens resolve as before;
-    - a mapping `{cite, annotation[, locator]}` — the annotation (unit-specific pedagogy, correctly
-      local to the lander) is followed by a projected `Full citation:` sentence rendered from the
-      citation backend. `locator` narrows the citation to the assigned part (e.g. `§2.1 and §2.8`,
-      `chaps. 9 and 11–14`), folded in before the closing period.
-
-    An unknown key or malformed item fails the build loud (the `{mage:}` resolver's pattern) — a rotted
-    reference must stop the build, not ship."""
-    if isinstance(item, str):
-        return _resolve_mage(item)
+def _reading_entry(item) -> dict:
     if not isinstance(item, dict) or not str(item.get("cite") or "").strip():
-        raise ValueError(f"readings: unsupported item shape {item!r} — a reading is a plain string or a "
-                         f"{{cite, annotation[, locator]}} mapping")
+        raise ValueError(f"readings: expected a {{cite, annotation[, locator, target]}} mapping: {item!r}")
     key = str(item["cite"]).strip()
     entry = _citations().get(key)
     if entry is None:
-        raise ValueError(f"readings: cite key {key!r} not in book/data/citations.json — add the work to "
-                         f"book/references.bib and re-run `python3 book/render_citations.py`")
+        raise ValueError(f"readings: cite key {key!r} not in book/data/citations.json — add it to "
+                         "book/references.bib and run python3 book/render_citations.py")
+    return entry
+
+
+def _reading_target(item) -> str:
+    entry = _reading_entry(item)
+    if item.get("target"):
+        return _resolve_mage(str(item["target"]).strip())
+    csl = entry["csl"]
+    title = csl["title"]
+    locator = str(item.get("locator") or "").strip()
+    if locator:
+        title += f", {locator}"
+    url = csl.get("url") or (f'https://doi.org/{csl["doi"]}' if csl.get("doi") else "")
+    if not url:
+        raise ValueError(f"readings: {item['cite']!r} needs a source URL or DOI")
+    title = title.replace("[", r"\[").replace("]", r"\]")
+    return f"[{title}]({url})"
+
+
+def _render_reading(item) -> str:
+    """Target first; short guidance and a projected citation each get their own paragraph."""
+    entry = _reading_entry(item)
     citation = entry["note_html"].strip()
     locator = str(item.get("locator") or "").strip()
     if locator:
         base = citation[:-1].rstrip() if citation.endswith(".") else citation
-        # Chicago sets the closing period INSIDE a quoted locator ('chap. 2, "Modularity."').
         tail = f'{locator[:-1]}."' if locator.endswith('"') else f"{locator}."
         citation = f"{base}, {tail}"
     annotation = _resolve_mage(str(item.get("annotation") or "").strip())
-    return f"{annotation} Full citation: {citation}" if annotation else f"Full citation: {citation}"
+    if not annotation:
+        raise ValueError(f"readings: {item['cite']!r} needs a short annotation")
+    return (f"*{_reading_target(item)}*\n\n"
+            f"**Why read this:** {annotation}\n\n"
+            f'**Full citation:** {citation}\n{{: .reading-citation}}')
 
 
 def _readings_section(readings: dict) -> str:
-    before = readings.get("before") or []
     groups = readings.get("groups") or []
-    optional = readings.get("optional") or []
-    if not before and not groups and not optional:
+    if readings.get("before") or readings.get("optional"):
+        raise ValueError("readings: organize entries into subject-named groups, not priority tiers")
+    if not groups:
         return ""
-    out = ["", "## Readings", ""]
-    # A bold label needs a BLANK LINE before its bullet list, or Python-Markdown folds the `- item` lines
-    # into the label's paragraph (readings crammed onto one line instead of one bullet each).
-    if before:
-        out.append("**Before class**")
-        out.append("")
-        out += [f"- {_render_reading(r)}" for r in before]
-        out.append("")
-    # `groups` renders each named subheading in the SAME grammar as before/optional — a bold label followed
-    # by its bullet list — so a topic with several readings stays a plain reading list, just longer. An
-    # optional per-group `note` prints as a paragraph after that group's bullets (e.g. a caveat).
-    for g in groups:
-        heading = (g.get("heading") or "").strip()
-        items = g.get("items") or []
-        note = (g.get("note") or "").strip()
+    out = ["", '<div class="course-readings" markdown="1">', "", "## Readings", ""]
+    for group in groups:
+        heading = (group.get("heading") or "").strip()
         if heading:
-            out.append(f"**{heading}**")
-            out.append("")
-        out += [f"- {_render_reading(r)}" for r in items]
-        out.append("")
-        if note:
-            out.append(_resolve_mage(note))
-            out.append("")
-    if optional:
-        out.append("**Optional / further reading**")
-        out.append("")
-        out += [f"- {_render_reading(r)}" for r in optional]
-        out.append("")
+            out += [f"### {heading}", ""]
+        for item in group.get("items") or []:
+            out += ["- " + _render_reading(item).replace("\n", "\n    "), ""]
+        if group.get("note"):
+            out += [_resolve_mage(group["note"].strip()), ""]
+    out += ["</div>", ""]
     return "\n".join(out)
 
 
@@ -196,7 +187,7 @@ def _reading_guide(files) -> str:
         for group in readings.get("groups") or []:
             items += group.get("items") or []
         items += readings.get("optional") or []
-        choices = " · ".join(_strip_links(_render_reading(r)) for r in items) or "—"
+        choices = " · ".join(_strip_links(_reading_target(r)).replace("|", r"\|") for r in items) or "—"
         rows.append(f"| {title} | {choices} |")
     if not rows:
         return "_No readings assigned yet._"

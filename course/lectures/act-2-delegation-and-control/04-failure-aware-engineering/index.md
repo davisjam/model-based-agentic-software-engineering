@@ -2,51 +2,61 @@
 title: Failure-Aware Engineering
 readings:
   groups:
-    - heading: What should change after a failure?
-      items:
-        - cite: davis2026sehandbook
-          locator: 'chap. 11'
-          annotation: 'Davis, [*The Software Engineering Handbook*, "Failure-Aware Engineering."](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/10-failure-aware-engineering.html) This chapter provides the conceptual framework for the unit. Read for the distinction between repair and learning, failure as evidence about an engineering model, retrospective use of the engineering activities and Validation, and the three places a lesson can live: the system, the team, and the engineer. Pay particular attention to the question that organizes the chapter: after reality contradicts an expectation, what should we now believe?'
-    - heading: The incident
-      items:
-        - cite: crowdstrike2024rca
-          annotation: 'CrowdStrike, [*External Technical Root Cause Analysis — Channel File 291 Incident*](https://www.crowdstrike.com/wp-content/uploads/2024/08/Channel-File-291-Incident-Root-Cause-Analysis-08.06.2024.pdf) (2024). The official technical postmortem for the July 19, 2024 Falcon outage. As you read, distinguish the technical cause from the weaknesses in the engineering process, and consider which questions require examining the larger system.'
-    - heading: What does a failure reveal about the control structure?
-      items:
-        - cite: leveson2003stamp
-          annotation: 'Leveson, Daouk, Dulac, and Marais, ["Applying STAMP in Accident Analysis"](../03-alignment/readings/leveson-stamp-accident-analysis-2003.pdf), previously assigned in Unit 12, Alignment. First read for control structures, constraints, feedback, and intervention; reread it now as a model of accident causation. Instead of asking how a control structure can enforce an obligation, ask what a failure reveals about the control structure that was supposed to do so. How does the explanation change as the causal boundary expands?'
-      note: 'If you skipped this reading in Alignment, read it now.'
-    - heading: Why is failure intrinsic to engineering?
-      items:
-        - cite: petroski1992
-          locator: 'preface, chap. 1, and chap. 15'
-          annotation: 'Petroski, *To Engineer Is Human: The Role of Failure in Successful Design* (1992). The book that argues failure is not an interruption of engineering but a condition of it: designs are built on incomplete knowledge, and the limits of that knowledge become visible mainly when something breaks. Read for failure as a source of engineering knowledge — failed designs expose assumptions and margins that successful operation leaves invisible — and for why a discipline that never failed would also never learn where its limits are. Written about bridges and buildings; the argument transfers to software without modification.'
-    - heading: What kind of thing is an error?
-      items:
-        - cite: norman2013
-          annotation: 'Norman, *The Design of Everyday Things* (2013). Read for the distinction among slips, mistakes, and apparent "human error," and for how designed systems shape the conditions under which people err.'
-        - cite: reason1990humanerror
-          locator: 'chap. 1'
-          annotation: 'Reason, *Human Error* (1990). Read for what an error *is* before asking whose it was: the distinctions among slips, lapses, and mistakes, and the argument that error is a by-product of the same cognitive processes that make skilled performance possible — not a separate defective mode a better person would avoid. The defense-in-depth account the lecture uses comes later in the book; this chapter supplies the theory of fallibility it rests on.'
-    - heading: How does experience become judgment?
-      items:
-        - cite: schon1983reflective
-          locator: 'pp. 49–69 and 76–79'
-          annotation: 'Schön, *The Reflective Practitioner: How Professionals Think in Action* (1983). These pages describe the challenges of articulating what one knows, together with a concise summary of design as modeling. Focus on reflection-in-action, reflection-on-action, and the repertoire a practitioner accumulates through experience. Read it as an account of how a professional comes to recognize a situation, not as a method to follow.'
-    - heading: How does an organization learn from failure?
-      items:
-        - cite: lunney2016postmortem
-          annotation: 'Lunney, Lueder, and O''Connor, ["Postmortem Culture: Learning from Failure"](https://sre.google/sre-book/postmortem-culture/) (2016). A production-software practice for turning operational failures into shared organizational knowledge. Read for what a postmortem is asked to reconstruct, and for why blamelessness is an engineering stance rather than a courtesy: people acted under particular information, interfaces, and incentives, and those conditions are what an organization can change.'
-        - cite: anandayuvaraj2026failures
-          annotation: 'Anandayuvaraj et al., "Learning From Software Failures: A Case Study at a National Space Research Center" (ICSE 2026). Empirical evidence about how software practitioners gather, document, share, and apply lessons from failure. Read for what becomes difficult when the learning loop stays informal: lessons may remain tacit or fragmented, depend on individual memory, and fail to travel reliably across projects.'
+  - heading: What should change after a failure?
+    items:
+    - cite: davis2026sehandbook
+      locator: chap. 11
+      annotation: Distinguishes repairing a failure from learning from it. Examine how lessons change the system,
+        the team, and the engineer’s understanding.
+      target: '[The Software Engineering Handbook, Chapter 11: Failure-Aware Engineering](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/10-failure-aware-engineering.html)'
+  - heading: The incident
+    items:
+    - cite: crowdstrike2024rca
+      annotation: The official technical postmortem of the Falcon outage. Distinguish the immediate technical
+        cause from weaknesses in the engineering process and larger system.
+  - heading: What does a failure reveal about the control structure?
+    items:
+    - cite: leveson2003stamp
+      annotation: Revisit STAMP as a model of accident causation. Ask what a failure reveals about the control
+        structure and how the explanation changes when the causal boundary expands.
+    note: If you skipped this reading in Alignment, read it now.
+  - heading: Why is failure intrinsic to engineering?
+    items:
+    - cite: petroski1992
+      locator: preface, chap. 1, and chap. 15
+      annotation: Failed designs expose assumptions and margins that successful operation may leave hidden.
+        Consider which lessons from bridges and buildings transfer to software engineering.
+  - heading: What kind of thing is an error?
+    items:
+    - cite: norman2013
+      annotation: Distinguishes slips, mistakes, and apparent human error. Examine how a designed system shapes
+        the conditions under which people err.
+    - cite: reason1990humanerror
+      locator: chap. 1
+      annotation: Introduces slips, lapses, and mistakes as consequences of ordinary cognitive processes. Use
+        these distinctions before assigning blame or selecting a preventive control.
+  - heading: How does experience become judgment?
+    items:
+    - cite: schon1983reflective
+      locator: pp. 49–69 and 76–79
+      annotation: These pages examine reflection and design as modeling. Focus on how experience develops a
+        practitioner’s ability to recognize and respond to unfamiliar situations.
+  - heading: How does an organization learn from failure?
+    items:
+    - cite: lunney2016postmortem
+      annotation: Postmortems turn operational failure into shared knowledge. Examine how reconstructing people’s
+        information and constraints supports corrective action without reducing the explanation to blame.
+    - cite: anandayuvaraj2026failures
+      annotation: An empirical study of how practitioners gather and apply lessons from failure. Examine the
+        difficulties of sharing knowledge when learning depends on informal records and individual memory.
 instructor_materials: []
 student_materials: []
 assignments: []
-instructor_notes: ""
+instructor_notes: ''
 status: ready
 materials:
-  - title: "Lecture slides — Failure-Aware Engineering"
-    src: 2-4-Failure-Aware-Engineering.pptx
+- title: Lecture slides — Failure-Aware Engineering
+  src: 2-4-Failure-Aware-Engineering.pptx
 ---
 
 **Premise.** *Failure is a predictable engineering outcome. Engineering judgment develops when engineers connect decisions to their consequences and allow experience to change future decisions.*
@@ -158,7 +168,3 @@ Act II began with delegated work: deciding what to delegate and on what terms, r
 Failure-aware engineering therefore has two complementary outcomes. Reflection changes the engineer: experience enlarges the repertoire with which future situations are recognized and judged. Governance conversion changes the engineering environment: consequential lessons become models and controls that future work inherits. The first makes engineers better at recurring judgments. The second can make some recurring judgments unnecessary.
 
 Recurring failure should leave structure behind.
-
----
-
-**Read the expanded treatment:** [*The Software Engineering Handbook*, "Failure-Aware Engineering" →](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/10-failure-aware-engineering.html)

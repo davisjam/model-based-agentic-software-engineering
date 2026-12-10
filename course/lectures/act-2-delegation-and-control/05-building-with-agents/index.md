@@ -6,33 +6,41 @@ sessions:
   - "Building with Agents: Inside an Agentic Software Factory"
 readings:
   groups:
-    - heading: What becomes scarce when code becomes cheap
-      items:
-        - cite: davis2026factory
-          annotation: 'Davis, Jiang, Synovic, and Thiruvathukal, ["Open Source Software, Closed Software Factory"](https://davisjam.github.io/files/publications/DavisJiangSynovicThiruvathukal-OpenSourceClosedSoftwareFactory-TechReport2026.pdf) (technical report, 2026). The authors argue that generative AI makes hidden source code a weak competitive advantage. They say the real advantage is the "software factory": the knowledge, agent guidance, validation tooling and infrastructure that turn changing requirements into reliable updates. Read it for the claim this unit builds on — that the durable asset is the environment that produces the software, not the source it produces.'
-    - heading: What changes when the agent works on its own
-      items:
-        - cite: chen2026automation
-          annotation: 'Chen, Talwalkar, Brennan, and Neubig, ["Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows"](https://dl.acm.org/doi/10.1145/3772318.3790850) (CHI 2026). This controlled user study compares autonomous coding agents with copilot-style assistants. It finds that agents reduce developer effort and help people finish tasks they might not have finished otherwise. They also change how developers work, and wider adoption is held back because users do not fully understand how agents behave. The evidence is a study rather than an anecdote, so it is the best available ground truth on what delegation actually does to the workflow.'
-    - heading: Designing the harness
-      items:
-        - cite: anthropic2026harnesses
-          annotation: 'Anthropic, ["Effective Harnesses for Long-Running Agents"](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents). An agent working across many sessions starts each one with no memory of the last, so it tends to try too much at once or declare the work done too early. The post describes a fix: an "initializer" agent sets up a feature list, a progress log and git, and later sessions build one feature at a time with end-to-end tests and clean handoffs. Read it as harness design — the H in the Act II decomposition — rather than as vendor guidance.'
-    - heading: Kiro's specification and checking workflow
-      items:
-        - cite: kiro2026specs
-          annotation: 'Kiro, ["Specs"](https://kiro.dev/docs/specs/). Inspect the requirements, design, and task documents that Kiro maintains during development. Compare their roles with the work orders and design documents in Lecture 3. Which engineering decisions does the workflow make available for review?'
-        - cite: kiro2026correctness
-          annotation: 'Kiro, ["Correctness with Property-based Tests"](https://kiro.dev/docs/specs/correctness/). Read how the IDE connects requirements to generated properties and tests, including the stated limitations. Be ready to explain what an engineer should inspect when a generated property passes, and who should decide whether to change the requirement, implementation, or test when they disagree.'
-    - heading: A factory applied to the code nobody wanted to touch
-      items:
-        - cite: launchdarkly2026factory
-          annotation: 'LaunchDarkly, ["Building a Software Factory on Our Scariest Code"](https://launchdarkly.com/blog/building-a-software-factory-on-our-scariest-code/). Two engineers used Claude Code to rewrite LaunchDarkly''s oldest and most critical frontend code (about 66K lines) in six weeks for about $7K. Their lessons: get the codebase ready first, treat the old code as the spec, work in phases with a human steering, and use feature flags for safety rather than aiming for full autonomy. It is a company blog post, so the results are self-reported — read the method, and ask which claims the post gives you evidence for.'
-    - heading: The factory, as the textbook develops it
-      items:
-        - cite: davis2026mage
-          locator: '§6.1, §6.4, and §6.5'
-          annotation: '{mage:6.1}, {mage:6.4}, and {mage:6.5} Davis, 2026. Read §6.1 for what a software factory is, and §6.5 for the two problems this unit is organized around — process design and tolerance. Skim the industrial cases in §6.4: attend to the comparison between organizations rather than to every implementation detail. §6.2 provides a detailed account of the DocAble factory discussed in Lecture 3; it is recommended for students interested in the implementation, but is not required.'
+  - heading: What becomes scarce when code becomes cheap
+    items:
+    - cite: davis2026factory
+      annotation: Argues that the environment producing software can matter more than the source it produces. Identify
+        which factory assets retain value as implementation becomes cheaper.
+  - heading: What changes when the agent works on its own
+    items:
+    - cite: chen2026automation
+      annotation: A controlled study comparing autonomous agents with copilot-style assistants. Examine changes
+        in developer effort and workflow, and what the study can establish about delegation.
+  - heading: Designing the harness
+    items:
+    - cite: anthropic2026harnesses
+      annotation: Describes progress records, incremental work, and tests that support agents across sessions. Examine
+        how the harness preserves continuity and detects premature completion.
+  - heading: Kiro's specification and checking workflow
+    items:
+    - cite: kiro2026specs
+      annotation: Inspect Kiro’s requirements, design, and task documents. Which engineering decisions does this
+        workflow make available for review?
+    - cite: kiro2026correctness
+      annotation: Examines how requirements become generated properties and tests. Decide what an engineer should
+        inspect when a property passes, and what to revise when the artifacts disagree.
+  - heading: A factory applied to the code nobody wanted to touch
+    items:
+    - cite: launchdarkly2026factory
+      annotation: A company account of an agent-assisted frontend rewrite. Examine preparation, staged work, human
+        direction, and feature flags, distinguishing reported outcomes from general claims.
+  - heading: The factory, as the textbook develops it
+    items:
+    - cite: davis2026mage
+      locator: §6.1, §6.4, and §6.5
+      annotation: Read §§6.1 and 6.5 and skim the industrial cases in §6.4. Compare how organizations direct implementation
+        and control acceptable change; §6.2 develops the DocAble example.
+      target: '{mage:6.1}, {mage:6.4}, and {mage:6.5}'
 instructor_materials: []
 student_materials: []
 assignments: []

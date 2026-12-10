@@ -2,26 +2,34 @@
 title: Alignment
 readings:
   groups:
-    - heading: The Alignment principle
-      items:
-        - cite: davis2026mage
-          locator: '§§4.3.4–4.3.7 and §4.5'
-          annotation: 'MAGE, Chapter 4, §§4.3.4–4.3.7 and {mage:4.5}. The later control mechanisms, and what happens once accumulated controls become a system in their own right. Read it after the principle itself has landed: it shows the principle applied repeatedly until the controls acquire their own structure, which is where the chapter stops being about one check and starts being about a substrate.'
-        - cite: davis2026mage
-          locator: 'chap. 4 introduction, §§4.1–4.3.3, and §4.4'
-          annotation: '{mage:4.1} and {mage:4.4} Davis, 2026. Read the chapter 4 introduction, §§4.1–4.3.3, and §4.4. The opening sections establish the core Alignment account: obligations become enforceable through checks and controls placed where they can be decided; §4.4 shows the governed environment accumulating controls through experience.'
-    - heading: Place the check where the semantics exist
-      items:
-        - cite: saltzerreedclark1984e2e
-          annotation: 'Saltzer, Reed, and Clark, ["End-to-End Arguments in System Design"](https://doi.org/10.1145/357401.357402) (1984). The placement rule in an older register: place a function where the semantics needed to decide it exist, not merely as early or as low as possible. Ask what plays the role of the "ends" when the system is an engineering environment rather than a network.'
-    - heading: Control as an engineering tradition
-      items:
-        - cite: leveson2003stamp
-          annotation: 'Leveson, Daouk, Dulac, and Marais, ["Applying STAMP in Accident Analysis"](readings/leveson-stamp-accident-analysis-2003.pdf) (2003). STAMP treats an accident as the failure of a control structure, not a chain of component faults. Read it for the shape of the argument: safety emerges from a control structure that enforces constraints through feedback and intervention. This is a pre-agent engineering tradition for the central idea of Alignment: consequential obligations can be backed by controls outside the actor whose behavior they govern.'
-    - heading: The organizational precedent
-      items:
-        - cite: simons1995control
-          annotation: 'Simons, ["Control in an Age of Empowerment"](https://hbr.org/1995/03/control-in-an-age-of-empowerment) (1995). Management faced the delegation problem before software agents existed: how can people receive meaningful autonomy while the organization retains control over consequential obligations? Read Simons for the idea that delegation and control are complements rather than opposites, and ask what transfers when the delegatee is a software agent.'
+  - heading: The Alignment principle
+    items:
+    - cite: davis2026mage
+      locator: §§4.3.4–4.3.7 and §4.5
+      annotation: Examines later control mechanisms and the interactions among accumulated controls. Identify when
+        maintaining the governance machinery becomes an engineering problem of its own.
+      target: '{mage:4.3}: §§4.3.4–4.3.7, and {mage:4.5}'
+    - cite: davis2026mage
+      locator: chap. 4 introduction, §§4.1–4.3.3, and §4.4
+      annotation: Connects obligations to enforceable mechanisms and shows how experience changes those controls.
+        Trace the path from an engineering lesson to machinery that governs later work.
+      target: '[MAGE, Chapter 4 introduction](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/part-4-intro.html),
+        {mage:4.1}, {mage:4.2}, {mage:4.3} through §4.3.3, and {mage:4.4}'
+  - heading: Place the check where the semantics exist
+    items:
+    - cite: saltzerreedclark1984e2e
+      annotation: A function must be placed where the information needed to perform it is available. Ask what plays
+        the role of the “ends” in an engineering environment.
+  - heading: Control as an engineering tradition
+    items:
+    - cite: leveson2003stamp
+      annotation: STAMP explains accidents through inadequate control rather than component failures alone. Examine
+        how constraints, feedback, and intervention govern behavior outside the individual actor.
+  - heading: The organizational precedent
+    items:
+    - cite: simons1995control
+      annotation: Examines how organizations combine autonomy with control. Ask which management mechanisms transfer
+        when the person receiving delegated work is replaced by a software agent.
 exercises:
   - title: Design the alignment for the Modeling-lab models
     slug: design-the-alignment

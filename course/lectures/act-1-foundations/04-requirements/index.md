@@ -2,30 +2,40 @@
 title: Requirements
 readings:
   groups:
-    - heading: Engineering foundations
-      items:
-        - cite: davis2026mage
-          locator: "§§1.2 and 1.6"
-          annotation: "{mage:1.2} distinguishes a stakeholder need from a proposed implementation, while {mage:1.6} follows the connections between needs, decisions, and evidence. Requirements work therefore involves investigating why an obligation matters as well as writing it down. For your project, identify a stakeholder claim whose rationale could change the requirement you derive from it."
-    - heading: Organized textbook treatment
-      items:
-        - cite: sommerville2016
-          locator: 'chap. 4, "Requirements Engineering"'
-          annotation: 'An organized introduction to requirements engineering, including functional and nonfunctional requirements, elicitation, analysis, validation, and requirements change. (Available through O''Reilly Learning.)'
-    - heading: Stories from practice
-      items:
-        - cite: patton2008backlogmap
-          annotation: '["The New User Story Backlog Is a Map."](https://web.archive.org/web/20190718153846/https://www.jpattonassociates.com/the-new-backlog/) Patton, 2008. A short practitioner article on organizing requirements around what users are trying to accomplish rather than treating the backlog as a flat collection of features.'
-        - cite: kostova2019canvas
-          annotation: '["Requirements Elicitation with a Service Canvas for Packaged Enterprise Systems."](https://doi.org/10.1109/RE.2019.00043) Kostova et al., 2019. An industrial case study of requirements elicitation for a Salesforce integration. Read §1 and §3, skim §5, and read §6; focus on how Nexell moves from stakeholder needs and business activities to system requirements, and on what the customer''s initial list of requirements failed to capture. (Not self-hosted; access via IEEE Xplore.)'
+  - heading: Engineering foundations
+    items:
+    - cite: davis2026mage
+      locator: §§1.2 and 1.6
+      annotation: Requirements connect stakeholder needs to decisions and evidence. Identify a stakeholder
+        claim whose rationale could change the requirement you derive from it.
+      target: '{mage:1.2} and {mage:1.6}'
+    - cite: davis2026sehandbook
+      locator: '"Requirements"'
+      annotation: Distinguish stakeholder needs from proposed solutions. Use the chapter to examine how an
+        engineering opportunity becomes a set of requirements that can be investigated and evaluated.
+      target: '[The Software Engineering Handbook, "Requirements"](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/04-requirements.html)'
+  - heading: Organized textbook treatment
+    items:
+    - cite: sommerville2016
+      locator: chap. 4, "Requirements Engineering"
+      annotation: Introduces elicitation, analysis, validation, and requirements change. Use the distinctions
+        between functional and nonfunctional requirements to examine your project’s obligations.
+  - heading: Stories from practice
+    items:
+    - cite: patton2008backlogmap
+      annotation: Organizes requirements around users’ activities rather than a flat feature backlog. Consider
+        what relationships a story map reveals that a list of features hides.
+    - cite: kostova2019canvas
+      annotation: Read §§1 and 3, skim §5, and read §6. Follow how the industrial case moves from stakeholder
+        needs to system requirements, including what the customer’s initial list misses.
 instructor_materials: []
 student_materials: []
 assignments: []
-instructor_notes: ""
+instructor_notes: ''
 status: ready
 materials:
-  - title: Lecture slides — Requirements
-    src: slides/1-4-RequirementsEngineering.pptx
+- title: Lecture slides — Requirements
+  src: slides/1-4-RequirementsEngineering.pptx
 ---
 
 **Premise.** *Requirements engineering turns uncertainty about what matters into engineering commitments.*
@@ -102,7 +112,3 @@ Accepting a requirement establishes what the engineering effort is willing to pr
 It does not yet follow exactly what the machine must guarantee. Some responsibility may reasonably remain with users, operators, other systems, or the surrounding environment; other responsibility must belong to the machine itself. Nor has the requirement necessarily settled every consequential distinction among acceptable machine behaviors.
 
 Requirements asks: *what should we promise?* Specification asks: *what must the machine and its environment provide for us to keep that promise?* Specification takes the accepted commitment and the understanding behind it, then decides where responsibility belongs and which differences among possible realizations must be constrained.
-
----
-
-**Read the expanded treatment:** [*The Software Engineering Handbook*, "Requirements" →](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/04-requirements.html)

@@ -2,49 +2,69 @@
 title: Validation
 readings:
   groups:
-    - heading: Engineering foundations
-      items:
-        - cite: davis2026mage
-          locator: "§§1.2 and 1.5"
-          annotation: "{mage:1.2} and {mage:1.5} connect consequential requirements to verification and validation. Verification examines whether specified obligations hold; validation examines whether the system is suitable for its intended use. For one project claim, distinguish evidence that the implementation follows its specification from evidence that the specification addresses the stakeholder’s need."
-    - heading: Review and testing in engineering practice
-      items:
-        - cite: winters2020
-          locator: 'chaps. 9 and 11–14'
-          annotation: 'Winters et al., [*Software Engineering at Google*](https://abseil.io/resources/swe-book), Chapter 9, "Code Review," and Chapters 11–14 on testing. These chapters provide the practical foundation for the unit. Chapter 9 treats review as a way to bring another engineer''s knowledge and judgment to a change. Chapters 11–14 move from testing strategy through unit tests and test doubles to larger-scale testing. Read them as an account of how engineers obtain evidence at different scopes: what can each practice tell us, what assumptions does that evidence depend on, and what failures remain outside its reach?'
-    - heading: 'Human attention is a finite validation mechanism'
-      items:
-        - cite: warm2008vigilance
-          annotation: 'Warm, Parasuraman, and Matthews, ["Vigilance Requires Hard Mental Work and Is Stressful"](https://doi.org/10.1518/001872008X312152) (2008). Sustained watching consumes attentional resources, imposes measurable workload and produces stress, rather than being the passive activity it appears to be. The paper is not about software, but code review is this unit''s own vigilance task: a reviewer scanning a diff for defects that are rare, scattered and usually absent is doing exactly the work these experiments measure. Read it against the rising volume of machine-generated code arriving for review, and ask which defects you can still rely on a reviewer to catch in the tenth diff of the day.'
-    - heading: 'Fuzz testing: let unexpected inputs find the failures'
-      items:
-        - cite: miller2022fuzz
-          annotation: 'Miller, Zhang, and Heymann, ["The Relevance of Classic Fuzz Testing: Have We Solved This One?"](https://doi.org/10.1109/TSE.2020.3047766) More than thirty years after Miller''s original fuzz-testing experiments, the authors return to a remarkably simple question: if we feed programs unexpected inputs, do they still fail? They do. Read this paper both as an introduction to the basic idea of fuzzing and as an unusually long-running engineering experiment. Why can such a simple validation strategy continue to find defects after decades of improvements in languages, tools, and development practices?'
-    - heading: 'Property-based testing: state the property, search for counterexamples'
-      items:
-        - cite: cockx2020quickcheck
-          annotation: 'Ordinary example-based tests choose particular inputs and determine what should happen for each one. Property-based testing asks the engineer to state properties that should hold across a class of inputs, then generates inputs in search of counterexamples. Cockx develops this idea through QuickCheck, including generated inputs, shrinking failures to simpler counterexamples, conditional properties, and different ways of discovering useful properties. Read for the underlying validation strategy rather than the Haskell syntax: what does the engineer still need to specify when test generation becomes cheap?'
-        - cite: claessen2000quickcheck
-          annotation: 'The canonical paper introducing QuickCheck. Read it for where the technique came from.'
-        - cite: anthropic2026propertytesting
-          annotation: 'A contemporary application: inexpensive generated implementation makes the separation between producing code and stating useful properties about that code especially visible.'
-      note: 'Cockx introduces the technique most directly. Claessen and Hughes is where it originates, and the Anthropic write-up shows what it looks like in an agentic setting; together they explain how a method from 2000 came to matter again.'
-    - heading: 'Differential testing: create an oracle by comparison'
-      items:
-        - cite: mckeeman1998differential
-          annotation: 'McKeeman, ["Differential Testing for Software"](https://www.cs.tufts.edu/comp/150FP/archive/bill-mckeeman/DifferentailTesting.pdf) (1998). Testing is harder when engineers can generate inputs but do not know the correct output for each one. McKeeman shows how independently developed implementations can serve as partial oracles for one another: run the same input through each and investigate disagreements. Read this as a general strategy for obtaining evidence when specifying expected answers individually would be prohibitively expensive, not merely as a historical testing technique.'
-    - heading: 'Model checking: search the behaviors of a model'
-      items:
-        - cite: palshikar2004modelchecking
-          annotation: 'Palshikar, ["An Introduction to Model Checking"](https://webdocs.cs.ualberta.ca/~paullu/C605/EMS-2004-02-12.pdf) (2004). Model checking makes the relationship among models, properties, and evidence unusually explicit. Engineers describe relevant system behavior in a formal model, state a property the model should satisfy, and use a model checker to explore the modeled behaviors. If the property fails, the checker can produce a counterexample showing how. Read this for both the strength and the limitation of the evidence: exhaustive analysis of a model can provide much stronger evidence than trying selected executions, but it establishes properties of the model engineers actually wrote, under the assumptions that model contains.'
+  - heading: Engineering foundations
+    items:
+    - cite: davis2026mage
+      locator: §§1.2 and 1.5
+      annotation: Verification and validation answer different questions. For a project claim, distinguish
+        evidence of conformance to the specification from evidence of suitability for the stakeholder’s need.
+      target: '{mage:1.2} and {mage:1.5}'
+    - cite: davis2026sehandbook
+      locator: '"Validation"'
+      annotation: Distinguish evidence that an implementation satisfies its specification from evidence that
+        it serves its intended use. Consider how different evaluation methods support those judgments.
+      target: '[The Software Engineering Handbook, "Validation"](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/08-validation.html)'
+  - heading: Review and testing in engineering practice
+    items:
+    - cite: winters2020
+      locator: chaps. 9 and 11–14
+      annotation: Read Chapter 9 and Chapters 11–14. Compare what code review, unit tests, test doubles, and
+        larger-scale tests establish, and what remains outside each practice’s reach.
+      target: '[Software Engineering at Google, Chapter 9](https://abseil.io/resources/swe-book/html/ch09.html)
+        and [Chapters 11](https://abseil.io/resources/swe-book/html/ch11.html), [12](https://abseil.io/resources/swe-book/html/ch12.html),
+        [13](https://abseil.io/resources/swe-book/html/ch13.html), and [14](https://abseil.io/resources/swe-book/html/ch14.html)'
+  - heading: Human attention is a finite validation mechanism
+    items:
+    - cite: warm2008vigilance
+      annotation: Sustained vigilance consumes attention and imposes workload. Consider the implications for
+        reviewing a growing stream of generated changes, especially when defects are rare.
+  - heading: 'Fuzz testing: let unexpected inputs find the failures'
+    items:
+    - cite: miller2022fuzz
+      annotation: Simple unexpected inputs still reveal failures decades after the original fuzzing experiments.
+        Examine why this strategy remains effective despite improvements in languages and development tools.
+  - heading: 'Property-based testing: state the property, search for counterexamples'
+    items:
+    - cite: cockx2020quickcheck
+      annotation: QuickCheck generates inputs to challenge stated properties and shrinks failures to simpler
+        examples. Focus on what the engineer must specify when generating tests becomes inexpensive.
+    - cite: claessen2000quickcheck
+      annotation: The original QuickCheck paper explains the design and use of randomized property testing.
+        Compare its examples with the introductory tutorial.
+    - cite: anthropic2026propertytesting
+      annotation: A contemporary application of agents and property-based testing. Examine the distinction
+        between generating code and specifying properties that can expose its defects.
+    note: Cockx introduces the technique most directly. Claessen and Hughes is where it originates, and the
+      Anthropic write-up shows what it looks like in an agentic setting; together they explain how a method
+      from 2000 came to matter again.
+  - heading: 'Differential testing: create an oracle by comparison'
+    items:
+    - cite: mckeeman1998differential
+      annotation: Differential testing compares implementations when individual expected answers are difficult
+        to specify. Investigate what disagreements establish and which shared errors they may leave undetected.
+  - heading: 'Model checking: search the behaviors of a model'
+    items:
+    - cite: palshikar2004modelchecking
+      annotation: Model checking explores modeled behaviors and produces counterexamples when a property fails.
+        Distinguish exhaustive evidence about the model from evidence about the implemented system.
 instructor_materials: []
 student_materials: []
 assignments: []
-instructor_notes: ""
+instructor_notes: ''
 status: ready
 materials:
-  - title: Lecture slides — Validation
-    src: 1-8-Validation.pptx
+- title: Lecture slides — Validation
+  src: 1-8-Validation.pptx
 ---
 **Premise.** *Validation asks what evidence is sufficient to deliver a software system into the world.*
 
@@ -130,7 +150,3 @@ A failed validation therefore need not mean *test more*. Evidence can tell engin
 Delivery does not end the argument. Operation produces new measurements, incidents, and observations, and changes to the software can invalidate evidence obtained for an earlier realization. Continuing to deliver is therefore another engineering decision under the evidence now available.
 
 Validation asks what must be true, where evidence for that claim must attach, what evidence we have obtained, how strong it is, and whether it is sufficient to act.
-
----
-
-**Read the expanded treatment:** [*The Software Engineering Handbook*, "Validation" →](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/08-validation.html)

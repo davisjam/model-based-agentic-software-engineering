@@ -5,36 +5,46 @@ sessions:
   - "Security II: Controls & Assurance"
 readings:
   groups:
-    - heading: Threat Modeling
-      items:
-        - cite: shostack2008threatmodeling
-          annotation: 'Shostack, ["Experiences Threat Modeling at Microsoft"](https://shostack.org/files/papers/modsec08/Shostack-ModSec08-Experiences-Threat-Modeling-At-Microsoft.pdf) (2008). An account of threat modeling as a repeatable engineering practice: data-flow diagrams represent the system, STRIDE supplies prompts for examining its elements, and model validation checks whether the representation matches the implementation. Pay particular attention to the validation heuristics and ask whether your project''s diagram includes every relevant entry point and trust boundary.'
-        - cite: anderson2020security
-          locator: 'chapter 27, Secure Systems Development'
-          annotation: 'Anderson, *Security Engineering*, 3rd edition, Chapter 27, "Secure Systems Development" (2020; [the author makes the chapters freely available](https://www.cl.cam.ac.uk/~rja14/book.html)). Security requirements emerge from a system''s operating environment, assets, and plausible adversaries rather than from a generic checklist. Sample the sections relevant to your project and consider which environmental facts must be known before a threat can be prioritized.'
-        - cite: sommerville2011
-          locator: 'chapter 14, sections 14.1 and 14.2'
-          annotation: 'Sommerville, *Software Engineering*, 9th edition, Chapter 14, Sections 14.1 to 14.2, "Security Engineering." The chapter introduces security risk management and design for security. Set its treatment of adversary capabilities and assets beside this unit''s, and note where each locates the decision about which risks an organization accepts. Then ask which of the alternatives to changing the code it counts as a genuine control, and on what grounds. The 10th edition reorganizes this material under Chapter 13.'
-        - cite: grahamcumming2019cloudflare
-          annotation: 'Graham-Cumming, ["Details of the Cloudflare Outage on July 2, 2019"](https://blog.cloudflare.com/details-of-the-cloudflare-outage-on-july-2-2019/) (Cloudflare, 2019). A single firewall rule carrying a regular expression with pathological backtracking saturated CPU across the network and took service down for 27 minutes. No attacker was involved, because the rule was deployed internally; the algorithmic weakness it exposed is exploitable as a denial of service all the same, which is what makes this a security reading and not only a reliability one. Settle four things: what made certain inputs expensive, how an attacker reaches that behavior deliberately, why the rule reached production so broadly, and what control would have caught it.'
-    - heading: Controls & Assurance
-      items:
-        - cite: mitre-cwe
-          locator: 'the CWE Top 25 as an entry point'
-          annotation: 'MITRE, [Common Weakness Enumeration](https://cwe.mitre.org/), with the [CWE Top 25](https://cwe.mitre.org/top25/) as a way in. A CWE names a class of defect; a CVE names one disclosed vulnerability in one product. The two get used interchangeably often enough that settling the distinction early is worth the few minutes it takes. Choose three weaknesses, read their descriptions, consequences and relationships to neighboring entries, and write down what a system model would have to contain before you could decide whether each one matters to your project. Notice what the catalogue does not give you: neither an entry nor an identifier establishes that the code in front of you is exploitable under its actual configuration, which is why Lecture 2 treats a weakness class as the start of an investigation rather than its conclusion.'
-        - cite: saltzer1975protection
-          locator: 'the design-principles discussion in Section I'
-          annotation: 'Saltzer and Schroeder, ["The Protection of Information in Computer Systems"](https://web.mit.edu/Saltzer/www/publications/protection/), *Proceedings of the IEEE* 63, no. 9 (1975). Section I''s design-principles discussion runs a few pages; the 1970s protection-hardware survey that follows is not what this unit draws on. Each principle states an engineering question rather than a slogan: least privilege asks what authority a component actually requires, complete mediation asks whether any path reaches the operation without passing the check. Both principles answer a case from Lecture 2. Decide which principle a library inherits a violation of when it is granted shell access it never needs, and which one an administrative endpoint violates when it reaches the same operation without the authorization check. Then decide which of the principles your own project satisfies by construction and which only by discipline.'
-        - cite: amusuo2025ztdjava
-          locator: 'Figure 1, and sections IV and V'
-          annotation: 'Amusuo et al., ["ZTDJava: Mitigating Software Supply Chain Vulnerabilities via Zero-Trust Dependencies"](https://arxiv.org/abs/2310.14117) (ICSE 2025). Figure 1 and Sections IV to V show how a library''s access to files, networks, and shell execution can be authorized independently of the application''s broader permissions. Trace the threat model, enforcement mechanism, and stated limitations. Which attacks does the control constrain, and which assumptions must hold for its guarantee?'
-        - cite: thompson1984trust
-          annotation: 'Thompson, ["Reflections on Trusting Trust"](https://doi.org/10.1145/358198.358210), *Communications of the ACM* 27, no. 8 (1984). Three pages, delivered as a Turing Award lecture, and they end an argument most engineers start by assuming they have already won. A compiler can insert behavior into an executable that appears nowhere in the source being reviewed, and can hide the insertion from a reading of its own source too. The example makes the trusted computing base concrete: it is not an abstraction but a specific list of artifacts whose behavior your evidence never examined. Ask what claims about a source repository would stop being persuasive if the build toolchain were under an adversary''s control, and which of your project''s current evidence would survive that.'
-        - cite: nistir8397
-          locator: 'section 2, the eleven recommendations'
-          annotation: 'Black, Guttman and Okun, [NISTIR 8397, *Guidelines on Minimum Standards for Developer Verification of Software*](https://doi.org/10.6028/NIST.IR.8397) (NIST, 2021). Section 2 names eleven techniques and says what each is for, among them threat modeling, static analysis, fuzzing, hardcoded-secret review and checking included components; section 4 goes beyond this unit. These are minimums rather than a recipe, and the document stays careful that each technique produces evidence about the property it examines and nothing else, the distinction behind this unit''s claim, control and evidence table. Which of the eleven could you run this week, and what would each leave unexamined?'
-        - cite: shacham2007geometry
-          annotation: 'Shacham, ["The Geometry of Innocent Flesh on the Bone: Return-into-libc without Function Calls (on the x86)"](https://doi.org/10.1145/1315245.1315313), ACM CCS 2007. **Advanced and fabulous**, and the x86 detail is not the point. An attacker who controls the execution path can assemble arbitrary computation from short instruction sequences already sitting in executable memory, injecting no code at all. That is the precise reason W⊕X constrains one attack strategy without establishing control-flow integrity, and the paper is the cleanest demonstration of what changes in an attacker''s strategy once a defense rules out injected instructions. Set it beside the Cloudflare postmortem: one exploits the complexity of an ordinary operation, the other repurposes individually legitimate instructions. Both land the same claim about authority, that what matters is not whether each piece is permitted alone but who controls how they compose.'
+  - heading: Threat Modeling
+    items:
+    - cite: shostack2008threatmodeling
+      annotation: Uses data-flow diagrams, STRIDE, and model validation to make threat analysis repeatable. Check
+        whether your project’s representation includes the relevant entry points and trust boundaries.
+    - cite: anderson2020security
+      locator: chapter 27, Secure Systems Development
+      annotation: Security requirements depend on assets, adversaries, and the operating environment. Sample relevant
+        sections and identify the facts needed before prioritizing a threat.
+    - cite: sommerville2011
+      locator: chapter 14, sections 14.1 and 14.2
+      annotation: Read §§14.1–14.2 in the ninth edition. Compare security risk management with design controls,
+        including decisions an organization can make without changing code.
+    - cite: grahamcumming2019cloudflare
+      annotation: A firewall rule exhausted CPU through pathological regular-expression behavior. Examine the expensive
+        inputs, deployment process, and controls that could prevent a similar failure.
+  - heading: Controls & Assurance
+    items:
+    - cite: mitre-cwe
+      locator: the CWE Top 25 as an entry point
+      annotation: Choose three weaknesses from the [CWE Top 25](https://cwe.mitre.org/top25/). Distinguish a weakness
+        class from a particular vulnerability, then identify the system facts needed to judge its relevance.
+    - cite: saltzer1975protection
+      locator: the design-principles discussion in Section I
+      annotation: Read the design principles in Section I. Identify which your project satisfies by construction
+        and which depend on discipline, especially least privilege and complete mediation.
+    - cite: amusuo2025ztdjava
+      locator: Figure 1, and sections IV and V
+      annotation: Read Figure 1 and §§IV–V. Trace how library permissions are constrained independently of application
+        permissions, and identify the assumptions needed for the protection.
+    - cite: thompson1984trust
+      annotation: A compiler can insert behavior absent from reviewed source. Identify which claims about your project
+        depend on trusting the build toolchain.
+    - cite: nistir8397
+      locator: section 2, the eleven recommendations
+      annotation: Read Section 2’s eleven recommendations. Select techniques your team could use this week and state
+        what each would leave unexamined.
+    - cite: shacham2007geometry
+      annotation: Shows how an attacker composes existing instructions without injecting code. Use it to explain
+        why preventing code injection does not establish control-flow integrity.
 exercises:
   - title: Threat-modeling reservation cancellation
     slug: threat-model-cancellation

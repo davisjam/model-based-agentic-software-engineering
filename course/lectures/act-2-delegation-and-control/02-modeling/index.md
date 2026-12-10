@@ -5,26 +5,33 @@ sessions:
   - "Modeling: Degrees of Semantic Commitment"
 readings:
   groups:
-    - heading: The Modeling principle
-      items:
-        - cite: davis2026mage
-          locator: '§3.1 and §3.2.3'
-          annotation: '{mage:3.1} Davis, 2026. The spine of the unit, assigned by lecture. Read §3.1 for Lecture 1, with purposeful reduction as the lens: *what must this model preserve, and what can it safely leave out?* Read §3.2.3 for Lecture 2, which names semantic commitment: how much of a representation''s meaning the representation itself carries. Consult {mage:3.6} when questions about relationships among models arise, and §§3.3–3.5 as a repertoire for reference.'
-    - heading: The Modeling repertoire
-      items:
-        - cite: visualparadigm-uml-guide
-          annotation: '["The Complete Guide to UML Diagram Types."](readings/visual-paradigm-uml-diagram-types.pdf) Browse, do not memorize. UML illustrates a middle ground in semantic commitment: standardized notation establishes substantial shared meaning while still relying on human interpretation. For each diagram type, ask what meaning the notation itself carries and what it leaves to the interpreter. (Source: [visual-paradigm.com/guide](https://www.visual-paradigm.com/guide/the-complete-guide-to-uml-diagrams-all-14-types-explained-with-practical-examples).)'
-    - heading: Models as engineering artifacts
-      items:
-        - cite: madni2018mbse
-          annotation: 'Madni and Sievers, ["Model-Based Systems Engineering: Motivation, Current Status, and Research Opportunities"](https://doi.org/10.1002/sys.21438) (2018). Model-based systems engineering is an older tradition in which models are engineering artifacts, not merely illustrations. Read it for what changes when engineering knowledge has explicit structure: what can engineers analyze, communicate, integrate, or control that would otherwise have to be reconstructed from documents, implementations, and people''s heads?'
-    - heading: Earlier readings revisited
-      items:
-        - cite: kruchten1995
-          annotation: 'Kruchten, ["The 4+1 View Model of Architecture"](https://doi.org/10.1109/52.469759), previously assigned in Unit 06, Architecture. First read for why architecture needs several views; reread it as an example of degrees of freedom: several purposeful views contribute to knowledge of one system. *What must each view preserve, and what is it free to omit?*'
-        - cite: meyer1997oosc
-          annotation: 'Meyer, *Object-Oriented Software Construction*, previously assigned in Unit 07, Design. First read for design and abstraction; reread it through the lens of parsimony, asking of each distinction whether it earns its place: what engineering question requires it, and what would be lost without it?'
-      note: 'If you skipped either of these in Act I, read it now.'
+  - heading: The Modeling principle
+    items:
+    - cite: davis2026mage
+      locator: §3.1 and §3.2.3
+      annotation: Read §3.1 for Lecture 1 and §3.2.3 for Lecture 2. Ask what a model must preserve and how much
+        meaning its notation makes explicit; consult §3.6 for connections and §§3.3–3.5 for examples.
+      target: '{mage:3.1} and {mage:3.2}: §3.2.3'
+  - heading: The Modeling repertoire
+    items:
+    - cite: visualparadigm-uml-guide
+      annotation: Browse the diagram types rather than memorizing them. For each, distinguish the meaning supplied
+        by standardized notation from the meaning a reader must infer.
+  - heading: Models as engineering artifacts
+    items:
+    - cite: madni2018mbse
+      annotation: An account of model-based systems engineering beyond software. Examine what explicit representations
+        enable engineers to analyze, communicate, integrate, or control.
+  - heading: Earlier readings revisited
+    items:
+    - cite: kruchten1995
+      annotation: Revisit the architecture reading through degrees of freedom. What must each view preserve, and
+        what is it free to omit?
+    - cite: meyer1997oosc
+      annotation: Revisit Chapter 2, “Modularity,” through parsimony. Ask which engineering question requires each
+        distinction and what would be lost without it.
+      locator: chap. 2, "Modularity"
+    note: If you skipped either of these in Act I, read it now.
 instructor_materials: []
 student_materials: []
 assignments: []

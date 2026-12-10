@@ -2,20 +2,23 @@
 title: Data Management
 readings:
   groups:
-    - heading: Why the storage layout should not reach the application
-      items:
-        - cite: codd1970relational
-          locator: 'introduction and §§1.2–1.3'
-          annotation: 'Codd, ["A Relational Model of Data for Large Shared Data Banks"](https://doi.org/10.1145/362384.362685), *Communications of the ACM* 13(6), 1970. Read the introduction and §§1.2–1.3. Codd argues that applications should be insulated from changes to the physical organization of stored information. Focus on the problem of data independence and how the relational model separates logical relationships from storage details. The formal notation is less important than the engineering motivation. Consider how this relates to purposeful reduction and degrees of freedom in Modeling.'
-    - heading: Workload assumptions drive architecture
-      items:
-        - cite: stonebraker2005onesize
-          annotation: 'Stonebraker and Çetintemel, ["''One Size Fits All'': An Idea Whose Time Has Come and Gone"](https://ieeexplore.ieee.org/document/1410100/), ICDE 2005. The authors challenge the assumption that one general-purpose database architecture suits every application, arguing from the different demands transactional processing and analytical queries place on storage organization and query execution. Trace how a workload assumption becomes an architectural commitment, the move this unit asks you to make explicit for the reservation service. The 2005 products and hardware are period detail; modern engines complicate the authors'' conclusions without retiring the argument, which is for workload-sensitive design rather than against relational databases.'
-    - heading: What a declarative query actually costs
-      items:
-        - cite: winand2025index
-          locator: 'indexing basics and joins, then multicolumn indexes'
-          annotation: 'Winand, [*Use the Index, Luke!*](https://use-the-index-luke.com/), selected chapters. An online book rather than a paper, so do not read it through: start with how a B-tree index supports retrieval, then the sections on joins and access patterns. The distinction to hold onto separates a declarative query from the physical work of evaluating it: identical results can cost wildly different amounts, and an ORM can emit correct queries that perform badly through repeated round trips. Afterwards you should recognize when a query''s performance depends on its execution plan, and know what evidence to inspect before changing the database design.'
+  - heading: Why the storage layout should not reach the application
+    items:
+    - cite: codd1970relational
+      locator: introduction and §§1.2–1.3
+      annotation: Read the introduction and §§1.2–1.3. Examine how data independence separates logical relationships
+        from storage choices, preserving freedom to change the implementation.
+  - heading: Workload assumptions drive architecture
+    items:
+    - cite: stonebraker2005onesize
+      annotation: Different workloads create different demands on storage and query execution. Trace how a workload
+        assumption becomes an architectural commitment, then apply that reasoning to the reservation service.
+  - heading: What a declarative query actually costs
+    items:
+    - cite: winand2025index
+      locator: indexing basics and joins, then multicolumn indexes
+      annotation: Begin with B-tree indexes, joins, and access patterns, then multicolumn indexes. Distinguish a
+        query’s result from the physical work needed to compute it.
 instructor_materials: []
 student_materials: []
 assignments: []

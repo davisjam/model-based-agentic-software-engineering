@@ -2,32 +2,43 @@
 title: Engineering Decision-Making and Metrics
 readings:
   groups:
-    - heading: Engineering foundations
-      items:
-        - cite: davis2026mage
-          locator: "§§1.1–1.2 and 1.5–1.6"
-          annotation: "{mage:1.1}, {mage:1.2}, {mage:1.5}, and {mage:1.6} relate engineering decisions to consequences, evidence, and recorded rationale. A measurement becomes useful when it bears on a decision about the system. Identify a decision in your project, the observation that could change it, and the relationship you would need to preserve between that observation and the requirement it concerns."
-    - heading: Decision-making theory
-      items:
-        - cite: salado2026
-          locator: 'selected chapters'
-          annotation: 'Salado, *Rethink Engineering* — selected chapters. Frames engineering as choosing among alternatives under uncertainty rather than merely producing artifacts. Read it for what a defensible engineering decision must account for: alternatives, consequences, evidence, and uncertainty.'
-        - cite: harris2019surrogation
-          annotation: 'Harris and Tayler, ["Don''t Let Metrics Undermine Your Business"](https://hbr.org/2019/09/dont-let-metrics-undermine-your-business) (2019). Explains surrogation: confusing a metric with the property or objective it represents. Read it as a warning about what happens when an observable proxy becomes the thing being managed.'
-    - heading: Decision-making in practice
-      items:
-        - cite: oqvist2024tradeoff
-          annotation: 'Öqvist, Messinger, and Wohlrab, ["Supporting Early Architectural Decision-Making through Tradeoff Analysis: A Study with Volvo Cars"](https://research.chalmers.se/publication/542772/file/542772_Fulltext.pdf) (FSE Companion 2024). Shows architectural decision-making in practice: model alternatives, simulate their consequences, and expose tradeoffs among properties. The analysis informs judgment rather than computing the decision.'
-        - cite: forsgren2021space
-          annotation: 'Forsgren et al., ["The SPACE of Developer Productivity: There''s More to It Than You Think"](https://queue.acm.org/detail.cfm?id=3454124) (2021). Shows why an important software-engineering property may require several complementary measures rather than one proxy. Read it as a concrete example of measuring a multidimensional property without collapsing it into a single number.'
+  - heading: Engineering foundations
+    items:
+    - cite: davis2026mage
+      locator: §§1.1–1.2 and 1.5–1.6
+      annotation: Measurements matter when they inform decisions. Identify an observation that could change
+        a project decision and the rationale connecting it to a requirement.
+      target: '{mage:1.1}, {mage:1.2}, {mage:1.5}, and {mage:1.6}'
+    - cite: davis2026sehandbook
+      locator: Introduction, "A note about metrics"
+      annotation: Examine how a measure relates to the engineering property it is meant to represent. Consider
+        what decisions the measure supports and what it leaves out.
+      target: '[The Software Engineering Handbook, Introduction, "A note about metrics"](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/0-introduction.html)'
+  - heading: Decision-making theory
+    items:
+    - cite: salado2026
+      locator: selected chapters
+      annotation: 'Frames engineering as choosing among alternatives under uncertainty. Examine what a defensible
+        decision must account for: alternatives, consequences, evidence, and uncertainty.'
+    - cite: harris2019surrogation
+      annotation: 'Explains surrogation: confusing a metric with the objective it represents. Identify what
+        could go wrong if your project managed an observable proxy as the objective itself.'
+  - heading: Decision-making in practice
+    items:
+    - cite: oqvist2024tradeoff
+      annotation: An industrial example of modeling alternatives and simulating their consequences. Examine
+        how tradeoff analysis informs architectural judgment without determining the decision.
+    - cite: forsgren2021space
+      annotation: Developer productivity has several complementary dimensions. Examine how the framework avoids
+        treating one observable measure as a complete account of engineering work.
 instructor_materials: []
 student_materials: []
 assignments: []
-instructor_notes: ""
+instructor_notes: ''
 status: draft
 materials:
-  - title: Lecture slides — Engineering Decision-Making and Metrics
-    src: 1-9-Engineering-Decision-Making-and-Metrics.pptx
+- title: Lecture slides — Engineering Decision-Making and Metrics
+  src: 1-9-Engineering-Decision-Making-and-Metrics.pptx
 ---
 
 **Premise.** *Engineering requires making consequential decisions under incomplete knowledge. A good engineering decision is the decision best justified by the evidence available when it must be made.*
@@ -106,7 +117,3 @@ Across the engineering process, the details differ but the reasoning recurs:
 **Decision → Model → Evidence → Judgment → Action → Outcome → New evidence**
 
 Engineering continues around this loop. Models let us act before we know everything; evidence gives us reason to prefer some actions over others; outcomes test the understanding under which we acted; and judgment determines what the new evidence should change. Measurement is one important path from model to evidence, not the purpose of the process. The purpose is to make consequential engineering decisions under incomplete knowledge while retaining informed control over what happens next.
-
----
-
-**Read the expanded treatment:** [*The Software Engineering Handbook*, Introduction, "A note about metrics" →](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/0-introduction.html)

@@ -2,35 +2,46 @@
 title: Design
 readings:
   groups:
-    - heading: Engineering foundations
-      items:
-        - cite: davis2026mage
-          locator: "§§1.4 and 1.6"
-          annotation: "{mage:1.4} examines the relationship among architecture, design, and realization; {mage:1.6} explains why the reasons for consequential choices remain useful after implementation. A design is more than a description of the code that results. Choose one design alternative and explain what information would lead you to reconsider it."
-    - heading: Modularity and decomposition
-      items:
-        - cite: meyer1997oosc
-          locator: 'chap. 2, "Modularity"'
-          annotation: 'Meyer, *Object-Oriented Software Construction*, Chapter 2, "Modularity." Meyer builds criteria for judging how software should be decomposed into modules, among them decomposability, composability, understandability, continuity and protection, and ties them back to information hiding. Use the chapter as a framework for judging a design rather than a recipe for producing one. Three questions transfer straight to your project: does a decomposition let engineers reason about parts independently, does it contain the effects of expected changes, and does it keep local details from spreading?'
-    - heading: Design as an iterative process
-      items:
-        - cite: parnas1986rational
-          annotation: 'Parnas and Clements, ["A Rational Design Process: How and Why to Fake It"](https://doi.org/10.1109/TSE.1986.6312940) (1986). Pay attention to the year. Design proceeds by constructing and using models, and yet the real process cannot run cleanly from requirements to design to implementation: implementation reveals information, assumptions prove wrong, requirements change, earlier decisions reopen. Extract two ideas, why models support systematic design and why discovering a good design is necessarily iterative. Software is the engineering discipline of change, so the loop belongs to the medium; generative AI did not create it, only made it cheaper.'
-        - cite: designdocs-google
-          annotation: '["Design Docs at Google."](readings/design-docs-at-google.pdf) A design decision stays inspectable and debatable only before it disappears into an implementation, which is what the document does: establish context, make goals and constraints explicit, propose a design, weigh alternatives, and expose unresolved questions for other engineers to object to. Take it as design reasoning made explicit rather than as a template, and ask what another engineer needs in order to evaluate the mechanisms and challenge the assumptions behind them. Notice how it sits beside Parnas and Clements: discovery may be messy while the document still preserves a coherent account of the design and its rationale. (Source: [industrialempathy.com/posts/design-docs-at-google](https://www.industrialempathy.com/posts/design-docs-at-google/).)'
-    - heading: Design patterns
-      items:
-        - cite: gof1994
-          locator: 'chaps. 1 and 6'
-          annotation: 'Gamma et al., *Design Patterns*, Chapter 1, Facade, Command, and Chapter 6. Roughly thirty pages: the idea of a design pattern, two concrete patterns, then a reflection on what a catalog of them means for design generally. The reasoning matters more than the names. For Facade and Command, ask what design problem motivates the extra structure, what dependencies it changes, what future variation it accommodates, and what complexity it costs in return. Patterns supply candidate mechanisms and accumulated experience about their consequences; they do not determine which mechanism suits a particular system.'
+  - heading: Engineering foundations
+    items:
+    - cite: davis2026mage
+      locator: §§1.4 and 1.6
+      annotation: Design rationale remains useful after implementation. Choose one design alternative and identify
+        information that would lead you to reconsider it.
+      target: '{mage:1.4} and {mage:1.6}'
+    - cite: davis2026sehandbook
+      locator: '"Design"'
+      annotation: Examine how engineers choose mechanisms within architectural boundaries. Relate tradeoffs
+        among algorithms, representations, and interfaces to properties your system must preserve.
+      target: '[The Software Engineering Handbook, "Design"](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/07-design.html)'
+  - heading: Modularity and decomposition
+    items:
+    - cite: meyer1997oosc
+      locator: chap. 2, "Modularity"
+      annotation: Use Meyer’s modularity criteria to judge a decomposition. Does it support independent reasoning,
+        contain expected changes, and keep local details from spreading?
+  - heading: Design as an iterative process
+    items:
+    - cite: parnas1986rational
+      annotation: A coherent design account need not reproduce the order of discovery. Examine why models support
+        systematic design even as implementation reveals information that reopens earlier decisions.
+    - cite: designdocs-google
+      annotation: Design documents expose context, alternatives, and unresolved questions for review. Ask what
+        another engineer needs to challenge your design’s assumptions and mechanisms.
+  - heading: Design patterns
+    items:
+    - cite: gof1994
+      locator: chaps. 1 and 6, and the Facade and Command patterns
+      annotation: Read Chapter 1, Facade, Command, and Chapter 6. For each pattern, identify the problem it
+        addresses, the dependencies it changes, and the complexity it adds.
 instructor_materials: []
 student_materials: []
 assignments: []
-instructor_notes: ""
+instructor_notes: ''
 status: draft
 materials:
-  - title: Lecture slides — Design
-    src: 1-7-Design.pptx
+- title: Lecture slides — Design
+  src: 1-7-Design.pptx
 ---
 
 **Premise.** *Design chooses mechanisms by which parts fulfill their responsibilities within inherited constraints.*
@@ -88,7 +99,3 @@ Design can also reveal that an apparent choice must be escalated. Perhaps no pla
 The destination depends on what was learned. A mechanism repeatedly needed across components may belong in the engineering environment. A conflict involving responsibilities, boundaries, or interactions may reopen architecture. A newly discovered obligation may reopen specification. Design does not silently work around these decisions; it exposes when they no longer provide a workable space of mechanisms.
 
 Specification bounded acceptable behavior. Architecture organized responsibilities and interactions so those obligations could coexist. Design makes each part work by selecting mechanisms that satisfy what it inherits. Sometimes opening a part reveals another architectural problem; more often, the engineer must choose among algorithms, representations, data structures, and other mechanisms whose consequences differ in ways that matter.
-
----
-
-**Read the expanded treatment:** [*The Software Engineering Handbook*, "Design" →](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/07-design.html)

@@ -102,7 +102,8 @@ readings:
       items:
         - cite: davis2026mage
           locator: '§1.1'
-          annotation: '{mage:1.1} distinguishes engineering activities from the process that organizes them. Requirements, realization, and evaluation may recur as evidence changes. Compare that distinction with the process used in your project.'
+          target: '{mage:1.1}'
+          annotation: 'Distinguish engineering activities from the process that organizes them. Compare that distinction with the process used in your project.'
 ---
 
 **Premise.** *A one-sentence thesis for the module, in italics.*
@@ -133,7 +134,7 @@ schema made concrete; the schema is the source of truth. Change a rule there, no
   PowerPoint via `soffice --convert-to pdf`.) Committed `.pptx` are validated at commit time — OOXML
   schema (OpenXmlValidator) + OPC part coverage via `tools/pptx_validate.py` — so a deck PowerPoint
   would report as *needing repair* is refused by the pre-commit hook.
-- **Readings** (`readings:`) — readings are a **property of the module** they support (`readings.groups`, organized by subject), not a parallel hierarchy. The hook renders a **Readings** section on the page.
+- **Readings** (`readings:`) — readings are a **property of the module** they support (`readings.groups`, organized by subject), not a parallel hierarchy. The hook renders subject headings and bulleted entries: an italic linked target, a concise **Why read this:** paragraph, and a separate smaller **Full citation:** paragraph. `cite` selects the bibliography record; `locator` identifies the assigned scope; optional `target` supplies a direct chapter link or MAGE section token. The Calendar summarizes targets; full annotations and citations remain on module pages. See [reading-annotation-style.md](reading-annotation-style.md).
 - **Sessions** (`sessions:`) — most modules occupy one class session and omit this key. A module that
   spans several sessions declares their titles as a block list — the exact strings the calendar's
   `{module:…}` tokens use — so each session token links to the one module page:

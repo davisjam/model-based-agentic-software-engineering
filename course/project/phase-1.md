@@ -4,11 +4,13 @@ week:
 mage_readings: []
 readings:
   groups:
-    - heading: MAGE and the project
-      items:
-        - cite: davis2026mage
-          locator: "Chapters 1\u20133"
-          annotation: "Chapter 1 develops requirements and specification as distinct engineering activities, and Chapter 3 explains how representations help answer questions about a system. Chapter 2 supplies the context for using agents in that investigation. Compare the stakeholder need, the regulatory obligation, and the product idea before treating them as the same thing."
+  - heading: MAGE and the project
+    items:
+    - cite: davis2026mage
+      locator: Chapters 1–3
+      annotation: Compare stakeholder needs, regulatory obligations, and product ideas before treating them as equivalent.
+        Use modeling to make their relationships explicit.
+      target: '[MAGE, Chapters 1–3](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/index.html)'
 objectives: []
 instructor_materials: []
 student_materials: []

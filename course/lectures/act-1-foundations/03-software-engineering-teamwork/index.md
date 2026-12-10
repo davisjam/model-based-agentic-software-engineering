@@ -2,38 +2,59 @@
 title: Teamwork
 readings:
   groups:
-    - heading: Engineering foundations
-      items:
-        - cite: davis2026mage
-          locator: "§§1.1 and 1.6"
-          annotation: "{mage:1.1} and {mage:1.6} connect engineering activities to the knowledge and rationale needed to coordinate them. A decision made by one person can constrain another person’s work, so agreement on responsibilities does not by itself establish agreement on the system. Identify one relationship your team needs to record so that independently performed work can fit together."
-    - heading: Teamwork
-      items:
-        - cite: brooks1995
-          locator: 'chap. 2'
-          annotation: 'Brooks, *The Mythical Man-Month*, chapter 2. The source of the claim this unit builds on, that adding people to a late project makes it later. The reasoning is what matters: perfectly partitionable work scales, work requiring communication pays a cost that grows with the square of the team, and training a new member consumes the time of someone already productive. Brooks argues from 1960s mainframe projects, so treat the mechanism as durable and the magnitudes as contingent. Ask which of his three terms an agent changes and which it leaves untouched.'
-        - cite: winters2020
-          locator: 'chap. 2, "How to Work Well on Teams"'
-          annotation: 'Winters et al., *Software Engineering at Google*, chapter 2, "How to Work Well on Teams." Software development is a team sport, and the obstacle the authors name is the instinct to hide work until it is good, which they call the genius myth. Against it they set humility, respect and trust, treated as engineering practice rather than sentiment: share early, invite review, make it safe to be wrong. Brooks prices coordination; this chapter asks what makes coordination work at all. Which of the three does your Team Contract give an actual mechanism for?'
-    - heading: Engineering work
-      items:
-        - '{mage:8.1} Davis, 2026. As agents grow more capable the distribution of engineering work shifts rather than shrinking, moving human attention toward intent, abstraction, evidence, coordination, judgment and acceptance. That list is a claim about which capabilities a team will need, so read it as input to the allocation question this unit poses. If the scarce work becomes judgment and coordination, ask where a team is meant to acquire either, given that engineers have traditionally acquired both by doing the implementation an agent now does.'
-        - '{mage:8.4} Davis, 2026. What does it mean to be a software engineer when machines can perform increasing amounts of engineering work? The answer offered here locates the durable role not in whatever tasks machines currently cannot do, a boundary that moves every year, but in responsibility for what a system should mean, what evidence is sufficient, and which tradeoffs are acceptable. Responsibility of that kind cannot be delegated to an agent, which is why the section bears directly on how a team assigns its work.'
-    - heading: Metrics
-      items:
-        - cite: winters2020
-          locator: 'chap. 7, "Measuring Engineering Productivity"'
-          annotation: 'Winters et al., *Software Engineering at Google*, chapter 7, "Measuring Engineering Productivity." The chapter opens on whether a measurement is worth taking at all, and offers a triage: who will act on the result, and what changes if it comes back either way. Its framework spreads productivity across quality, attention, intellectual complexity, tempo, satisfaction and effectiveness, on the grounds that any single proxy gets gamed. That the authors staff this work with researchers is itself a claim about how hard honest measurement is. Ask what decision a commit count could possibly inform.'
-        - cite: dora-metrics
-          annotation: 'DORA, ["Software Delivery Metrics: The Four Keys"](https://dora.dev/guides/dora-metrics/). Four measures of delivery performance, deployment frequency, lead time for changes, change failure rate and failed-deployment recovery time, paired so that throughput and stability are read together rather than traded off. The pairing is the design: a team can inflate either alone, and only the four together describe a delivery system. Notice what they measure, the path a change takes from commit to production, and what they do not, which is anything about an individual engineer. Decide which of the four you could instrument this semester.'
+  - heading: Engineering foundations
+    items:
+    - cite: davis2026mage
+      locator: §§1.1 and 1.6
+      annotation: Independently performed work must fit together. Identify one relationship your team needs
+        to record beyond its allocation of responsibilities.
+      target: '{mage:1.1} and {mage:1.6}'
+    - cite: davis2026sehandbook
+      locator: '"Teamwork"'
+      annotation: Connect communication, coordination, and integration to the structure of the work. Consider
+        how your team will preserve decisions and detect incompatible changes.
+      target: '[The Software Engineering Handbook, "Teamwork"](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/02-teamwork.html)'
+  - heading: Teamwork
+    items:
+    - cite: brooks1995
+      locator: chap. 2, "The Mythical Man-Month"
+      annotation: Brooks explains the costs of communication and training when a team grows. Ask which costs
+        agentic implementation changes and which it leaves intact.
+    - cite: winters2020
+      locator: chap. 2, "How to Work Well on Teams"
+      annotation: Early sharing and review depend on humility, respect, and trust. Identify a concrete mechanism
+        in your Team Contract that supports one of these practices.
+      target: '[Software Engineering at Google, Chapter 2: How to Work Well on Teams](https://abseil.io/resources/swe-book/html/ch02.html)'
+  - heading: Engineering work
+    items:
+    - cite: davis2026mage
+      locator: §8.1
+      annotation: Delegation changes the capabilities a team needs. If judgment and coordination become more
+        important, how will engineers acquire them when agents perform more implementation?
+      target: '{mage:8.1}'
+    - cite: davis2026mage
+      locator: §8.4
+      annotation: Examines professional responsibility beyond the tasks current agents can perform. Use it
+        to distinguish assigning work from assigning authority to accept its consequences.
+      target: '{mage:8.4}'
+  - heading: Metrics
+    items:
+    - cite: winters2020
+      locator: chap. 7, "Measuring Engineering Productivity"
+      annotation: Begin with the decision a measurement will inform. Compare the chapter’s complementary dimensions
+        of productivity with what a commit count can establish.
+      target: '[Software Engineering at Google, Chapter 7: Measuring Engineering Productivity](https://abseil.io/resources/swe-book/html/ch07.html)'
+    - cite: dora-metrics
+      annotation: DORA measures delivery throughput and instability together. Identify which measures your
+        team can instrument and why they describe a delivery system rather than individual productivity.
 instructor_materials: []
 student_materials: []
 assignments: []
-instructor_notes: ""
+instructor_notes: ''
 status: ready
 materials:
-  - title: Lecture slides — Software engineering teamwork
-    src: slides/1-3-SoftwareEngineeringTeamwork.pptx
+- title: Lecture slides — Software engineering teamwork
+  src: slides/1-3-SoftwareEngineeringTeamwork.pptx
 ---
 
 **Premise.** *A software team is a system for coordinating engineering capability.*
@@ -76,7 +97,3 @@ A team structure is a hypothesis about how individual capabilities and coordinat
 ## The course project
 
 The course project provides a small-scale opportunity to make these choices deliberately. Teams must coordinate internally while also coordinating with other teams in their pod. Their Team Contract can specify mechanisms for communication, ownership, meetings, work tracking, Git and review practices, and handling blockers. Teams may also designate—and potentially rotate—a pod point of contact, trading fewer cross-team communication paths against the risks of bottlenecks, handoffs, and concentrating context in one person.
-
----
-
-**Read the expanded treatment:** [*The Software Engineering Handbook*, "Teamwork" →](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/02-teamwork.html)

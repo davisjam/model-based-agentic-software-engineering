@@ -4,11 +4,13 @@ week:
 mage_readings: []
 readings:
   groups:
-    - heading: MAGE and the project
-      items:
-        - cite: davis2026mage
-          locator: "Chapters 3\u20137"
-          annotation: "Chapters 3\u20135 develop models, controls, and their revision through engineering experience. Chapter 6 examines the machinery that organizes continuing implementation, and Chapter 7 considers the costs and outcomes worth measuring. Relate each milestone to the evidence it produces, the decisions that evidence changes, and the models or controls that remain useful for the next milestone."
+  - heading: MAGE and the project
+    items:
+    - cite: davis2026mage
+      locator: Chapters 3–7
+      annotation: Relate milestones to their evidence, the decisions it changes, and the models or controls useful
+        for subsequent work. Include the costs of sustaining that machinery.
+      target: '[MAGE, Chapters 3–7](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/index.html)'
 objectives: []
 instructor_materials: []
 student_materials: []

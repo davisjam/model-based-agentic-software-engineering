@@ -2,52 +2,66 @@
 title: Architecture
 readings:
   groups:
-    - heading: Engineering foundations
-      items:
-        - cite: davis2026mage
-          locator: "§§1.3–1.4"
-          annotation: "{mage:1.3} and {mage:1.4} connect externally required behavior to decisions about the organization of a system. An architectural decision settles some choices and creates obligations for later design and realization. Identify which relationship in a proposed architecture protects a requirement, and which arrangement remains a design choice."
-    - heading: Architecture and risk
-      items:
-        - cite: fairbanks2010
-          annotation: 'Fairbanks, [*Just Enough Software Architecture: A Risk-Driven Approach*](https://www.georgefairbanks.com/book/), §§1.1–1.6, §§2.1–2.3, and §§15.1, 15.5–15.6. Read the opening sections for Fairbanks''s account of architecture, complexity, and risk, then jump to Chapter 15 for the connection between architectural models and analysis. Pay particular attention to the desirable traits of models and the progression from human and informal reasoning to formal architectural analysis. The central question is not how much architecture documentation to produce, but how architectural work can reduce engineering risk.'
-    - heading: Reasoning from architecture
-      items:
-        - cite: kruchten1995
-          annotation: 'Kruchten, ["The 4+1 View Model of Architecture."](https://doi.org/10.1109/52.469759) Kruchten argues that no single architectural representation is sufficient for all engineering concerns. Different views emphasize different properties of the same system, such as logical structure, processes and concurrency, development organization, and physical deployment, with scenarios tying the views together. Read the introduction, Figure 1, and the sections describing 2–3 of the views. Focus less on the specific 4+1 taxonomy than on the underlying idea: the useful representation depends on the engineering question being asked.'
-        - cite: abowd1996scenario
-          annotation: '["Scenario-Based Analysis of Software Architecture."](https://doi.org/10.1109/52.542294) Abowd, Bass, Clements, and Kazman, 1996. This reading develops the idea that an architecture can be exercised against scenarios to obtain predictive insight about qualities of a system before the complete implementation exists. Focus on the relationship among an engineering question, an architectural representation, and the conclusions the representation permits engineers to draw.'
-        - cite: kazman2000atam
-          annotation: 'Kazman et al., [*Architecture Tradeoff Analysis Method*](https://www.sei.cmu.edu/library/atam-method-for-architecture-evaluation/). This reading develops the complementary idea that system qualities do not determine architectural choices independently. Performance, availability, security, modifiability, and other properties can impose competing pressures, so architecture evaluation requires reasoning about interactions and tradeoffs rather than checking each quality in isolation.'
-    - heading: Architecture in practice
-      items:
-        - cite: wan2023archpractice
-          annotation: '["Software Architecture in Practice: Challenges and Opportunities."](https://doi.org/10.1145/3611643.3616367) Wan et al., 2023. An empirical study of software architecture practice based on interviews with practitioners across 21 organizations. Read for the gap between architecture as a rich engineering discipline and the practical difficulties of maintaining architectural knowledge, documentation, tooling, and processes in real organizations.'
-    - heading: Architecture Meets GenAI
-      items:
-        - cite: davis2026mage
-          locator: '§5.2, "One Problem, Many Models"'
-          annotation: '{mage:5.2} Davis, 2026. Read §5.2 only. Follow the DocAble case from an observed resource failure through two architectural changes. The case shows how an engineering property can expose an unwanted coupling, how changing one boundary can reopen choices elsewhere in the architecture, and how a model can support analysis before implementation. Focus especially on the distinction between choosing an architecture and constructing representations that let engineers reason about its consequences.'
+  - heading: Engineering foundations
+    items:
+    - cite: davis2026mage
+      locator: §§1.3–1.4
+      annotation: Architectural decisions settle some choices and create obligations for later work. Identify
+        a relationship that protects a requirement and an arrangement that remains a design choice.
+      target: '{mage:1.3} and {mage:1.4}'
+    - cite: davis2026sehandbook
+      locator: '"Architecture"'
+      annotation: Connect architectural decisions to consequential properties and risks. Compare alternative
+        decompositions by the evidence each allows you to obtain.
+      target: '[The Software Engineering Handbook, "Architecture"](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/06-architecture.html)'
+  - heading: Architecture and risk
+    items:
+    - cite: fairbanks2010
+      annotation: Read §§1.1–1.6, §§2.1–2.3, and §§15.1, 15.5–15.6. Follow the connection between engineering
+        risk, the choice of architectural models, and the analyses those models support.
+  - heading: Reasoning from architecture
+    items:
+    - cite: kruchten1995
+      annotation: Read the introduction, Figure 1, and two or three views. Ask which engineering question each
+        view answers and what information it can omit.
+    - cite: abowd1996scenario
+      annotation: Shows how scenarios exercise an architecture before a complete implementation exists. Trace
+        the connection between the question, the representation, and the conclusion the analysis supports.
+    - cite: kazman2000atam
+      annotation: Architecture must reconcile competing qualities. Examine how ATAM exposes interactions among
+        performance, availability, security, and modifiability instead of evaluating each in isolation.
+  - heading: Architecture in practice
+    items:
+    - cite: wan2023archpractice
+      annotation: An empirical account of architecture practice across 21 organizations. Compare the value
+        of architectural knowledge with the practical difficulties of maintaining its representations and tools.
+  - heading: Architecture Meets GenAI
+    items:
+    - cite: davis2026mage
+      locator: §5.2, "One Problem, Many Models"
+      annotation: Follow DocAble from a resource failure through architectural changes. Distinguish choosing
+        a design from constructing models that let the engineer investigate its consequences.
+      target: '{mage:5.2}'
 exercises:
-  - title: Two plausible organizations for one specification
-    slug: two-organizations
-    about: >
-      You receive the specification for a sleep-advice service and sketch an architecture for it: the
-      major parts, the boundaries between them, and the interactions across those boundaries. Produce
-      TWO plausible organizations, and do not converge on one yet. Five obligations constrain the
-      sketch — advice returns within two seconds, raw sleep data is never disclosed to sharing
-      recipients, the illness model is expected to change independently, a sharing failure must not
-      prevent local advice, and a weekly summary must reflect a consistent seven-night window. One
-      specification admits more than one machine, and those obligations are what let you argue between
-      them.
+- title: Two plausible organizations for one specification
+  slug: two-organizations
+  about: 'You receive the specification for a sleep-advice service and sketch an architecture for it: the major
+    parts, the boundaries between them, and the interactions across those boundaries. Produce TWO plausible
+    organizations, and do not converge on one yet. Five obligations constrain the sketch — advice returns within
+    two seconds, raw sleep data is never disclosed to sharing recipients, the illness model is expected to
+    change independently, a sharing failure must not prevent local advice, and a weekly summary must reflect
+    a consistent seven-night window. One specification admits more than one machine, and those obligations
+    are what let you argue between them.
+
+    '
 instructor_materials: []
 student_materials: []
 assignments: []
-instructor_notes: ""
+instructor_notes: ''
 status: draft
 materials:
-  - title: Lecture slides — Architecture
-    src: 1-6-Architecture.pptx
+- title: Lecture slides — Architecture
+  src: 1-6-Architecture.pptx
 ---
 
 **Premise.** *Architecture organizes one acceptable realization so that its obligations can coexist.*
@@ -119,7 +133,3 @@ Architecture deliberately does not decide everything. Once engineers have chosen
 Architecture organizes responsibilities, boundaries, and interactions without determining the mechanisms by which each part will fulfill its responsibility. Design inherits that organization and chooses among the mechanisms that remain available.
 
 The relationship is recursive. A subsystem that appears as one part in a system architecture will itself require architectural decisions if it remains too large to reason about directly. Conversely, detailed design may reveal that an apparently local choice has consequences beyond the part: perhaps available implementations conflict with another component, frustrate a required system property, or require a decision to be made consistently across the system. In that case, design has exposed an architectural question.
-
----
-
-**Read the expanded treatment:** [*The Software Engineering Handbook*, "Architecture" →](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/06-architecture.html)

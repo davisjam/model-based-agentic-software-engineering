@@ -2,24 +2,30 @@
 title: Compute Environments & Deployment
 readings:
   groups:
-    - heading: Pipelines as admission gates
-      items:
-        - cite: winters2020
-          locator: 'Chapters 23–24'
-          annotation: 'Winters, Manshreck, and Wright, *Software Engineering at Google*, Chapters 23–24: ["Continuous Integration"](https://abseil.io/resources/swe-book/html/ch23.html) and ["Continuous Delivery"](https://abseil.io/resources/swe-book/html/ch24.html) (2020). Read these two chapters as one assignment. They explain how continuous integration and delivery pipelines help teams build, test, and release software while controlling the risks of change. Focus on the relationship between automated checks, reproducible builds, and release confidence. The details of Google''s internal infrastructure are less important than the engineering problems its practices address.'
-    - heading: Deploying where you cannot reach the machine
-      items:
-        - cite: memfault2023ota
-          annotation: 'Memfault, ["OTA Updates for Embedded Linux Devices"](https://interrupt.memfault.com/blog/ota-updates-for-embedded-linux-devices). Embedded devices may be deployed in locations where engineers cannot physically access them. Updating their software therefore requires a mechanism that can tolerate interrupted downloads, failed installations, and unexpected restarts. Focus on how an update is packaged, installed, verified, and recovered or rolled back. Compare these constraints with deploying a web service, where the operator generally controls the server environment.'
-    - heading: When the platform owns the last mile
-      items:
-        - cite: android2026appbundle
-          annotation: 'Android Developers, ["Android App Bundle Overview"](https://developer.android.com/guide/app-bundle). Mobile applications are distributed through a platform that manages packaging and delivery to heterogeneous devices. Read for the distinction between the artifact developers produce (an Android App Bundle) and the APKs installed on devices. Focus on how this arrangement handles device-specific configurations and what control the developer retains over distribution. The implementation details of individual bundle modules are less important.'
-    - heading: Earlier reading revisited
-      items:
-        - cite: dora-metrics
-          annotation: 'DORA, ["Software Delivery Metrics: The Four Keys"](https://dora.dev/guides/dora-metrics/), previously assigned in Unit 03, Teamwork. First read for how an organization measures software delivery performance; reread it against the release machinery of this unit: deployment frequency and lead time for changes describe the pipeline you have just built, while change failure rate and time to restore service describe what a release strategy is for. Those last two return in the Operations unit, where the subject is keeping a deployed system healthy rather than getting a change into it. *Which of the four would a canary release improve, and which could it make worse?*'
-      note: 'If you skipped this reading in Teamwork, read it now.'
+  - heading: Pipelines as admission gates
+    items:
+    - cite: winters2020
+      locator: Chapters 23–24
+      annotation: Read both chapters. Connect automated checks and reproducible builds to release confidence, focusing
+        on the engineering problems rather than Google’s particular infrastructure.
+      target: '[Software Engineering at Google, Chapter 23: Continuous Integration](https://abseil.io/resources/swe-book/html/ch23.html)
+        and [Chapter 24: Continuous Delivery](https://abseil.io/resources/swe-book/html/ch24.html)'
+  - heading: Deploying where you cannot reach the machine
+    items:
+    - cite: memfault2023ota
+      annotation: Embedded updates must tolerate interruptions and failed installations without physical access.
+        Trace packaging, verification, and recovery, then compare these constraints with deploying a web service.
+  - heading: When the platform owns the last mile
+    items:
+    - cite: android2026appbundle
+      annotation: Distinguish the bundle a developer produces from the APKs installed on devices. Examine how platform-managed
+        delivery handles device differences and limits developer control.
+  - heading: Earlier reading revisited
+    items:
+    - cite: dora-metrics
+      annotation: Revisit DORA’s measures against the release pipeline. Which measures could a canary release improve,
+        and which could it make worse?
+    note: If you skipped this reading in Teamwork, read it now.
 exercises:
   - title: Choose a deployment, then draw it
     slug: choose-a-deployment

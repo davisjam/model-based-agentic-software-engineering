@@ -2,29 +2,37 @@
 title: "Delegating to Software Agents: Old Problem, New Properties"
 readings:
   groups:
-    - heading: 'Delegation and responsibility'
-      items:
-        - cite: bainbridge1983
-          locator: 'opening and §1 only (pp. 775–76), stopping at §2'
-          annotation: 'Bainbridge, ["Ironies of Automation."](readings/ironies-of-automation-bainbridge-1983.pdf) Read the opening and §1 only (pp. 775–76 of the course copy), stopping at §2. The paper asks what remains for people when routine work is automated; the residue may be the work the human is least prepared to do. Ask what remains with the engineer once routine realization is delegated, and what capability it requires.'
-        - cite: anancsbn2019delegation
-          locator: 'pp. 1–9; special attention to the Five Rights, p. 4'
-          annotation: 'ANA and NCSBN, ["National Guidelines for Nursing Delegation."](https://www.nursingworld.org/globalassets/practiceandpolicy/nursing-excellence/ana-position-statements/nursing-practice/ana-ncsbn-joint-statement-on-delegation.pdf) Read pp. 1–9, with special attention to the Five Rights of Delegation on p. 4: another profession''s framework for bounded delegation with retained accountability. Consider what changes when the delegatee is a software agent that cannot itself be accountable.'
-    - heading: Bound and equip the work
-      items:
-        - cite: polya1957
-          locator: 'Part I, §§6–9 and selected dictionary entries'
-          annotation: 'Pólya, *How to Solve It*. Read Part I, §§6–9 (PDF pp. 14–17 of the course scan), with "Draw a figure," "Working backwards," "Decomposing and recombining," and "Use a problem related to yours." Pólya improves reasoning by changing the problem presented to the reasoner; read his techniques as ways of moving work within the reasoner''s effective reasoning horizon.'
-        - cite: davis2026mage
-          locator: '§8.1.2 and §8.1.4'
-          annotation: '{mage:8.1} Davis, 2026. Read §8.1.2 and §8.1.4 only. Together they locate agent capability in the larger engineered environment and ask where engineering effort moves as implementation becomes cheap. Read the pair against this unit''s question: where does the capability for delegated work live?'
-    - heading: Engineer the environment
-      items:
-        - cite: claxton2026sdlc
-          annotation: 'Claxton, ["The AI-Native SDLC Playbook."](https://claude.com/blog/the-ai-native-sdlc-playbook) A contemporary practitioner account of engineering around software agents, published by the maker of the tools it recommends rather than as controlled evidence. Read it as a collection of practices to classify using BOUND → EQUIP → AUTHORIZE → VERIFY, rather than as prescriptions to accept.'
-        - cite: davis2026sehandbook
-          locator: 'chap. 4'
-          annotation: '[*The Software Engineering Handbook*, Chapter 4, "Engineering Knowledge."](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/03-engineering-knowledge.html) Davis, 2026. Read the full chapter. It treats engineering knowledge as something the environment can retain, so that each human or machine reasoner need not reconstruct it anew.'
+  - heading: Delegation and responsibility
+    items:
+    - cite: bainbridge1983
+      locator: opening and §1, pp. 775–76
+      annotation: Read the opening and §1, stopping at §2. Automation can leave people with work they are poorly
+        prepared to perform; identify what capabilities delegated engineering still requires.
+    - cite: anancsbn2019delegation
+      locator: pp. 1–9; special attention to the Five Rights, p. 4
+      annotation: Read pp. 1–9, especially the Five Rights on p. 4. Compare bounded delegation in nursing with delegation
+        to a software agent that cannot itself be accountable.
+  - heading: Bound and equip the work
+    items:
+    - cite: polya1957
+      locator: Part I, §§6–9 and selected dictionary entries
+      annotation: Read Part I, §§6–9, and the entries “Draw a figure,” “Working backwards,” “Decomposing and recombining,”
+        and “Use a problem related to yours.” Examine how reframing a problem helps a reasoner solve it.
+    - cite: davis2026mage
+      locator: §8.1.2 and §8.1.4
+      annotation: Read §8.1.2 and §8.1.4. Locate delegated capability in the agent, its tools, and the engineering
+        environment, then consider where engineers should invest effort.
+      target: '{mage:8.1}: §§8.1.2 and 8.1.4'
+  - heading: Engineer the environment
+    items:
+    - cite: claxton2026sdlc
+      annotation: A vendor’s account of practices for working with agents. Classify the practices using BOUND →
+        EQUIP → AUTHORIZE → VERIFY and examine the evidence supporting them.
+    - cite: davis2026sehandbook
+      locator: chap. 4
+      annotation: Explains how an environment can retain engineering knowledge. Identify what a later engineer or
+        agent could use without reconstructing the original reasoning.
+      target: '[The Software Engineering Handbook, Chapter 4: Engineering Knowledge](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/03-engineering-knowledge.html)'
 instructor_materials: []
 student_materials: []
 assignments: []

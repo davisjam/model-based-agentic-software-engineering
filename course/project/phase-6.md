@@ -4,11 +4,13 @@ week:
 mage_readings: []
 readings:
   groups:
-    - heading: MAGE and the project
-      items:
-        - cite: davis2026mage
-          locator: "Chapters 1, 4, 6–8"
-          annotation: "Chapter 1 distinguishes verification from validation, and Chapter 4 connects obligations to the mechanisms and evidence used to govern work. Chapters 6–7 examine production and evaluation, while Chapter 8 develops the engineer’s continuing responsibility. Use these perspectives to explain what the demonstrated system establishes, what supports those claims, and which decisions still require human judgment."
+  - heading: MAGE and the project
+    items:
+    - cite: davis2026mage
+      locator: Chapters 1, 4, 6–8
+      annotation: Distinguish what the demonstration establishes from the evidence supporting it. Identify the engineering
+        decisions and responsibilities that remain with your team.
+      target: '[MAGE, Chapters 1, 4, 6–8](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/index.html)'
 objectives: []
 instructor_materials: []
 student_materials: []

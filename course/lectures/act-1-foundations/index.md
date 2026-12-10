@@ -4,11 +4,13 @@ week:
 mage_readings: []
 readings:
   groups:
-    - heading: Engineering foundations
-      items:
-        - cite: davis2026mage
-          locator: "Chapter 1"
-          annotation: "Chapter 1 develops the engineering activities used throughout this act, beginning with {mage:1.1} and concluding with {mage:1.7}. Requirements, specification, architecture, design, and evaluation answer different questions, even when work moves repeatedly among them. Read the chapter alongside the project to identify which question you are addressing and what evidence you need to proceed."
+  - heading: Engineering foundations
+    items:
+    - cite: davis2026mage
+      locator: Chapter 1
+      annotation: Use the chapter alongside the project to identify the engineering question you are addressing
+        and the evidence needed to proceed. Activities may recur as knowledge changes.
+      target: '[MAGE, Chapter 1](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/part-1-intro.html)'
 objectives: []
 instructor_materials: []
 student_materials: []

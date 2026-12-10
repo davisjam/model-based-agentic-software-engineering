@@ -2,23 +2,32 @@
 title: "Course in Review: Engineering Controlled Change"
 readings:
   groups:
-    - heading: The changing engineering profession
-      items:
-        - cite: davis2026mage
-          locator: 'chap. 8'
-          annotation: "This chapter examines how inexpensive implementation changes the organization of engineering work, the role of engineering models, and the responsibilities of the engineer. As you read, consider how your understanding of software engineering has changed during this semester and what capabilities you should continue to develop as you enter the profession."
-    - heading: Putting these ideas into practice
-      items:
-        - cite: davis2026mage
-          locator: 'appendix B, "Practicing MAGE"'
-          annotation: "This appendix offers practical guidance for introducing, operating, and evaluating model-based agentic engineering practices in new and existing projects. Consider how you would approach your semester project if you were starting it again, and how you might apply these practices in the next engineering organization you join."
-    - heading: Industry perspectives on the future of software engineering
-      items:
-        - cite: orosz2026craft
-          annotation: "Orosz draws on contemporary industrial experiences to discuss how engineering organizations are adapting their practices to AI-assisted development and what these changes mean for software engineers and their careers."
-        - cite: bender2026tipping
-          annotation: "Bender examines the changing software engineering ecosystem from a systems perspective, considering how engineering practices, environments, and professional capabilities must evolve as AI becomes more capable."
-      note: "These two talks are also eligible for your reading reflection. They offer independent industry perspectives on how artificial intelligence is changing software engineering. As you watch, compare their observations and recommendations with the principles and practices we have studied this semester."
+  - heading: The changing engineering profession
+    items:
+    - cite: davis2026mage
+      locator: chap. 8
+      annotation: Reconsiders engineering work and professional responsibility when implementation becomes inexpensive.
+        Identify capabilities you should continue developing beyond this course.
+      target: '[MAGE, Chapter 8](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/part-8-intro.html)'
+  - heading: Putting these ideas into practice
+    items:
+    - cite: davis2026mage
+      locator: appendix B, "Practicing MAGE"
+      annotation: Practical guidance for introducing and operating MAGE. Consider how you would approach your semester
+        project again and evaluate the resulting engineering environment.
+      target: '[MAGE, Appendix B: Practicing MAGE](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/appendix-practicing-mage.html)'
+  - heading: Industry perspectives on the future of software engineering
+    items:
+    - cite: orosz2026craft
+      annotation: Orosz draws on contemporary industrial experiences to discuss how engineering organizations are
+        adapting their practices to AI-assisted development and what these changes mean for software engineers and
+        their careers.
+    - cite: bender2026tipping
+      annotation: Bender examines the changing software engineering ecosystem from a systems perspective, considering
+        how engineering practices, environments, and professional capabilities must evolve as AI becomes more capable.
+    note: These two talks are also eligible for your reading reflection. They offer independent industry perspectives
+      on how artificial intelligence is changing software engineering. As you watch, compare their observations
+      and recommendations with the principles and practices we have studied this semester.
 instructor_materials: []
 student_materials: []
 assignments: []

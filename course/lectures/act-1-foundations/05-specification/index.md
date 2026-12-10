@@ -2,32 +2,44 @@
 title: Specification
 readings:
   groups:
-    - heading: Engineering foundations
-      items:
-        - cite: davis2026mage
-          locator: "§§1.2–1.3"
-          annotation: "{mage:1.2} and {mage:1.3} distinguish the need for a system from the behavior an acceptable realization must exhibit. A specification constrains consequential choices while leaving other choices to the implementer. Examine one proposed requirement in your project: what behavior would let another team evaluate it without adopting your implementation design?"
-    - heading: Foundations
-      items:
-        - cite: zave1997darkcorners
-          annotation: '["Four Dark Corners of Requirements Engineering."](https://doi.org/10.1145/237432.237434) Zave and Jackson, 1997. A classic treatment of the relationships among requirements, environmental assumptions, specifications, and implementations. **Read** §1 and the opening of §5 (through the definition of the satisfaction relation, S, K ⊢ R); **skim** §3.2 and §5–5.1. Focus on the distinction among requirements, specifications, and domain assumptions, and on why a requirement may need to be refined before an implementor can build from it.'
-    - heading: Specifications in practice
-      items:
-        - cite: alspaugh1992a7e
-          annotation: '["Software Requirements for the A-7E Aircraft."](readings/software-requirements-for-the-a7e-aircraft.pdf) Alspaugh, Faulk, Britton, Parker, Parnas, and Shore, 1992. A substantial real software requirements specification. Skim rather than reading linearly. Pay particular attention to how the document specifies externally visible behavior without unnecessarily prescribing implementation, its requirements for useful functional subsets, its treatment of expected changes, and the different representations used to make different obligations explicit.'
-    - heading: Modeling and representation
-      items:
-        - cite: davis2026mage
-          locator: 'Part III introduction and §3.1'
-          annotation: '[MAGE, Part III — Introduction](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/part-3-intro.html) and {mage:3.1}. Read the Part III introduction and §3.1 together as one reading. The introduction frames modeling: why large systems are understood through purposeful views, and why commodity intelligence changes the economics that once kept explicit models secondary in code-centric practice. §3.1 then introduces models as purposeful reductions — representations chosen to make particular engineering questions tractable — and develops properties, invariants, acceptable realization spaces, and degrees of freedom as tools for reasoning about what should be constrained and what should remain open.'
+  - heading: Engineering foundations
+    items:
+    - cite: davis2026mage
+      locator: §§1.2–1.3
+      annotation: A specification constrains consequential behavior while leaving implementation choices open.
+        Describe evidence another team could use to evaluate your requirement without adopting your design.
+      target: '{mage:1.2} and {mage:1.3}'
+    - cite: davis2026sehandbook
+      locator: '"Specification"'
+      annotation: Examine how specifications state observable obligations while leaving implementation choices
+        open. Identify assumptions and boundaries that a specification must make explicit.
+      target: '[The Software Engineering Handbook, "Specification"](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/05-specification.html)'
+  - heading: Foundations
+    items:
+    - cite: zave1997darkcorners
+      annotation: Read §1 and the opening of §5 through the satisfaction relation; skim §3.2 and §§5–5.1. Distinguish
+        requirements, specifications, and domain assumptions, and examine why requirements need refinement.
+  - heading: Specifications in practice
+    items:
+    - cite: alspaugh1992a7e
+      annotation: Skim this substantial specification. Examine how it describes externally visible behavior,
+        useful functional subsets, and expected changes without unnecessarily prescribing implementation.
+  - heading: Modeling and representation
+    items:
+    - cite: davis2026mage
+      locator: Part III introduction and §3.1
+      annotation: Read the introduction and §3.1 together. Examine how a purposeful representation makes an
+        engineering question tractable while preserving freedom over unrelated implementation choices.
+      target: '[MAGE, Part III introduction](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/part-3-intro.html)
+        and {mage:3.1}'
 instructor_materials: []
 student_materials: []
 assignments: []
-instructor_notes: ""
+instructor_notes: ''
 status: ready
 materials:
-  - title: Lecture slides — Specification
-    src: slides/1-5-Specification.pptx
+- title: Lecture slides — Specification
+  src: slides/1-5-Specification.pptx
 ---
 
 **Premise.** *Requirements establish what engineers have decided to promise. Specification determines what those commitments require of the machine and its environment, while preserving choices that do not matter.*
@@ -73,7 +85,3 @@ The more interesting evidence arrives when nothing appears to be wrong: the mach
 ## From specification to architecture
 
 Specification leaves a bounded space of acceptable realizations, not a complete design. The obligations that bound the space — state behavior, information structures, timing, expected change — may have been stated through different views, but they must eventually coexist in one system. Architecture begins from that bounded space. Its problem is no longer which realizations are acceptable, but how to organize one acceptable realization so that its competing obligations can be satisfied together.
-
----
-
-**Read the expanded treatment:** [*The Software Engineering Handbook*, "Specification" →](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/05-specification.html)

@@ -5,35 +5,55 @@ sessions:
   - "Reliability Engineering"
 readings:
   groups:
-    - heading: Performance
-      items:
-        - cite: davis2026mage
-          locator: 'chap. 5, §5.2'
-          annotation: '**Modeling and improving performance.** {mage:5.2} Davis, 2026. The DocAble performance episode follows a memory failure through changes in representation, execution, and resource models. Consider how the engineer uses models to predict performance, measurements to evaluate those predictions, and controls to preserve established performance properties during subsequent changes. Read §5.1 as optional background if you have not already.'
-        - cite: yanacek_backlogs
-          annotation: '**Understanding queues and overload.** Yanacek, ["Avoiding Insurmountable Queue Backlogs"](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/), Amazon Builders'' Library. Queues absorb bursts, but sustained arrivals above capacity can produce a backlog that is no longer useful to serve. As you read, look for the engineering decisions behind bounded queues and overload protection. When is rejecting work preferable to accepting work that will time out?'
-        - cite: gregg_use_method
-          annotation: '**Measuring where resources go.** Gregg, ["The USE Method"](https://www.brendangregg.com/usemethod.html). Utilization, saturation, and errors offer a disciplined way to investigate resource constraints. Apply the distinction to the reservation service: database CPU may be available while the connection pool is saturated. Which measurement tells us where useful work is limited?'
-        - cite: opentelemetry_traces
-          annotation: '**Following a request.** OpenTelemetry, ["Traces"](https://opentelemetry.io/docs/concepts/signals/traces/). A trace correlates operations across components, making waiting and processing visible in the same request. Pay particular attention to spans and context propagation, then consider the instrumentation needed to reconstruct a reservation request through the queues and service stations in our model.'
-        - cite: ousterhout2018
-          annotation: '**Measuring one level deeper.** Ousterhout, "Always Measure One Level Deeper" (2018). An aggregate measurement identifies a symptom but often not the mechanism worth changing. Consider the DocAble case: peak memory was observed, and media residency explained it.'
-    - heading: Reliability
-      items:
-        - cite: davis2026mage
-          locator: 'chap. 4, §4.2.2 and §4.2.3'
-          annotation: '**Modeling failures and engineering reliability.** Davis, 2026, "Testing Failure Responses", "Testing the Governance Machinery", and "Choosing Mechanisms". These sections examine how failure models can guide fault injection, how engineers can evaluate recovery mechanisms, and how they can test the adequacy of their own validation machinery. Consider how the failure modes identified through FMEA could inform both the design of your system and the tests used to evaluate it.'
-        - cite: davis2026mage
-          locator: 'appendices A.8 and A.9'
-          annotation: '**Recovery and resource models.** Davis, 2026, "Job Ownership and Recovery" and "Resource Models and Execution Design". More advanced, construction-oriented treatments of job recovery and of resource and execution machinery. Worth your time if you are drawn to distributed systems or infrastructure engineering.'
-        - cite: stamatelatos2002faulttree
-          locator: '§2.3, §2.4, and §§3.1–3.4'
-          annotation: '**Two directions for failure analysis.** Stamatelatos et al., [*Fault Tree Handbook with Aerospace Applications*, Version 1.1](https://www.mwftr.com/CS2/Fault%20Tree%20Handbook_NASA.pdf) (NASA, 2002). Read only §2.3 ("Inductive Methods," and within it "Failure Mode and Effect Analysis"), §2.4 ("Comparison of FTA with Inductive Methods"), and §§3.1–3.4 ("Fault Tree Analysis," with its steps, paradigm, boundaries, and top event). Those are printed pages 12–20 and 22–25; the PDF page numbers differ because of the front matter. The handbook covers both analyses, so no second source is needed. Compare the component-up and system-down questions, and consider how each analysis depends on an architecture model. The later chapters on quantitative probability calculations are not assigned.'
-        - cite: beyer2016sre
-          locator: 'chapters 21 and 22'
-          annotation: '**Overload and cascading failures.** Beyer, Jones, Petoff and Murphy (eds.), *Site Reliability Engineering: How Google Runs Production Systems* (2016), ["Handling Overload"](https://sre.google/sre-book/handling-overload/) and ["Addressing Cascading Failures"](https://sre.google/sre-book/addressing-cascading-failures/). Choose either chapter. Overload can spread across dependencies, and recovery mechanisms may amplify it. Trace how a retry policy that helps one client can reduce reliability for the assembled system. Notice where throttling, graceful degradation, and retry budgets intervene.'
-        - cite: azure_cloud_design_patterns
-          annotation: '**The reliability toolbox.** Microsoft Azure Architecture Center, [*Cloud Design Patterns*](https://learn.microsoft.com/en-us/azure/architecture/patterns/). Choose three of these patterns, preferably ones relevant to your semester project: [Bulkhead](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead), [Circuit Breaker](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker), [Health Endpoint Monitoring](https://learn.microsoft.com/en-us/azure/architecture/patterns/health-endpoint-monitoring), [Quarantine](https://learn.microsoft.com/en-us/azure/architecture/patterns/quarantine), [Rate Limiting](https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern), [Retry](https://learn.microsoft.com/en-us/azure/architecture/patterns/retry), and [Throttling](https://learn.microsoft.com/en-us/azure/architecture/patterns/throttling). For each, identify the failure or operating condition addressed, the assumptions the mechanism needs, and a way it could itself cause trouble. Would it help your architecture, or merely add complexity?'
+  - heading: Performance
+    items:
+    - cite: davis2026mage
+      locator: chap. 5, §5.2
+      annotation: Follow DocAble’s memory failure through changes in representation and execution. Examine how predictions,
+        measurements, and controls guide performance improvements and preserve them.
+      target: '{mage:5.2}'
+    - cite: yanacek_backlogs
+      annotation: Queues absorb bursts but cannot absorb unlimited excess demand. Identify when rejecting work is
+        preferable to accepting work that will time out.
+    - cite: gregg_use_method
+      annotation: Distinguish utilization, saturation, and errors. If database CPU is available but the connection
+        pool is full, which measurement identifies the bottleneck?
+    - cite: opentelemetry_traces
+      annotation: Traces connect processing and waiting across components. Identify the spans and context propagation
+        needed to follow a reservation request through the system.
+    - cite: ousterhout2018
+      annotation: Aggregate measurements reveal symptoms; deeper measurements help explain mechanisms. Relate this
+        distinction to DocAble’s peak memory consumption and media residency.
+  - heading: Reliability
+    items:
+    - cite: davis2026mage
+      locator: chap. 4, §4.2.2 and §4.2.3
+      annotation: Examines fault injection, recovery, and tests of the validation machinery. Consider how your failure
+        analysis should inform both the design and the tests used to evaluate it.
+      target: '{mage:4.2}: §§4.2.2–4.2.3'
+    - cite: davis2026mage
+      locator: appendices A.8 and A.9
+      annotation: Construction blueprints for job recovery and resource-aware execution. Trace how ownership, resource
+        models, and runtime mechanisms work together.
+      target: '[MAGE, Appendix A.8: Job Ownership and Recovery](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/appendix-a-job-ownership-and-recovery.html)
+        and [Appendix A.9: Resource Models and Execution Design](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/appendix-a-resource-models-and-execution-design.html)'
+    - cite: stamatelatos2002faulttree
+      locator: §2.3, §2.4, and §§3.1–3.4
+      annotation: Read §2.3, §2.4, and §§3.1–3.4 (printed pp. 12–20 and 22–25). Compare component-up FMEA with system-down
+        fault-tree analysis and identify the architectural knowledge each requires.
+    - cite: beyer2016sre
+      locator: chapters 21 and 22
+      annotation: Choose either chapter. Trace how overload propagates across dependencies and how retries can amplify
+        it; identify where throttling, degradation, or retry budgets intervene.
+      target: '[Site Reliability Engineering, Chapter 21: Handling Overload](https://sre.google/sre-book/handling-overload/)
+        and [Chapter 22: Addressing Cascading Failures](https://sre.google/sre-book/addressing-cascading-failures/)'
+    - cite: azure_cloud_design_patterns
+      annotation: 'Choose three patterns relevant to your project: [Bulkhead](https://learn.microsoft.com/en-us/azure/architecture/patterns/bulkhead),
+        [Circuit Breaker](https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker), [Health
+        Endpoint Monitoring](https://learn.microsoft.com/en-us/azure/architecture/patterns/health-endpoint-monitoring),
+        [Quarantine](https://learn.microsoft.com/en-us/azure/architecture/patterns/quarantine), [Rate Limiting](https://learn.microsoft.com/en-us/azure/architecture/patterns/rate-limiting-pattern),
+        [Retry](https://learn.microsoft.com/en-us/azure/architecture/patterns/retry), and [Throttling](https://learn.microsoft.com/en-us/azure/architecture/patterns/throttling).
+        For each, identify the failure addressed, its assumptions, and a way the mechanism could itself cause trouble.'
 exercises:
   - title: Improving reservation performance
     slug: improve-reservation-performance

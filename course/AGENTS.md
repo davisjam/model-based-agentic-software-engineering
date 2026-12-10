@@ -27,12 +27,19 @@ The reading list of a unit lander is a set of **choices**, not a syllabus with a
   Say what a reading offers, not how much of it a student may skip. If one source is a better
   starting point, make that a claim about the source rather than a tier: "Cockx introduces the
   method most directly" ranks without demoting.
-- **Each annotation is a coherent paragraph of roughly 3 to 5 substantial sentences**, adjusted to
-  the material. It states what intellectual contribution the source makes, what a student should
-  attend to, and how it bears on the unit's engineering decisions.
-  - A one-line gloss ("Discusses the nonlinear scaling of teamwork.") is too thin to guide anyone.
-  - A 160-word catalogue of everything in the source is too long, and reads as generated.
-  - An entry with no annotation at all is a defect, not a terse style.
+- **Use the same reading layout throughout the site.** Under Readings, use subject subheadings and
+  bulleted lists. Start each item with an italic linked title and its assigned scope, followed by
+  a short **Why read this:** paragraph and a separate, quieter **Full citation:** paragraph.
+  The citation label and citation begin on the same line; allow natural wrapping on small screens.
+  The renderer projects full citations from `book/references.bib`, not hand-authored prose.
+- **Keep annotations concise: usually one to three sentences.** Identify the contribution and what
+  the student should attend to. A focused 30–70-word annotation is usually sufficient; a simple
+  reading can need less. Do not expand a useful short annotation to meet a sentence quota.
+  Avoid extended summaries, repeated lecture explanations, and catalogs of a source's contents.
+- **Link to legitimate sources.** Prefer official chapter pages, publisher or DOI landing pages,
+  and author-hosted or institutional open-access copies. Do not upload copyrighted extracts or
+  link to unauthorized scans. A publisher page is appropriate when a reading requires purchase
+  or library access. Use a `target:` override for a directly assigned chapter or excerpt.
 - **Vary the intellectual action, not merely the opening verb.** Repeating "Read it for…" down a
   list is the tell of a generated catalogue. Some entries should open with a substantive claim
   about the source rather than an imperative.

@@ -2,24 +2,33 @@
 title: Operations & SRE
 readings:
   groups:
-    - heading: Defining acceptable operation
-      items:
-        - cite: beyer2016sre
-          locator: 'chap. 4, "Service Level Objectives"'
-          annotation: "This chapter introduces service level indicators, objectives, and agreements. Pay particular attention to the engineering decisions involved in selecting indicators and establishing acceptable service levels."
-    - heading: Designing operational measurement
-      items:
-        - cite: beyer2016sre
-          locator: 'chap. 6, "Monitoring Distributed Systems"'
-          annotation: "This chapter discusses the selection of operational measurements, the design of monitoring systems, and the conditions under which operators should be alerted. Relate these decisions to our discussion of observability, diagnostic capabilities, and operational margin."
-    - heading: Learning from operational failures
-      items:
-        - cite: beyer2016sre
-          locator: 'chap. 15, "Postmortem Culture: Learning from Failure"'
-          annotation: "This chapter describes how engineering organizations investigate incidents and undertake corrective action. Relate these practices to our discussion of durable controls in the Failure-Aware Engineering unit."
-        - cite: grahamcumming2019cloudflare
-          locator: 'the published postmortem'
-          annotation: "Cloudflare's public postmortem explains how a firewall rule caused a global outage and what engineering changes followed. Consider both the technical value of this investigation and the business value of publishing its findings."
+  - heading: Defining acceptable operation
+    items:
+    - cite: beyer2016sre
+      locator: chap. 4, "Service Level Objectives"
+      annotation: This chapter introduces service level indicators, objectives, and agreements. Pay particular attention
+        to the engineering decisions involved in selecting indicators and establishing acceptable service levels.
+      target: '[Site Reliability Engineering, Chapter 4: Service Level Objectives](https://sre.google/sre-book/service-level-objectives/)'
+  - heading: Designing operational measurement
+    items:
+    - cite: beyer2016sre
+      locator: chap. 6, "Monitoring Distributed Systems"
+      annotation: This chapter discusses the selection of operational measurements, the design of monitoring systems,
+        and the conditions under which operators should be alerted. Relate these decisions to our discussion of
+        observability, diagnostic capabilities, and operational margin.
+      target: '[Site Reliability Engineering, Chapter 6: Monitoring Distributed Systems](https://sre.google/sre-book/monitoring-distributed-systems/)'
+  - heading: Learning from operational failures
+    items:
+    - cite: beyer2016sre
+      locator: 'chap. 15, "Postmortem Culture: Learning from Failure"'
+      annotation: This chapter describes how engineering organizations investigate incidents and undertake corrective
+        action. Relate these practices to our discussion of durable controls in the Failure-Aware Engineering unit.
+      target: '[Site Reliability Engineering, Chapter 15: Postmortem Culture: Learning from Failure](https://sre.google/sre-book/postmortem-culture/)'
+    - cite: grahamcumming2019cloudflare
+      locator: the published postmortem
+      annotation: Cloudflare's public postmortem explains how a firewall rule caused a global outage and what engineering
+        changes followed. Consider both the technical value of this investigation and the business value of publishing
+        its findings.
 exercises:
   - title: Define health for your own project
     slug: define-health

@@ -2,21 +2,28 @@
 title: Engineering & GenAI
 readings:
   groups:
-    - heading: Engineering foundations
-      items:
-        - cite: davis2026mage
-          locator: "§§1.1 and 1.7"
-          annotation: "{mage:1.1} and {mage:1.7} establish the engineering activities that remain necessary when implementation is delegated. Distinguish deciding what a system should do from producing an implementation and establishing evidence about it. Use that distinction to explain a decision for which you would retain responsibility even if an agent performed the work."
-        - cite: davis2026sehandbook
-          locator: 'Chapter 1, "Software Engineering: The Engineering Discipline of Controlled Change"'
-          annotation: 'Read ["Software Engineering" in *The Software Engineering Handbook*](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/00-software-engineering.html). The chapter explains how software''s changeability and copyability create both engineering opportunities and risks. Identify a change to a software system, the properties that must survive it, and the evidence you would need before accepting it.'
-    - heading: The new engineering problem
-      items:
-        - cite: davis2026mage
-          locator: 'Chapter 2, "The New Engineering Problem"'
-          annotation: '[MAGE Chapter 2, "The New Engineering Problem."](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/part-2-intro.html) Develops the premise that commodity intelligence changes the economics of software engineering by making implementation capacity abundant relative to engineering judgment. Introduces the resulting imbalance and asks where engineering effort moves when producing implementation is no longer the dominant constraint.'
-        - cite: brooks1987
-          annotation: 'Brooks, ["No Silver Bullet."](https://doi.org/10.1109/MC.1987.1663532) The classic statement that software''s essential difficulty is conceptual — deciding what to build and keeping it coherent — while tools address only accidental complexity. It frames why making implementation cheaper moves the engineering bottleneck rather than removing it, the same claim GenAI now tests at scale.'
+  - heading: Engineering foundations
+    items:
+    - cite: davis2026mage
+      locator: §§1.1 and 1.7
+      annotation: Distinguish deciding what a system should do from implementing it and establishing evidence about
+        it. Identify a decision for which you retain responsibility when an agent performs the work.
+      target: '{mage:1.1} and {mage:1.7}'
+    - cite: davis2026sehandbook
+      locator: 'Chapter 1, "Software Engineering: The Engineering Discipline of Controlled Change"'
+      annotation: Software's changeability and copyability create both opportunities and risks. Identify a proposed
+        change, the properties that must survive it, and the evidence needed before accepting it.
+      target: '[The Software Engineering Handbook, Chapter 1: Software Engineering](https://davisjam.github.io/model-based-agentic-software-engineering/book/se-handbook/00-software-engineering.html)'
+  - heading: The new engineering problem
+    items:
+    - cite: davis2026mage
+      locator: Chapter 2, "The New Engineering Problem"
+      annotation: Examines how abundant implementation changes the economics of engineering. Consider where effort
+        should move when producing code is no longer the dominant constraint.
+      target: '[MAGE, Chapter 2: The New Engineering Problem](https://davisjam.github.io/model-based-agentic-software-engineering/book/mage-book/part-2-intro.html)'
+    - cite: brooks1987
+      annotation: Brooks distinguishes conceptual difficulties from difficulties introduced by our tools. Use that
+        distinction to examine which engineering problems cheaper implementation addresses and which remain.
 instructor_materials: []
 student_materials: []
 assignments: []
