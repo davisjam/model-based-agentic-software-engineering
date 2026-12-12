@@ -553,8 +553,8 @@
     {
       "source": "book/latex/sources/appendix-practicing-mage/getting-started.tex",
       "projection": "book/appendix-practicing-mage/getting-started.md",
-      "source_hash": "479860fe1aaec94a893ee62934872d031945e09242627e5a7f96426bf066158a",
-      "projection_hash": "0aa820c1455d438c419c67868192666c4acbd487368a3b324337379f8203ba4d"
+      "source_hash": "5cb15fc04aeb77da0cdc2a63311acb3334f2260efbfd81816acc155d1667e5c4",
+      "projection_hash": "b9259f8cb6c0c1ab3830870ae557347f3e1d2d70dd4e270932b28e6cbe4b71c4"
     },
     {
       "source": "book/latex/sources/appendix-practicing-mage/measuring-mage.tex",
@@ -845,8 +845,8 @@
     {
       "source": "book/latex/sources/part1/1.6-traceability.tex",
       "projection": "book/part1/1.6-traceability.md",
-      "source_hash": "11e2227d04cc8ec2ba7dbfd3b5fb432d0851f515948d891cb9460eebe7e6ad6d",
-      "projection_hash": "651e0713108da73b3fce0172f2c3fc027480d4d40ed769959561b5bbc2b579a2"
+      "source_hash": "7fe3a9fb4207644d1ee3f207cdd322c1a2314d6a8fa802ae5653e5e0fce43576",
+      "projection_hash": "e40f1c8fac3ffebf3f9c81a65f9fd8c034cc46084ca0a856779804884f5128c1"
     },
     {
       "source": "book/latex/sources/part1/1.7-summary.tex",
@@ -947,14 +947,14 @@
     {
       "source": "book/latex/sources/part4/4.1-from-engineering-models-to-enforcement.tex",
       "projection": "book/part4/4.1-from-engineering-models-to-enforcement.md",
-      "source_hash": "74cb7696b739574675901d2f988daa402144ed673f6afce84fc39e799ef76a7b",
-      "projection_hash": "a9ea8cb50d5e36967c20dd8759121baa29f4a64332d3a656df0fa8d9db4975a4"
+      "source_hash": "13ca8eefc57d83fdb4a2656dfc5c758045b023b9dd23cdf55f05546301422ad3",
+      "projection_hash": "8f2c103ff0ca10bbc0affa3088f1484cff01e19f89db1b2ed5b16c8ba893b8ed"
     },
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
       "projection": "book/part4/4.2-governance-mechanisms.md",
-      "source_hash": "fbc8ce64c7a4316dab1db4229c989c0aaba21681320d7233a01230766381a344",
-      "projection_hash": "d6b319337fef6cf6fb0b2014b3f442627c04f368a8f488c47159215dd4579703"
+      "source_hash": "cc68a940a3512a725b1cd7386209d7f671bc8fb326f3df8d22424138388a2784",
+      "projection_hash": "d10cfed90dd57fbe4dee5e53e02569893ae063658483e29f9dc6aac3e92efee3"
     },
     {
       "source": "book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex",
@@ -995,14 +995,14 @@
     {
       "source": "book/latex/sources/part5/5.2-one-problem-many-models.tex",
       "projection": "book/part5/5.2-one-problem-many-models.md",
-      "source_hash": "5c2b93d4da3f03349048fc7b073130e08ba546405b9c33537ec3f7e4ef38e945",
-      "projection_hash": "53d9223a3a80c94630947b04284194497d5cb9b47cd52290e92e95ec81a9df9a"
+      "source_hash": "7479ac37e1999820364b9e5962bf64a1707a15c66cde849692c00945a0f77b40",
+      "projection_hash": "4d510793bd713c0cdfffa103e2aea42709799972d4e37a69cef2262f0351412e"
     },
     {
       "source": "book/latex/sources/part5/5.3-brownfield-engineering.tex",
       "projection": "book/part5/5.3-brownfield-engineering.md",
-      "source_hash": "cfddb90b4f0b0a624d8a16f0643b2a307fdab763a7ec438dcfe0bbf6adac8470",
-      "projection_hash": "bfc7c0916894c0d98f274a6c3396e5585146cb506a85256816f1baa87428f550"
+      "source_hash": "e585339f3a692ea6868fec294b96bb00f4919cc5de5500685edbdd0c59370a50",
+      "projection_hash": "c44a79c5c264a4fb102218e9bd6ebe50687c3197de0be696bdb84f688ccf7536"
     },
     {
       "source": "book/latex/sources/part5/5.4-engineering-the-environment.tex",
@@ -1115,8 +1115,8 @@
     {
       "source": "book/latex/sources/part8/8.4-the-engineer.tex",
       "projection": "book/part8/8.4-the-engineer.md",
-      "source_hash": "e7c7de3fb17bedfd868d8252d3e7ef3983067862fd0804014609c2ed9a37befe",
-      "projection_hash": "95bbc9b92f006ee0366885cbb6901289115a2416413b928b4f783da9b98229bc"
+      "source_hash": "22eb033a1bf635260991811dca96f640656018f52d7ce83fc0a6d478fa3bed78",
+      "projection_hash": "738b6384cac9883baf81f90f5c50dd3eda8b63f199aebac72016366435f4eff4"
     },
     {
       "source": "book/latex/sources/part8/8.5-what-cannot-be-delegated.tex",

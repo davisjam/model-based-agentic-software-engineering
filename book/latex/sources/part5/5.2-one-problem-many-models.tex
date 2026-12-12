@@ -217,7 +217,8 @@ How much accuracy did I need? A rough prediction might suffice to reject an obvi
 \label{interlude-prediction-residual}
 \end{figure}
 
-For example, queue overhead may have been underestimated. Two apparently independent computations may share a serialized resource, or media loading may introduce a cost the latency model omitted.
+% Evidence: Adobe conversation 2026-12-11, proposal 3 | source: book/data/local-evidence/adobe-conversation-2026-12-11/transcript.md | time: 28:10–29:15 | kind: author account of working method; adapted prose, not a verbatim quotation
+I could also give the model to an agent and ask it to investigate the discrepancy. Why does this component use more memory than the model predicts? Why does this document take longer to process? The agent could inspect the implementation, take measurements, and revise its explanation as it worked. I wanted it to find and correct an implementation error, or show me where the model was wrong. Queue overhead might have been underestimated; two apparently independent computations might share a serialized resource; media loading might introduce a cost the latency model omitted. The model gave this repeated investigation a target. It also gave us something specific to challenge when the measurements refused to agree. Revising the model still required us to preserve the engineering obligation that motivated it.
 
 \engineeringlesson{A discrepancy between prediction and measurement is useful evidence. Even when the implementation appears to work, the discrepancy may reveal an error in our understanding of the system.}
 
