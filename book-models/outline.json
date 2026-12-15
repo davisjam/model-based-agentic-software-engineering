@@ -1984,12 +1984,12 @@
             {
               "slug": "correct-judgment-without-enforcement",
               "text": "A correct validation result does not protect the system unless an appropriate mechanism acts on it.",
-              "block_index": 30
+              "block_index": 32
             },
             {
               "slug": "modeling-and-alignment-form-a-feedback-loop",
               "text": "A failure may require changes to models, sensors, evaluators, and enforcement mechanisms together; subsequent work uses the revised environment.",
-              "block_index": 33
+              "block_index": 35
             }
           ]
         },
@@ -1999,42 +1999,42 @@
           "heading_text": "Engineering Capital",
           "topic_sentence": null,
           "id_source": "explicit",
-          "block_index": 36,
+          "block_index": 38,
           "points": [
             {
               "slug": "governance-conversion-forms-engineering-capital-the-positive-stock",
               "text": "Governance conversion forms engineering capital — the concrete positive stock software engineering has lacked a name for.",
-              "block_index": 38
+              "block_index": 40
             },
             {
               "slug": "the-asset-is-something-you-can-point-at",
               "text": "Engineering capital consists of reusable models, checks, and other engineering machinery.",
-              "block_index": 43
+              "block_index": 45
             },
             {
               "slug": "capital-earns-a-return-lower-marginal-engineering-cost",
               "text": "Capital earns a return: lower marginal engineering cost. Conversion is capital formation.",
-              "block_index": 44
+              "block_index": 46
             },
             {
               "slug": "engineering-capital-can-transfer-between-projects",
               "text": "Engineering capital can transfer through reusable mechanisms or through the design judgment behind them; its value depends on work saved after adaptation and maintenance costs.",
-              "block_index": 47
+              "block_index": 49
             },
             {
               "slug": "inherited-capital-improves-starting-conditions-without-supplying-every-control",
               "text": "Inherited automation and principles improve a new project's starting conditions; they do not supply every representation or control the new system needs.",
-              "block_index": 48
+              "block_index": 50
             },
             {
               "slug": "capital-depreciates-so-accumulation-cannot-be-the-objective",
               "text": "Capital depreciates; maintenance, reconciliation, and retirement manage it, so accumulation cannot be the objective.",
-              "block_index": 50
+              "block_index": 52
             },
             {
               "slug": "the-point-is-not-the-rightmost-leaf-it-is-knowing-where-each-obligation-sits-and-why",
               "text": "Governance conversion creates a portfolio of controls that can themselves become inconsistent, redundant, or orphaned.",
-              "block_index": 52
+              "block_index": 54
             }
           ]
         }

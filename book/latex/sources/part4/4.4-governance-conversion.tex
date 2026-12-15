@@ -62,6 +62,11 @@ The mechanism that exposes a problem need not be the one that ultimately enforce
 
 % <!-- point: the-conversion-lands-in-one-of-five-places | A failure can expose missing representation, obligation, evidence, evaluation, or enforcement. | terms: governance-conversion, constraints-and-sensors -->
 
+% Evidence: lecture-failure-aware-23 | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Davis - 10_15 - Failure-Aware Engineering.txt | lines: 1169–1245, 1270–1442 | kind: adapted diagnostic explanation; retry scenario is a hypothetical illustration, not an author incident; wording approved December 15, 2026
+When investigating a failure, I find it useful to ask one more question before deciding what to change: what did I think would happen? Reconstructing the events and explaining how they produced the failure tells me what went wrong. Comparing that account with my expectations helps me identify which parts of my understanding need revision. I may have relied on an incorrect assumption, misunderstood what a check established, or encountered behavior I had not yet investigated. Making the expectations explicit gives me something to examine and revise, whether they are recorded in an engineering model or remain assumptions in my head.
+
+Suppose a service times out while waiting for a worker, retries the request, and performs the same operation twice. We can trace the duplicate operation to the retry, and then perhaps disable it. But what did I expect the timeout to mean? Perhaps I assumed that the worker had stopped, when it meant only that the service had stopped waiting. Increasing the timeout might make the failure less frequent without correcting that assumption. A failure can reopen the design space. Instead of asking only how to repair the retry, I can ask under what conditions the service may safely retry at all. Answering that question may require a clearer model of ownership, a way to recognize repeated requests, or a different recovery procedure.
+
 \autoref{governance-diagnostic-questions} organizes the diagnosis around six kinds of missing engineering structure.
 
 \begin{longtable}[]{@{}
