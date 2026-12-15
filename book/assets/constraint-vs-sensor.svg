@@ -5,12 +5,12 @@
      branches: YES -> CONSTRAINT (narrows what may happen); NO -> SENSOR (produces evidence of what
      happened). Both are governance mechanisms (blue #2f5169). Interpretive cost copy ("a constraint
      costs no failed loop…") is removed from inside the figure; it now lives in the caption/body.
-     Grammar: rust #9a3f12 = obligation; blue #2f5169 = mechanism; neutral #57534e = the decision. -->
+     Grammar: rust #9a3f12 = requirement; blue #2f5169 = mechanism; neutral #57534e = the decision. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420"
      role="group" aria-labelledby="caTitle caDesc"
      font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
-  <title id="caTitle">Constraint or sensor: a selection rule for the engineering obligation</title>
-  <desc id="caDesc">An engineering obligation you must hold leads to one decision: can the unwanted state be
+  <title id="caTitle">Constraint or sensor: a selection rule for the engineering requirement</title>
+  <desc id="caDesc">An engineering requirement you must hold leads to one decision: can the unwanted state be
     excluded cleanly? If yes, use a constraint, which narrows what may happen — a typed enumeration, a
     permission, a narrow API. If no, use a sensor, which produces evidence of what happened — a metric, a
     trace, a call scan, a log — for later evaluation. A constraint prevents the unwanted state; a sensor
@@ -36,7 +36,7 @@
 
   <!-- top: the engineering obligation -->
   <rect id="obligation" x="320" y="24" width="320" height="66" rx="10" fill="#faf1e6" stroke="#9a3f12" stroke-width="2.4"/>
-  <text x="480" y="55" text-anchor="middle" font-size="21" font-weight="700" fill="#9a3f12">ENGINEERING OBLIGATION</text>
+  <text x="480" y="55" text-anchor="middle" font-size="21" font-weight="700" fill="#9a3f12">ENGINEERING REQUIREMENT</text>
   <text x="480" y="79" text-anchor="middle" font-size="19.2" font-style="italic" fill="#57534e">the property you must hold</text>
 
   <!-- the selection decision -->

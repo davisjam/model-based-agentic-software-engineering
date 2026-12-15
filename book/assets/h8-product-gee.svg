@@ -3,10 +3,10 @@
   <title id="h8Title">From local MAGE adoption to the product GEE</title>
   <desc id="h8Desc">Five lifecycle surfaces — Product Discovery, Engineering and Realization, Product Management
     and Maintenance, Operations and Incident Response, and Assurance and Compliance — are related through a band of
-    connective tissue: shared identity, relations, provenance, temporal scope, and obligations. That connective
+    connective tissue: shared identity, relations, provenance, temporal scope, and requirements. That connective
     tissue lets the heterogeneous models compose into connected engineering knowledge without collapsing into one
     universal model. Autonomous reasoning works over that knowledge where semantic judgment remains necessary, and
-    Alignment carries the obligations that can responsibly be enforced; together they constitute the governed
+    Alignment carries the requirements that can responsibly be enforced; together they constitute the governed
     engineering environment that produces the product. Experience from the product feeds back through governance
     conversion to the connective tissue, changing the models and mechanisms future work inherits. Plain lines mark
     relationships among representations; arrows mark flow.</desc>
@@ -49,7 +49,7 @@
     <text x="500" y="206">identity</text>
     <text x="500" y="228">provenance</text>
     <text x="500" y="250">temporal scope</text>
-    <text x="500" y="272">obligations</text>
+    <text x="500" y="272">requirements</text>
   </g>
 
   <!-- connective tissue related to the two lower surfaces (relationships, plain lines) -->

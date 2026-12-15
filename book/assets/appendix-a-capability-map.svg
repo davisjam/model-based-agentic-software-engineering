@@ -6,7 +6,7 @@
   <title id="cmTitle">Seven reference engineering stacks and the common relationships among their
     capabilities — neither a required architecture nor an adoption order</title>
   <desc id="cmDesc">Seven capability boxes. Model coherence (representation stays joined to reality) sits at
-    the top and commonly relates downward to two stacks: assurance (obligations get discharged) and
+    the top and commonly relates downward to two stacks: assurance (requirements are satisfied) and
     auditable transformation (change is legible). Those two commonly relate on to observe-react (detect and
     act), which relates on to governance conversion (useful judgment becomes capital). The arrows show relationships
     that recurred in practice, not a floor the stacks rest on. Two further stacks — resource mediation
@@ -35,7 +35,7 @@
   <!-- ASSURANCE -->
   <rect id="assurance" x="130" y="182" width="250" height="78" rx="10" fill="#e7edf3" stroke="#2f5169" stroke-width="2"/>
   <text x="255" y="214" text-anchor="middle" font-size="18" font-weight="700" fill="#2f5169">ASSURANCE</text>
-  <text x="255" y="238" text-anchor="middle" font-size="18" fill="#57534e">obligations get discharged</text>
+  <text x="255" y="238" text-anchor="middle" font-size="18" fill="#57534e">requirements are satisfied</text>
 
   <!-- AUDITABLE TRANSFORMATION -->
   <rect id="auditable" x="520" y="182" width="270" height="78" rx="10" fill="#e7edf3" stroke="#2f5169" stroke-width="2"/>

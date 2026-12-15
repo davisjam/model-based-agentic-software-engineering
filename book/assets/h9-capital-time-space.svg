@@ -19,7 +19,7 @@
     product is a softly bounded gray field holding a partial constellation of lifecycle surfaces around a central
     engineering-models node. Every relationship runs to the center of a named node so it plugs in cleanly: solid
     gray lines are established internal relationships, dotted gray lines are emerging or possible ones, and
-    unconnected nodes are local. Three cross-product concerns connect to named nodes: an assurance obligation to
+    unconnected nodes are local. Three cross-product concerns connect to named nodes: an assurance requirement to
     Product 1 Assurance, Product 2 Engineering Models, and Product 3 Evidence; a code-quality mechanism to the
     Engineering Models of Products 1 and 2; and a security posture, dotted, to the Engineering Models of all three.
     No arrowheads, axes, or scale.</desc>
@@ -130,7 +130,7 @@
   <text x="150" y="418" text-anchor="middle" font-size="19.6" font-style="italic" fill="#57534e">shared by P1 and P2</text>
 
   <rect id="assurance-obligation" x="365.67" y="422" width="268.66" height="50" rx="9" fill="#faf1e6" stroke="#9a3f12" stroke-width="2"/>
-  <text x="500" y="444" text-anchor="middle" font-size="19.6" font-weight="700" fill="#9a3f12">ASSURANCE OBLIGATION</text>
+  <text x="500" y="444" text-anchor="middle" font-size="19.6" font-weight="700" fill="#9a3f12">ASSURANCE REQUIREMENT</text>
   <text x="500" y="463" text-anchor="middle" font-size="19.6" font-style="italic" fill="#9a3f12">e.g., DO-178C or IEC 61508</text>
 
   <rect id="security-posture" x="392.1" y="806" width="215.81" height="34" rx="8" fill="#faf1e6" stroke="#9a3f12" stroke-width="1.7" stroke-dasharray="3 3"/>

@@ -240,7 +240,7 @@ display name. A tag whose slug is absent here fails the build. Display names are
 - concept: action-boundary | Action boundary
 - concept: work-unit-boundary | Work-unit boundary
 - concept: artifact-runtime-boundary | Artifact/runtime boundary
-- concept: independent-obligation | Independent obligation
+- concept: independent-obligation | Independently established requirement
 - concept: agreement-vs-correctness | Agreement is not correctness
 - concept: earliest-legible-boundary | The earliest legible boundary
 - concept: engineering-capital | Engineering capital

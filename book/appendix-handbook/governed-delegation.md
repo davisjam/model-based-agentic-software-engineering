@@ -4,11 +4,11 @@
 
 Delegating engineering work requires more than assigning a task to an agent. The assignment must identify its authorized scope, supply relevant engineering knowledge, preserve durable results, and establish what evidence permits acceptance. Without these arrangements, an agent may work from stale context, repeat completed work, or leave useful changes stranded when its conversation ends.
 
-The work order must connect the intended product change to the properties it must preserve and the process obligations governing its production. Authorized scope and required evidence belong in that assignment; decisions still requiring investigation need an escalation path.
+The work order must connect the intended product change to the properties it must preserve and the process requirements governing its production. Authorized scope and required evidence belong in that assignment; decisions still requiring investigation need an escalation path.
 
 ## Conceptual Design
 
-[ref:handbook-model-guided-delegation] organizes delegated work around three boundaries. Dispatch checks whether an assignment may proceed, using the work order, relevant engineering knowledge, and lifecycle state. Execution gives the agent freedom within the assignment while preserving commits and other durable artifacts. Completion evaluates the resulting work against its acceptance obligations and determines whether it can be accepted or must be reconciled. Recovery uses the durable artifacts to resume interrupted work without discarding completed changes.
+[ref:handbook-model-guided-delegation] organizes delegated work around three boundaries. Dispatch checks whether an assignment may proceed, using the work order, relevant engineering knowledge, and lifecycle state. Execution gives the agent freedom within the assignment while preserving commits and other durable artifacts. Completion evaluates the resulting work against its acceptance requirements and determines whether it can be accepted or must be reconciled. Recovery uses the durable artifacts to resume interrupted work without discarding completed changes.
 
 <!-- label: handbook-model-guided-delegation -->
 <!-- figure: assets/handbook-model-guided-delegation.svg | *Governed delegation joins an assignment to relevant knowledge, durable work, and acceptance evidence.* Context selection is bounded and advisory. Dispatch gates act on assignment structure and resolved phase state; completion review evaluates landed work and independent evidence. Recovery preserves existing artifacts before work is reassigned. [short: Governed delegation] -->
@@ -23,11 +23,11 @@ A work order must carry enough structure for people and machinery to use it. Doc
 <!-- table: *Engineering models for delegated work.* Assignment and phase identities connect scope, relevant knowledge, durable artifacts, and completion criteria. Lifecycle rules govern dispatch and reopening; evidence about landed work supports acceptance. [short: Engineering models for delegated work] -->
 | **Model** | **Engineering question** | **Representation** | **Relationships / consumers** |
 |---|---|---|---|
-| Work order | What work is authorized, and what would make it acceptable? | Objective, scope, named inputs and outputs, acceptance obligations, and non-goals. | Composition and dispatch consume the assignment; completion review evaluates its obligations. |
-| Component and constraint models | Which knowledge and obligations apply to the assignment? | Path-to-component relationships and registered constraints with scope and identity. | Context selection joins target paths to relevant records; enforcement remains with the applicable controls. |
+| Work order | What work is authorized, and what would make it acceptable? | Objective, scope, named inputs and outputs, acceptance requirements, and non-goals. | Composition and dispatch consume the assignment; completion review evaluates its requirements. |
+| Component and constraint models | Which knowledge and requirements apply to the assignment? | Path-to-component relationships and registered constraints with scope and identity. | Context selection joins target paths to relevant records; enforcement remains with the applicable controls. |
 | Work lifecycle | Which transitions may proceed from the recorded state? | Assignment or phase identity, state, completion conditions, reopen rules, and authorized exceptions. | Dispatch consults reconciled state; completion and reopening update it under explicit policies. |
 | Work identity and provenance | Which durable results belong to an assignment? | Links among work orders, executors, worktrees, commits, artifacts, and inspection records. | Integration and recovery locate results without reconstructing a conversation. |
-| Completion criteria | What evidence permits acceptance and closure? | Promised effects, required checks or review, results, and unresolved obligations. | Completion review consumes independently inspectable artifacts and evidence; a producer report is one input. |
+| Completion criteria | What evidence permits acceptance and closure? | Promised effects, required checks or review, results, and unresolved requirements. | Completion review consumes independently inspectable artifacts and evidence; a producer report is one input. |
 
 The following metadata excerpt from a November 2026 work order locates a standards-evidence check’s inputs and intended output:
 
@@ -43,19 +43,19 @@ The following metadata excerpt from a November 2026 work order locates a standar
 <!-- brief-genre: lint -->
 ```
 
-The existing paths identify the registration point and the model the checker must consume; the new-file field distinguishes an intended output from a missing input. The assignment addresses a gap between acceptance criteria and implementation: exception data exists, but its admission checker is missing. This example shows how an unmet obligation becomes bounded work; the source records the assignment during execution, not its successful completion.
+The existing paths identify the registration point and the model the checker must consume; the new-file field distinguishes an intended output from a missing input. The assignment addresses a gap between acceptance criteria and implementation: exception data exists, but its admission checker is missing. This example shows how an unmet requirement becomes bounded work; the source records the assignment during execution, not its successful completion.
 
 Stable assignment and phase identities connect dispatch, durable results, and completion. Derived context selects relevant records without changing their meaning. A history mentioning a phase does not establish that the assignment belongs to it; conflicting identities or state require reconciliation before a completion decision.
 
 A lifecycle model distinguishes the states its consumers need. One possible design uses ready, dispatched, under review, and accepted states, with interruption recorded separately. Dispatch has a defined precondition, and acceptance requires work-order evidence. DocAble’s completed-phase gate refuses a new dispatch when the resolved phase state is complete. Reopening changes that state; a reasoned override permits one dispatch without redefining completion.
 
-The completion model connects each acceptance obligation to evidence and a decision. An agent’s final message supplies an input to review; it does not itself establish acceptance.
+The completion model connects each acceptance requirement to evidence and a decision. An agent’s final message supplies an input to review; it does not itself establish acceptance.
 
 ## Realization
 
 ### Compose and Select Context {.unnumbered}
 
-Context selection connects an assignment’s scope to maintained engineering knowledge. A component catalogue can map a path to its owner and architectural zone; a constraint registry can identify obligations attached to that path or genre. DocAble combines standing instructions selected during composition, file-specific constraints selected at dispatch, and retrieval as the task develops. A brief that creates a lint receives the relevant authoring instructions; later queries can retrieve designs, service relationships, or operating procedures as needed.
+Context selection connects an assignment’s scope to maintained engineering knowledge. A component catalogue can map a path to its owner and architectural zone; a constraint registry can identify requirements attached to that path or genre. DocAble combines standing instructions selected during composition, file-specific constraints selected at dispatch, and retrieval as the task develops. A brief that creates a lint receives the relevant authoring instructions; later queries can retrieve designs, service relationships, or operating procedures as needed.
 
 Before selection, validate the assignment’s structure, registered identities, paths, and required instruction markers. These checks establish that the declared inputs can be resolved.
 
@@ -71,9 +71,9 @@ def coverage_for_files(
 
 The aggregator deduplicates by registry and constraint identity, orders each registry’s contribution by priority, applies its budget, and sorts the retained records. Priority refinement keeps stylistic findings from displacing structural constraints. The resulting selection is bounded and prioritized, so it need not contain every applicable constraint. Its purpose is to provide relevant context without overwhelming the assignment.
 
-DocAble’s aggregator catches extraction exceptions and allows the failed adapter to contribute no records; its tests exercise this degraded-empty behavior. An empty selection therefore does not establish that no obligation applies. Callers need to distinguish no match, budget exclusion, and extraction failure, with source references available for further retrieval.
+DocAble’s aggregator catches extraction exceptions and allows the failed adapter to contribute no records; its tests exercise this degraded-empty behavior. An empty selection therefore does not establish that no requirement applies. Callers need to distinguish no match, budget exclusion, and extraction failure, with source references available for further retrieval.
 
-Selected prose guides the reasoner. The applicable tests, permissions, and gates supply enforcement whether or not the agent follows that guidance. When work expands beyond its declared target files, repeat the selection for the actual scope and revisit the acceptance obligations.
+Selected prose guides the reasoner. The applicable tests, permissions, and gates supply enforcement whether or not the agent follows that guidance. When work expands beyond its declared target files, repeat the selection for the actual scope and revisit the acceptance requirements.
 
 ### Dispatch, Execute, and Evaluate Completion {#handbook-model-lifecycle .unnumbered}
 
@@ -81,7 +81,7 @@ Dispatch depends on a structured assignment and a small set of checks establishi
 
 Require durable work early enough that interruption is recoverable. In DocAble, agent commits carry progress information, and a final validation marker distinguishes work ready for integration from an interrupted sequence. Links among the assignment, executor, worktree, and commits let an operator locate results without recovering the conversation.
 
-Evaluate completion against the work order. Inspect the promised changes, their integration, and the tests or review addressing acceptance. Record unresolved obligations rather than replacing them with a completion marker. Checks may occur before merge, in later validation, or at release. Acceptance depends on independently inspectable evidence, including but not limited to the producing agent’s report.
+Evaluate completion against the work order. Inspect the promised changes, their integration, and the tests or review addressing acceptance. Record unresolved requirements rather than replacing them with a completion marker. Checks may occur before merge, in later validation, or at release. Acceptance depends on independently inspectable evidence, including but not limited to the producing agent’s report.
 
 Recovery inspects durable artifacts before assigning replacement work or resetting an executor. In DocAble’s November 9 restart episode, background completion notifications disappear while agents’ commits remain in Git worktrees. The operator inspects branches, integrates completed work, then releases the affected slots. Durable repository state supplies the evidence needed to recover the work.
 
@@ -101,8 +101,8 @@ Repeated overrides should prompt review of the gate’s premise, identity extrac
 
 ### Verify the Arrangement {.unnumbered}
 
-Exercise the whole path from assignment to accepted or recoverable work. A valid work order should resolve its intended scope and instruction sources; missing inputs and extraction failures should receive the declared response. A completed-phase refusal, legitimate reopening, and authorized override should have distinguishable effects. Interrupt an executor before and after durable results, then verify that recovery finds the correct artifacts without accepting unfinished work. Finally, inject a failed acceptance obligation and confirm that a successful producer report cannot close it.
+Exercise the whole path from assignment to accepted or recoverable work. A valid work order should resolve its intended scope and instruction sources; missing inputs and extraction failures should receive the declared response. A completed-phase refusal, legitimate reopening, and authorized override should have distinguishable effects. Interrupt an executor before and after durable results, then verify that recovery finds the correct artifacts without accepting unfinished work. Finally, inject a failed acceptance requirement and confirm that a successful producer report cannot close it.
 
 ## Adaptation and Limits
 
-The arrangement applies wherever delegated work must survive interrupted execution and be accepted against explicit obligations. Its effectiveness depends on stable assignment identities, durable artifacts, and a completion decision grounded in evidence beyond the producer’s report. It does not establish that an authorized assignment is worthwhile or that the selected acceptance criteria are sufficient. Those remain engineering judgments. [Appendix B’s Operating a GEE section](appendix-b-operating-a-gee.html) develops the corresponding operating procedures.
+The arrangement applies wherever delegated work must survive interrupted execution and be accepted against explicit requirements. Its effectiveness depends on stable assignment identities, durable artifacts, and a completion decision grounded in evidence beyond the producer’s report. It does not establish that an authorized assignment is worthwhile or that the selected acceptance criteria are sufficient. Those remain engineering judgments. [Appendix B’s Operating a GEE section](appendix-b-operating-a-gee.html) develops the corresponding operating procedures.

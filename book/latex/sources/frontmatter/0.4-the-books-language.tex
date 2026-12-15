@@ -19,31 +19,31 @@ This glossary groups the book’s vocabulary under Engineering, Software Agents,
 
 \textbf{Engineering judgment.} The use of technical knowledge, evidence, and experience to decide what matters in an engineering situation and what action is justified. It includes choosing appropriate models and assumptions, assessing whether evidence is sufficient, and weighing the consequences for people affected by the system~\citep{petroski1994judgment, swenson2025judgment}. Competence in making these decisions, together with accountability for their consequences, helps justify society entrusting engineers with authority over consequential systems~\citep{engineeringcouncil2026ethics}.
 
-\textbf{Authority.} Who is entitled to exercise engineering judgment: to decide what a system must do, permit or refuse an action, and answer for the result? Authority is a matter of decision rights and responsibility, held by a person or institution and delegated deliberately. It is distinct from \emph{enforcement}---the mechanisms through which the environment holds work to an obligation---and from an \emph{authoritative source}, the canonical origin of a fact.
+\textbf{Authority.} Who is entitled to exercise engineering judgment: to decide what a system must do, permit or refuse an action, and answer for the result? Authority is a matter of decision rights and responsibility, held by a person or institution and delegated deliberately. It is distinct from \emph{enforcement}---the mechanisms through which the environment holds work to a requirement---and from an \emph{authoritative source}, the canonical origin of a fact.
 
 \textbf{Software engineering.} The engineering discipline associated with the creation and modification of software systems. Due to the flexibility of the engineering medium, software engineering is unusual in the rate of change of the engineered system.
 
-\textbf{Requirement.} An obligation applicable to an engineering effort because it has been accepted as a commitment or imposed by an authority or circumstance the effort must respect. A candidate requirement is a proposed obligation under consideration.
+\textbf{Requirement.} A condition that a product or engineering process must satisfy. Requirements may originate externally---from users, regulations, standards, contracts, or operating environments---or be established internally through engineering decisions. Specification, architecture, and design can establish derived requirements through which other requirements are satisfied. A candidate requirement is a proposed requirement under consideration.
 
-\textbf{Engineering obligation.} A condition the product or engineering work must satisfy. Requirements establish obligations; specification, architecture, design, and professional practice can establish further obligations through which they are discharged. Obligations may arise externally---from users, regulations, standards, contracts, or operating environments---or internally, from decisions about architecture, behavior, quality, or process. An obligation is evaluable when the environment can obtain evidence about whether it holds. It is enforceable when that evidence can be connected to a mechanism that prevents or refuses violations within a declared scope. Enforcement is the application of that mechanism.
+A requirement is evaluable when the environment can obtain sufficient evidence to assess whether it is satisfied. It is enforceable when a mechanism can prevent violations or refuse violating actions or results within a declared scope. Enforcement is the application of such a mechanism.
 
 \textbf{Consequential.} A distinction is consequential to an engineering effort if it can materially affect satisfaction of an applicable requirement.
 
 \textbf{Property and quality attribute.} A property is a characteristic or condition of a system, its environment, or their behavior that can be stated and evaluated. A quality attribute is a dimension of suitability, such as performance, reliability, security, or maintainability, along which requirements can be expressed.
 
-\textbf{Specification.} A statement of obligations the product must satisfy under stated conditions. An environmental assumption states a condition taken to hold outside the product when reasoning about those obligations.
+\textbf{Specification.} A statement of requirements the product must satisfy under stated conditions. An environmental assumption states a condition taken to hold outside the product when reasoning about those requirements.
 
 % <!-- index-def: tolerance -->
 
 % <!-- index-def: degrees-of-freedom -->
 
-\textbf{Tolerance and degree of freedom.} Engineering obligations need not determine a single acceptable implementation. Tolerances describe the bounds of acceptable variation; degrees of freedom describe the choices remaining within those bounds. Note that an unmodeled choice may not truly be free. If some alternatives would violate an unwritten engineering obligation, the choice remains constrained even if the model does not express that constraint.
+\textbf{Tolerance and degree of freedom.} Engineering requirements need not determine a single acceptable implementation. Tolerances describe the bounds of acceptable variation; degrees of freedom describe the choices remaining within those bounds. Note that an unmodeled choice may not truly be free. If some alternatives would violate an unwritten engineering requirement, the choice remains constrained even if the model does not express that constraint.
 
-\textbf{Architecture, design, and realization.} Architecture is a system's consequential organization: its major parts, their responsibilities and interfaces, and the rules governing their interactions. Design chooses mechanisms by which a part fulfills its responsibility within the obligations, affordances, and constraints it inherits. Realization embodies engineering decisions in a product. Implementation is their realization in software.
+\textbf{Architecture, design, and realization.} Architecture is a system's consequential organization: its major parts, their responsibilities and interfaces, and the rules governing their interactions. Design chooses mechanisms by which a part fulfills its responsibility within the requirements, affordances, and constraints it inherits. Realization embodies engineering decisions in a product. Implementation is their realization in software.
 
-\textbf{Model.} A purposeful simplification of a system that preserves what matters for a particular engineering question. By leaving other details out, a model makes the relevant properties easier to understand and reason about than the system itself. A model may record what exists or has been observed (\emph{descriptive}), express what is desired (\emph{prescriptive}), or combine both. Separately, a model may be the designated source of truth for particular facts or engineering decisions (\emph{authoritative}). An authoritative prescription establishes obligations; whether the implementation conforms to them and whether they are enforced are separate questions.
+\textbf{Model.} A purposeful simplification of a system that preserves what matters for a particular engineering question. By leaving other details out, a model makes the relevant properties easier to understand and reason about than the system itself. A model may record what exists or has been observed (\emph{descriptive}), express what is desired (\emph{prescriptive}), or combine both. Separately, a model may be the designated source of truth for particular facts or engineering decisions (\emph{authoritative}). An authoritative prescription establishes requirements; whether the implementation conforms to them and whether they are enforced are separate questions.
 
-\textbf{Verification and validation.} Verification establishes whether an artifact satisfies specified requirements or obligations. Validation establishes whether it is fit for its intended use in its intended environment.
+\textbf{Verification and validation.} Verification establishes whether an artifact satisfies specified requirements. Validation establishes whether it is fit for its intended use in its intended environment.
 
 \textbf{Evidence, assurance, and acceptance.} Evidence supplies grounds for assessing a claim. Assurance is justified confidence in specified claims. Acceptance is a judgment that the available evidence and residual uncertainty justify proceeding with a product or change.
 
@@ -67,7 +67,7 @@ This glossary groups the book’s vocabulary under Engineering, Software Agents,
 
 \textbf{Reasoning.} The use of available information to draw inferences, evaluate alternatives, and work toward a solution. A reasoning horizon is the practical limit of the work a reasoner and its supporting machinery can carry through reliably, given the available representations and resources. For an agent, this depends on the foundation model together with the harness and engineered environment.
 
-\textbf{Scaffolding.} Additional guidance or structure that helps a particular implementer satisfy an engineering obligation without changing the obligation itself. More capable implementers may require less scaffolding to satisfy the same obligation.
+\textbf{Scaffolding.} Additional guidance or structure that helps a particular implementer satisfy an engineering requirement without changing the requirement itself. More capable implementers may require less scaffolding to satisfy the same requirement.
 
 \textbf{Skills and tools.} Capabilities exposed through an agentic harness that extend what an agent can do. A skill provides reusable guidance for a recurring class of work; a tool provides a capability the agent can invoke rather than approximate through reasoning.
 
@@ -75,9 +75,9 @@ This glossary groups the book’s vocabulary under Engineering, Software Agents,
 
 \textbf{Agentic engineering.} The engineering of systems and environments in which autonomous agents perform consequential work. MAGE develops one approach, using software engineering as its principal example.
 
-\textbf{Alignment (MAGE).} The engineering activity of establishing and preserving satisfaction of selected engineering obligations through models and governance mechanisms. Conformance is the relationship in which an implementation satisfies an obligation; Alignment establishes and protects that relationship through constraints, evidence, and admission mechanisms. It does not require changing the foundation model's objectives or behavior.
+\textbf{Alignment (MAGE).} The engineering activity of establishing and preserving satisfaction of selected engineering requirements through models and governance mechanisms. Conformance is the relationship in which an implementation satisfies a requirement; Alignment establishes and protects that relationship through constraints, evidence, and admission mechanisms. It does not require changing the foundation model's objectives or behavior.
 
-Active alignment uses models and governance mechanisms to bring a system into conformance with selected obligations. Passive alignment protects that conformance during subsequent engineering. The alignment kernel comprises the models and controls that protect properties an upcoming engineering transformation must preserve. Engineers can extend or revise the kernel as the system and its obligations change. Chapters \magevalue{chapter:alignment|num} and \magevalue{chapter:one-problem-many-models|num} develop these ideas.
+Active alignment uses models and governance mechanisms to bring a system into conformance with selected requirements. Passive alignment protects that conformance during subsequent engineering. The alignment kernel comprises the models and controls that protect properties an upcoming engineering transformation must preserve. Engineers can extend or revise the kernel as the system and its requirements change. Chapters \magevalue{chapter:alignment|num} and \magevalue{chapter:one-problem-many-models|num} develop these ideas.
 
 % <!-- index-def: compounding -->
 
@@ -85,7 +85,7 @@ Active alignment uses models and governance mechanisms to bring a system into co
 
 \textbf{Governance.} Deciding what autonomous work must know, what it may do, what evidence it must produce, and what mechanisms will hold those decisions over time.
 
-\textbf{Governance conversion.} Turning a lesson from a recurring failure, repeated judgment, or observed gap into durable engineering structure that future work inherits. The structure may be an engineering model, packaged procedure, or mechanism that enforces an obligation. The conversion lets later work use the resulting structure without reconstructing the original judgment.
+\textbf{Governance conversion.} Turning a lesson from a recurring failure, repeated judgment, or observed gap into durable engineering structure that future work inherits. The structure may be an engineering model, packaged procedure, or mechanism that enforces a requirement. The conversion lets later work use the resulting structure without reconstructing the original judgment.
 
 \textbf{Governance mechanisms.} Repeatable structures in the engineered environment that constrain agentic work, produce evidence about it, or control whether it may proceed. This book distinguishes three kinds of mechanisms.
 
@@ -98,7 +98,7 @@ Active alignment uses models and governance mechanisms to bring a system into co
   \textit{Gate.} Evaluates whether an action or result may proceed and enforces the decision.
 \end{itemize}
 
-\textbf{Governed Engineering Environment.} The engineered environment surrounding autonomous work, comprising the existing system and the representations, tools, processes, permissions, and controls through which engineers direct and govern its development. Repeatable mechanisms enforce selected engineering obligations, allowing consequential decisions to persist across successive agents and changes.
+\textbf{Governed Engineering Environment.} The engineered environment surrounding autonomous work, comprising the existing system and the representations, tools, processes, permissions, and controls through which engineers direct and govern its development. Repeatable mechanisms enforce selected engineering requirements, allowing consequential decisions to persist across successive agents and changes.
 
 \textbf{Model drift.} Disagreement between a model and the system, evidence, or other representation to which it is meant to correspond. The disagreement identifies a correspondence problem whose resolution may require engineering judgment, especially if it is unclear which view is authoritative. Reconciliation often requires aligning the system with the engineering intent captured in the model. See also: \textit{Ratcheteering}.
 
@@ -108,6 +108,6 @@ Active alignment uses models and governance mechanisms to bring a system into co
 
 \textbf{Ratcheteering.} The practice of introducing an authoritative engineering model that deliberately disagrees with an existing system, then directing agents to change the implementation until it conforms to the model. Rather than adapting the model to describe the existing implementation, the engineer uses the model to establish how the system should be structured or behave. See also: \textit{Model drift}.
 
-\textbf{Semantic gap.} The distance between where an engineering obligation arises and where the environment has enough meaning and evidence to decide whether the obligation is satisfied. The gap explains why some checks must wait until a later boundary, when enough of the system has been assembled to evaluate the obligation.
+\textbf{Semantic gap.} The distance between where an engineering requirement arises and where the environment has enough meaning and evidence to decide whether the requirement is satisfied. The gap explains why some checks must wait until a later boundary, when enough of the system has been assembled to evaluate the requirement.
 
 \textbf{Software factory.} The engineered system through which software changes are realized from engineering intent and evaluated, admitted, deployed, and improved. Whereas the Governed Engineering Environment emphasizes how autonomous work is governed, the software factory emphasizes the organization of production. \magevalue{chapter:software-factories} develops this perspective.

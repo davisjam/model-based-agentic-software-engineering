@@ -4,7 +4,7 @@
 
 A remediation system performs computations whose dependencies do not necessarily follow document structure. A pass may inspect one element, produce information for several later passes, or modify state that another computation reads. When these relationships exist only inside implementations, changing execution order requires reconstructing them. The engineering problem is to make composition explicit enough to support scheduling and analysis while keeping the declarations connected to the operations that actually execute.
 
-The relationships should express engineering obligations: information must exist before it is consumed, conflicting mutations must not overlap, and required repairs must not be silently skipped. These obligations determine which dependency and mutation distinctions the graph needs to preserve.
+The relationships should express engineering requirements: information must exist before it is consumed, conflicting mutations must not overlap, and required repairs must not be silently skipped. These requirements determine which dependency and mutation distinctions the graph needs to preserve.
 
 \section{Conceptual Design}
 
@@ -72,7 +72,7 @@ The shared resource name connects a table-header repair to the later structure c
 
 The registry builder combines explicit ordering constraints with dependencies derived from resource reads and writes. It produces a deterministic topological order and rejects cycles, duplicate computation identities, unresolved dependencies, missing required producers, and conflicting writers. Optional reads permit absent producers but still establish ordering when a producer exists in the same phase. A producer available only in a later phase cannot satisfy an earlier read.
 
-The shared serial driver executes this order. Before invoking a pass, it evaluates the execution predicate and records a skip if the result is false. It then checks declared runtime field preconditions and invokes the callback. An unhandled exception fails the sequence. Registration therefore establishes an ordering obligation, not a guarantee that a conditional producer supplies every value its consumer needs; runtime preconditions must establish the latter where required.
+The shared serial driver executes this order. Before invoking a pass, it evaluates the execution predicate and records a skip if the result is false. It then checks declared runtime field preconditions and invokes the callback. An unhandled exception fails the sequence. Registration therefore establishes an ordering requirement, not a guarantee that a conditional producer supplies every value its consumer needs; runtime preconditions must establish the latter where required.
 
 \subsection*{Project Relationships for Analysis}
 
@@ -120,4 +120,4 @@ A DocAble coverage audit supplies a concrete missing-population case: DOCX math 
 
 \section{Adaptation and Limits}
 
-This arrangement is useful for pipelines and workflows with identifiable computations and recurring questions about their composition. Its soundness depends on the declared dependencies and effects matching the implementation. Two computations without a declared edge may still mutate the same document object, share a non-thread-safe library handle, or exceed the resource budget when active together. Safe concurrency therefore requires mutation exclusion and resource admission as well as dependency readiness. Serial execution remains appropriate where those relationships are uncertain; concurrency requires the necessary isolation, application boundaries, and resource limits. \autoref{chapter:appendix-a-resource-models-and-execution-design} develops those additional obligations.
+This arrangement is useful for pipelines and workflows with identifiable computations and recurring questions about their composition. Its soundness depends on the declared dependencies and effects matching the implementation. Two computations without a declared edge may still mutate the same document object, share a non-thread-safe library handle, or exceed the resource budget when active together. Safe concurrency therefore requires mutation exclusion and resource admission as well as dependency readiness. Serial execution remains appropriate where those relationships are uncertain; concurrency requires the necessary isolation, application boundaries, and resource limits. \autoref{chapter:appendix-a-resource-models-and-execution-design} develops those additional requirements.

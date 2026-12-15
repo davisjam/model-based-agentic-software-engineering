@@ -3,19 +3,19 @@
   "_note": "The argument-spine model holds the book's linear argument as an ordered run of claims, each reconciling the author's seed statements, the claims model, and the Big-Ideas model into one step — plus the per-chapter labeling of which steps each chapter advances. The `flags` block is DERIVED editorial signal and never gates: CHAPTER-side (a non-exempt chapter advancing 0 steps is suspect; one advancing more than the focus cap is probably unfocused — the directive's Phase-1c worklist) AND CLAIM-side health (a non-exempt claim advanced by 0 chapters is a gap; one advanced only within Part 0/1 is front-loaded/shallow; one advanced by more than the overmap cap is an overmapping-audit surface). Per-claim `reviewed_hash` seeds the AS8 freshness sensor: a statement edited without a re-review reddens its advancing chapters. Exempt chapters (preface / conclusion / discussion / end-of-part synthesis / apparatus) and exempt claims (genuine front-loaded-by-design premises) are the ones whose breadth, silence, or shallow reach is their job.",
   "_counts": {
     "spine_claims": 15,
-    "chapters_labeled": 34,
-    "chapters_exempt": 11,
-    "advancement_edges": 92,
+    "chapters_labeled": 41,
+    "chapters_exempt": 12,
+    "advancement_edges": 105,
     "feeds_edges": 1,
     "reconciled_claims": 19,
     "reconciled_big_ideas": 6,
-    "zero_claim_suspects": 0,
+    "zero_claim_suspects": 3,
     "over_cap_unfocused": 3,
     "thin_claim_gaps": 0,
     "thin_claims_front_loaded": 0,
-    "overmapped_claims": 2,
+    "overmapped_claims": 3,
     "claims_exempt": 3,
-    "claims_stale": 0,
+    "claims_stale": 4,
     "quantifiable_claims": 9,
     "reality_claims": 10,
     "max_statement_words": 45
@@ -68,12 +68,12 @@
       "statement_hash": "36f4f3b40095",
       "advanced_by": [
         "0.5-preface",
-        "1.1-the-printer",
-        "1.3-mage-by-example",
-        "5.1-software-factory",
-        "5.2-inside-docables-software-factory"
+        "2.1-the-printer",
+        "2.3-mage-by-example",
+        "6.1-software-factory",
+        "6.2-inside-docables-software-factory"
       ],
-      "body_depth": 2,
+      "body_depth": 4,
       "front_loaded": false,
       "overmapped": false,
       "fresh": true
@@ -100,11 +100,11 @@
       "statement_hash": "36e742ea3f72",
       "advanced_by": [
         "0.5-preface",
-        "1.1-the-printer",
-        "5.2-inside-docables-software-factory",
+        "2.1-the-printer",
+        "6.2-inside-docables-software-factory",
         "9.1-the-part-that-stays-yours"
       ],
-      "body_depth": 2,
+      "body_depth": 3,
       "front_loaded": false,
       "overmapped": false,
       "fresh": true
@@ -131,11 +131,11 @@
       "statement_hash": "cf81b75e7fd6",
       "advanced_by": [
         "0.5-preface",
-        "1.3-mage-by-example",
-        "5.2-inside-docables-software-factory",
-        "7.1-reorganization-of-se"
+        "2.3-mage-by-example",
+        "6.2-inside-docables-software-factory",
+        "8.1-reorganization-of-se"
       ],
-      "body_depth": 2,
+      "body_depth": 3,
       "front_loaded": false,
       "overmapped": false,
       "fresh": true
@@ -163,7 +163,7 @@
       "word_count": 19,
       "statement_hash": "08a72b39d17a",
       "advanced_by": [
-        "6.2-what-the-theory-predicts"
+        "7.2-what-the-theory-predicts"
       ],
       "body_depth": 1,
       "front_loaded": false,
@@ -173,7 +173,7 @@
     {
       "id": "three-not-knowings-cause-churn",
       "order": 5,
-      "statement": "Weak representation forces repeated reconstruction; inadequate evidence or enforcement leaves consequential obligations dependent on repeated judgment.",
+      "statement": "Weak representation forces repeated reconstruction; inadequate evidence or enforcement leaves consequential requirements dependent on repeated judgment.",
       "seeds": [
         3
       ],
@@ -189,20 +189,20 @@
       "reality_claim": false,
       "measurand": "",
       "word_count": 16,
-      "statement_hash": "054100a51e08",
+      "statement_hash": "0e8bfe65336b",
       "advanced_by": [
-        "1.5-the-new-engineering-problem",
-        "6.1-toward-a-theory-of-mage"
+        "2.5-the-new-engineering-problem",
+        "7.1-toward-a-theory-of-mage"
       ],
-      "body_depth": 1,
+      "body_depth": 2,
       "front_loaded": false,
       "overmapped": false,
-      "fresh": true
+      "fresh": false
     },
     {
       "id": "govern-the-environment",
       "order": 6,
-      "statement": "Build the environment first: encode each obligation as a mechanism the environment enforces — mechanized, not remembered — so quality is a property of the ground.",
+      "statement": "Build the environment first: encode each requirement as a mechanism the environment enforces — mechanized, not remembered — so quality is a property of the ground.",
       "seeds": [
         5
       ],
@@ -221,27 +221,27 @@
       "reality_claim": true,
       "measurand": "support-apparatus LoC against production LoC — the build-the-environment-first revealed preference",
       "word_count": 26,
-      "statement_hash": "78b391707b50",
+      "statement_hash": "17b8a88203bf",
       "advanced_by": [
         "0.5-preface",
-        "1.2-the-engineering-object",
-        "1.3-mage-by-example",
-        "3.1-where-obligations-can-be-enforced",
-        "3.3-constraints-sensors-validators-gates",
-        "3.4-governance-conversion",
-        "3.5-when-guardrails-collide",
-        "4.1-the-dynamics-of-mage",
-        "4.3-brownfield-engineering",
-        "4.4-engineering-the-environment",
-        "5.1-software-factory",
-        "5.2-inside-docables-software-factory",
-        "5.5-engineering-the-factory",
-        "7.1-reorganization-of-se"
+        "2.2-the-engineering-object",
+        "2.3-mage-by-example",
+        "4.2-governance-mechanisms",
+        "4.3-where-obligations-can-be-enforced",
+        "4.4-governance-conversion",
+        "4.5-when-guardrails-collide",
+        "5.1-the-dynamics-of-mage",
+        "5.3-brownfield-engineering",
+        "5.4-engineering-the-environment",
+        "6.1-software-factory",
+        "6.2-inside-docables-software-factory",
+        "6.5-engineering-the-factory",
+        "8.1-reorganization-of-se"
       ],
-      "body_depth": 11,
+      "body_depth": 13,
       "front_loaded": false,
       "overmapped": true,
-      "fresh": true
+      "fresh": false
     },
     {
       "id": "modeling-principle",
@@ -272,22 +272,29 @@
       "statement_hash": "727472b9afa0",
       "advanced_by": [
         "0.5-preface",
-        "1.4-the-agentic-substrate",
-        "1.5-the-new-engineering-problem",
+        "1.1-engineering-a-product",
+        "1.2-requirements",
+        "1.3-specification",
+        "1.5-verification-and-validation",
+        "2.4-the-agentic-substrate",
+        "2.5-the-new-engineering-problem",
+        "3.1-context-is-the-first-modeling-problem",
+        "3.2-constructing-and-using-engineering-models",
+        "3.3-structural",
+        "3.4-behavioral",
+        "3.5-decision",
+        "3.6-system-knowledge",
+        "4.1-from-engineering-models-to-enforcement",
+        "4.5-when-guardrails-collide",
+        "5.2-one-problem-many-models",
+        "5.3-brownfield-engineering",
+        "5.4-engineering-the-environment",
+        "6.2-inside-docables-software-factory",
         "part-2-intro",
-        "2.1-context-is-the-first-modeling-problem",
-        "2.2-structural",
-        "2.3-behavioral",
-        "2.4-decision",
-        "2.5-system-knowledge",
-        "3.2-models-and-the-semantic-gap",
-        "3.5-when-guardrails-collide",
-        "4.2-one-problem-many-models",
-        "4.3-brownfield-engineering",
-        "4.4-engineering-the-environment",
-        "5.2-inside-docables-software-factory"
+        "architecture-design-and-realization",
+        "traceability"
       ],
-      "body_depth": 12,
+      "body_depth": 17,
       "front_loaded": false,
       "overmapped": true,
       "fresh": true
@@ -295,7 +302,7 @@
     {
       "id": "alignment-principle",
       "order": 8,
-      "statement": "Make selected engineering obligations enforceable through constraints that restrict actions or states, sensors that produce evidence, and gates that evaluate evidence and control whether work may proceed. Alignment can act directly on actions and artifacts; explicit models enlarge the properties those mechanisms state and check.",
+      "statement": "Make selected engineering requirements enforceable through constraints that restrict actions or states, sensors that produce evidence, and gates that evaluate evidence and control whether work may proceed. Alignment can act directly on actions and artifacts; explicit models enlarge the properties those mechanisms state and check.",
       "seeds": [
         5
       ],
@@ -315,28 +322,34 @@
       "reality_claim": true,
       "measurand": "drift-detection signal quality and reconciliation labor for models and implementation",
       "word_count": 45,
-      "statement_hash": "1419b1077656",
+      "statement_hash": "f460afcd0f7c",
       "advanced_by": [
         "0.5-preface",
-        "1.4-the-agentic-substrate",
-        "1.5-the-new-engineering-problem",
-        "3.1-where-obligations-can-be-enforced",
-        "3.2-models-and-the-semantic-gap",
-        "3.3-constraints-sensors-validators-gates",
-        "3.4-governance-conversion",
-        "4.1-the-dynamics-of-mage",
-        "4.4-engineering-the-environment",
-        "5.2-inside-docables-software-factory"
+        "1.1-engineering-a-product",
+        "1.2-requirements",
+        "1.3-specification",
+        "1.5-verification-and-validation",
+        "2.4-the-agentic-substrate",
+        "2.5-the-new-engineering-problem",
+        "4.1-from-engineering-models-to-enforcement",
+        "4.2-governance-mechanisms",
+        "4.3-where-obligations-can-be-enforced",
+        "4.4-governance-conversion",
+        "5.1-the-dynamics-of-mage",
+        "5.4-engineering-the-environment",
+        "6.2-inside-docables-software-factory",
+        "architecture-design-and-realization",
+        "traceability"
       ],
-      "body_depth": 7,
+      "body_depth": 11,
       "front_loaded": false,
-      "overmapped": false,
-      "fresh": true
+      "overmapped": true,
+      "fresh": false
     },
     {
       "id": "principles-treat-the-causes",
       "order": 9,
-      "statement": "The principles are distinct: Modeling makes consequential knowledge explicit; Alignment enforces obligations. Every Alignment mechanism rests on some conception of acceptable realization (tacit, locally encoded, or externalized), which MAGE externalizes when consequential.",
+      "statement": "The principles are distinct: Modeling makes consequential knowledge explicit; Alignment enforces requirements. Every Alignment mechanism rests on some conception of acceptable realization (tacit, locally encoded, or externalized), which MAGE externalizes when consequential.",
       "seeds": [
         4,
         5
@@ -353,15 +366,15 @@
       "reality_claim": false,
       "measurand": "",
       "word_count": 32,
-      "statement_hash": "9aa703578bb7",
+      "statement_hash": "bf02272a7d2e",
       "advanced_by": [
         "0.5-preface",
-        "1.5-the-new-engineering-problem"
+        "2.5-the-new-engineering-problem"
       ],
-      "body_depth": 0,
-      "front_loaded": true,
+      "body_depth": 1,
+      "front_loaded": false,
       "overmapped": false,
-      "fresh": true
+      "fresh": false
     },
     {
       "id": "failures-become-machinery",
@@ -388,14 +401,14 @@
       "statement_hash": "8842cfb8846b",
       "advanced_by": [
         "0.5-preface",
-        "1.3-mage-by-example",
-        "3.4-governance-conversion",
-        "4.2-one-problem-many-models",
-        "4.3-brownfield-engineering",
-        "4.4-engineering-the-environment",
-        "5.2-inside-docables-software-factory"
+        "2.3-mage-by-example",
+        "4.4-governance-conversion",
+        "5.2-one-problem-many-models",
+        "5.3-brownfield-engineering",
+        "5.4-engineering-the-environment",
+        "6.2-inside-docables-software-factory"
       ],
-      "body_depth": 5,
+      "body_depth": 6,
       "front_loaded": false,
       "overmapped": false,
       "fresh": true
@@ -421,8 +434,8 @@
       "word_count": 16,
       "statement_hash": "681d832a8c6d",
       "advanced_by": [
-        "3.2-models-and-the-semantic-gap",
-        "7.2-software-rejoins-engineering"
+        "4.1-from-engineering-models-to-enforcement",
+        "8.2-software-rejoins-engineering"
       ],
       "body_depth": 2,
       "front_loaded": false,
@@ -453,10 +466,10 @@
       "statement_hash": "09abeb08db9f",
       "advanced_by": [
         "0.5-preface",
-        "2.5-system-knowledge",
-        "7.1-reorganization-of-se",
-        "7.2-software-rejoins-engineering",
-        "7.4-the-engineer",
+        "3.6-system-knowledge",
+        "8.1-reorganization-of-se",
+        "8.2-software-rejoins-engineering",
+        "8.4-the-engineer",
         "9.1-the-part-that-stays-yours"
       ],
       "body_depth": 5,
@@ -485,9 +498,9 @@
       "word_count": 26,
       "statement_hash": "6e678662a007",
       "advanced_by": [
-        "5.2-inside-docables-software-factory",
-        "5.5-engineering-the-factory",
-        "7.1-reorganization-of-se",
+        "6.2-inside-docables-software-factory",
+        "6.5-engineering-the-factory",
+        "8.1-reorganization-of-se",
         "9.1-the-part-that-stays-yours"
       ],
       "body_depth": 4,
@@ -518,17 +531,17 @@
       "statement_hash": "d27760687c37",
       "advanced_by": [
         "0.5-preface",
-        "1.3-mage-by-example",
-        "4.2-one-problem-many-models",
-        "5.2-inside-docables-software-factory",
-        "5.3-evaluating-docable",
-        "6.2-what-the-theory-predicts",
-        "6.3-scope-conditions",
-        "6.4-research-agenda",
-        "7.3-agentic-engineering-beyond-software",
-        "7.4-the-engineer"
+        "2.3-mage-by-example",
+        "5.2-one-problem-many-models",
+        "6.2-inside-docables-software-factory",
+        "6.3-evaluating-docable",
+        "7.2-what-the-theory-predicts",
+        "7.3-scope-conditions",
+        "7.4-research-agenda",
+        "8.3-agentic-engineering-beyond-software",
+        "8.4-the-engineer"
       ],
-      "body_depth": 8,
+      "body_depth": 9,
       "front_loaded": false,
       "overmapped": false,
       "fresh": true
@@ -558,11 +571,11 @@
       "word_count": 30,
       "statement_hash": "3d5cdcd1963c",
       "advanced_by": [
-        "4.1-the-dynamics-of-mage",
-        "6.1-toward-a-theory-of-mage",
-        "6.2-what-the-theory-predicts",
-        "7.1-reorganization-of-se",
-        "7.2-software-rejoins-engineering",
+        "5.1-the-dynamics-of-mage",
+        "7.1-toward-a-theory-of-mage",
+        "7.2-what-the-theory-predicts",
+        "8.1-reorganization-of-se",
+        "8.2-software-rejoins-engineering",
         "9.1-the-part-that-stays-yours"
       ],
       "body_depth": 6,
@@ -572,11 +585,6 @@
     }
   ],
   "chapters": [
-    {
-      "slug": "0.4-the-books-language",
-      "advances": [],
-      "exempt": "apparatus"
-    },
     {
       "slug": "0.5-preface",
       "advances": [
@@ -594,7 +602,44 @@
       "exempt": "preface"
     },
     {
-      "slug": "1.1-the-printer",
+      "slug": "0.4-the-books-language",
+      "advances": [],
+      "exempt": "apparatus"
+    },
+    {
+      "slug": "1.1-engineering-a-product",
+      "advances": [
+        "modeling-principle",
+        "alignment-principle"
+      ],
+      "exempt": null
+    },
+    {
+      "slug": "1.2-requirements",
+      "advances": [
+        "modeling-principle",
+        "alignment-principle"
+      ],
+      "exempt": null
+    },
+    {
+      "slug": "1.3-specification",
+      "advances": [
+        "modeling-principle",
+        "alignment-principle"
+      ],
+      "exempt": null
+    },
+    {
+      "slug": "1.5-verification-and-validation",
+      "advances": [
+        "modeling-principle",
+        "alignment-principle"
+      ],
+      "exempt": null
+    },
+    {
+      "slug": "2.1-the-printer",
       "advances": [
         "abundant-implementation",
         "fault-lies-in-instructions"
@@ -602,14 +647,14 @@
       "exempt": null
     },
     {
-      "slug": "1.2-the-engineering-object",
+      "slug": "2.2-the-engineering-object",
       "advances": [
         "govern-the-environment"
       ],
       "exempt": null
     },
     {
-      "slug": "1.3-mage-by-example",
+      "slug": "2.3-mage-by-example",
       "advances": [
         "abundant-implementation",
         "oversight-does-not-scale",
@@ -620,7 +665,7 @@
       "exempt": "overview"
     },
     {
-      "slug": "1.4-the-agentic-substrate",
+      "slug": "2.4-the-agentic-substrate",
       "advances": [
         "modeling-principle",
         "alignment-principle"
@@ -628,7 +673,7 @@
       "exempt": null
     },
     {
-      "slug": "1.5-the-new-engineering-problem",
+      "slug": "2.5-the-new-engineering-problem",
       "advances": [
         "modeling-principle",
         "alignment-principle",
@@ -638,42 +683,42 @@
       "exempt": null
     },
     {
-      "slug": "part-2-intro",
+      "slug": "3.1-context-is-the-first-modeling-problem",
       "advances": [
         "modeling-principle"
       ],
       "exempt": null
     },
     {
-      "slug": "2.1-context-is-the-first-modeling-problem",
+      "slug": "3.2-constructing-and-using-engineering-models",
       "advances": [
         "modeling-principle"
       ],
       "exempt": null
     },
     {
-      "slug": "2.2-structural",
+      "slug": "3.3-structural",
       "advances": [
         "modeling-principle"
       ],
       "exempt": null
     },
     {
-      "slug": "2.3-behavioral",
+      "slug": "3.4-behavioral",
       "advances": [
         "modeling-principle"
       ],
       "exempt": null
     },
     {
-      "slug": "2.4-decision",
+      "slug": "3.5-decision",
       "advances": [
         "modeling-principle"
       ],
       "exempt": null
     },
     {
-      "slug": "2.5-system-knowledge",
+      "slug": "3.6-system-knowledge",
       "advances": [
         "modeling-principle",
         "mage-becomes-practical"
@@ -681,15 +726,12 @@
       "exempt": "end-of-part-synthesis"
     },
     {
-      "slug": "3.1-where-obligations-can-be-enforced",
-      "advances": [
-        "alignment-principle",
-        "govern-the-environment"
-      ],
+      "slug": "3.7-modeling-summary",
+      "advances": [],
       "exempt": null
     },
     {
-      "slug": "3.2-models-and-the-semantic-gap",
+      "slug": "4.1-from-engineering-models-to-enforcement",
       "advances": [
         "modeling-principle",
         "alignment-principle",
@@ -698,7 +740,7 @@
       "exempt": null
     },
     {
-      "slug": "3.3-constraints-sensors-validators-gates",
+      "slug": "4.2-governance-mechanisms",
       "advances": [
         "govern-the-environment",
         "alignment-principle"
@@ -706,7 +748,15 @@
       "exempt": null
     },
     {
-      "slug": "3.4-governance-conversion",
+      "slug": "4.3-where-obligations-can-be-enforced",
+      "advances": [
+        "alignment-principle",
+        "govern-the-environment"
+      ],
+      "exempt": null
+    },
+    {
+      "slug": "4.4-governance-conversion",
       "advances": [
         "govern-the-environment",
         "alignment-principle",
@@ -715,7 +765,7 @@
       "exempt": null
     },
     {
-      "slug": "3.5-when-guardrails-collide",
+      "slug": "4.5-when-guardrails-collide",
       "advances": [
         "govern-the-environment",
         "modeling-principle"
@@ -723,7 +773,12 @@
       "exempt": null
     },
     {
-      "slug": "4.1-the-dynamics-of-mage",
+      "slug": "4.6-alignment-summary",
+      "advances": [],
+      "exempt": null
+    },
+    {
+      "slug": "5.1-the-dynamics-of-mage",
       "advances": [
         "alignment-principle",
         "govern-the-environment",
@@ -732,7 +787,7 @@
       "exempt": null
     },
     {
-      "slug": "4.2-one-problem-many-models",
+      "slug": "5.2-one-problem-many-models",
       "advances": [
         "modeling-principle",
         "failures-become-machinery",
@@ -741,7 +796,7 @@
       "exempt": null
     },
     {
-      "slug": "4.3-brownfield-engineering",
+      "slug": "5.3-brownfield-engineering",
       "advances": [
         "govern-the-environment",
         "modeling-principle",
@@ -750,7 +805,7 @@
       "exempt": null
     },
     {
-      "slug": "4.4-engineering-the-environment",
+      "slug": "5.4-engineering-the-environment",
       "advances": [
         "modeling-principle",
         "alignment-principle",
@@ -760,7 +815,7 @@
       "exempt": null
     },
     {
-      "slug": "5.1-software-factory",
+      "slug": "6.1-software-factory",
       "advances": [
         "abundant-implementation",
         "govern-the-environment"
@@ -768,7 +823,7 @@
       "exempt": null
     },
     {
-      "slug": "5.2-inside-docables-software-factory",
+      "slug": "6.2-inside-docables-software-factory",
       "advances": [
         "grounded-in-one-case",
         "abundant-implementation",
@@ -783,19 +838,19 @@
       "exempt": null
     },
     {
-      "slug": "5.3-evaluating-docable",
+      "slug": "6.3-evaluating-docable",
       "advances": [
         "grounded-in-one-case"
       ],
       "exempt": null
     },
     {
-      "slug": "5.4-other-agentic-software-factories",
+      "slug": "6.4-other-agentic-software-factories",
       "advances": [],
       "exempt": "discussion"
     },
     {
-      "slug": "5.5-engineering-the-factory",
+      "slug": "6.5-engineering-the-factory",
       "advances": [
         "govern-the-environment",
         "seat-moves"
@@ -803,7 +858,7 @@
       "exempt": null
     },
     {
-      "slug": "6.1-toward-a-theory-of-mage",
+      "slug": "7.1-toward-a-theory-of-mage",
       "advances": [
         "conversions-compound",
         "three-not-knowings-cause-churn"
@@ -811,7 +866,7 @@
       "exempt": null
     },
     {
-      "slug": "6.2-what-the-theory-predicts",
+      "slug": "7.2-what-the-theory-predicts",
       "advances": [
         "grounded-in-one-case",
         "conversions-compound",
@@ -820,21 +875,21 @@
       "exempt": null
     },
     {
-      "slug": "6.3-scope-conditions",
+      "slug": "7.3-scope-conditions",
       "advances": [
         "grounded-in-one-case"
       ],
       "exempt": "discussion"
     },
     {
-      "slug": "6.4-research-agenda",
+      "slug": "7.4-research-agenda",
       "advances": [
         "grounded-in-one-case"
       ],
       "exempt": null
     },
     {
-      "slug": "7.1-reorganization-of-se",
+      "slug": "8.1-reorganization-of-se",
       "advances": [
         "oversight-does-not-scale",
         "govern-the-environment",
@@ -845,7 +900,7 @@
       "exempt": "discussion"
     },
     {
-      "slug": "7.2-software-rejoins-engineering",
+      "slug": "8.2-software-rejoins-engineering",
       "advances": [
         "sync-cost-reduced",
         "mage-becomes-practical",
@@ -854,19 +909,24 @@
       "exempt": null
     },
     {
-      "slug": "7.3-agentic-engineering-beyond-software",
+      "slug": "8.3-agentic-engineering-beyond-software",
       "advances": [
         "grounded-in-one-case"
       ],
       "exempt": "discussion"
     },
     {
-      "slug": "7.4-the-engineer",
+      "slug": "8.4-the-engineer",
       "advances": [
         "grounded-in-one-case",
         "mage-becomes-practical"
       ],
       "exempt": "discussion"
+    },
+    {
+      "slug": "8.5-what-cannot-be-delegated",
+      "advances": [],
+      "exempt": null
     },
     {
       "slug": "9.1-the-part-that-stays-yours",
@@ -882,13 +942,54 @@
       "slug": "acknowledgments",
       "advances": [],
       "exempt": "apparatus"
+    },
+    {
+      "slug": "part-2-intro",
+      "advances": [
+        "modeling-principle"
+      ],
+      "exempt": null
+    },
+    {
+      "slug": "architecture-design-and-realization",
+      "advances": [
+        "modeling-principle",
+        "alignment-principle"
+      ],
+      "exempt": null
+    },
+    {
+      "slug": "traceability",
+      "advances": [
+        "modeling-principle",
+        "alignment-principle"
+      ],
+      "exempt": null
+    },
+    {
+      "slug": "summary",
+      "advances": [],
+      "exempt": "end-of-part-synthesis"
     }
   ],
   "flags": {
-    "zero_claim_suspects": [],
+    "zero_claim_suspects": [
+      {
+        "chapter": "3.7-modeling-summary",
+        "advances": 0
+      },
+      {
+        "chapter": "4.6-alignment-summary",
+        "advances": 0
+      },
+      {
+        "chapter": "8.5-what-cannot-be-delegated",
+        "advances": 0
+      }
+    ],
     "over_cap_unfocused": [
       {
-        "chapter": "1.5-the-new-engineering-problem",
+        "chapter": "2.5-the-new-engineering-problem",
         "advances": 4,
         "spine_ids": [
           "modeling-principle",
@@ -898,7 +999,7 @@
         ]
       },
       {
-        "chapter": "4.4-engineering-the-environment",
+        "chapter": "5.4-engineering-the-environment",
         "advances": 4,
         "spine_ids": [
           "modeling-principle",
@@ -908,7 +1009,7 @@
         ]
       },
       {
-        "chapter": "5.2-inside-docables-software-factory",
+        "chapter": "6.2-inside-docables-software-factory",
         "advances": 9,
         "spine_ids": [
           "grounded-in-one-case",
@@ -931,40 +1032,69 @@
         "advanced_by": 14,
         "chapters": [
           "0.5-preface",
-          "1.2-the-engineering-object",
-          "1.3-mage-by-example",
-          "3.1-where-obligations-can-be-enforced",
-          "3.3-constraints-sensors-validators-gates",
-          "3.4-governance-conversion",
-          "3.5-when-guardrails-collide",
-          "4.1-the-dynamics-of-mage",
-          "4.3-brownfield-engineering",
-          "4.4-engineering-the-environment",
-          "5.1-software-factory",
-          "5.2-inside-docables-software-factory",
-          "5.5-engineering-the-factory",
-          "7.1-reorganization-of-se"
+          "2.2-the-engineering-object",
+          "2.3-mage-by-example",
+          "4.2-governance-mechanisms",
+          "4.3-where-obligations-can-be-enforced",
+          "4.4-governance-conversion",
+          "4.5-when-guardrails-collide",
+          "5.1-the-dynamics-of-mage",
+          "5.3-brownfield-engineering",
+          "5.4-engineering-the-environment",
+          "6.1-software-factory",
+          "6.2-inside-docables-software-factory",
+          "6.5-engineering-the-factory",
+          "8.1-reorganization-of-se"
         ]
       },
       {
         "claim": "modeling-principle",
-        "advanced_by": 15,
+        "advanced_by": 22,
         "chapters": [
           "0.5-preface",
-          "1.4-the-agentic-substrate",
-          "1.5-the-new-engineering-problem",
+          "1.1-engineering-a-product",
+          "1.2-requirements",
+          "1.3-specification",
+          "1.5-verification-and-validation",
+          "2.4-the-agentic-substrate",
+          "2.5-the-new-engineering-problem",
+          "3.1-context-is-the-first-modeling-problem",
+          "3.2-constructing-and-using-engineering-models",
+          "3.3-structural",
+          "3.4-behavioral",
+          "3.5-decision",
+          "3.6-system-knowledge",
+          "4.1-from-engineering-models-to-enforcement",
+          "4.5-when-guardrails-collide",
+          "5.2-one-problem-many-models",
+          "5.3-brownfield-engineering",
+          "5.4-engineering-the-environment",
+          "6.2-inside-docables-software-factory",
           "part-2-intro",
-          "2.1-context-is-the-first-modeling-problem",
-          "2.2-structural",
-          "2.3-behavioral",
-          "2.4-decision",
-          "2.5-system-knowledge",
-          "3.2-models-and-the-semantic-gap",
-          "3.5-when-guardrails-collide",
-          "4.2-one-problem-many-models",
-          "4.3-brownfield-engineering",
-          "4.4-engineering-the-environment",
-          "5.2-inside-docables-software-factory"
+          "architecture-design-and-realization",
+          "traceability"
+        ]
+      },
+      {
+        "claim": "alignment-principle",
+        "advanced_by": 16,
+        "chapters": [
+          "0.5-preface",
+          "1.1-engineering-a-product",
+          "1.2-requirements",
+          "1.3-specification",
+          "1.5-verification-and-validation",
+          "2.4-the-agentic-substrate",
+          "2.5-the-new-engineering-problem",
+          "4.1-from-engineering-models-to-enforcement",
+          "4.2-governance-mechanisms",
+          "4.3-where-obligations-can-be-enforced",
+          "4.4-governance-conversion",
+          "5.1-the-dynamics-of-mage",
+          "5.4-engineering-the-environment",
+          "6.2-inside-docables-software-factory",
+          "architecture-design-and-realization",
+          "traceability"
         ]
       }
     ]

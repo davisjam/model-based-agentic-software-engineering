@@ -44,18 +44,18 @@
     ]
   },
   "required_terms": [
-    "Engineering obligation What must hold",
-    "Governance mechanism Constraint \u00b7 Sensor \u00b7 Gate",
-    "Directly observable work Action \u00b7 artifact \u00b7 execution result Local rules can act directly",
-    "Explicit model / invariant Architecture \u00b7 behavior \u00b7 policy \u00b7 bounds Exposes richer semantics",
+    "Engineering requirement What must hold",
+    "Governance mechanism Constraint · Sensor · Gate",
+    "Directly observable work Action · artifact · execution result Local rules can act directly",
+    "Explicit model / invariant Architecture · behavior · policy · bounds Exposes richer semantics",
     "GOVERNED ENGINEERING ENVIRONMENT",
-    "Engineering Capital Durable models \u00b7 mechanisms \u00b7 procedures \u00b7 canonical documentation",
+    "Engineering Capital Durable models · mechanisms · procedures · canonical documentation",
     "accumulates in"
   ],
   "bw_encoding": "One 8% role marks explicit obligation/model semantics; mechanisms, work, environment and capital remain white.",
   "redesign": "One 8% role marks explicit obligation/model semantics; mechanisms, work, environment and capital remain white. Existing horizontal/vertical paths retained; no diagonal process-routing exception.",
   "questions": [],
-  "alt": "Six vertically arranged concepts form an accumulation ontology. Governance mechanism points upward to engineering obligation and branches downward to directly observable work and an explicit model or invariant. The governed engineering environment below points upward to both surfaces. Engineering capital at the bottom points upward to the environment, labeled accumulates in. Obligation and explicit model use the same pale gray; all other nodes are white.",
+  "alt": "Six vertically arranged concepts form an accumulation ontology. Governance mechanism points upward to engineering requirement and branches downward to directly observable work and an explicit model or invariant. The governed engineering environment below points upward to both surfaces. Engineering capital at the bottom points upward to the environment, labeled accumulates in. Requirement and explicit model use the same pale gray; all other nodes are white.",
   "review": {
     "reference": "current authored SVG (not older D2 receipts)",
     "checks": [
@@ -204,14 +204,14 @@
         ]
       },
       {
-        "source_text": "Constraint \u00b7 Sensor \u00b7 Gate",
+        "source_text": "Constraint · Sensor · Gate",
         "source_style": "weight normal, italic",
         "semantic_role": "Role explanation or named relation",
-        "candidate_text": "Constraint \u00b7 Sensor \u00b7 Gate",
+        "candidate_text": "Constraint · Sensor · Gate",
         "candidate_style": "italic ",
         "source_fragments": [
           {
-            "text": "Constraint \u00b7 Sensor \u00b7 Gate",
+            "text": "Constraint · Sensor · Gate",
             "weight": "normal",
             "style": "italic",
             "x": "500",
@@ -220,14 +220,14 @@
         ]
       },
       {
-        "source_text": "action \u00b7 artifact \u00b7 execution result",
+        "source_text": "action · artifact · execution result",
         "source_style": "weight normal, italic",
         "semantic_role": "Role explanation or named relation",
-        "candidate_text": "Action \u00b7 artifact \u00b7 execution result",
+        "candidate_text": "Action · artifact · execution result",
         "candidate_style": "italic ",
         "source_fragments": [
           {
-            "text": "action \u00b7 artifact \u00b7 execution result",
+            "text": "action · artifact · execution result",
             "weight": "normal",
             "style": "italic",
             "x": "270",
@@ -252,14 +252,14 @@
         ]
       },
       {
-        "source_text": "architecture \u00b7 behavior \u00b7 policy \u00b7 bounds",
+        "source_text": "architecture · behavior · policy · bounds",
         "source_style": "weight normal, italic",
         "semantic_role": "Role explanation or named relation",
-        "candidate_text": "Architecture \u00b7 behavior Policy \u00b7 bounds",
+        "candidate_text": "Architecture · behavior Policy · bounds",
         "candidate_style": "italic ",
         "source_fragments": [
           {
-            "text": "architecture \u00b7 behavior \u00b7 policy \u00b7 bounds",
+            "text": "architecture · behavior · policy · bounds",
             "weight": "normal",
             "style": "italic",
             "x": "730",
@@ -284,14 +284,14 @@
         ]
       },
       {
-        "source_text": "models \u00b7 mechanisms \u00b7 procedures \u00b7 canonical documentation",
+        "source_text": "models · mechanisms · procedures · canonical documentation",
         "source_style": "weight normal, italic",
         "semantic_role": "Role explanation or named relation",
-        "candidate_text": "Models \u00b7 mechanisms \u00b7 procedures \u00b7 canonical documentation",
+        "candidate_text": "Models · mechanisms · procedures · canonical documentation",
         "candidate_style": "italic ",
         "source_fragments": [
           {
-            "text": "models \u00b7 mechanisms \u00b7 procedures \u00b7 canonical documentation",
+            "text": "models · mechanisms · procedures · canonical documentation",
             "weight": "normal",
             "style": "italic",
             "x": "500",
@@ -391,11 +391,11 @@
         "bold": true
       },
       {
-        "text": "Constraint \u00b7 Sensor \u00b7 Gate",
+        "text": "Constraint · Sensor · Gate",
         "italic": true
       },
       {
-        "text": "Action \u00b7 artifact \u00b7 execution result",
+        "text": "Action · artifact · execution result",
         "italic": true
       },
       {
@@ -403,7 +403,7 @@
         "italic": true
       },
       {
-        "text": "Architecture \u00b7 behavior Policy \u00b7 bounds",
+        "text": "Architecture · behavior Policy · bounds",
         "italic": true
       },
       {
@@ -411,7 +411,7 @@
         "italic": true
       },
       {
-        "text": "Models \u00b7 mechanisms \u00b7 procedures \u00b7 canonical documentation",
+        "text": "Models · mechanisms · procedures · canonical documentation",
         "italic": true
       },
       {

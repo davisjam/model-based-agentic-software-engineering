@@ -341,7 +341,7 @@
       "url": "https://www.twilio.com/en-us/blog/developers/best-practices/why-connect-twilio-ai-skills",
       "citation_key": "twilio2026skills",
       "extractable_claims": [
-        "Twilio's example: an unguided agent asked to 'verify users' hand-rolls a six-digit OTP, while its skill redirects to a dedicated Verify product and thereby inherits rate limiting, fraud controls and routing — reusable knowledge surfacing obligations the operator did not know enough to ask about."
+        "Twilio's example: an unguided agent asked to 'verify users' hand-rolls a six-digit OTP, while its skill redirects to a dedicated Verify product and thereby inherits rate limiting, fraud controls and routing — reusable knowledge surfacing requirements the operator did not know enough to ask about."
       ],
       "destination": {
         "chapter": "engineering-the-environment",
@@ -353,7 +353,7 @@
       "strength": "good",
       "corroboration_verdict": "adjusted",
       "channel": "body-known-use",
-      "text": "Twilio's example: an unguided agent asked to 'verify users' hand-rolls a six-digit OTP, while its skill redirects to a dedicated Verify product and thereby inherits rate limiting, fraud controls and routing the user never thought to request — reusable knowledge surfacing obligations the operator did not know enough to ask about [cite:twilio2026skills].",
+      "text": "Twilio's example: an unguided agent asked to 'verify users' hand-rolls a six-digit OTP, while its skill redirects to a dedicated Verify product and thereby inherits rate limiting, fraud controls and routing the user never thought to request — reusable knowledge surfacing requirements the operator did not know enough to ask about [cite:twilio2026skills].",
       "caution": "Vendor product example (Twilio Verify + its skills). Transferable bits are unknown-obligation surfacing, progressive disclosure, and negative-capability CANNOT statements — not the product. (Adjustment: the redirecting skill is named twilio-identity-verification-advisor.)",
       "reinforces_construct": null,
       "note": "Independently confirms the skills-encode-unknown-obligations claim. Optional second sentence (progressive disclosure + explicit CANNOT statements as negative-capability information) available for the prose wave."

@@ -1,9 +1,9 @@
 {
   "source": "book/assets/collision-edge.svg",
-  "claim": "A governance graph relates controls to their justifying obligations, accessed resources, and declared resolutions. Shared access reveals potential interactions but does not establish that requirements conflict.",
+  "claim": "A governance graph relates controls to their justifying requirements, accessed resources, and declared resolutions. Shared access reveals potential interactions but does not establish that requirements conflict.",
   "topology": "Four upward solid control-to-obligation arrows are labeled justified by. Two left controls separately read the commit set without an automatic conflict edge. Formatter writes source files; lint reads them; a separate dashed formatter-to-lint arrow declares precedes. Resource approaches are orthogonal with separate ports.",
   "required_terms": [
-    "OBLIGATION",
+    "REQUIREMENT",
     "CONTROL",
     "RESOURCE",
     "Atomic delivery",
@@ -24,7 +24,7 @@
   "bw_encoding": "White interiors throughout; position, typed labels and named relations carry the distinctions. OBLIGATION, CONTROL and RESOURCE name the abstract types in bold capitals. Concrete examples are regular; precedes is an italic relation label.",
   "redesign": "Author-requested replacement of the collision-only picture with two conceptual governance-graph examples. Obligations, controls, resource access and declared order are separate relations; the figure does not claim to be a literal rendering of DocAble's implemented conflict graph.",
   "questions": [],
-  "alt": "Two governance-graph examples have obligations above controls and a shared resource below. The squash rule is justified by atomic delivery and the diff-size guard by bounded change scope; both read the commit set, with no automatic conflict edge between them. The formatter is justified by formatting consistency and writes source files; the lint check is justified by code quality and reads those files. A dashed arrow declares that the formatter precedes the lint check.",
+  "alt": "Two governance-graph examples have requirements above controls and a shared resource below. The squash rule is justified by atomic delivery and the diff-size guard by bounded change scope; both read the commit set, with no automatic conflict edge between them. The formatter is justified by formatting consistency and writes source files; the lint check is justified by code quality and reads those files. A dashed arrow declares that the formatter precedes the lint check.",
   "qa": {
     "date": "2026-11-11",
     "scope": "Isolated one-figure production-pipeline proof; not a full-book render.",

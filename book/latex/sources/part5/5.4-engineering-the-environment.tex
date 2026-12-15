@@ -20,7 +20,7 @@ The resulting rule specified \texttt{git cherry-pick --quit} for leaving the seq
 
 The incident called for the kind of distinction we represented in the lifecycle models of \magevalue{chapter:modeling}: the state in which an operation fails, the recovery transitions still available, and the effect of each transition on completed work.
 
-\engineeringlesson{Recovery procedures have engineering obligations of their own. We must distinguish the work that failed from the work already completed and determine what recovery must preserve.}
+\engineeringlesson{Recovery procedures have engineering requirements of their own. We must distinguish the work that failed from the work already completed and determine what recovery must preserve.}
 
 % <!-- index-def: deterministic-firing -->
 
@@ -58,7 +58,7 @@ Broad repository checks were scheduled every thirty minutes against new commits 
 \label{docable-validation-scheduling}
 \end{figure}
 
-Recall the discussion of enforcement boundaries in \magevalue{sec:the-agent-stack}. I could obtain some evidence earlier by running the full suite after every merge, but doing so consumed resources needed for other engineering work. Separating the checks allowed me to enforce some obligations at integration and others at deployment, with periodic checks supplying evidence in between. Delayed detection had a cost: several intervening changes could make a failure harder to localize. I had to decide which risks warranted earlier detection and which could tolerate a delay.
+Recall the discussion of enforcement boundaries in \magevalue{sec:the-agent-stack}. I could obtain some evidence earlier by running the full suite after every merge, but doing so consumed resources needed for other engineering work. Separating the checks allowed me to enforce some requirements at integration and others at deployment, with periodic checks supplying evidence in between. Delayed detection had a cost: several intervening changes could make a failure harder to localize. I had to decide which risks warranted earlier detection and which could tolerate a delay.
 
 I had encountered a related engineering problem while redesigning document processing in \magevalue{sec:interlude-one-problem-many-models}. In both cases, I had initially grouped work according to how it arrived rather than how it could be executed economically.
 
@@ -83,10 +83,10 @@ In \autoref{4.2-governance-mechanisms:heading:testing-the-governance-machinery},
 \section{Recovering the Requirements Behind the Controls}\label{heading:requirements-behind-the-controls}
 
 % Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: author-account
-By December, I had accumulated a substantial collection of models and checks. I could examine the verification gaps in the invariant families I had identified, but I could not answer a more basic question: had I identified the right obligations?
+By December, I had accumulated a substantial collection of models and checks. I could examine the verification gaps in the invariant families I had identified, but I could not answer a more basic question: had I identified the right requirements?
 
 % Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: author-account
-My first investigation illustrated the difficulty. I thought DocAble lacked a control against requeueing failed work. An independent review found related obligations in three existing models, with checks already attached. I had not necessarily failed to engineer the property; I had failed to retain a clear account of where and why I had engineered it.
+My first investigation illustrated the difficulty. I thought DocAble lacked a control against requeueing failed work. An independent review found related requirements in three existing models, with checks already attached. I had not necessarily failed to engineer the property; I had failed to retain a clear account of where and why I had engineered it.
 
 % Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: author-account
 The next decision concerned how to represent requirements so that later work could use them. A small comparison encoded the same six requirements as flat records, records nested inside user stories, and flat records linked to separately identified stories. Both flat arrangements supported direct joins. Giving stories their own records added a useful check: a requirement's story reference had to identify a declared story. That modest distinction justified the additional structure. The requirements' trigger and response fields retained natural-language content, while their selected relationships became mechanically checkable.
@@ -100,7 +100,7 @@ Expanding the registry to operator requirements exposed another distinction. The
 % Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: implementation
 The new structure therefore improved what we could investigate while leaving further work visible. A test reference helped locate intended evidence, but the requirement lint checked only that such a reference was present; it did not execute the test or judge its adequacy. The separate comparison of families remained an analysis to repeat, pending a standing check. We had to evaluate these mechanisms against the questions that motivated them, just as we evaluated the uniqueness checks against the records they were supposed to protect.
 
-\engineeringlesson{Engineering capital includes knowledge of why the machinery exists. Without that knowledge, engineers can duplicate existing protections, overlook missing obligations, or preserve controls whose original purpose has disappeared.}
+\engineeringlesson{Engineering capital includes knowledge of why the machinery exists. Without that knowledge, engineers can duplicate existing protections, overlook missing requirements, or preserve controls whose original purpose has disappeared.}
 
 \section{Developing the Product and Its Specification}\label{heading:developing-product-and-specification}
 
@@ -115,7 +115,7 @@ Consider a seemingly simple requirement: customers should not be charged for fai
 What I find particularly exciting is the thoroughness with which I have been able to undertake this engineering. Working with agents, I have examined requirements across subsystems, developed behavioral models, identified properties that must hold, constructed verification machinery, and established controls to preserve those properties. DocAble's requirements registry records requirements in structured form, with explicit relationships to the models, implementation, and verification machinery that address them. I have developed machinery to identify missing traceability relationships, detect disagreements between models and implementation, and even check whether modeled properties are associated with the kinds of verification mechanisms they warrant. Much of this engineering work, not merely the implementation of the product, has been delegable.
 
 % Evidence: progressive-determination-30 | source: book/data/local-evidence/progressive-determinization-2026-12-14/author-feedback/03-feedback.txt | kind: authorial synthesis
-Recall the discussion in \cref{chapter:1.3-specification} of progressive determination throughout a product's life. In DocAble, I have been developing the product and its specification together. As I learn more about what the product should do, I extend and revise its requirements and models. As I learn more about how to engineer it, I improve the machinery through which those obligations are realized, evaluated, and preserved. The specification is an accumulating body of engineering knowledge on which subsequent work can build.
+Recall the discussion in \cref{chapter:1.3-specification} of progressive determination throughout a product's life. In DocAble, I have been developing the product and its specification together. As I learn more about what the product should do, I extend and revise its requirements and models. As I learn more about how to engineer it, I improve the machinery through which those requirements are realized, evaluated, and preserved. The specification is an accumulating body of engineering knowledge on which subsequent work can build.
 
 % Evidence: progressive-determination-30 | source: book/data/local-evidence/progressive-determinization-2026-12-14/author-feedback/03-feedback.txt | kind: author assessment
 This changes what I am willing to undertake. When I contemplate a substantial extension to DocAble, I have an increasingly rich engineering basis from which to investigate its consequences. The agents can draw on the requirements, models, and controls established through earlier work, and I can direct them to extend that machinery alongside the product. Rather than sacrificing engineering thoroughness for speed, I have found that investing in thorough engineering helps me evolve the product more rapidly.

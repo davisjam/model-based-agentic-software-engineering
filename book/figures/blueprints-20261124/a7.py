@@ -115,7 +115,7 @@ def build(out):
     d.text(354,266,'(does not perform',size=9,anchor='start')
     d.text(354,277,'remediation)',size=9,anchor='start')
     d.save(out)
-    (out/'caption.txt').write_text('Computation declarations and their consumers. Office registry metadata supplies execution ordering and a separate analytical projection; the scheduler does not consume or supply the analytical graph. PDF typed declarations project analytical dependencies, with separate correspondence checks against executable computations. Stable computation identities support shared analyses. Population coverage and agreement among declarations remain separate obligations.\n')
+    (out/'caption.txt').write_text('Computation declarations and their consumers. Office registry metadata supplies execution ordering and a separate analytical projection; the scheduler does not consume or supply the analytical graph. PDF typed declarations project analytical dependencies, with separate correspondence checks against executable computations. Stable computation identities support shared analyses. Population coverage and agreement among declarations remain separate requirements.\n')
     (out/'alt.txt').write_text(ALT+'\n')
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--output','--output-dir',dest='output',type=Path,default=Path(__file__).resolve().parent)

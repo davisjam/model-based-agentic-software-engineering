@@ -204,15 +204,15 @@
     "aspects": [
       {
         "lead": "Three questions",
-        "text": "Constraints ask what actions or states are possible; sensors ask what evidence is available about the work; gates ask whether an action or result may proceed. These are functional categories: one mechanism may perform more than one function. Checking compares evidence with an obligation and may inform an advisory report or a gate’s decision."
+        "text": "Constraints ask what actions or states are possible; sensors ask what evidence is available about the work; gates ask whether an action or result may proceed. These are functional categories: one mechanism may perform more than one function. Checking compares evidence with a requirement and may inform an advisory report or a gate’s decision."
       },
       {
         "lead": "Models and mechanisms",
-        "text": "A model states an obligation or represents relevant system knowledge. A sensor observes the work or system and supplies evidence; a checker can evaluate that evidence using the model; a constraint or gate determines what is possible or accepted. Producing a verdict does not by itself enforce it."
+        "text": "A model states a requirement or represents relevant system knowledge. A sensor observes the work or system and supplies evidence; a checker can evaluate that evidence using the model; a constraint or gate determines what is possible or accepted. Producing a verdict does not by itself enforce it."
       },
       {
         "lead": "Repeatable engineering structure",
-        "text": "A configured mechanism acts at a defined point in the workflow or system. Its operation need not depend on each later agent remembering the obligation and deciding to check it."
+        "text": "A configured mechanism acts at a defined point in the workflow or system. Its operation need not depend on each later agent remembering the requirement and deciding to check it."
       }
     ],
     "site_home": "N/A",
@@ -339,7 +339,7 @@
       },
       {
         "lead": "The governed form",
-        "text": "A Governed Engineering Environment enforces selected engineering obligations through repeatable mechanisms. The general environment and its governed form are related concepts, not synonyms."
+        "text": "A Governed Engineering Environment enforces selected engineering requirements through repeatable mechanisms. The general environment and its governed form are related concepts, not synonyms."
       }
     ],
     "site_home": "N/A",

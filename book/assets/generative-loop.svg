@@ -15,7 +15,7 @@
     an independent oracle judges each outcome. The oracle draws its verdict from one of several
     independent sources — a declared property, a robustness contract, a reference implementation, or
     a structured model — none of which is the system being judged. A failing outcome becomes a
-    counterexample, shrunk to its minimal form or diagnosed to the stable obligation it violated. That
+    counterexample, shrunk to its minimal form or diagnosed to the stable requirement it violated. That
     outcome flows into coverage, which asks whether the search ever reached the semantic region the
     claim is about. Two dashed loops close the cycle: one refines the generator, and where a
     traceability graph exists, one joins model-claim coverage back to the claim.</desc>
@@ -73,7 +73,7 @@
   <rect id="counterexample" x="892.07" y="132" width="255.85" height="132" rx="8" fill="#fbeaea" stroke="#b23b3b" stroke-width="2"/>
   <text x="1020" y="176" text-anchor="middle" font-size="23.6" font-weight="700" fill="#b23b3b">counterexample</text>
   <text x="1020" y="206" text-anchor="middle" font-size="23.6" fill="#b23b3b">shrink / diagnose to</text>
-  <text x="1020" y="228" text-anchor="middle" font-size="23.6" fill="#b23b3b">the stable obligation</text>
+  <text x="1020" y="228" text-anchor="middle" font-size="23.6" fill="#b23b3b">the stable requirement</text>
 
   <!-- coverage (governed) -->
   <rect id="coverage" x="394.18" y="400" width="471.64" height="110" rx="8" fill="#e3f0e7" stroke="#1f7a4d" stroke-width="2"/>

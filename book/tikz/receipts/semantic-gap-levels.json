@@ -1,9 +1,9 @@
 {
   "source": "book/assets/semantic-gap-levels.svg",
-  "claim": "Two obligations use different boundaries on a sequence of three commits, build, deploy, and browser execution. Commit 3 connects through task completion to model\u2013implementation correspondence. Browser execution connects through integrated execution to rendered-page correctness. Braces below the sequence allow temporary model disagreement across commits and state that earlier checks cannot establish rendered correctness.",
-  "topology": "Two obligations use different boundaries on a sequence of three commits, build, deploy, and browser execution. Commit 3 connects through task completion to model\u2013implementation correspondence. Browser execution connects through integrated execution to rendered-page correctness. Braces below the sequence allow temporary model disagreement across commits and state that earlier checks cannot establish rendered correctness.",
+  "claim": "Two requirements use different boundaries on a sequence of three commits, build, deploy, and browser execution. Commit 3 connects through task completion to model–implementation correspondence. Browser execution connects through integrated execution to rendered-page correctness. Braces below the sequence allow temporary model disagreement across commits and state that earlier checks cannot establish rendered correctness.",
+  "topology": "Two requirements use different boundaries on a sequence of three commits, build, deploy, and browser execution. Commit 3 connects through task completion to model–implementation correspondence. Browser execution connects through integrated execution to rendered-page correctness. Braces below the sequence allow temporary model disagreement across commits and state that earlier checks cannot establish rendered correctness.",
   "required_terms": [
-    "Model\u2013implementation",
+    "Model–implementation",
     "correspondence",
     "Rendered-page correctness",
     "Task completion",
@@ -22,7 +22,7 @@
   "bw_encoding": "Light gray obligation boxes, white events, solid direct arrows and plain braces.",
   "redesign": "Use uniform 10pt text, with bold headings and italic brace annotations. Remove redundant upper-box explanations, reduce upper boxes by one third, shorten vertical gaps, and retain the six-event execution sequence and two braces. The earlier-check brace excludes browser execution.",
   "questions": [],
-  "alt": "Two obligations use different boundaries on a sequence of three commits, build, deploy, and browser execution. Commit 3 connects through task completion to model\u2013implementation correspondence. Browser execution connects through integrated execution to rendered-page correctness. Braces below the sequence allow temporary model disagreement across commits and state that earlier checks cannot establish rendered correctness.",
+  "alt": "Two requirements use different boundaries on a sequence of three commits, build, deploy, and browser execution. Commit 3 connects through task completion to model–implementation correspondence. Browser execution connects through integrated execution to rendered-page correctness. Braces below the sequence allow temporary model disagreement across commits and state that earlier checks cannot establish rendered correctness.",
   "historical_receipt": "book/editorial/figure-redraws-20261113/semantic-gap-levels-before-two-obligations/semantic-gap-levels.json",
   "qa": {
     "date": "2026-11-24",
@@ -127,7 +127,7 @@
     "reviewed_visually": true,
     "checks": [
       {
-        "text": "Model\u2013implementation",
+        "text": "Model–implementation",
         "bold": true,
         "italic": false
       },
@@ -217,7 +217,7 @@
     "guidelines_sha256": "b550647e84038a0dec6c6143e732b0bf52b2c7dfa7a46ce352e8be48ecb4ba48",
     "status": "reviewed",
     "fill": "Light gray distinguishes obligations from white events.",
-    "bold": "Obligation titles bold12.5\u201313pt; boundary titles bold10.5\u201311pt; timeline11pt; annotations italic10pt.",
+    "bold": "Obligation titles bold12.5–13pt; boundary titles bold10.5–11pt; timeline11pt; annotations italic10pt.",
     "routing": "Timeline arrows run right; short vertical arrows connect events through named boundaries to obligations. The second brace excludes the browser run.",
     "shape": "Rounded rectangles for events and obligations; plain braces annotate the scope of earlier checks.",
     "validation": {
@@ -237,7 +237,7 @@
       "status": "passed",
       "scope": "Verified current native proof; author approved for publication."
     },
-    "visual_review": "Native and SVG proofs inspected. The author requested closer fidelity to the reference after the simplified rendering. Two obligation boxes sit above compact, explicitly named task-completion and integrated-execution boundaries and a six-event timeline. Short vertical arrows connect the checking events through those boundaries. Obligation titles are 12.5\u201313pt, timeline labels 11pt, and annotations 10pt. Narrower boxes and shorter gaps retain the reference hierarchy without adding height. X and Y are removed. The earlier-check brace excludes browser execution. No embedded title or caption.",
+    "visual_review": "Native and SVG proofs inspected. The author requested closer fidelity to the reference after the simplified rendering. Two obligation boxes sit above compact, explicitly named task-completion and integrated-execution boundaries and a six-event timeline. Short vertical arrows connect the checking events through those boundaries. Obligation titles are 12.5–13pt, timeline labels 11pt, and annotations 10pt. Narrower boxes and shorter gaps retain the reference hierarchy without adding height. X and Y are removed. The earlier-check brace excludes browser execution. No embedded title or caption.",
     "book_references": [],
     "routing_exceptions": "None.",
     "author_review": {
@@ -256,9 +256,9 @@
     "reason": "Replace the generic boundary schematic with two independent obligations over an illustrative development sequence. Restore the named boundary boxes from the reference, enlarge the type, and reduce the whitespace within boxes and between levels. The earlier-check bracket excludes browser execution.",
     "previous_review": "book/editorial/figure-redraws-20261113/semantic-gap-levels-before-two-obligations/fidelity-review.json",
     "checks": {
-      "relationships": "Native and SVG proofs inspected. The author requested closer fidelity to the reference after the simplified rendering. Two obligation boxes sit above compact, explicitly named task-completion and integrated-execution boundaries and a six-event timeline. Short vertical arrows connect the checking events through those boundaries. Obligation titles are 12.5\u201313pt, timeline labels 11pt, and annotations 10pt. Narrower boxes and shorter gaps retain the reference hierarchy without adding height. X and Y are removed. The earlier-check brace excludes browser execution. No embedded title or caption.",
+      "relationships": "Native and SVG proofs inspected. The author requested closer fidelity to the reference after the simplified rendering. Two obligation boxes sit above compact, explicitly named task-completion and integrated-execution boundaries and a six-event timeline. Short vertical arrows connect the checking events through those boundaries. Obligation titles are 12.5–13pt, timeline labels 11pt, and annotations 10pt. Narrower boxes and shorter gaps retain the reference hierarchy without adding height. X and Y are removed. The earlier-check brace excludes browser execution. No embedded title or caption.",
       "annotation_placement": "Braces sit below the event ranges they describe. Short vertical arrows connect events, named boundaries, and obligations.",
-      "source_adaptations": "Restored the reference boundary boxes with tighter spacing and larger type at the author\u2019s request; removed X/Y and excluded browser execution from the earlier-check brace."
+      "source_adaptations": "Restored the reference boundary boxes with tighter spacing and larger type at the author’s request; removed X/Y and excluded browser execution from the earlier-check brace."
     },
     "validation": {
       "date": "2026-11-13",
@@ -294,7 +294,7 @@
     "width_bp": 449.62,
     "height_bp": 207.491,
     "monochrome": true,
-    "review": "Native and SVG proofs inspected. The author requested closer fidelity to the reference after the simplified rendering. Two obligation boxes sit above compact, explicitly named task-completion and integrated-execution boundaries and a six-event timeline. Short vertical arrows connect the checking events through those boundaries. Obligation titles are 12.5\u201313pt, timeline labels 11pt, and annotations 10pt. Narrower boxes and shorter gaps retain the reference hierarchy without adding height. X and Y are removed. The earlier-check brace excludes browser execution. No embedded title or caption.",
+    "review": "Native and SVG proofs inspected. The author requested closer fidelity to the reference after the simplified rendering. Two obligation boxes sit above compact, explicitly named task-completion and integrated-execution boundaries and a six-event timeline. Short vertical arrows connect the checking events through those boundaries. Obligation titles are 12.5–13pt, timeline labels 11pt, and annotations 10pt. Narrower boxes and shorter gaps retain the reference hierarchy without adding height. X and Y are removed. The earlier-check brace excludes browser execution. No embedded title or caption.",
     "author_review": {
       "approved_date": "2026-11-13",
       "reason": "Author approved the closer reference rendering with two named boundaries, larger labels, tighter spacing, and no X/Y prefixes.",
@@ -346,10 +346,10 @@
       "date": "2026-11-24",
       "reason": "Use uniform 10pt text, with bold headings and italic brace annotations. Remove redundant upper-box explanations, reduce upper boxes by one third, shorten vertical gaps, and retain the six-event execution sequence and two braces. The earlier-check brace excludes browser execution.",
       "previous": {
-        "claim": "The semantic gap. Different obligations become decidable at different boundaries. Model\u2013implementation correspondence may be required at task completion even when intermediate commits legitimately disagree; rendered-page correctness requires an integrated execution that earlier source, build, and API checks cannot establish. Place each check at the earliest boundary where sufficient evidence is available.",
+        "claim": "The semantic gap. Different obligations become decidable at different boundaries. Model–implementation correspondence may be required at task completion even when intermediate commits legitimately disagree; rendered-page correctness requires an integrated execution that earlier source, build, and API checks cannot establish. Place each check at the earliest boundary where sufficient evidence is available.",
         "topology": "Replace the generic boundary schematic with two independent obligations over an illustrative development sequence. Restore the named boundary boxes from the reference, enlarge the type, and reduce the whitespace within boxes and between levels. The earlier-check bracket excludes browser execution.",
         "required_terms": [
-          "Model\u2013implementation",
+          "Model–implementation",
           "correspondence",
           "Validate at task completion",
           "Rendered-page correctness",
@@ -372,7 +372,7 @@
         "bw_encoding": "Light gray obligation boxes, white events, solid direct arrows and plain braces.",
         "redesign": "Replace the generic boundary schematic with two independent obligations over an illustrative development sequence. Restore the named boundary boxes from the reference, enlarge the type, and reduce the whitespace within boxes and between levels. The earlier-check bracket excludes browser execution.",
         "questions": [],
-        "alt": "Two independent obligations use different boundaries on an illustrative sequence of three commits, build, deploy, and browser execution. An arrow from commit 3 points to model\u2013implementation correspondence, validated at task completion. An arrow from browser execution points to rendered-page correctness, validated in an integrated execution. A bracket below the commits allows intermediate model disagreement. A separate bracket below build and deploy, excluding browser execution, states that earlier source, build, and API checks do not establish rendered-page correctness.",
+        "alt": "Two independent obligations use different boundaries on an illustrative sequence of three commits, build, deploy, and browser execution. An arrow from commit 3 points to model–implementation correspondence, validated at task completion. An arrow from browser execution points to rendered-page correctness, validated in an integrated execution. A bracket below the commits allows intermediate model disagreement. A separate bracket below build and deploy, excluding browser execution, states that earlier source, build, and API checks do not establish rendered-page correctness.",
         "qa": {
           "date": "2026-11-13",
           "proof": "latex/build/tikz/semantic-gap-levels-20261113/candidates.pdf",
@@ -450,7 +450,7 @@
             "status": "passed",
             "scope": "Verified current native proof; author approved for publication."
           },
-          "visual_review": "Native and SVG proofs inspected. The author requested closer fidelity to the reference after the simplified rendering. Two obligation boxes sit above compact, explicitly named task-completion and integrated-execution boundaries and a six-event timeline. Short vertical arrows connect the checking events through those boundaries. Obligation titles are 12.5\u201313pt, timeline labels 11pt, and annotations 10pt. Narrower boxes and shorter gaps retain the reference hierarchy without adding height. X and Y are removed. The earlier-check brace excludes browser execution. No embedded title or caption.",
+          "visual_review": "Native and SVG proofs inspected. The author requested closer fidelity to the reference after the simplified rendering. Two obligation boxes sit above compact, explicitly named task-completion and integrated-execution boundaries and a six-event timeline. Short vertical arrows connect the checking events through those boundaries. Obligation titles are 12.5–13pt, timeline labels 11pt, and annotations 10pt. Narrower boxes and shorter gaps retain the reference hierarchy without adding height. X and Y are removed. The earlier-check brace excludes browser execution. No embedded title or caption.",
           "author_review": {
             "approved_date": "2026-11-13",
             "reason": "Author approved the closer reference rendering with two named boundaries, larger labels, tighter spacing, and no X/Y prefixes.",
@@ -468,7 +468,7 @@
           "previous_review": "book/editorial/figure-redraws-20261113/semantic-gap-levels-before-two-obligations/typography-review.json",
           "checks": [
             {
-              "text": "Model\u2013implementation",
+              "text": "Model–implementation",
               "bold": true,
               "italic": false
             },
@@ -565,7 +565,7 @@
           ],
           "evidence": [
             {
-              "candidate_text": "Model\u2013implementation",
+              "candidate_text": "Model–implementation",
               "candidate_style": "bold",
               "semantic_role": "Named mechanism or its explanatory role"
             },

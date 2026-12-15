@@ -25,7 +25,7 @@
       "id": "governed-environment-quality",
       "role": "latent-intermediate",
       "name": "Effective governed-environment quality",
-      "gloss": "How well the inherited environment supports the work through useful representations, adequate obligation coverage, coherence and economy. Assess these properties independently of resulting performance; apparatus count alone does not measure quality.",
+      "gloss": "How well the inherited environment supports the work through useful representations, adequate requirement coverage, coherence and economy. Assess these properties independently of resulting performance; apparatus count alone does not measure quality.",
       "dimensions": [
         {
           "id": "representation-quality",
@@ -33,7 +33,7 @@
         },
         {
           "id": "enforcement-coverage",
-          "question": "Are important obligations covered by controls proportionate to their decidability and risk — hard mechanisms where they fit, judgment-based review where they do not?"
+          "question": "Are important requirements covered by controls proportionate to their decidability and risk — hard mechanisms where they fit, judgment-based review where they do not?"
         },
         {
           "id": "coherence",
@@ -153,7 +153,7 @@
     {
       "id": "domain-governability",
       "operates_on": "governed-environment-quality -> outcomes",
-      "reading": "Degree to which important obligations can be represented, supplied with evidence and evaluated adequately; mechanical checking is a strong region, not the definition."
+      "reading": "Degree to which important requirements can be represented, supplied with evidence and evaluated adequately; mechanical checking is a strong region, not the definition."
     },
     {
       "id": "control-machinery-coherence",
@@ -235,11 +235,11 @@
       "id": "P2-representation-enabled-enforcement",
       "short_id": "P2",
       "name": "Representation-enabled enforcement",
-      "statement": "Explicit representations can make engineering obligations independently evaluable that would otherwise require repeated judgment. Binding these evaluations to admission reduces the escape of covered failures relative to relying on the producing agent's compliance.",
+      "statement": "Explicit representations can make engineering requirements independently evaluable that would otherwise require repeated judgment. Binding these evaluations to admission reduces the escape of covered failures relative to relying on the producing agent's compliance.",
       "mechanism": "Explicit models enable independent evaluation and enforcement",
       "scope_conditions": [
-        "Representation can make a selected obligation mechanically evaluable.",
-        "Alignment gives that obligation consequence independently of producer compliance.",
+        "Representation can make a selected requirement mechanically evaluable.",
+        "Alignment gives that requirement consequence independently of producer compliance.",
         "A sound gate excludes its covered failure class; coverage, correspondence and validator correctness remain separate.",
         "Imperfect controls may miss failures or reject good work; compare escape with correct delivery and cost, not escape alone."
       ],
@@ -303,7 +303,7 @@
       "id": "P4-governable-acceleration",
       "short_id": "P4",
       "name": "Governable acceleration",
-      "statement": "Increasing the rate or concurrency of agentic implementation yields greater gains in durable engineering throughput when the engineering environment adequately represents and governs the obligations relevant to that work.",
+      "statement": "Increasing the rate or concurrency of agentic implementation yields greater gains in durable engineering throughput when the engineering environment adequately represents and governs the requirements relevant to that work.",
       "mechanism": "Increased implementation rate or concurrency yields greater durable throughput gains under adequate governance",
       "scope_conditions": [
         "Capacity acts through the environment; it can amplify good fit or inadequacy.",

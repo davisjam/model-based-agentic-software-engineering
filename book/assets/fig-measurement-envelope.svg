@@ -3,7 +3,7 @@
      ONE JOB: the relationship among a measured execution, a predicted envelope, and a budget — observation
      versus model versus obligation. The observed warm path (UPLOAD -> WORK -> MERGE -> DELIVER, ~24 s) is
      what the deploy smoke MEASURES (solid). From it a per-chunk worst case is DERIVED (dashed border, dashed
-     arrow). The 600 s job budget is the OBLIGATION the system must hold ([bracket]). Envelope: observed <=
+     arrow). The 600 s job budget is the REQUIREMENT the system must hold ([bracket]). Envelope: observed <=
      predicted <= budget. Shared house grammar: solid = measured / actual; dashed = derived / predicted;
      [bracket] = obligation. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440"
@@ -13,7 +13,7 @@
   <desc id="meDesc">Three different things a measurement model holds. The observed warm path — upload,
     work, merge, deliver, about twenty-four seconds — is what the deploy smoke measures, drawn with solid
     arrows. From it a predicted per-chunk worst case is derived, drawn with a dashed border and reached by a
-    dashed arrow. The six-hundred-second job budget is the obligation the system promises to hold. The
+    dashed arrow. The six-hundred-second job budget is the requirement the system promises to hold. The
     envelope reads observed at most predicted at most budget. These are enforcement mechanisms: a sensor
     measures the run and an admission gate refuses work that would breach the bound before it starts.</desc>
 
@@ -63,7 +63,7 @@
   <text x="312" y="276" font-size="14" fill="#57534e">must stay under</text>
   <rect id="budget" x="160" y="302" width="280" height="48" rx="8" fill="#f6f4ef" stroke="#2b2825" stroke-width="2.4"/>
   <text x="300" y="331" text-anchor="middle" font-size="16.64" font-weight="700" fill="#1c1917">600 s job budget</text>
-  <text x="450" y="331" font-size="14" fill="#57534e">[the obligation]</text>
+  <text x="450" y="331" font-size="14" fill="#57534e">[the requirement]</text>
 
   <!-- the envelope, stated -->
   <text x="320" y="404" text-anchor="middle" font-size="15" fill="#57534e">envelope:  observed  &#8804;  predicted  &#8804;  budget</text>

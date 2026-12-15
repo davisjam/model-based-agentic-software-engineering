@@ -334,7 +334,7 @@
         "semantic_compliance": "llm",
         "mechanically_checkable_compliance": "deterministic"
       },
-      "feedback_adaptation": "Representation evolution is automated (RFC change -> re-extract/compact); POLICY evolution is human-governed. The incident agent surfaces gaps, and the source (source D, 'Code Orange: Fail Small is complete') DOES describe finding -> new obligation -> enforcement (incident -> RFC -> Codex rule -> agent review); what the source does NOT describe is the measured recurrence-retired / recurrence-drop that would close the loop.",
+      "feedback_adaptation": "Representation evolution is automated (RFC change -> re-extract/compact); POLICY evolution is human-governed. The incident agent surfaces gaps, and the source (source D, 'Code Orange: Fail Small is complete') DOES describe finding -> new requirement -> enforcement (incident -> RFC -> Codex rule -> agent review); what the source does NOT describe is the measured recurrence-retired / recurrence-drop that would close the loop.",
       "org_memory": "Codex = curated RFC corpus as durable institutional knowledge outliving any engineer or team.",
       "implicit_theory": "The book reads Cloudflare as appearing to believe autonomous agents work when institutional standards are made machine-readable, given stable identities, retrieved at the point of work, and enforced by agents at review time.",
       "mage_constructs": [
@@ -351,7 +351,7 @@
         {
           "construct": "externalized-knowledge",
           "strength": "strong",
-          "note": "the book reads the Codex — a curated, machine-readable RFC/policy corpus whose requirements carry stable identities that survive the edits around them — as strong knowledge externalization; the instructive LIMIT is that the obligations are externalized far more strongly than the governed SYSTEM, which stays largely unmodeled (modeling-principle: partial)"
+          "note": "the book reads the Codex — a curated, machine-readable RFC/policy corpus whose requirements carry stable identities that survive the edits around them — as strong knowledge externalization; the instructive LIMIT is that the requirements are externalized far more strongly than the governed SYSTEM, which stays largely unmodeled (modeling-principle: partial)"
         },
         {
           "construct": "bootstrap-governance",
@@ -516,7 +516,7 @@
         {
           "construct": "determinization",
           "strength": "strong",
-          "note": "the book reads decidable obligations (build/test/format, admission) landing on deterministic verifiers/gates while a probabilistic judge covers the residual semantic scope-check"
+          "note": "the book reads decidable requirements (build/test/format, admission) landing on deterministic verifiers/gates while a probabilistic judge covers the residual semantic scope-check"
         },
         {
           "construct": "reasoning-horizon",
@@ -541,7 +541,7 @@
         "verifier-as-abstraction-that-compresses-evidence",
         "inner-and-outer-feedback-loops"
       ],
-      "mage_explains_implicit": "MAGE connects Spotify's separately-named Backstage catalog / Soundcheck / verifiers / judge / automerger / Firewatch as representation + obligation + deterministic evidence + semantic residue + admission + escaped-defect sensing inside ONE governed environment, and generalizes why infrastructure built before agents made Spotify unusually ready for them.",
+      "mage_explains_implicit": "MAGE connects Spotify's separately-named Backstage catalog / Soundcheck / verifiers / judge / automerger / Firewatch as representation + requirement + deterministic evidence + semantic residue + admission + escaped-defect sensing inside ONE governed environment, and generalizes why infrastructure built before agents made Spotify unusually ready for them.",
       "limitations": [
         "no-generalized-model-territory-drift-gate",
         "governance-conversion-loop-b-is-intent-not-measured",
@@ -1074,7 +1074,7 @@
           "semantic_compliance": "llm",
           "mechanically_checkable_compliance": "deterministic"
         },
-        "feedback_adaptation": "Representation evolution is automated (RFC change -> re-extract/compact); POLICY evolution is human-governed. The incident agent surfaces gaps, and the source (source D, 'Code Orange: Fail Small is complete') DOES describe finding -> new obligation -> enforcement (incident -> RFC -> Codex rule -> agent review); what the source does NOT describe is the measured recurrence-retired / recurrence-drop that would close the loop.",
+        "feedback_adaptation": "Representation evolution is automated (RFC change -> re-extract/compact); POLICY evolution is human-governed. The incident agent surfaces gaps, and the source (source D, 'Code Orange: Fail Small is complete') DOES describe finding -> new requirement -> enforcement (incident -> RFC -> Codex rule -> agent review); what the source does NOT describe is the measured recurrence-retired / recurrence-drop that would close the loop.",
         "org_memory": "Codex = curated RFC corpus as durable institutional knowledge outliving any engineer or team.",
         "implicit_theory": "The book reads Cloudflare as appearing to believe autonomous agents work when institutional standards are made machine-readable, given stable identities, retrieved at the point of work, and enforced by agents at review time.",
         "mage_constructs": [
@@ -1091,7 +1091,7 @@
           {
             "construct": "externalized-knowledge",
             "strength": "strong",
-            "note": "the book reads the Codex — a curated, machine-readable RFC/policy corpus whose requirements carry stable identities that survive the edits around them — as strong knowledge externalization; the instructive LIMIT is that the obligations are externalized far more strongly than the governed SYSTEM, which stays largely unmodeled (modeling-principle: partial)"
+            "note": "the book reads the Codex — a curated, machine-readable RFC/policy corpus whose requirements carry stable identities that survive the edits around them — as strong knowledge externalization; the instructive LIMIT is that the requirements are externalized far more strongly than the governed SYSTEM, which stays largely unmodeled (modeling-principle: partial)"
           },
           {
             "construct": "bootstrap-governance",
@@ -1314,7 +1314,7 @@
           {
             "construct": "determinization",
             "strength": "strong",
-            "note": "the book reads decidable obligations (build/test/format, admission) landing on deterministic verifiers/gates while a probabilistic judge covers the residual semantic scope-check"
+            "note": "the book reads decidable requirements (build/test/format, admission) landing on deterministic verifiers/gates while a probabilistic judge covers the residual semantic scope-check"
           },
           {
             "construct": "reasoning-horizon",
@@ -1351,7 +1351,7 @@
           {
             "rung": "structured-policy",
             "level": "some",
-            "note": "Soundcheck standards — structured checks, not a full obligations corpus"
+            "note": "Soundcheck standards — structured checks, not a full requirements corpus"
           },
           {
             "rung": "data-lineage",
@@ -1401,7 +1401,7 @@
           "verifier-as-abstraction-that-compresses-evidence",
           "inner-and-outer-feedback-loops"
         ],
-        "mage_explains_implicit": "MAGE connects Spotify's separately-named Backstage catalog / Soundcheck / verifiers / judge / automerger / Firewatch as representation + obligation + deterministic evidence + semantic residue + admission + escaped-defect sensing inside ONE governed environment, and generalizes why infrastructure built before agents made Spotify unusually ready for them.",
+        "mage_explains_implicit": "MAGE connects Spotify's separately-named Backstage catalog / Soundcheck / verifiers / judge / automerger / Firewatch as representation + requirement + deterministic evidence + semantic residue + admission + escaped-defect sensing inside ONE governed environment, and generalizes why infrastructure built before agents made Spotify unusually ready for them.",
         "limitations": [
           "no-generalized-model-territory-drift-gate",
           "governance-conversion-loop-b-is-intent-not-measured",
@@ -1563,7 +1563,7 @@
           {
             "rung": "structured-policy",
             "level": "some",
-            "note": "skills/conventions — the guidance's 'Skills/conventions'; soft, not a structured obligations corpus"
+            "note": "skills/conventions — the guidance's 'Skills/conventions'; soft, not a structured requirements corpus"
           },
           {
             "rung": "data-lineage",
@@ -1735,7 +1735,7 @@
           {
             "construct": "determinization",
             "strength": "strong",
-            "note": "the book reads the clean division of labor - probabilistic semantic reasoning upstream, deterministic physics/verification downstream - as decidable engineering obligations landing on deterministic mechanisms"
+            "note": "the book reads the clean division of labor - probabilistic semantic reasoning upstream, deterministic physics/verification downstream - as decidable engineering requirements landing on deterministic mechanisms"
           },
           {
             "construct": "reasoning-horizon",
@@ -2121,7 +2121,7 @@
           "inner_loop_feedback": "deterministic",
           "consequential_approval": "human"
         },
-        "feedback_adaptation": "GitLab describes the same conversion from repeated judgment to durable structure: a production failure can become a regression test, a security incident a policy, a performance requirement an automated constraint, and a compliance obligation continuous validation. The artifact differs, but the move is the same—knowledge gained once becomes structure later work inherits rather than reconstructs.",
+        "feedback_adaptation": "GitLab describes the same conversion from repeated judgment to durable structure: a production failure can become a regression test, a security incident a policy, a performance requirement an automated constraint, and a compliance requirement continuous validation. The artifact differs, but the move is the same—knowledge gained once becomes structure later work inherits rather than reconstructs.",
         "org_memory": "A durable layer of context, verification, governance, identity, provenance, and organizational memory around the model, explicitly independent of any one model or agent, so the organization's accumulated context and controls persist as the underlying reasoner changes.",
         "implicit_theory": "The book reads GitLab as treating the durable environment around the reasoner—context, verification, governance, identity, provenance, memory—as the engineering object: keep the model replaceable, keep the trust layer permanent, and make relationships among intent, code, evidence, and outcome queryable and governable at machine velocity.",
         "mage_constructs": [
@@ -2239,7 +2239,7 @@
           "trust-boundaries-run-in-both-directions",
           "environment-can-precede-the-workforce"
         ],
-        "mage_explains_implicit": "MAGE reads GitLab's durable layer as a Governed Engineering Environment stated explicitly: keep the reasoner replaceable and the trust layer permanent, externalize relationships into a queryable graph, and enforce obligations around the agent rather than inside its prompt.",
+        "mage_explains_implicit": "MAGE reads GitLab's durable layer as a Governed Engineering Environment stated explicitly: keep the reasoner replaceable and the trust layer permanent, externalize relationships into a queryable graph, and enforce requirements around the agent rather than inside its prompt.",
         "limitations": "A vendor-aligned architectural vision rather than an independent measured study; strong on context, provenance, and authority, but the public account describes a knowledge/provenance/causal graph plus external governance, with no executable behavioral, scenario, or invariant model, and no model<->implementation correspondence check, as a primary reasoning surface. It remains within the software-first modeling tier used in this comparison.",
         "candidate_insertions": [
           "governed-environment",
@@ -2531,7 +2531,7 @@
             "uber-software-factory": "yes",
             "gitlab-abundant": "yes"
           },
-          "mage_generalization_note": "MAGE names the structural-diagnosis reflex; Siemens shows less evidence of changing the governance of future agents (the guidance's own qualification, the card §10 gap). Cloudflare is partial: it makes obligations machine-checkable and re-extracts on RFC change, and source D ('Code Orange: Fail Small is complete') describes the incident->RFC->Codex-rule->enforcement loop near-verbatim — but no measured recurrence-drop closes it, so partial is the ratified reading grounded in that described-but-unmeasured loop. Cloudflare discovered the loop; MAGE names and generalizes it.",
+          "mage_generalization_note": "MAGE names the structural-diagnosis reflex; Siemens shows less evidence of changing the governance of future agents (the guidance's own qualification, the card §10 gap). Cloudflare is partial: it makes requirements machine-checkable and re-extracts on RFC change, and source D ('Code Orange: Fail Small is complete') describes the incident->RFC->Codex-rule->enforcement loop near-verbatim — but no measured recurrence-drop closes it, so partial is the ratified reading grounded in that described-but-unmeasured loop. Cloudflare discovered the loop; MAGE names and generalizes it.",
           "nearest_external": null
         },
         {
@@ -2548,7 +2548,7 @@
             "uber-software-factory": "yes",
             "gitlab-abundant": "yes"
           },
-          "mage_generalization_note": "MAGE generalizes failure->diagnosis->durable mechanism; Spotify's Loop B is intent not measured (partial); Siemens's governance-conversion is not evidenced (the honest — cell). Cloudflare is partial: it makes obligations machine-checkable and re-extracts on RFC change, and source D ('Code Orange: Fail Small is complete') describes the incident->RFC->Codex-rule->enforcement loop — but no measured recurrence-drop closes it, so partial is the ratified reading grounded in that described-but-unmeasured loop. Cloudflare discovered the loop; MAGE names and generalizes it.",
+          "mage_generalization_note": "MAGE generalizes failure->diagnosis->durable mechanism; Spotify's Loop B is intent not measured (partial); Siemens's governance-conversion is not evidenced (the honest — cell). Cloudflare is partial: it makes requirements machine-checkable and re-extracts on RFC change, and source D ('Code Orange: Fail Small is complete') describes the incident->RFC->Codex-rule->enforcement loop — but no measured recurrence-drop closes it, so partial is the ratified reading grounded in that described-but-unmeasured loop. Cloudflare discovered the loop; MAGE names and generalizes it.",
           "nearest_external": null
         },
         {
@@ -2734,7 +2734,7 @@
         },
         {
           "id": "integrates-modeling-alignment",
-          "statement": "Integrates Modeling and Alignment as the two irreducible moves — better models make more obligations deterministically enforceable.",
+          "statement": "Integrates Modeling and Alignment as the two irreducible moves — better models make more requirements deterministically enforceable.",
           "bucket": "distinctive",
           "maps_to_construct": null,
           "support": {

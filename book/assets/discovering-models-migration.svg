@@ -37,7 +37,7 @@
 <path d="M368,142 L368,154" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
 <rect x="111" y="196" width="220" height="30" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
 <text x="221" y="207.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">Update code that uses the model</text>
-<text x="221" y="221.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Enforce selected obligations</text>
+<text x="221" y="221.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Enforce selected requirements</text>
 <path d="M221,184 L221,196" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
 <rect x="123" y="238" width="196" height="22" rx="3" fill="rgb(235,235,235)" stroke="black" stroke-width=".65"/>
 <text x="221.0" y="252.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">Improved models and controls</text>

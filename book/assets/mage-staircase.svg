@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 260" width="446" height="260" role="img" aria-labelledby="title desc" font-family="'Source Sans 3', sans-serif">
 <title id="title">DocAble’s delegation staircase</title>
-<desc id="desc">Three ascending staircase shelves show Co-coder with an ordinary repository; Tech lead with agent review, deterministic checks, ownership zones, and boundary rules; Architect with system models, traceability, and controls. A rising GEE-capability arrow identifies the accumulated models, checks, and controls. Aligned responsibilities progress from reading, judging, and admitting changes to directing work and resolving exceptions, then deciding system structure, consequential obligations, and strategy.</desc>
+<desc id="desc">Three ascending staircase shelves show Co-coder with an ordinary repository; Tech lead with agent review, deterministic checks, ownership zones, and boundary rules; Architect with system models, traceability, and controls. A rising GEE-capability arrow identifies the accumulated models, checks, and controls. Aligned responsibilities progress from reading, judging, and admitting changes to directing work and resolving exceptions, then deciding system structure, consequential requirements, and strategy.</desc>
 <polygon points="14,253 14,49 6,49 38,17 70,49 62,49 62,253" fill="#f2f2f2"/>
 <path d="M14 253 L14 49 L6 49 L38 17 L70 49 L62 49 L62 253" fill="none" stroke="#111" stroke-width="0.85"/>
 <text x="38" y="86" text-anchor="middle" font-size="11" font-weight="700" font-style="italic">GEE</text>
@@ -24,7 +24,7 @@
 <text x="82" y="211" text-anchor="start" font-size="12" font-weight="700">1. CO-CODER</text>
 <text x="82" y="230" text-anchor="start" font-size="10">Ordinary repository</text>
 <text x="330" y="74" text-anchor="start" font-size="9.5">Decide system structure,</text>
-<text x="330" y="88" text-anchor="start" font-size="9.5">consequential obligations,</text>
+<text x="330" y="88" text-anchor="start" font-size="9.5">consequential requirements,</text>
 <text x="330" y="102" text-anchor="start" font-size="9.5">and strategy</text>
 <text x="330" y="148" text-anchor="start" font-size="9.5">Direct work and</text>
 <text x="330" y="162" text-anchor="start" font-size="9.5">resolve exceptions</text>

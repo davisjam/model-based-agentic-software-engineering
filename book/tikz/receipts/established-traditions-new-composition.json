@@ -1,6 +1,6 @@
 {
   "source": "book/assets/established-traditions-new-composition.svg",
-  "claim": "*Established traditions, new composition.* MAGE draws on two long-running traditions. Engineering disciplines developed explicit models, constrained representations, verification, and external control; AI repeatedly extended reasoners through knowledge representation, planning state, memory, structured reasoning, tools, and surrounding machinery. MAGE brings these inheritances together around autonomous engineering work: Modeling makes engineering knowledge explicit, Alignment enforces selected obligations independently, and both meet in the Governed Engineering Environment. Governance conversion preserves recurring engineering judgment in reusable structure within that environment.",
+  "claim": "*Established traditions, new composition.* MAGE draws on two long-running traditions. Engineering disciplines developed explicit models, constrained representations, verification, and external control; AI repeatedly extended reasoners through knowledge representation, planning state, memory, structured reasoning, tools, and surrounding machinery. MAGE brings these inheritances together around autonomous engineering work: Modeling makes engineering knowledge explicit, Alignment enforces selected requirements independently, and both meet in the Governed Engineering Environment. Governance conversion preserves recurring engineering judgment in reusable structure within that environment.",
   "topology": "Two groups of four traditions feed MAGE. Modeling and Alignment each lead into the GEE. Engineering capital sits within the GEE, with an inheritance arrow to the intended outcome.",
   "required_terms": [
     "ENGINEERING TRADITIONS",
@@ -25,7 +25,7 @@
     "Modeling",
     "make knowledge explicit",
     "Alignment",
-    "enforce selected obligations",
+    "enforce selected requirements",
     "Governed engineering environment",
     "representations · tools · procedures · evidence · constraints · controls",
     "where both traditions meet",
@@ -38,7 +38,7 @@
   "bw_encoding": "The MAGE enclosure is shaded. A dashed outline identifies the intended outcome.",
   "redesign": "Retain the established-traditions composition and identify engineering capital as reusable knowledge and machinery.",
   "questions": [],
-  "alt": "Engineering and AI traditions feed MAGE. Modeling makes knowledge explicit and Alignment enforces selected obligations. Both contribute to a governed engineering environment that contains engineering capital. Subsequent work inherits that capital, with trustworthy autonomy as the intended outcome.",
+  "alt": "Engineering and AI traditions feed MAGE. Modeling makes knowledge explicit and Alignment enforces selected requirements. Both contribute to a governed engineering environment that contains engineering capital. Subsequent work inherits that capital, with trustworthy autonomy as the intended outcome.",
   "qa": {
     "date": "2026-12-07",
     "status": "passed",

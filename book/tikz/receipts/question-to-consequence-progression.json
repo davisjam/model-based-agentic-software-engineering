@@ -39,13 +39,13 @@
     "State exploration · model checking · simulation",
     "Constraint solving · static analysis",
     "Refine architecture and design",
-    "Choose which obligations warrant enforcement",
+    "Choose which requirements warrant enforcement",
     "Revise model and properties"
   ],
   "bw_encoding": "White boxes, bold headings, and directed orthogonal edges. The feedback edge is external to the forward sequence.",
   "redesign": "Author-requested Figure2.5 compact layout: 315×228bp at authored10pt, five retained stages with every representation/property/analysis example, a separate interpretation step, and the external feedback loop. Only the final Selected obligations → Alignment (Chapter3) footer is removed; the adjacent prose/caption supplies that transition. Smaller padding and10bp interstage gaps replace the tall layout. Original SVG is synchronized with the already-approved five-stage native semantics, replacing its superseded choose-representation/forms split and alternative-branches topology. Pending author review; placement and approval handled by root.",
   "questions": [],
-  "alt": "Five stages lead from engineering question through modeling, analysis, interpretation, and engineering decisions. Examples define representation forms and properties before analysis. Decisions refine design and choose obligations for enforcement; a feedback arrow revises the model and properties.",
+  "alt": "Five stages lead from engineering question through modeling, analysis, interpretation, and engineering decisions. Examples define representation forms and properties before analysis. Decisions refine design and choose requirements for enforcement; a feedback arrow revises the model and properties.",
   "review": {
     "reference": "Author compact-layout instruction,2026-11-12",
     "outcome": "All five stages and examples preserved; native and SVG proofs inspected at315bp. Geometry/typography/compile passed. Pending author review.",

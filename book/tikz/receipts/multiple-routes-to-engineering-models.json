@@ -1,7 +1,7 @@
 {
   "source": "book/assets/multiple-routes-to-engineering-models.svg",
   "chapter": "2.2-constructing-and-using-engineering-models",
-  "claim": "*Multiple routes to engineering models.* A model may be constructed from requirements and intent, recovered from existing systems and experience, or discovered through agent exploration—the routes are alternatives, not stages. However it arrives, the model carries engineering knowledge and the selected obligations drawn from it, and it serves three uses: engineers reason and design through it, agents are directed by it, and results are evaluated and checked against it. A model recovered from an implementation describes what exists; it does not establish that the observed design is desirable, and the engineer decides which discovered properties become obligations. Modeling is not a prescribed phase before implementation: engineering continues, and further discoveries may motivate new or revised models.",
+  "claim": "*Multiple routes to engineering models.* A model may be constructed from requirements and intent, recovered from existing systems and experience, or discovered through agent exploration—the routes are alternatives, not stages. However it arrives, the model carries engineering knowledge and the selected requirements drawn from it, and it serves three uses: engineers reason and design through it, agents are directed by it, and results are evaluated and checked against it. A model recovered from an implementation describes what exists; it does not establish that the observed design is desirable, and the engineer decides which discovered properties become requirements. Modeling is not a prescribed phase before implementation: engineering continues, and further discoveries may motivate new or revised models.",
   "topology": {
     "description": "Three routes fan in to one modeling band; three uses fan out; the uses rejoin and engineering continues. The horizontal bars are collection rails, not process edges.",
     "relations": [
@@ -67,7 +67,7 @@
     "Existing systems and experience",
     "MODELING",
     "Engineering models",
-    "Knowledge · selected obligations",
+    "Knowledge · selected requirements",
     "Reason and design",
     "Direct agent work",
     "Evaluate and check",
@@ -80,7 +80,7 @@
   "questions": [
     "The author's verbatim prose for the body paragraph was preserved only in fragments by the specifying pass (opening sentence, the three-route enumeration, and the closing cross-reference). The connective sentence between them, and the caption's middle sentences, are agent-drafted in the author's register and should be replaced with his own copy if he still has it."
   ],
-  "alt": "Three routes arrive at modeling from above and three uses leave it below. The incoming routes are requirements and intent, existing systems and experience, and agent exploration and discovery. Each joins one full-width rail, so none is privileged and none is a stage before another; a single arrow carries the rail into modeling. Modeling yields engineering models, which hold knowledge and the selected obligations drawn from it. From the model, one rail fans out to three uses: reason and design, direct agent work, and evaluate and check. Those three rejoin a rail that continues downward to further engineering, because engineering does not stop at the model: later discoveries may motivate new or revised models. The horizontal rails are collection bars, not process edges.",
+  "alt": "Three routes arrive at modeling from above and three uses leave it below. The incoming routes are requirements and intent, existing systems and experience, and agent exploration and discovery. Each joins one full-width rail, so none is privileged and none is a stage before another; a single arrow carries the rail into modeling. Modeling yields engineering models, which hold knowledge and the selected requirements drawn from it. From the model, one rail fans out to three uses: reason and design, direct agent work, and evaluate and check. Those three rejoin a rail that continues downward to further engineering, because engineering does not stop at the model: later discoveries may motivate new or revised models. The horizontal rails are collection bars, not process edges.",
   "visual_fidelity_review": {
     "reason": "Author additionally requested a smaller central Modeling box: narrowed its text width from12.3cm to6.4cm without changing font size, labels, or rail connections. Author requested source/use headings, agent exploration as the third source, and deletion of the overall title and redundant closing sentence. Both group headings share the same left alignment and bold12pt typography, as requested in followup. Original color artwork retained for comparison.",
     "changes": "Preserved all nodes and rail relationships; sources reordered and headings simplified as directed by the author.",

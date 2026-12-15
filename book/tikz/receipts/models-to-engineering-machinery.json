@@ -25,7 +25,7 @@
   "topology": "An engineering model supports three parallel uses: analyze the model, construct a realization, and construct evaluation machinery. The construction branches include types and configuration, transition rules, code or structures, tests and expected results, runtime monitors, data validators, and verification requirements. Model analysis produces evidence about the model. An implementation and tests, monitors, or validators feed implementation evaluation, which produces distinct implementation evidence. A separate semantic-commitment strip applies to all three uses: less explicit meaning requires more interpretation; more explicit meaning creates more opportunities for mechanization. The uses are choices, not stages or a maturity ranking.",
   "required_terms": [
     "Engineering model",
-    "Obligations and intent",
+    "Requirements and intent",
     "Analyze the model",
     "• Check model properties",
     "• Find counterexamples",

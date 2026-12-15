@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="35 0 435 287" width="435" height="287" role="img" aria-labelledby="title desc" font-family="'Source Sans 3', sans-serif">
 <title id="title">Margin and engineering freedom</title>
-<desc id="desc">Modeling defines a response-time obligation of at most 200 milliseconds. A schematic acceptable-region axis locates implementation A at 120 milliseconds with 80 milliseconds of margin and B at 195 milliseconds with 5 milliseconds of margin. Alignment measures the behavior; agents can explore alternatives within headroom and engineers reassess design or controls as margin shrinks. A feedback arrow returns measured evidence to Modeling. Measured margin is evidence, not a guarantee.</desc>
+<desc id="desc">Modeling defines a response-time requirement of at most 200 milliseconds. A schematic acceptable-region axis locates implementation A at 120 milliseconds with 80 milliseconds of margin and B at 195 milliseconds with 5 milliseconds of margin. Alignment measures the behavior; agents can explore alternatives within headroom and engineers reassess design or controls as margin shrinks. A feedback arrow returns measured evidence to Modeling. Measured margin is evidence, not a guarantee.</desc>
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 Z" /></marker></defs>
 <rect x="103" y="2" width="226" height="65" rx="5" fill="#ffffff" stroke="#111111" stroke-width=".8" />
 <text x="216" y="16" text-anchor="middle" font-size="12" font-weight="700">MODELING</text>
 <text x="216" y="29" text-anchor="middle" font-size="10" font-style="italic">Tolerance and degrees of freedom</text>
 <rect x="115" y="36" width="202" height="27" rx="5" fill="#f0f0f0" stroke="#111111" stroke-width=".8" />
-<text x="216" y="47" text-anchor="middle" font-size="10">Quantitative obligation (example)</text>
+<text x="216" y="47" text-anchor="middle" font-size="10">Quantitative requirement (example)</text>
 <text x="216" y="59" text-anchor="middle" font-size="11" font-weight="700">Response time ≤ 200 ms</text>
 <path d="M 216 67 L 216 79" fill="none" stroke="#111111" stroke-width="1" marker-end="url(#arrow)" />
 <rect x="38" y="83" width="342" height="77" rx="5" fill="#f0f0f0" stroke="none" stroke-width=".8" />

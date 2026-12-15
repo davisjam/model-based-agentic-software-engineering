@@ -48,7 +48,7 @@
       "kind": "distinction",
       "statement": "The apparatus is the review: the environment holds every change to standard, not per-change human inspection.",
       "distinguishes": [
-        "the governing apparatus — constraints, sensors, and gates preserve selected obligations across changes",
+        "the governing apparatus — constraints, sensors, and gates preserve selected requirements across changes",
         "per-change human inspection — re-reading each change by hand"
       ],
       "home": "sign-off-moves-toward-models-and-evidence",
@@ -114,7 +114,7 @@
       "asserted_at": [
         "as-you-learn-convert-what-the-work-teaches"
       ],
-      "contradicted_by": "Prescribing up-front enumeration of all obligations as the method, or per-instance patching without retiring the class.",
+      "contradicted_by": "Prescribing up-front enumeration of all requirements as the method, or per-instance patching without retiring the class.",
       "watch_phrases": [],
       "relates_to": [
         "big-idea:convert-failures"
@@ -258,7 +258,7 @@
         "definition:engineering"
       ],
       "provenance": "stated",
-      "anchor": "CANONICAL MODEL STATEMENT (expan-4 L369, the invariant this row governs): MAGE is a framework for governing agentic engineering work by engineering the environment through which agents act. Engineering is defined by the exercise of informed control over consequential systems under conditions of expertise and responsibility, not by membership in a conventionally named engineering discipline. Software engineering is MAGE's first worked domain and the source of the evidence in this book. Modeling makes consequential engineering knowledge and intent explicit. Alignment gives selected engineering obligations evidence and enforcement outside the producing reasoner. Governance conversion preserves useful judgment in durable engineering structure; when later work benefits from that structure, it becomes engineering capital. Together, these mechanisms create the Governed Engineering Environment. Implementation and mechanisms may increasingly be delegated. Engineering responsibility remains with an accountable human or institution. Stated in prose at: glossary Engineering entry; What This Book Argues opener; Preface 'consequential engineering work' paragraphs. GOVERNANCE HIERARCHY (expan-4 #8, author-ordered capture): Governance is the arrangements by which work and consequence are directed, bounded, evaluated, admitted, and escalated. Control is sufficient capacity and authority to intervene and remain responsible. Enforcement is the mechanisms that bind selected obligations. Alignment is the MAGE principle placing such enforcement outside the producing reasoner where adequate decision is possible. Do not purge 'control'; it names the human property that must be retained.",
+      "anchor": "CANONICAL MODEL STATEMENT (expan-4 L369, the invariant this row governs): MAGE is a framework for governing agentic engineering work by engineering the environment through which agents act. Engineering is defined by the exercise of informed control over consequential systems under conditions of expertise and responsibility, not by membership in a conventionally named engineering discipline. Software engineering is MAGE's first worked domain and the source of the evidence in this book. Modeling makes consequential engineering knowledge and intent explicit. Alignment gives selected engineering requirements evidence and enforcement outside the producing reasoner. Governance conversion preserves useful judgment in durable engineering structure; when later work benefits from that structure, it becomes engineering capital. Together, these mechanisms create the Governed Engineering Environment. Implementation and mechanisms may increasingly be delegated. Engineering responsibility remains with an accountable human or institution. Stated in prose at: glossary Engineering entry; What This Book Argues opener; Preface 'consequential engineering work' paragraphs. GOVERNANCE HIERARCHY (expan-4 #8, author-ordered capture): Governance is the arrangements by which work and consequence are directed, bounded, evaluated, admitted, and escalated. Control is sufficient capacity and authority to intervene and remain responsible. Enforcement is the mechanisms that bind selected requirements. Alignment is the MAGE principle placing such enforcement outside the producing reasoner where adequate decision is possible. Do not purge 'control'; it names the human property that must be retained.",
       "word_count": 11
     },
     {
@@ -488,7 +488,7 @@
     {
       "id": "three-not-knowings",
       "kind": "scope-boundary",
-      "statement": "Churn's recurring causes are weak representation (knowledge rediscovered) and weak enforcement (obligations re-inspected).",
+      "statement": "Churn's recurring causes are weak representation (knowledge rediscovered) and weak enforcement (requirements re-inspected).",
       "distinguishes": [],
       "home": "point:modeling-and-alignment-complement-one-another",
       "asserted_at": [

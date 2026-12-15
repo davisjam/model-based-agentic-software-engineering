@@ -35,6 +35,6 @@ Read each worked model with these four questions in mind:
 - **Engineering question** — What am I trying to know or decide?
 - **Model** — What representation makes the question tractable?
 - **Property** — What can I now state precisely?
-- **Engineering justification** — Which requirement or engineering obligation makes that property consequential?
+- **Engineering justification** — Which requirement makes that property consequential?
 
-{{chapter:alignment}} adds a fifth question: **What enforces the property?** Modeling makes properties explicit; Alignment makes selected obligations enforceable.
+{{chapter:alignment}} adds a fifth question: **What enforces the property?** Modeling makes properties explicit; Alignment makes selected requirements enforceable.

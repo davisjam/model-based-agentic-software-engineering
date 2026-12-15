@@ -1,9 +1,9 @@
 {
   "source": "book/assets/residual-decision-tree.svg",
-  "claim": "\\emph{Where enforcement stops.} An obligation may remain unrepresented, require expert judgment, be evaluated without enforcement, or be governed. These are possible dispositions, not equally desirable outcomes.",
+  "claim": "\\emph{Where enforcement stops.} A requirement may remain unrepresented, require expert judgment, be evaluated without enforcement, or be governed. These are possible dispositions, not equally desirable outcomes.",
   "topology": "Staircase of three binary decisions produces four possible stopping states.",
   "required_terms": [
-    "Is the obligation explicit in a form the environment can use?",
+    "Is the requirement explicit in a form the environment can use?",
     "RESIDUAL\\ reconstructs it",
     "Can it be evaluated adequately?",
     "JUDGMENT REQUIRED\\ adequate evaluator",
@@ -14,7 +14,7 @@
   "bw_encoding": "White ordinary nodes and groups; labels and boundaries carry roles without decorative tones.",
   "redesign": "Preserve the approved staircase layout. The GOVERNED subtitle reads passage depends on evaluation, allowing human or mechanical evaluation. Wrap it across two lines at unchanged font size; expand the web box vertically for the additional line.",
   "questions": [],
-  "alt": "Three questions classify an obligation as unrepresented, requiring judgment, evaluated without enforcement, or governed. These describe current dispositions rather than equally desirable design choices.",
+  "alt": "Three questions classify a requirement as unrepresented, requiring judgment, evaluated without enforcement, or governed. These describe current dispositions rather than equally desirable design choices.",
   "qa": {
     "date": "2026-11-13",
     "proof": "latex/build/tikz/residual-decision-tree-20261113/candidates.pdf",

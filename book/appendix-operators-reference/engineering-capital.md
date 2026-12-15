@@ -9,7 +9,7 @@ Read capital through five questions:
 - **Return.** What future work became cheaper, safer, faster, or possible because this structure exists?
 - **Inheritance.** Do later engineers and agents reuse the capability, or reconstruct an equivalent solution?
 - **Carrying cost.** What does the structure cost to run, understand, reconcile, and maintain?
-- **Depreciation.** Has the system, obligation, model substrate, or surrounding workflow moved far enough that the structure's return is falling?
+- **Depreciation.** Has the system, requirement, model substrate, or surrounding workflow moved far enough that the structure's return is falling?
 - **Retirement.** Which structure now costs more to carry than the future value it preserves?
 
 ``` text

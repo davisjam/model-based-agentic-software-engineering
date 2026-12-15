@@ -1,6 +1,6 @@
 {
   "source": "book/assets/return-governability.svg",
-  "claim": "Choosing where to invest in explicit engineering. The value of making an obligation explicit and its mechanizability suggest four responses, illustrated by examples. Better models and evaluation can increase mechanizability, while cheaper engineering machinery can make investment economical at lower expected benefits. Neither change implies that every obligation should be mechanized.",
+  "claim": "Choosing where to invest in explicit engineering. The value of making a requirement explicit and its mechanizability suggest four responses, illustrated by examples. Better models and evaluation can increase mechanizability, while cheaper engineering machinery can make investment economical at lower expected benefits. Neither change implies that every requirement should be mechanized.",
   "topology": "Two columns correspond to low and high mechanizability. The low and high value rows are read top to bottom.",
   "required_terms": [
     "Mechanizability",
@@ -21,7 +21,7 @@
   "bw_encoding": "Light gray marks the axes and their labels. Each white cell carries an investment choice and an example.",
   "redesign": "Separate the value of explicit engineering from how much of an obligation can be transferred to reliable machinery.",
   "questions": [],
-  "alt": "Columns run from low to high mechanizability. Rows run from low to high value of making an obligation explicit. Low value suggests leaving judgment informal or mechanizing selectively. High value suggests investing in explicit judgment or in enforcement.",
+  "alt": "Columns run from low to high mechanizability. Rows run from low to high value of making a requirement explicit. Low value suggests leaving judgment informal or mechanizing selectively. High value suggests investing in explicit judgment or in enforcement.",
   "qa": {
     "page": 1,
     "width_bp": 449.972,

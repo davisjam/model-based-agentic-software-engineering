@@ -3,7 +3,11 @@
 % <!-- print-keep-with-next: 10 -->
 \chapter{Requirements}\label{chapter:1.2-requirements}
 
-Requirements connect the purposes a product serves to the obligations its engineers must satisfy. A town requesting a wider bridge may need to accommodate increasing traffic, reduce congestion, or improve access for emergency vehicles. Understanding the need may reveal alternatives to widening the bridge.
+Every engineering failure I have encountered can be understood in relation to requirements: something we should have required was overlooked, something we required was inappropriate, or something we required was not satisfied. In the traditional language of engineering, we failed to build the right thing or failed to build the thing right.
+
+Agents raise the stakes. We can now realize our intentions much more rapidly, including intentions that are incomplete or mistaken. And as we delegate more of the work, we must establish what we require of that work and how we will know whether those requirements have been satisfied. I therefore devote considerable attention to requirements in this chapter.
+
+Requirements connect the purposes a product serves to the conditions it must satisfy. A town requesting a wider bridge may need to accommodate increasing traffic, reduce congestion, or improve access for emergency vehicles. Understanding the need may reveal alternatives to widening the bridge.
 
 % Reused/adapted from Handbook, Requirements, opening and discovery sections.
 The requirements engineer is therefore not a stenographer. A user usually describes a solution they can imagine, using the vocabulary of systems they already know. Different stakeholders may want different things. Important needs may remain implicit until something violates them. Requirements work involves discovery, interpretation, negotiation, and revision as engineers learn what the product should accomplish~\citep{nuseibeh2000roadmap,kostova2019canvas}.
@@ -13,21 +17,51 @@ Whom should we ask? Start with the people requesting and using the product, but 
 
 % <!-- box-family: definition -->
 % mage-box-prefix: Definition —
-\begin{bookbox}{Definition}{Requirements and obligations}
+\begin{bookbox}{Definition}{Requirements}
 \label{definition-requirement}
-A \textbf{requirement} is an obligation applicable to an engineering effort because it has been accepted as a commitment or imposed by an authority or circumstance the effort must respect. A \textbf{candidate requirement} is a proposed obligation under consideration.
-
-An \textbf{engineering obligation} is a condition the product or engineering work must satisfy. Requirements establish obligations; specification, architecture, design, and professional practice can establish further obligations through which they are discharged.
+A \textbf{requirement} is a condition that a product or engineering process must satisfy. Requirements may originate externally or be established internally through engineering decisions. A \textbf{candidate requirement} is a proposed requirement under consideration.
 \end{bookbox}
 
-Requirements engineering involves both discovering what would create value and deciding what can responsibly be promised. Engineers may accept, revise, defer, or reject candidate requirements. Binding external obligations are different: engineers must satisfy them, obtain an authorized change, alter the undertaking, or decline the work. Laws, contracts, professional duties, and operating conditions can impose obligations that users never request.
+Requirements engineering involves both discovering what would create value and deciding what can responsibly be promised. Engineers may accept, revise, defer, or reject candidate requirements. Binding external requirements are different: engineers must satisfy them, obtain an authorized change, alter the undertaking, or decline the work. Laws, contracts, professional duties, and operating conditions can impose requirements that users never request.
+
+Engineering decisions also establish requirements. An architectural decision to separate two subsystems can establish requirements on their permitted interactions; allocating a response-time budget among components establishes requirements on those components. Such \emph{derived requirements} help satisfy the requirements that justify them. Engineers also establish requirements for the engineering process, such as independent review before release or retention of evidence supporting an acceptance decision. The machinery used to engineer a product therefore has requirements of its own.
+
+Requirements differ along several dimensions (\autoref{engineering-requirement-dimensions}). These distinctions are largely independent. An externally imposed requirement may be imprecise, while an internally derived requirement may be precise and safety-critical.
+
+\begin{table}[htbp]
+\centering
+\caption[Dimensions of engineering requirements]{Dimensions of engineering requirements. A requirement can be characterized along several of these largely independent dimensions.}
+\label{engineering-requirement-dimensions}
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.18}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.31}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.51}}@{}}
+\toprule
+\textbf{Dimension} & \textbf{Distinction or range} & \textbf{Engineering significance} \\
+\midrule
+Origin & External---Internal & Where does the requirement come from? \\
+Derivation & Originating---Derived & What earlier requirements or decisions justify it? \\
+Subject & Product---Engineering process & What must satisfy the requirement? \\
+Commitment & Candidate---Established & Has the requirement been adopted or imposed? \\
+Nature & Functional---Quality & What aspect of the product does it concern? \\
+Explicitness & Tacit---Explicit & Has the requirement been articulated? \\
+Precision & Broad---Precise & How much interpretation remains? \\
+Evaluability & Judgment-based---Mechanical & How can we establish its satisfaction? \\
+Enforceability & Unenforceable---Enforceable & Can machinery prevent or refuse violations? \\
+Criticality & Low---High & How important is its satisfaction? \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Several of these characteristics change through engineering work. We make tacit requirements explicit, refine broadly stated requirements, and develop machinery through which requirements become easier to evaluate and enforce. Enforceability does not imply enforcement: engineers may have a suitable mechanism without yet putting it to use. Evaluability and enforceability depend on the available evidence and machinery: a requirement may be assessed through human judgment, while a gate enforces the requirement that such an assessment occur before release.
+
 
 % Evidence: lecture-requirements-02 | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Davis - 9_8 - Requirements.txt | lines: 1390–1580 | kind: hypothetical adaptation
 Suppose your manager gives you a spreadsheet of requirements and asks how long it would take and how much it would cost to build the system it describes. Before committing to a delivery plan, how confident are you that these are the requirements the system should satisfy? Ask how the spreadsheet was assembled. Discuss it with the people whose work the system will support. Their requests may conflict, omit important exceptions, or assume different ways of working. Investigating those differences may change what you propose to build, and therefore what you can responsibly promise about its cost and delivery.
 
-Requirements include both desired behavior and the qualities that make that behavior suitable. A \emph{functional requirement} might require a service to notify an operator when processing fails. A \emph{quality requirement} might constrain response time, reliability, security, or maintainability. These categories help engineers look beyond a feature list~\citep{iso25010-2023}. A service that performs every requested operation but discloses confidential records may satisfy its functional requirements while violating a security requirement.
+Requirements include both desired behavior and the qualities that make that behavior suitable. A \emph{functional requirement} might require a service to notify an operator when processing fails. A \emph{quality requirement} might constrain response time, reliability, security, or maintainability. These conventional categories are not an exhaustive partition, especially for engineering-process requirements, but they help engineers look beyond a feature list~\citep{iso25010-2023}. A service that performs every requested operation but discloses confidential records may satisfy its functional requirements while violating a security requirement.
 
-Authority and precision are different properties. A requirement can be binding while leaving important engineering decisions open. ``Operators must be able to recover interrupted jobs'' expresses an obligation, but does not establish which interruptions must be tolerated, what information must survive, or how quickly recovery must complete. Establishing those details requires understanding the operating circumstances and what evidence would demonstrate satisfactory recovery. Requirements engineering standards address this continuing work and the information it produces~\citep{iso29148-2018}.
+Authority, explicitness, and precision are different properties of a requirement. A requirement may be binding without having been written down, and writing it down need not resolve every consequential distinction. ``Operators must be able to recover interrupted jobs'' expresses a requirement, but does not establish which interruptions must be tolerated, what information must survive, or how quickly recovery must complete. Establishing those details requires understanding the operating circumstances and what evidence would demonstrate satisfactory recovery. Requirements engineering standards address this continuing work and the information it produces~\citep{iso29148-2018}.
 
 % <!-- print-keep-with-next: 10 -->
 \subsection{What Makes a Distinction Consequential?}
@@ -43,7 +77,7 @@ A distinction is \textbf{consequential} to an engineering effort if it can mater
 A \textbf{property} is a characteristic or condition of a system, its environment, or their behavior that can be stated and evaluated. A \textbf{quality attribute} is a dimension of suitability, such as performance, reliability, security, or maintainability, along which requirements can be expressed.
 \end{bookbox}
 
-This relational conception also applies to decisions and knowledge. A decision is consequential when its alternatives can affect requirement satisfaction; knowledge is consequential when making or evaluating such a decision depends on it. Criticality concerns the importance of an obligation, and severity concerns the consequences of a particular failure. Calling a choice consequential does not establish that every mistake involving it would be catastrophic.
+This relational conception also applies to decisions and knowledge. A decision is consequential when its alternatives can affect requirement satisfaction; knowledge is consequential when making or evaluating such a decision depends on it. Criticality concerns the importance of a requirement, and severity concerns the consequences of a particular failure. Calling a choice consequential does not establish that every mistake involving it would be catastrophic.
 
 Risk-driven engineering offers a related basis for deciding where to concentrate effort. Boehm organizes development around resolving risks, while Fairbanks uses architectural risk to guide the selection and extent of modeling~\citep{boehm1988spiral,fairbanks2010}. In safety engineering, Leveson connects unacceptable losses and hazards to constraints on system behavior~\citep{leveson2011}. These approaches direct attention to decisions whose consequences warrant investigation, rather than demanding equal precision for every detail.
 
@@ -51,4 +85,4 @@ Risk-driven engineering offers a related basis for deciding where to concentrate
 But how do we know which decisions matter when the requirements have not all been stated? Some requirements are tacit: people who use a system know what it must do without ever stating it to its engineers. Other needs become apparent only when people encounter an unfamiliar situation or try a new way of working. An absent requirement record therefore does not establish that a choice is immaterial. Observing users, examining failures, and building prototypes can help us discover what matters.
 
 % Evidence: lecture-requirements-26 | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Davis - 9_8 - Requirements.txt | lines: 1196–1313 | kind: hypothetical adaptation; second-pass proposal approved for Chapter 1
-Suppose you decide to investigate a customer's needs by building a prototype of a proposed tool. How much of the tool must work for the customer to try it and discover what would help? An attractive screen may help you discuss the interface, but it will not show whether the customer can use the tool to complete a task. The prototype might need to accept a real document, perform one representative operation, and return the result to the application in which the customer works. It need not yet support every document format or every operation. What you want to learn determines which parts must work and how much implementation is worth undertaking before returning to the customer. What we learn from a prototype can inform the requirements without making the prototype itself the specification or the product. Engineers must extract what they learned and decide which obligations apply to subsequent work.
+Suppose you decide to investigate a customer's needs by building a prototype of a proposed tool. How much of the tool must work for the customer to try it and discover what would help? An attractive screen may help you discuss the interface, but it will not show whether the customer can use the tool to complete a task. The prototype might need to accept a real document, perform one representative operation, and return the result to the application in which the customer works. It need not yet support every document format or every operation. What you want to learn determines which parts must work and how much implementation is worth undertaking before returning to the customer. What we learn from a prototype can inform the requirements without making the prototype itself the specification or the product. Engineers must extract what they learned and decide which requirements apply to subsequent work.

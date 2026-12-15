@@ -45,7 +45,7 @@ _PROVENANCE = (
 _MODEL_NOTE = (
     "Phase 3 · 3a card substrate for the 3b clustering (book/_design/phase3a-brief-260803.md; method: "
     "the editorial directive's 'card + cluster'). One card per catalogue entry: Failure class · "
-    "Engineering obligation · Solution structure · Guarantee · Semantic level · Forces/tradeoffs · "
+    "Engineering requirement · Solution structure · Guarantee · Semantic level · Forces/tradeoffs · "
     "Dependencies · Known uses · Likely parent family, plus optional abstract_name (where the entry "
     "title is implementation-biased) and note (carding ambiguities, flagged for 3b). 3b merges entries "
     "whose first six fields substantially coincide (only known-uses differing) and keeps entries apart "

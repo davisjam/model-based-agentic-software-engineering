@@ -6,7 +6,7 @@
   <title id="h4Title">Change-scoped models, degrees of freedom, and inheritance</title>
   <desc id="h4Desc">A change model (ticket or issue) and longer-lived system knowledge both feed diagnosis and
     context localization, connected by bidirectional traceability between models and code. Diagnosis establishes
-    the realization space — the choices the governing obligations leave open — within which the agent realizes the
+    the realization space — the choices the governing requirements leave open — within which the agent realizes the
     change. Realization produces acceptance evidence. A recurring-lesson judgment then routes the episode either to
     history or, through governance conversion, into durable structure that future work inherits.</desc>
 
@@ -42,7 +42,7 @@
   <rect id="diagnosis" x="110" y="158" width="460" height="92" rx="10" fill="#eef2f5" stroke="#2f5169" stroke-width="2.4"/>
   <text x="340" y="188" text-anchor="middle" font-size="15" font-weight="700" fill="#2f5169">DIAGNOSIS &amp; CONTEXT LOCALIZATION</text>
   <text x="340" y="214" text-anchor="middle" font-size="13.6" fill="#2f5169">root cause · responsible concepts</text>
-  <text x="340" y="234" text-anchor="middle" font-size="13.6" fill="#2f5169">relevant models · obligations</text>
+  <text x="340" y="234" text-anchor="middle" font-size="13.6" fill="#2f5169">relevant models · requirements</text>
 
   <!-- traceability note beside the diagnosis->realization link -->
   <text x="196" y="280" text-anchor="end" font-size="13.6" font-style="italic" fill="#57534e">bidirectional traceability</text>
@@ -55,7 +55,7 @@
   <rect id="realization-space" x="200" y="302" width="280" height="82" rx="9" fill="#f6f4ef" stroke="#57534e" stroke-width="2"/>
   <text x="340" y="330" text-anchor="middle" font-size="15" font-weight="700" fill="#1c1917">REALIZATION SPACE</text>
   <text x="340" y="354" text-anchor="middle" font-size="13.6" fill="#1c1917">choices left open by</text>
-  <text x="340" y="374" text-anchor="middle" font-size="13.6" fill="#1c1917">governing obligations</text>
+  <text x="340" y="374" text-anchor="middle" font-size="13.6" fill="#1c1917">governing requirements</text>
 
   <!-- edge: realization-space -> realization -->
   <line x1="340" y1="384" x2="340" y2="424" stroke="#57534e" stroke-width="2.2" marker-end="url(#h4-ah)"/>

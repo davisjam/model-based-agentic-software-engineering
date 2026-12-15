@@ -4,7 +4,7 @@
 <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1c1917" /></marker></defs>
 <rect x="124" y="2" width="200" height="36" rx="3" fill="white" stroke="#1c1917" stroke-width=".65" />
 <text x="224" y="17" text-anchor="middle" font-size="10" fill="#1c1917" font-weight="700">Engineering model</text>
-<text x="224" y="30" text-anchor="middle" font-size="10" fill="#1c1917" font-style="italic">Obligations and intent</text>
+<text x="224" y="30" text-anchor="middle" font-size="10" fill="#1c1917" font-style="italic">Requirements and intent</text>
 <rect x="2" y="62" width="140" height="90" rx="3" fill="#f0f0f0" stroke="#1c1917" stroke-width=".65" />
 <text x="72.0" y="76" text-anchor="middle" font-size="10" fill="#1c1917" font-weight="700">Analyze the model</text>
 <text x="10" y="94" text-anchor="start" font-size="10" fill="#1c1917">• Check model properties</text>

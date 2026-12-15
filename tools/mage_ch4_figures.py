@@ -143,7 +143,7 @@ def recovery():
         else:
             f.rect(153,154,136,30);f.text(221,162,'Construct the model',size=10,bold=True);f.text(221,176,'Types and relationships',size=10)
         f.path([(x+67,142),(x+67,154)])
-    f.rect(111,196,220,30);f.text(221,204,'Update code that uses the model',size=10,bold=True);f.text(221,218,'Enforce selected obligations',size=9.5,bold=True);f.path([(221,184),(221,196)])
+    f.rect(111,196,220,30);f.text(221,204,'Update code that uses the model',size=10,bold=True);f.text(221,218,'Enforce selected requirements',size=9.5,bold=True);f.path([(221,184),(221,196)])
     f.box(123,238,196,22,'Improved models and controls',size=10,bold=True,gray=8);f.path([(221,226),(221,238)])
     f.path([(319,249),(442,249),(442,12),(299,12)])
     f.text(379,6,'next pass',size=9,italic=True)

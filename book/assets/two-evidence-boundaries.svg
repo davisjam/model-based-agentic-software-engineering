@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="444" height="358" viewBox="0 0 444 358" role="img" aria-labelledby="title desc">
 <title id="title">Model-aware change impact</title>
-<desc id="desc">A proposed concurrency increase identifies affected execution, memory, and latency models, then their obligations. The obligations connect in both directions to originating requirements, so a requirement change prompts reconsideration of the obligations. A separate branch selects required evidence. Requirements and evidence inform the engineering decision.</desc>
+<desc id="desc">A proposed concurrency increase identifies affected execution, memory, and latency models, then their requirements. The requirements connect in both directions to originating requirements, so a requirement change prompts reconsideration of the requirements. A separate branch selects required evidence. Requirements and evidence inform the engineering decision.</desc>
 <defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4.5" refY="2.5" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="black"/></marker></defs>
 <rect x="126" y="1" width="192" height="34" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
 <text x="222.0" y="15.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="400" font-style="normal">Proposed change</text>
@@ -18,7 +18,7 @@
 <text x="369" y="102.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="400" font-style="normal">Response time</text>
 <path d="M222,35 L222,51" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
 <rect x="1" y="132" width="442" height="54" rx="3" fill="rgb(242,242,242)" stroke="black" stroke-width=".65"/>
-<text x="222" y="147.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">Potentially affected obligations</text>
+<text x="222" y="147.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">Potentially affected requirements</text>
 <rect x="9" y="157" width="132" height="21" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
 <text x="75.0" y="170.8" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Legal ordering</text>
 <rect x="156" y="157" width="132" height="21" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
@@ -33,7 +33,7 @@
 <text x="109" y="242.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Correct results</text>
 <text x="109" y="254.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Acceptable operating cost</text>
 <text x="109" y="266.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Acceptable response time</text>
-<text x="109" y="283.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="400" font-style="italic">Changes can revise obligations</text>
+<text x="109" y="283.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="400" font-style="italic">Changes can revise requirements</text>
 <rect x="235" y="212" width="200" height="76" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
 <text x="335" y="228.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">Required evidence</text>
 <text x="335" y="242.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Correctness tests</text>
@@ -44,5 +44,5 @@
 <path d="M222,303 L222,317" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
 <rect x="93" y="317" width="258" height="39" rx="3" fill="rgb(255,255,255)" stroke="black" stroke-width=".65"/>
 <text x="222" y="333.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="10" font-weight="700" font-style="normal">Engineering decision</text>
-<text x="222" y="348.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="400" font-style="normal">Accept the change, revise it, or reconsider an obligation</text>
+<text x="222" y="348.3" text-anchor="middle" font-family="&quot;Source Sans 3&quot;, sans-serif" font-size="9" font-weight="400" font-style="normal">Accept the change, revise it, or reconsider a requirement</text>
 </svg>

@@ -1,20 +1,20 @@
 {
   "source": "book/assets/assurance-stack.svg",
-  "claim": "The assurance composition. A SPEC states the obligation; a CENSUS establishes the population it applies to; discharge fans out to the evidence each obligation deserves — TEST for examples, LINT for structure, PROVE for semantics — and all three lanes converge on COVERAGE, which joins each obligation back to its evidence so omissions show. Solid path: the required spine.",
-  "topology": "A solid load-bearing spine runs top to bottom. SPEC states the obligations. CENSUS\n    establishes what population must be discharged. The discharge move fans into three lanes — TEST for\n    examples, LINT for structure, PROVE for semantics — applied as appropriate to each obligation. The three\n    converge into COVERAGE, which joins every obligation back to its evidence so omissions become visible.\n    Every rung is load-bearing; there is no dashed enhancement in this stack. Discharge each obligation at\n    the semantic level where the property becomes legible — a placement rule folded into prose, not a node.",
+  "claim": "The assurance composition. A SPEC states the requirement; a CENSUS establishes the population it applies to; discharge fans out to the evidence each requirement deserves — TEST for examples, LINT for structure, PROVE for semantics — and all three lanes converge on COVERAGE, which joins each requirement back to its evidence so omissions show. Solid path: the required spine.",
+  "topology": "A solid load-bearing spine runs top to bottom. SPEC states the requirements. CENSUS\n    establishes what population must be discharged. The discharge move fans into three lanes — TEST for\n    examples, LINT for structure, PROVE for semantics — applied as appropriate to each requirement. The three\n    converge into COVERAGE, which joins every requirement back to its evidence so omissions become visible.\n    Every rung is load-bearing; there is no dashed enhancement in this stack. Discharge each requirement at\n    the semantic level where the property becomes legible — a placement rule folded into prose, not a node.",
   "required_terms": [
-    "SPEC state the obligations",
+    "SPEC state the requirements",
     "CENSUS what must be discharged?",
     "TEST examples",
     "LINT structure",
     "PROVE semantics",
-    "COVERAGE obligation → evidence",
+    "COVERAGE requirement → evidence",
     "All paths required; choose evidence appropriate to each property."
   ],
   "bw_encoding": "Ordinary nodes, artifacts, evidence and outcomes are white. Named roles, position and relation styles provide the necessary distinctions.",
   "redesign": "Layout reflowed for a 15 cm monochrome print column; color categories replaced by labels and boundary weight. Increased SPEC/CENSUS separation by 4.5 mm.",
   "questions": [],
-  "alt": "The Assurance stack: a spec becomes a census of obligations, each discharged by\n    appropriate evidence, joined back into coverage",
+  "alt": "The Assurance stack: a spec becomes a census of requirements, each discharged by\n    appropriate evidence, joined back into coverage",
   "style_review": {
     "guidelines": "book/tikz/README.md#publisher-grayscale-drawing-guidelines",
     "guidelines_sha256": "3af65468a482a3e5611f65ab9dbacab2a02a4692c8ab81082588af424ca0293c",

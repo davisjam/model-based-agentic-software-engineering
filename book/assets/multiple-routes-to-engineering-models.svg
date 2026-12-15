@@ -23,7 +23,7 @@
     incoming routes are requirements and intent, agent exploration and discovery, and existing systems
     and experience. Each joins one full-width rail, so none is privileged and none is a stage before
     another; a single arrow carries the rail into modeling. Modeling yields engineering models, which
-    hold knowledge and the selected obligations drawn from it. From the model, one rail fans out to
+    hold knowledge and the selected requirements drawn from it. From the model, one rail fans out to
     three uses: reason and design, direct agent work, and evaluate and check. Those three rejoin a
     rail that continues downward to further engineering, because engineering does not stop at the
     model: later discoveries may motivate new or revised models.</desc>
@@ -72,7 +72,7 @@
   <rect x="60" y="238" width="880" height="124" rx="12" fill="#e3f0e7" stroke="#155c38" stroke-width="3.4"/>
   <text x="500" y="271" text-anchor="middle" font-size="21" font-weight="700" letter-spacing="3" fill="#155c38">MODELING</text>
   <text x="500" y="305" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Engineering models</text>
-  <text x="500" y="336" text-anchor="middle" font-size="20" fill="#57534e">Knowledge &#183; selected obligations</text>
+  <text x="500" y="336" text-anchor="middle" font-size="20" fill="#57534e">Knowledge &#183; selected requirements</text>
 
   <!-- fan-out: one rail from the band, then three arrows into the uses -->
   <g fill="none" stroke="#57534e" stroke-width="2.4">

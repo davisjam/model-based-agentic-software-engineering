@@ -1,7 +1,7 @@
 
 % Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
 
-\textbf{Problem.} An obligation can be checked too early, before the relevant property is observable, or too late, after avoidable cost or consequence has occurred. Later changes can also make earlier evidence stale.
+\textbf{Problem.} A requirement can be checked too early, before the relevant property is observable, or too late, after avoidable cost or consequence has occurred. Later changes can also make earlier evidence stale.
 
 \textbf{Move.} Enforce at the earliest boundary where the property is decidable. If later work can invalidate that evidence, re-establish it at the last safe boundary before consequence.\magefootnote{toctou}{The analogy to time-of-check/time-of-use (TOCTOU) is useful: a valid check does not justify a later action if the relevant state can change between check and use. Here the intervening change may be another commit, an integration step, a generated artifact, or a deployment transition. See \magevalue{chapter:one-problem-many-models} for the fuller treatment.}
 

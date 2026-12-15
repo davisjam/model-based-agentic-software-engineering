@@ -98,16 +98,16 @@ I needed to test both the reading and writing paths. A PDF recombination experim
 
 \engineeringlesson{Measuring a quantity tells us how much of it we observed, not necessarily why. A model can explain the measurement and support predictions; further measurements can test that explanation.}
 
-\subsection{Memory as an Obligation for Subsequent Changes}\label{heading:memory-did-not-stop-mattering}
+\subsection{Memory as a Requirement for Subsequent Changes}\label{heading:memory-did-not-stop-mattering}
 
 I had prioritized memory because running out of it prevented DocAble from processing a document at all, whereas inefficient execution made processing slower or more expensive. With memory consumption better understood, I could turn my attention to latency and cost. But a faster implementation that exhausted worker memory would not be an improvement. Other engineering problems may require us to protect safety, timing, or numerical accuracy first.
 
-I had changed the architecture to satisfy a memory obligation. This was active alignment. I could now use the residency model to guide further designs and establish checks for passive alignment, protecting the memory bound during subsequent changes. Protecting this obligation during the execution changes that followed required extending the alignment kernel introduced in \cref{5.1-the-dynamics-of-mage:heading:establish-a-kernel-before-expanding} with the model and appropriate checks.
+I had changed the architecture to satisfy a memory requirement. This was active alignment. I could now use the residency model to guide further designs and establish checks for passive alignment, protecting the memory bound during subsequent changes. Protecting this requirement during the execution changes that followed required extending the alignment kernel introduced in \cref{5.1-the-dynamics-of-mage:heading:establish-a-kernel-before-expanding} with the model and appropriate checks.
 
 % Evidence: E26 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E26.md | kind: dated-case-evidence
 For example, I could not simply increase the number of concurrent GenAI calls without considering their combined memory requirements. I used a semaphore to limit active calls and modeled their memory consumption as the concurrency limit multiplied by the memory required per call. Later, when considering a cache for rendered presentations, I required its memory use to be bounded and larger cached artifacts to be stored externally before shipment.
 
-\engineeringlesson{Improvements to one property must respect the obligations established for others. The alignment kernel helps us preserve earlier engineering accomplishments while pursuing new ones.}
+\engineeringlesson{Improvements to one property must respect the requirements established for others. The alignment kernel helps us preserve earlier engineering accomplishments while pursuing new ones.}
 
 The memory model also changed which execution choices were worth reconsidering. We turn next to the dependencies that determine how remediation work can be scheduled.
 
@@ -208,7 +208,7 @@ Before implementing a proposed intermediate representation, I could add its prod
 
 I was using these predictions to decide which designs were worth implementing. If the predictions were substantially wrong, I might be making poor engineering decisions even when the resulting software worked. I therefore had reason to investigate discrepancies between predicted and measured performance. The error may lie in our estimates, our understanding of the system, or the implementation itself. \autoref{interlude-prediction-residual} illustrates several possibilities and the process of revising and testing the model.
 
-How much accuracy did I need? A rough prediction might suffice to reject an obviously expensive design. A model used to provision workers or establish a resource obligation needed stronger evidence. The intended use of the prediction determined how much effort I should spend explaining the discrepancy.
+How much accuracy did I need? A rough prediction might suffice to reject an obviously expensive design. A model used to provision workers or establish a resource requirement needed stronger evidence. The intended use of the prediction determined how much effort I should spend explaining the discrepancy.
 
 \begin{figure}[htbp]
 \centering
@@ -218,13 +218,13 @@ How much accuracy did I need? A rough prediction might suffice to reject an obvi
 \end{figure}
 
 % Evidence: Adobe conversation 2026-12-11, proposal 3 | source: book/data/local-evidence/adobe-conversation-2026-12-11/transcript.md | time: 28:10–29:15 | kind: author account of working method; adapted prose, not a verbatim quotation
-I could also give the model to an agent and ask it to investigate the discrepancy. Why does this component use more memory than the model predicts? Why does this document take longer to process? The agent could inspect the implementation, take measurements, and revise its explanation as it worked. I wanted it to find and correct an implementation error, or show me where the model was wrong. Queue overhead might have been underestimated; two apparently independent computations might share a serialized resource; media loading might introduce a cost the latency model omitted. The model gave this repeated investigation a target. It also gave us something specific to challenge when the measurements refused to agree. Revising the model still required us to preserve the engineering obligation that motivated it.
+I could also give the model to an agent and ask it to investigate the discrepancy. Why does this component use more memory than the model predicts? Why does this document take longer to process? The agent could inspect the implementation, take measurements, and revise its explanation as it worked. I wanted it to find and correct an implementation error, or show me where the model was wrong. Queue overhead might have been underestimated; two apparently independent computations might share a serialized resource; media loading might introduce a cost the latency model omitted. The model gave this repeated investigation a target. It also gave us something specific to challenge when the measurements refused to agree. Revising the model still required us to preserve the engineering requirement that motivated it.
 
 \engineeringlesson{A discrepancy between prediction and measurement is useful evidence. Even when the implementation appears to work, the discrepancy may reveal an error in our understanding of the system.}
 
 \section{Preserving and Revising Models}\label{heading:preserving-and-revising-models}
 
-\subsection{Revising Models without Abandoning Obligations}\label{heading:models-get-falsified-the-obligation-survives}
+\subsection{Revising Models without Abandoning Requirements}\label{heading:models-get-falsified-the-obligation-survives}
 
 % Evidence: E27 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E27.md | kind: dated-case-evidence
 % Evidence: E26/E27/E29 supplement | source: book/data/local-evidence/evidentiary-basis-11202026/integration/ch4-refinement-20261124/README.md | kind: source-reconciliation; no new experiment
@@ -238,18 +238,18 @@ I also recorded how each measurement was obtained. Recall the distinction betwee
 % Evidence: E27 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E27.md | kind: dated-case-evidence
 Nor was the memory work finished before the execution-time work began. I was still investigating memory consumption while developing the time models. I wanted subsequent changes to preserve acceptable memory consumption, not necessarily the first model I had constructed to explain it. Later work could challenge the model, recalibrate it, or replace it with a better one.
 
-\engineeringlesson{A model is not the obligation it represents. We can revise or replace a model without abandoning the engineering obligation that motivated it.}
+\engineeringlesson{A model is not the requirement it represents. We can revise or replace a model without abandoning the engineering requirement that motivated it.}
 
-\subsection{Preserving Performance Obligations}\label{heading:what-carries-forward}
+\subsection{Preserving Performance Requirements}\label{heading:what-carries-forward}
 
-As I developed these models, I had to decide which of their properties should constrain subsequent engineering. Some models helped me understand the system or compare designs. Others expressed obligations that later implementations needed to preserve. A useful prediction did not necessarily warrant a new enforcement mechanism.
+As I developed these models, I had to decide which of their properties should constrain subsequent engineering. Some models helped me understand the system or compare designs. Others expressed requirements that later implementations needed to preserve. A useful prediction did not necessarily warrant a new enforcement mechanism.
 
 Having invested time in improving performance, I did not want subsequent agents to undo those improvements. But requiring every implementation to reproduce a particular benchmark time would make acceptance depend on hosts, services, cold starts, and other environmental effects. What could I require subsequent implementations to preserve instead?
 
 % Evidence: E29 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E29.md | kind: mechanism-and-practice
 The performance ratchet holds structural quantities instead --- the quantities the model says contribute to execution cost: production rounds, GenAI calls, capture invocations, and render invocations. Tests count each quantity deterministically on two fixed fixtures and fail when a count exceeds its frozen baseline. The review discipline permits lowering a baseline freely but requires a named justification in its history before raising it.
 
-\engineeringlesson{When a measured property is expensive or unreliable to evaluate repeatedly, we may be able to enforce properties that contribute to it. Protecting those properties can complement direct evaluation of the original obligation.}
+\engineeringlesson{When a measured property is expensive or unreliable to evaluate repeatedly, we may be able to enforce properties that contribute to it. Protecting those properties can complement direct evaluation of the original requirement.}
 
 \subsection{Combining Models to Answer Engineering Questions}\label{heading:the-resulting-model-family}
 
@@ -308,20 +308,20 @@ Some answers follow from structure; others depend on calibrated measurements. Th
 
 The models developed during this episode also helped me reason about changes I had not yet undertaken. Suppose I wanted to increase the number of workers processing a document concurrently. Which properties would I need to evaluate before accepting that change?
 
-The execution model would help me identify the work that could proceed concurrently. The residency model would help me estimate the memory required by that work. The latency and cost models would help me assess whether the additional concurrency was worthwhile. Other models could identify ownership and ordering obligations affected by the proposed change. Tracing these obligations to their originating requirements would help us decide whether an existing bound must be preserved or can be revised. Increasing concurrency might be worthwhile for a latency requirement while threatening an operating-cost limit; identifying both purposes prepares the engineering decision.
+The execution model would help me identify the work that could proceed concurrently. The residency model would help me estimate the memory required by that work. The latency and cost models would help me assess whether the additional concurrency was worthwhile. Other models could identify derived ownership and ordering requirements affected by the proposed change. Tracing these to their originating requirements would help us decide whether an existing bound must be preserved or can be revised. Increasing concurrency might be worthwhile for a latency requirement while threatening an operating-cost limit; identifying both purposes prepares the engineering decision.
 
-\autoref{4.2-governance-mechanisms:heading:semantic-commitment-and-mechanization} examined how models can support the construction of checks. Here, relationships among models can help us select checks for a proposed change. \autoref{model-aware-change-impact} illustrates how these relationships can help determine which evaluations a proposed change requires. Rather than asking an agent to reconstruct the relevant engineering obligations from the implementation, we can follow the relationships among the models, the affected components, and the available checks.
+\autoref{4.2-governance-mechanisms:heading:semantic-commitment-and-mechanization} examined how models can support the construction of checks. Here, relationships among models can help us select checks for a proposed change. \autoref{model-aware-change-impact} illustrates how these relationships can help determine which evaluations a proposed change requires. Rather than asking an agent to reconstruct the relevant engineering requirements from the implementation, we can follow the relationships among the models, the affected components, and the available checks.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{book/latex/assets/two-evidence-boundaries-fcdb287cf7.pdf}
-\caption{\emph{Model-aware change impact.} Suppose an agent proposes increasing concurrency. Which obligations might the change affect? The execution model identifies the affected work, the memory model exposes possible resource violations, and the latency model identifies performance consequences. Tracing the affected obligations to their originating requirements supplies the reasons for preserving or revising them. The resulting decision also needs correctness tests, memory measurements, and performance checks.}
+\caption{\emph{Model-aware change impact.} Suppose an agent proposes increasing concurrency. Which requirements might the change affect? The execution model identifies the affected work, the memory model exposes possible resource violations, and the latency model identifies performance consequences. Tracing the affected derived requirements to their origins supplies the reasons for preserving or revising them. The resulting decision also needs correctness tests, memory measurements, and performance checks.}
 \label{model-aware-change-impact}
 \end{figure}
 
 This use of model relationships builds on change-impact analysis, requirements traceability, model-based impact analysis, and regression test selection~\citep{bohner1996impact,gotel1994traceability,briand2006impact,rothermel1997selection}. The analysis identifies evaluations warranted by known dependencies; incomplete or stale relationships may require broader evaluation. \autoref{chapter:appendix-a-model-based-test-selection} develops the corresponding engineering machinery.
 
-\engineeringlesson{Models can help us determine what to evaluate as well as how to evaluate it. Explicit relationships among models, implementation components, and obligations can reduce the work of selecting evidence for a proposed change.}
+\engineeringlesson{Models can help us determine what to evaluate as well as how to evaluate it. Explicit relationships among models, implementation components, and requirements can reduce the work of selecting evidence for a proposed change.}
 
 % Evidence: E26 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E26.md | kind: dated-case-evidence
 % Evidence: E27 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E27.md | kind: dated-case-evidence

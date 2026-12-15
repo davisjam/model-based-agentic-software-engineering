@@ -391,13 +391,13 @@
           "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "Requirements \u00b7 decisions \u00b7 knowledge \u00b7 evidence \u00b7 responsibility",
+          "candidate_text": "Requirements · decisions · knowledge · evidence · responsibility",
           "candidate_style": "regular",
           "semantic_role": "Role or explanation",
           "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "1 \u00b7 Commodity intelligence",
+          "candidate_text": "1 · Commodity intelligence",
           "candidate_style": "bold",
           "semantic_role": "Heading",
           "source_style": "Paired native/SVG typography"
@@ -433,7 +433,7 @@
           "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "2 \u00b7 Scale creates",
+          "candidate_text": "2 · Scale creates",
           "candidate_style": "bold",
           "semantic_role": "Heading",
           "source_style": "Paired native/SVG typography"
@@ -463,7 +463,7 @@
           "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "3 \u00b7 Modeling",
+          "candidate_text": "3 · Modeling",
           "candidate_style": "bold",
           "semantic_role": "Heading",
           "source_style": "Paired native/SVG typography"
@@ -499,13 +499,13 @@
           "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "4 \u00b7 Alignment",
+          "candidate_text": "4 · Alignment",
           "candidate_style": "bold",
           "semantic_role": "Heading",
           "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "Explicit obligations can make",
+          "candidate_text": "Explicit requirements can make",
           "candidate_style": "regular",
           "semantic_role": "Role or explanation",
           "source_style": "Paired native/SVG typography"
@@ -553,7 +553,7 @@
           "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "5 \u00b7 Governance conversion",
+          "candidate_text": "5 · Governance conversion",
           "candidate_style": "bold",
           "semantic_role": "Heading",
           "source_style": "Paired native/SVG typography"
@@ -577,7 +577,7 @@
           "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "6 \u00b7 Predicted reorganization of engineering work",
+          "candidate_text": "6 · Predicted reorganization of engineering work",
           "candidate_style": "bold",
           "semantic_role": "Heading",
           "source_style": "Paired native/SVG typography"
@@ -589,7 +589,7 @@
           "source_style": "Paired native/SVG typography"
         },
         {
-          "candidate_text": "Representation \u00b7 evidence \u00b7 governance \u00b7 coordination \u00b7 judgment",
+          "candidate_text": "Representation · evidence · governance · coordination · judgment",
           "candidate_style": "regular",
           "semantic_role": "Role or explanation",
           "source_style": "Paired native/SVG typography"
@@ -651,12 +651,12 @@
           "italic": false
         },
         {
-          "text": "Requirements \u00b7 decisions \u00b7 knowledge \u00b7 evidence \u00b7 responsibility",
+          "text": "Requirements · decisions · knowledge · evidence · responsibility",
           "bold": false,
           "italic": false
         },
         {
-          "text": "1 \u00b7 Commodity intelligence",
+          "text": "1 · Commodity intelligence",
           "bold": true,
           "italic": false
         },
@@ -686,7 +686,7 @@
           "italic": false
         },
         {
-          "text": "2 \u00b7 Scale creates",
+          "text": "2 · Scale creates",
           "bold": true,
           "italic": false
         },
@@ -711,7 +711,7 @@
           "italic": false
         },
         {
-          "text": "3 \u00b7 Modeling",
+          "text": "3 · Modeling",
           "bold": true,
           "italic": false
         },
@@ -741,12 +741,12 @@
           "italic": false
         },
         {
-          "text": "4 \u00b7 Alignment",
+          "text": "4 · Alignment",
           "bold": true,
           "italic": false
         },
         {
-          "text": "Explicit obligations can make",
+          "text": "Explicit requirements can make",
           "bold": false,
           "italic": false
         },
@@ -786,7 +786,7 @@
           "italic": false
         },
         {
-          "text": "5 \u00b7 Governance conversion",
+          "text": "5 · Governance conversion",
           "bold": true,
           "italic": false
         },
@@ -806,7 +806,7 @@
           "italic": false
         },
         {
-          "text": "6 \u00b7 Predicted reorganization of engineering work",
+          "text": "6 · Predicted reorganization of engineering work",
           "bold": true,
           "italic": false
         },
@@ -816,7 +816,7 @@
           "italic": false
         },
         {
-          "text": "Representation \u00b7 evidence \u00b7 governance \u00b7 coordination \u00b7 judgment",
+          "text": "Representation · evidence · governance · coordination · judgment",
           "bold": false,
           "italic": false
         },
@@ -1190,14 +1190,14 @@
           ]
         },
         {
-          "source_text": "Connected through shared identity and traceability, these models form the system\u2019s explicit engineering knowledge.",
+          "source_text": "Connected through shared identity and traceability, these models form the system’s explicit engineering knowledge.",
           "source_style": "weight normal, italic",
           "semantic_role": "Question answered by the class, or qualification",
           "candidate_text": "Shared identity and traceability connect explicit engineering knowledge.",
           "candidate_style": "italic ",
           "source_fragments": [
             {
-              "text": "Connected through shared identity and traceability, these models form the system\u2019s explicit engineering knowledge.",
+              "text": "Connected through shared identity and traceability, these models form the system’s explicit engineering knowledge.",
               "weight": "normal",
               "style": "italic",
               "x": "480",
@@ -1206,14 +1206,14 @@
           ]
         },
         {
-          "source_text": "MODEL CLASS \u2014 What engineering question does it answer?",
+          "source_text": "MODEL CLASS — What engineering question does it answer?",
           "source_style": "weight 700, normal",
           "semantic_role": "Model-class axis contrasted with representation-form axis",
-          "candidate_text": "MODEL CLASS \u2014 What engineering question does it answer?",
+          "candidate_text": "MODEL CLASS — What engineering question does it answer?",
           "candidate_style": "bold with capitalized axis name",
           "source_fragments": [
             {
-              "text": "MODEL CLASS \u2014 What engineering question does it answer?",
+              "text": "MODEL CLASS — What engineering question does it answer?",
               "weight": "700",
               "style": "normal",
               "x": "480",
@@ -1537,14 +1537,14 @@
       "candidate_sha256": "d74dba4d3fd8520adb41f4face3348df5f5cb409c2b418be855a3f16db60c97e",
       "evidence": [
         {
-          "source_text": "ENGINEERING OBLIGATION",
+          "source_text": "ENGINEERING REQUIREMENT",
           "source_style": "weight bold, normal",
           "semantic_role": "Named ontology role",
-          "candidate_text": "ENGINEERING OBLIGATION",
+          "candidate_text": "ENGINEERING REQUIREMENT",
           "candidate_style": "bold capitals",
           "source_fragments": [
             {
-              "text": "ENGINEERING OBLIGATION",
+              "text": "ENGINEERING REQUIREMENT",
               "weight": "bold",
               "style": "normal",
               "x": "500",
@@ -1633,14 +1633,14 @@
           ]
         },
         {
-          "source_text": "Constraint \u00b7 Sensor \u00b7 Gate",
+          "source_text": "Constraint · Sensor · Gate",
           "source_style": "weight normal, italic",
           "semantic_role": "Role explanation or named relation",
-          "candidate_text": "Constraint \u00b7 Sensor \u00b7 Gate",
+          "candidate_text": "Constraint · Sensor · Gate",
           "candidate_style": "italic ",
           "source_fragments": [
             {
-              "text": "Constraint \u00b7 Sensor \u00b7 Gate",
+              "text": "Constraint · Sensor · Gate",
               "weight": "normal",
               "style": "italic",
               "x": "500",
@@ -1649,14 +1649,14 @@
           ]
         },
         {
-          "source_text": "action \u00b7 artifact \u00b7 execution result",
+          "source_text": "action · artifact · execution result",
           "source_style": "weight normal, italic",
           "semantic_role": "Role explanation or named relation",
-          "candidate_text": "Action \u00b7 artifact \u00b7 execution result",
+          "candidate_text": "Action · artifact · execution result",
           "candidate_style": "italic ",
           "source_fragments": [
             {
-              "text": "action \u00b7 artifact \u00b7 execution result",
+              "text": "action · artifact · execution result",
               "weight": "normal",
               "style": "italic",
               "x": "270",
@@ -1681,14 +1681,14 @@
           ]
         },
         {
-          "source_text": "architecture \u00b7 behavior \u00b7 policy \u00b7 bounds",
+          "source_text": "architecture · behavior · policy · bounds",
           "source_style": "weight normal, italic",
           "semantic_role": "Role explanation or named relation",
-          "candidate_text": "Architecture \u00b7 behavior Policy \u00b7 bounds",
+          "candidate_text": "Architecture · behavior Policy · bounds",
           "candidate_style": "italic ",
           "source_fragments": [
             {
-              "text": "architecture \u00b7 behavior \u00b7 policy \u00b7 bounds",
+              "text": "architecture · behavior · policy · bounds",
               "weight": "normal",
               "style": "italic",
               "x": "730",
@@ -1713,14 +1713,14 @@
           ]
         },
         {
-          "source_text": "models \u00b7 mechanisms \u00b7 procedures \u00b7 canonical documentation",
+          "source_text": "models · mechanisms · procedures · canonical documentation",
           "source_style": "weight normal, italic",
           "semantic_role": "Role explanation or named relation",
-          "candidate_text": "Models \u00b7 mechanisms \u00b7 procedures \u00b7 canonical documentation",
+          "candidate_text": "Models · mechanisms · procedures · canonical documentation",
           "candidate_style": "italic ",
           "source_fragments": [
             {
-              "text": "models \u00b7 mechanisms \u00b7 procedures \u00b7 canonical documentation",
+              "text": "models · mechanisms · procedures · canonical documentation",
               "weight": "normal",
               "style": "italic",
               "x": "500",
@@ -1796,7 +1796,7 @@
       "reason": "Restore the source typography that distinguishes named concepts, headings and explanatory text. Approved governance terminology updated; unchanged topology and typography reviewed against the current source.",
       "checks": [
         {
-          "text": "ENGINEERING OBLIGATION",
+          "text": "ENGINEERING REQUIREMENT",
           "bold": true
         },
         {
@@ -1820,11 +1820,11 @@
           "bold": true
         },
         {
-          "text": "Constraint \u00b7 Sensor \u00b7 Gate",
+          "text": "Constraint · Sensor · Gate",
           "italic": true
         },
         {
-          "text": "Action \u00b7 artifact \u00b7 execution result",
+          "text": "Action · artifact · execution result",
           "italic": true
         },
         {
@@ -1832,7 +1832,7 @@
           "italic": true
         },
         {
-          "text": "Architecture \u00b7 behavior Policy \u00b7 bounds",
+          "text": "Architecture · behavior Policy · bounds",
           "italic": true
         },
         {
@@ -1840,7 +1840,7 @@
           "italic": true
         },
         {
-          "text": "Models \u00b7 mechanisms \u00b7 procedures \u00b7 canonical documentation",
+          "text": "Models · mechanisms · procedures · canonical documentation",
           "italic": true
         },
         {
@@ -2055,14 +2055,14 @@
           ]
         },
         {
-          "source_text": "Modeling \u00b7 Alignment \u00b7 conversion \u00b7 capital",
+          "source_text": "Modeling · Alignment · conversion · capital",
           "source_style": "weight normal, italic",
           "semantic_role": "Explanation of stage or evidence dimension",
-          "candidate_text": "Modeling \u00b7 Alignment \u00b7 conversion \u00b7 capital",
+          "candidate_text": "Modeling · Alignment · conversion · capital",
           "candidate_style": "italic ",
           "source_fragments": [
             {
-              "text": "Modeling \u00b7 Alignment \u00b7 conversion \u00b7 capital",
+              "text": "Modeling · Alignment · conversion · capital",
               "weight": "normal",
               "style": "italic",
               "x": "500",
@@ -2087,14 +2087,14 @@
           ]
         },
         {
-          "source_text": "recurring moves \u00b7 variation \u00b7 limits",
+          "source_text": "recurring moves · variation · limits",
           "source_style": "weight normal, italic",
           "semantic_role": "Explanation of stage or evidence dimension",
-          "candidate_text": "Recurring moves \u00b7 variation \u00b7 limits",
+          "candidate_text": "Recurring moves · variation · limits",
           "candidate_style": "italic ",
           "source_fragments": [
             {
-              "text": "recurring moves \u00b7 variation \u00b7 limits",
+              "text": "recurring moves · variation · limits",
               "weight": "normal",
               "style": "italic",
               "x": "500",
@@ -2119,14 +2119,14 @@
           ]
         },
         {
-          "source_text": "mechanism \u00b7 sequence",
+          "source_text": "mechanism · sequence",
           "source_style": "weight normal, italic",
           "semantic_role": "Explanation of stage or evidence dimension",
           "candidate_text": "Mechanism and sequence",
           "candidate_style": "italic ",
           "source_fragments": [
             {
-              "text": "mechanism \u00b7 sequence",
+              "text": "mechanism · sequence",
               "weight": "normal",
               "style": "italic",
               "x": "310",
@@ -2135,14 +2135,14 @@
           ]
         },
         {
-          "source_text": "variation \u00b7 alternatives",
+          "source_text": "variation · alternatives",
           "source_style": "weight normal, italic",
           "semantic_role": "Explanation of stage or evidence dimension",
           "candidate_text": "Variation and alternatives",
           "candidate_style": "italic ",
           "source_fragments": [
             {
-              "text": "variation \u00b7 alternatives",
+              "text": "variation · alternatives",
               "weight": "normal",
               "style": "italic",
               "x": "690",
@@ -2190,7 +2190,7 @@
           "italic": true
         },
         {
-          "text": "Modeling \u00b7 Alignment \u00b7 conversion \u00b7 capital",
+          "text": "Modeling · Alignment · conversion · capital",
           "italic": true
         },
         {
@@ -2198,7 +2198,7 @@
           "italic": true
         },
         {
-          "text": "Recurring moves \u00b7 variation \u00b7 limits",
+          "text": "Recurring moves · variation · limits",
           "italic": true
         },
         {
@@ -2272,7 +2272,7 @@
           "source_style": "Native proof reviewed 2026-12-06"
         }
       ],
-      "reason": "Direct implementation places the engineer at the implementation. Delegated implementation places an engineered environment between the engineer and agents. The governed environment contains models, obligations, evidence, controls, and infrastructure for autonomous realization.",
+      "reason": "Direct implementation places the engineer at the implementation. Delegated implementation places an engineered environment between the engineer and agents. The governed environment contains models, requirements, evidence, controls, and infrastructure for autonomous realization.",
       "checks": [
         {
           "text": "DIRECT IMPLEMENTATION",
@@ -2337,14 +2337,14 @@
           ]
         },
         {
-          "source_text": "Knowledge \u00b7 selected obligations",
+          "source_text": "Knowledge · selected requirements",
           "source_style": "weight normal, normal",
           "semantic_role": "Explanatory gloss on what the model holds",
-          "candidate_text": "Knowledge \u00b7 selected obligations",
+          "candidate_text": "Knowledge · selected requirements",
           "candidate_style": "regular",
           "source_fragments": [
             {
-              "text": "Knowledge \u00b7 selected obligations",
+              "text": "Knowledge · selected requirements",
               "weight": "normal",
               "style": "normal",
               "x": "500",
@@ -2547,7 +2547,7 @@
           "italic": true
         },
         {
-          "text": "Tagged \u00b7 reading order",
+          "text": "Tagged · reading order",
           "italic": true
         },
         {
@@ -3108,7 +3108,7 @@
         "svg_proof_sha256": "85e974cd0fc8005cc0ac2d0d696b1fcabbacef7b6de5d607e06dcba2522c3bfe",
         "status": "passed",
         "validation_scope": "Three isolated native figures and paired SVG browser screenshots, not whole-book or page-placement validation. LuaLaTeX TeX Live2025 with repository figure style and bundled fonts; Chromium screenshots load those same fonts.",
-        "visual_review": "Authored410\u00d7130bp to fit three-line headings without reducing10pt type. Source Sans3 quoted correctly in SVG. Inspected native and browser-rendered SVG; headings and all six labels fit.",
+        "visual_review": "Authored410×130bp to fit three-line headings without reducing10pt type. Source Sans3 quoted correctly in SVG. Inspected native and browser-rendered SVG; headings and all six labels fit.",
         "typography_audit": "book/data/local-evidence/frontmatter-figures-20261207/typography-audit.json",
         "typography_audit_sha256": "5dfd1c1e148b525bd3d597f49c4f66e3e13cd0ef8ddc16860454ce37148187de",
         "typography_findings": 0,
@@ -3424,7 +3424,7 @@
       "candidate_sha256": "7763234aac5b2daa909ad11d56cafb687d90e6bbf3b5a4e8dcac6221d9f14246",
       "evidence": [
         {
-          "candidate_text": "ENGINEERING OBLIGATION",
+          "candidate_text": "ENGINEERING REQUIREMENT",
           "candidate_style": "bold regular",
           "semantic_role": "Heading or explanatory label in revised engineering-foundations diagram",
           "source_style": "Native proof reviewed 2026-12-06"
@@ -3448,7 +3448,7 @@
           "source_style": "Native proof reviewed 2026-12-06"
         },
         {
-          "candidate_text": "Obligation boundary",
+          "candidate_text": "Requirement boundary",
           "candidate_style": "bold regular",
           "semantic_role": "Heading or explanatory label in revised engineering-foundations diagram",
           "source_style": "Native proof reviewed 2026-12-06"
@@ -3472,10 +3472,10 @@
           "source_style": "Native proof reviewed 2026-12-06"
         }
       ],
-      "reason": "The supervised region contains engineering obligations and scaffolding. The obligation boundary follows the problem and accepted commitments. The supervision boundary depends on obligations, agent capability, and engineering machinery. Advisory scaffolding does not itself remove choices left to the implementer.",
+      "reason": "The supervised region contains engineering requirements and scaffolding. The requirement boundary follows the problem and accepted commitments. The supervision boundary depends on requirements, agent capability, and engineering machinery. Advisory scaffolding does not itself remove choices left to the implementer.",
       "checks": [
         {
-          "text": "ENGINEERING OBLIGATION",
+          "text": "ENGINEERING REQUIREMENT",
           "bold": true,
           "italic": false
         },
@@ -3495,7 +3495,7 @@
           "italic": false
         },
         {
-          "text": "Obligation boundary",
+          "text": "Requirement boundary",
           "bold": true,
           "italic": false
         },
@@ -3542,14 +3542,14 @@
             "candidate_sha256": "8bdd3f4b4932a86bd80d7229a4050422567a4b046923f6c1a0d78188aeb25210",
             "evidence": [
               {
-                "source_text": "ENGINEERING OBLIGATION",
+                "source_text": "ENGINEERING REQUIREMENT",
                 "source_style": "weight 700, normal",
                 "semantic_role": "Named region; uppercase differentiates the role from its explanatory prose",
-                "candidate_text": "ENGINEERING OBLIGATION",
+                "candidate_text": "ENGINEERING REQUIREMENT",
                 "candidate_style": "bold capitals",
                 "source_fragments": [
                   {
-                    "text": "ENGINEERING OBLIGATION",
+                    "text": "ENGINEERING REQUIREMENT",
                     "weight": "700",
                     "style": "normal",
                     "x": "490",
@@ -3606,14 +3606,14 @@
                 ]
               },
               {
-                "source_text": "obligation boundary",
+                "source_text": "requirement boundary",
                 "source_style": "weight 700, normal",
                 "semantic_role": "Named boundary, distinct from the statement defining it",
-                "candidate_text": "Obligation boundary",
+                "candidate_text": "Requirement boundary",
                 "candidate_style": "bold ",
                 "source_fragments": [
                   {
-                    "text": "obligation boundary",
+                    "text": "requirement boundary",
                     "weight": "700",
                     "style": "normal",
                     "x": "755",
@@ -3641,7 +3641,7 @@
             "reason": "Restore the source typography that distinguishes named concepts, headings and explanatory text.",
             "checks": [
               {
-                "text": "ENGINEERING OBLIGATION",
+                "text": "ENGINEERING REQUIREMENT",
                 "bold": true
               },
               {
@@ -3657,7 +3657,7 @@
                 "bold": true
               },
               {
-                "text": "Obligation boundary",
+                "text": "Requirement boundary",
                 "bold": true
               },
               {
@@ -3754,25 +3754,25 @@
         },
         {
           "semantic_role": "Preserved example or feedback label",
-          "candidate_text": "Representations: state machines \u00b7 dependency graphs",
+          "candidate_text": "Representations: state machines · dependency graphs",
           "candidate_style": "regular",
           "authorization": "Author Figure2.5 compaction,2026-11-12"
         },
         {
           "semantic_role": "Preserved example or feedback label",
-          "candidate_text": "Properties: legal transitions \u00b7 permitted dependencies",
+          "candidate_text": "Properties: legal transitions · permitted dependencies",
           "candidate_style": "regular",
           "authorization": "Author Figure2.5 compaction,2026-11-12"
         },
         {
           "semantic_role": "Preserved example or feedback label",
-          "candidate_text": "State exploration \u00b7 model checking \u00b7 simulation",
+          "candidate_text": "State exploration · model checking · simulation",
           "candidate_style": "regular",
           "authorization": "Author Figure2.5 compaction,2026-11-12"
         },
         {
           "semantic_role": "Preserved example or feedback label",
-          "candidate_text": "Constraint solving \u00b7 static analysis",
+          "candidate_text": "Constraint solving · static analysis",
           "candidate_style": "regular",
           "authorization": "Author Figure2.5 compaction,2026-11-12"
         },
@@ -3784,7 +3784,7 @@
         },
         {
           "semantic_role": "Preserved example or feedback label",
-          "candidate_text": "Choose which obligations warrant enforcement",
+          "candidate_text": "Choose which requirements warrant enforcement",
           "candidate_style": "regular",
           "authorization": "Author Figure2.5 compaction,2026-11-12"
         },
@@ -3795,7 +3795,7 @@
           "authorization": "Author Figure2.5 compaction,2026-11-12"
         }
       ],
-      "reason": "Author-requested Figure2.5 compact layout: 315\u00d7228bp at authored10pt, five retained stages with every representation/property/analysis example, a separate interpretation step, and the external feedback loop. Only the final Selected obligations \u2192 Alignment (Chapter3) footer is removed; the adjacent prose/caption supplies that transition. Smaller padding and10bp interstage gaps replace the tall layout. Original SVG is synchronized with the already-approved five-stage native semantics, replacing its superseded choose-representation/forms split and alternative-branches topology. Pending author review; placement and approval handled by root.",
+      "reason": "Author-requested Figure2.5 compact layout: 315×228bp at authored10pt, five retained stages with every representation/property/analysis example, a separate interpretation step, and the external feedback loop. Only the final Selected requirements → Alignment (Chapter3) footer is removed; the adjacent prose/caption supplies that transition. Smaller padding and10bp interstage gaps replace the tall layout. Original SVG is synchronized with the already-approved five-stage native semantics, replacing its superseded choose-representation/forms split and alternative-branches topology. Pending author review; placement and approval handled by root.",
       "checks": [
         {
           "text": "Engineering question",
@@ -3823,22 +3823,22 @@
           "italic": false
         },
         {
-          "text": "Representations: state machines \u00b7 dependency graphs",
+          "text": "Representations: state machines · dependency graphs",
           "bold": false,
           "italic": false
         },
         {
-          "text": "Properties: legal transitions \u00b7 permitted dependencies",
+          "text": "Properties: legal transitions · permitted dependencies",
           "bold": false,
           "italic": false
         },
         {
-          "text": "State exploration \u00b7 model checking \u00b7 simulation",
+          "text": "State exploration · model checking · simulation",
           "bold": false,
           "italic": false
         },
         {
-          "text": "Constraint solving \u00b7 static analysis",
+          "text": "Constraint solving · static analysis",
           "bold": false,
           "italic": false
         },
@@ -3848,7 +3848,7 @@
           "italic": false
         },
         {
-          "text": "Choose which obligations warrant enforcement",
+          "text": "Choose which requirements warrant enforcement",
           "bold": false,
           "italic": false
         },
@@ -4088,7 +4088,7 @@
         },
         {
           "date": "2026-11-12",
-          "reason": "Author-requested Figure2.5 compact layout: 315\u00d7228bp at authored10pt, five retained stages with every representation/property/analysis example, a separate interpretation step, and the external feedback loop. Only the final Selected obligations \u2192 Alignment (Chapter3) footer is removed; the adjacent prose/caption supplies that transition. Smaller padding and10bp interstage gaps replace the tall layout. Original SVG is synchronized with the already-approved five-stage native semantics, replacing its superseded choose-representation/forms split and alternative-branches topology. Pending author review; placement and approval handled by root.",
+          "reason": "Author-requested Figure2.5 compact layout: 315×228bp at authored10pt, five retained stages with every representation/property/analysis example, a separate interpretation step, and the external feedback loop. Only the final Selected requirements → Alignment (Chapter3) footer is removed; the adjacent prose/caption supplies that transition. Smaller padding and10bp interstage gaps replace the tall layout. Original SVG is synchronized with the already-approved five-stage native semantics, replacing its superseded choose-representation/forms split and alternative-branches topology. Pending author review; placement and approval handled by root.",
           "previous_source_sha256": "7b67cdb78da9e361e027bbf718c7843500061857e9cd11c45508de915427844e",
           "previous_candidate_sha256": "38c325476a50e13b537961b32a459af617502803e6acfc80fe2bd7592b041a9b",
           "archive": "book/editorial/figure-2-5-compact-20261112/before/typography-review.json"
@@ -5945,12 +5945,12 @@
           "source_text": "the sanctioned seam",
           "source_style": "weight normal; italic; source size 14",
           "semantic_role": "named category versus explanatory text",
-          "candidate_text": "shared interfaces \u00b7 sanctioned seam",
+          "candidate_text": "shared interfaces · sanctioned seam",
           "candidate_style": "italic",
           "source_locator": {
             "svg": "book/assets/document-mutation-model.svg",
             "element_text_path": "/svg/text[5]/text()",
-            "text_element_context": "shared interfaces \u00b7 sanctioned seam",
+            "text_element_context": "shared interfaces · sanctioned seam",
             "matching_fragment_count": 1
           }
         },
@@ -5994,7 +5994,7 @@
           "italic": false
         },
         {
-          "text": "shared interfaces \u00b7 sanctioned seam",
+          "text": "shared interfaces · sanctioned seam",
           "bold": false,
           "italic": true
         },
@@ -6362,7 +6362,7 @@
       "evidence": [
         {
           "semantic_role": "Computation label, relation, or explanatory annotation",
-          "candidate_text": "A typed structural model of DocAble\u2019s remediation computations.",
+          "candidate_text": "A typed structural model of DocAble’s remediation computations.",
           "candidate_style": "italic",
           "authorization": "Author-requested mutation-category correction,2026-11-11"
         },
@@ -6578,7 +6578,7 @@
         },
         {
           "semantic_role": "Computation label, relation, or explanatory annotation",
-          "candidate_text": "declared dependencies\u2014not the code implementing each computation.",
+          "candidate_text": "declared dependencies—not the code implementing each computation.",
           "candidate_style": "italic",
           "authorization": "Author-requested mutation-category correction,2026-11-11"
         },
@@ -6614,13 +6614,13 @@
         },
         {
           "semantic_role": "Computation label, relation, or explanatory annotation",
-          "candidate_text": "\u2022",
+          "candidate_text": "•",
           "candidate_style": "regular or mixed as authored",
           "authorization": "Author-requested mutation-category correction,2026-11-11"
         },
         {
           "semantic_role": "Computation label, relation, or explanatory annotation",
-          "candidate_text": "typed patch \u2014",
+          "candidate_text": "typed patch —",
           "candidate_style": "regular or mixed as authored",
           "authorization": "Author-requested mutation-category correction,2026-11-11"
         },
@@ -6632,13 +6632,13 @@
         },
         {
           "semantic_role": "Computation label, relation, or explanatory annotation",
-          "candidate_text": "\u2022",
+          "candidate_text": "•",
           "candidate_style": "regular or mixed as authored",
           "authorization": "Author-requested mutation-category correction,2026-11-11"
         },
         {
           "semantic_role": "Computation label, relation, or explanatory annotation",
-          "candidate_text": "direct edit \u2014",
+          "candidate_text": "direct edit —",
           "candidate_style": "regular or mixed as authored",
           "authorization": "Author-requested mutation-category correction,2026-11-11"
         },
@@ -6650,13 +6650,13 @@
         },
         {
           "semantic_role": "Computation label, relation, or explanatory annotation",
-          "candidate_text": "\u2022",
+          "candidate_text": "•",
           "candidate_style": "regular or mixed as authored",
           "authorization": "Author-requested mutation-category correction,2026-11-11"
         },
         {
           "semantic_role": "Computation label, relation, or explanatory annotation",
-          "candidate_text": "read-only \u2014",
+          "candidate_text": "read-only —",
           "candidate_style": "regular or mixed as authored",
           "authorization": "Author-requested mutation-category correction,2026-11-11"
         },
@@ -6688,7 +6688,7 @@
       "reason": "Correct mutation semantics after author review: read-only Classify and report-only Check alt-text use ellipses; typed repair producers use diamonds; Apply patches is a direct-edit rounded box. Apply-seam annotation remains separate from mutation behavior. Three indented bullets and legend entries distinguish the behaviors. Preserve italic e.g., counts125/57, and the house font/arrow grammar. This is an illustrative subset, not a complete runtime path or all mutation categories.",
       "checks": [
         {
-          "text": "A typed structural model of DocAble\u2019s remediation computations.",
+          "text": "A typed structural model of DocAble’s remediation computations.",
           "bold": false,
           "italic": true
         },
@@ -6864,7 +6864,7 @@
           "italic": true
         },
         {
-          "text": "declared dependencies\u2014not the code implementing each computation.",
+          "text": "declared dependencies—not the code implementing each computation.",
           "bold": false,
           "italic": true
         },
@@ -6894,12 +6894,12 @@
           "italic": false
         },
         {
-          "text": "\u2022",
+          "text": "•",
           "bold": false,
           "italic": false
         },
         {
-          "text": "typed patch \u2014",
+          "text": "typed patch —",
           "bold": false,
           "italic": false
         },
@@ -6909,12 +6909,12 @@
           "italic": false
         },
         {
-          "text": "\u2022",
+          "text": "•",
           "bold": false,
           "italic": false
         },
         {
-          "text": "direct edit \u2014",
+          "text": "direct edit —",
           "bold": false,
           "italic": false
         },
@@ -6924,12 +6924,12 @@
           "italic": false
         },
         {
-          "text": "\u2022",
+          "text": "•",
           "bold": false,
           "italic": false
         },
         {
-          "text": "read-only \u2014",
+          "text": "read-only —",
           "bold": false,
           "italic": false
         },
@@ -7012,15 +7012,15 @@
             "candidate_sha256": "4548a8877ee66b7b24474a727c172df9e4237c9ea09ac5d2dced2eba041b7ff8",
             "evidence": [
               {
-                "source_text": "A typed structural model of DocAble\u2019s remediation computations.",
+                "source_text": "A typed structural model of DocAble’s remediation computations.",
                 "source_style": "font-size:21.5px;font-style:italic;",
                 "semantic_role": "annotation heading or model-summary emphasis",
-                "candidate_text": "A typed structural model of DocAble\u2019s remediation computations.",
+                "candidate_text": "A typed structural model of DocAble’s remediation computations.",
                 "candidate_style": "italic",
                 "source_locator": {
                   "svg": "book/assets/from-nodes-to-composition.svg",
                   "element_text_path": "/svg/text[1]/text()",
-                  "text_element_context": "A typed structural model of DocAble\u2019s remediation computations.",
+                  "text_element_context": "A typed structural model of DocAble’s remediation computations.",
                   "matching_fragment_count": 1
                 }
               },
@@ -7220,15 +7220,15 @@
                 }
               },
               {
-                "source_text": "declared dependencies\u2014not the code implementing each computation.",
+                "source_text": "declared dependencies—not the code implementing each computation.",
                 "source_style": "font-size:20px;font-style:italic;",
                 "semantic_role": "annotation heading or model-summary emphasis",
-                "candidate_text": "declared dependencies\u2014not the code implementing each computation.",
+                "candidate_text": "declared dependencies—not the code implementing each computation.",
                 "candidate_style": "italic",
                 "source_locator": {
                   "svg": "book/assets/from-nodes-to-composition.svg",
                   "element_text_path": "/svg/text[42]/text()",
-                  "text_element_context": "declared dependencies\u2014not the code implementing each computation.",
+                  "text_element_context": "declared dependencies—not the code implementing each computation.",
                   "matching_fragment_count": 1
                 }
               }
@@ -7236,7 +7236,7 @@
             "reason": "Preserve the approved Source Sans 3 hierarchy; only e.g., in the Computation example becomes italic, while classify, repair, remains regular. Indented bullet entries remain regular.",
             "checks": [
               {
-                "text": "A typed structural model of DocAble\u2019s remediation computations.",
+                "text": "A typed structural model of DocAble’s remediation computations.",
                 "bold": false,
                 "italic": true
               },
@@ -7364,7 +7364,7 @@
                 "italic": false
               },
               {
-                "text": "typed patch \u2014",
+                "text": "typed patch —",
                 "bold": false,
                 "italic": false
               },
@@ -7374,7 +7374,7 @@
                 "italic": false
               },
               {
-                "text": "direct edit \u2014",
+                "text": "direct edit —",
                 "bold": false,
                 "italic": false
               },
@@ -7437,7 +7437,7 @@
                 "italic": true
               },
               {
-                "text": "declared dependencies\u2014not the code implementing each computation.",
+                "text": "declared dependencies—not the code implementing each computation.",
                 "bold": false,
                 "italic": true
               },
@@ -7452,12 +7452,12 @@
                 "italic": false
               },
               {
-                "text": "\u2022",
+                "text": "•",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "\u2022",
+                "text": "•",
                 "bold": false,
                 "italic": false
               },
@@ -7696,17 +7696,17 @@
           "italic": false
         },
         {
-          "text": "\u2022 At most N retries (e.g., N = 3).",
+          "text": "• At most N retries (e.g., N = 3).",
           "bold": false,
           "italic": false
         },
         {
-          "text": "\u2022 Every started job eventually reaches Succeeded or Failed.",
+          "text": "• Every started job eventually reaches Succeeded or Failed.",
           "bold": false,
           "italic": false
         },
         {
-          "text": "\u2022 Succeeded is reachable only after Running.",
+          "text": "• Succeeded is reachable only after Running.",
           "bold": false,
           "italic": false
         },
@@ -7870,7 +7870,7 @@
                 "italic": false
               },
               {
-                "text": "e.g., n \u22643).",
+                "text": "e.g., n ≤3).",
                 "bold": false,
                 "italic": false
               },
@@ -7880,17 +7880,17 @@
                 "italic": false
               },
               {
-                "text": "\u2022 At most N retry attempts (e.g., N = 3).",
+                "text": "• At most N retry attempts (e.g., N = 3).",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "\u2022 Every started job eventually reaches Succeeded or Failed.",
+                "text": "• Every started job eventually reaches Succeeded or Failed.",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "\u2022 Succeeded is reachable only after Running.",
+                "text": "• Succeeded is reachable only after Running.",
                 "bold": false,
                 "italic": false
               }
@@ -8827,15 +8827,15 @@
                 }
               },
               {
-                "source_text": "owner \u00b7 epoch \u00b7 expires_at",
+                "source_text": "owner · epoch · expires_at",
                 "source_style": "weight normal; italic; source size 14.5",
                 "semantic_role": "named category versus explanatory text",
-                "candidate_text": "owner \u00b7 epoch \u00b7 expires_at",
+                "candidate_text": "owner · epoch · expires_at",
                 "candidate_style": "italic",
                 "source_locator": {
                   "svg": "book/assets/in-flight-ownership-states.svg",
                   "element_text_path": "/svg/text[4]/text()",
-                  "text_element_context": "owner \u00b7 epoch \u00b7 expires_at",
+                  "text_element_context": "owner · epoch · expires_at",
                   "matching_fragment_count": 1
                 }
               },
@@ -8894,7 +8894,7 @@
                 "italic": false
               },
               {
-                "text": "owner \u00b7 epoch \u00b7 expires_at",
+                "text": "owner · epoch · expires_at",
                 "bold": false,
                 "italic": true
               },
@@ -9029,13 +9029,13 @@
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "Unowned \u2014 no active claim",
+                "candidate_text": "Unowned — no active claim",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "Owned(w, g) \u2014 job held by worker w",
+                "candidate_text": "Owned(w, g) — job held by worker w",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
@@ -9047,7 +9047,7 @@
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "Reclaimable \u2014 previous claim",
+                "candidate_text": "Reclaimable — previous claim",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
@@ -9059,7 +9059,7 @@
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "\u2022",
+                "candidate_text": "•",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
@@ -9077,7 +9077,7 @@
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "\u2022",
+                "candidate_text": "•",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
@@ -9095,7 +9095,7 @@
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "\u2022",
+                "candidate_text": "•",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
@@ -9196,10 +9196,10 @@
                 "italic": false
               },
               {
-                "text": "Unowned \u2014 no active claim"
+                "text": "Unowned — no active claim"
               },
               {
-                "text": "Owned(w, g) \u2014 job held by worker w"
+                "text": "Owned(w, g) — job held by worker w"
               },
               {
                 "text": "with generation g",
@@ -9207,7 +9207,7 @@
                 "italic": false
               },
               {
-                "text": "Reclaimable \u2014 previous claim"
+                "text": "Reclaimable — previous claim"
               },
               {
                 "text": "expired, job can be claimed",
@@ -9215,7 +9215,7 @@
                 "italic": false
               },
               {
-                "text": "\u2022",
+                "text": "•",
                 "bold": false,
                 "italic": false
               },
@@ -9228,7 +9228,7 @@
                 "italic": false
               },
               {
-                "text": "\u2022",
+                "text": "•",
                 "bold": false,
                 "italic": false
               },
@@ -9241,7 +9241,7 @@
                 "italic": false
               },
               {
-                "text": "\u2022",
+                "text": "•",
                 "bold": false,
                 "italic": false
               },
@@ -9373,13 +9373,13 @@
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "Unowned \u2014 no active claim",
+                "candidate_text": "Unowned — no active claim",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "Owned(w, g) \u2014 job held by worker w",
+                "candidate_text": "Owned(w, g) — job held by worker w",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
@@ -9391,7 +9391,7 @@
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "Reclaimable \u2014 previous claim",
+                "candidate_text": "Reclaimable — previous claim",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
@@ -9403,7 +9403,7 @@
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "\u2022",
+                "candidate_text": "•",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
@@ -9421,7 +9421,7 @@
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "\u2022",
+                "candidate_text": "•",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
@@ -9439,7 +9439,7 @@
               },
               {
                 "semantic_role": "Reference label or explanation",
-                "candidate_text": "\u2022",
+                "candidate_text": "•",
                 "candidate_style": "regular or mixed as in reference",
                 "authorization": "Author-requested recovery/ownership figure revision, 2026-11-11"
               },
@@ -9535,10 +9535,10 @@
                 "italic": false
               },
               {
-                "text": "Unowned \u2014 no active claim"
+                "text": "Unowned — no active claim"
               },
               {
-                "text": "Owned(w, g) \u2014 job held by worker w"
+                "text": "Owned(w, g) — job held by worker w"
               },
               {
                 "text": "with generation g",
@@ -9546,7 +9546,7 @@
                 "italic": false
               },
               {
-                "text": "Reclaimable \u2014 previous claim"
+                "text": "Reclaimable — previous claim"
               },
               {
                 "text": "expired, job can be claimed",
@@ -9554,7 +9554,7 @@
                 "italic": false
               },
               {
-                "text": "\u2022",
+                "text": "•",
                 "bold": false,
                 "italic": false
               },
@@ -9567,7 +9567,7 @@
                 "italic": false
               },
               {
-                "text": "\u2022",
+                "text": "•",
                 "bold": false,
                 "italic": false
               },
@@ -9580,7 +9580,7 @@
                 "italic": false
               },
               {
-                "text": "\u2022",
+                "text": "•",
                 "bold": false,
                 "italic": false
               },
@@ -9618,7 +9618,7 @@
         },
         {
           "date": "2026-11-17",
-          "reason": "Unowned \u2192 Owned(A,7) \u2192 Reclaimable \u2192 Owned(B,8). A callout at Owned(B,8) rejects release(A,7) and preserves the current (B,8) claim. The valid release(B,8) returns to Unowned. No rejected A7-to-B8 transition is shown.",
+          "reason": "Unowned → Owned(A,7) → Reclaimable → Owned(B,8). A callout at Owned(B,8) rejects release(A,7) and preserves the current (B,8) claim. The valid release(B,8) returns to Unowned. No rejected A7-to-B8 transition is shown.",
           "previous_review": {
             "validation": {
               "date": "2026-11-11",
@@ -9881,7 +9881,7 @@
         }
       ],
       "semantic_revision_20261117": {
-        "description": "Unowned \u2192 Owned(A,7) \u2192 Reclaimable \u2192 Owned(B,8). A callout at Owned(B,8) rejects release(A,7) and preserves the current (B,8) claim. The valid release(B,8) returns to Unowned. No rejected A7-to-B8 transition is shown.",
+        "description": "Unowned → Owned(A,7) → Reclaimable → Owned(B,8). A callout at Owned(B,8) rejects release(A,7) and preserves the current (B,8) claim. The valid release(B,8) returns to Unowned. No rejected A7-to-B8 transition is shown.",
         "proof": "book/latex/build/style-figure-proof.pdf",
         "proof_sha256": "2a5c38b751abbc23b840116af45fde154328b4df4332670732e6f370ef702fbb",
         "page": 3,
@@ -10721,7 +10721,7 @@
           "italic": false
         },
         {
-          "text": "e.g., investigate a service\u2019s performance",
+          "text": "e.g., investigate a service’s performance",
           "bold": false,
           "italic": true
         }
@@ -10792,7 +10792,7 @@
           "semantic_role": "panel role label"
         }
       ],
-      "reason": "Restore the original SVG\u2019s two short panel labels in the native drawing and remove the redundant two-line closing prose, exactly as requested.",
+      "reason": "Restore the original SVG’s two short panel labels in the native drawing and remove the redundant two-line closing prose, exactly as requested.",
       "checks": [
         {
           "text": "what computations may compose",
@@ -11336,7 +11336,7 @@
           "italic": true
         },
         {
-          "text": "Records \u00b7 edges \u00b7 states",
+          "text": "Records · edges · states",
           "bold": false,
           "italic": false
         }
@@ -11361,7 +11361,7 @@
       "candidate_sha256": "80560be3766dcc967720147d9cccac7103b16281d669fb5ce9cc26cffbfead1e",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Compress vertical padding and inter-row gaps while preserving all labels, the four-column comparison, and authored 10\u201311pt type. Join the two scope annotations into single lines. Reduce drawing height from about 272bp to about 180bp so drawing and existing caption occupy at most one-third of a letter page. No content or caption deletion.",
+      "reason": "Compress vertical padding and inter-row gaps while preserving all labels, the four-column comparison, and authored 10–11pt type. Join the two scope annotations into single lines. Reduce drawing height from about 272bp to about 180bp so drawing and existing caption occupy at most one-third of a letter page. No content or caption deletion.",
       "validation": {
         "date": "2026-11-13",
         "proof": "latex/build/tikz/compact-branches-20261113/candidates.pdf",
@@ -11472,7 +11472,7 @@
           "italic": true
         },
         {
-          "text": "More context for evaluating obligations",
+          "text": "More context for evaluating requirements",
           "bold": false,
           "italic": true
         }
@@ -11605,9 +11605,9 @@
           "semantic_role": "row label or scope annotation"
         },
         {
-          "source_text": "More context for evaluating obligations",
+          "source_text": "More context for evaluating requirements",
           "source_style": "10 SVG units; italic",
-          "candidate_text": "More context for evaluating obligations",
+          "candidate_text": "More context for evaluating requirements",
           "candidate_style": "italic",
           "semantic_role": "row label or scope annotation"
         }
@@ -11620,7 +11620,7 @@
       "candidate_sha256": "f8f6f66243f4e2d320d650b477db43922801cb019e1d431dcfa26a928917930d",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Correspondence, conformance, and acceptance relate implementation to an engineering model, an obligation, and admission. Validation asks whether the modeled obligations are adequate for requirements and intended use.",
+      "reason": "Correspondence, conformance, and acceptance relate implementation to an engineering model, a requirement, and admission. Validation asks whether the modeled requirements are adequate for requirements and intended use.",
       "validation": {
         "page": 1,
         "width_bp": 449.972,
@@ -11658,7 +11658,7 @@
           "italic": true
         },
         {
-          "text": "One obligation: no direct database access",
+          "text": "One requirement: no direct database access",
           "bold": false,
           "italic": false
         },
@@ -11698,7 +11698,7 @@
           "italic": false
         },
         {
-          "text": "Does the implementation satisfy the obligation?",
+          "text": "Does the implementation satisfy the requirement?",
           "bold": false,
           "italic": true
         },
@@ -11765,7 +11765,7 @@
           "source_style": "Native proof reviewed 2026-12-06"
         },
         {
-          "candidate_text": "One obligation: no direct database access",
+          "candidate_text": "One requirement: no direct database access",
           "candidate_style": "regular",
           "semantic_role": "Heading or explanatory label in revised engineering-foundations diagram",
           "source_style": "Native proof reviewed 2026-12-06"
@@ -11813,7 +11813,7 @@
           "source_style": "Native proof reviewed 2026-12-06"
         },
         {
-          "candidate_text": "Does the implementation satisfy the obligation?",
+          "candidate_text": "Does the implementation satisfy the requirement?",
           "candidate_style": "italic",
           "semantic_role": "Heading or explanatory label in revised engineering-foundations diagram",
           "source_style": "Native proof reviewed 2026-12-06"
@@ -11867,7 +11867,7 @@
       "previous_review": "book/editorial/figure-redraws-20261113/semantic-gap-levels-before-two-obligations/typography-review.json",
       "checks": [
         {
-          "text": "Model\u2013implementation",
+          "text": "Model–implementation",
           "bold": true,
           "italic": false
         },
@@ -11944,7 +11944,7 @@
       ],
       "evidence": [
         {
-          "candidate_text": "Model\u2013implementation",
+          "candidate_text": "Model–implementation",
           "candidate_style": "bold",
           "semantic_role": "Named mechanism or its explanatory role"
         },
@@ -12034,7 +12034,7 @@
           "semantic_role": "Named mechanism or its explanatory role"
         },
         {
-          "candidate_text": "do not establish this obligation",
+          "candidate_text": "do not establish this requirement",
           "candidate_style": "italic",
           "semantic_role": "Named mechanism or its explanatory role"
         }
@@ -12068,10 +12068,10 @@
           "previous": {
             "source_sha256": "3b614b21646633bca22f32982b815c09012322b9135583619610859b4dbf603f",
             "candidate_sha256": "a33c0a5279e293fca0e801d74128320a0d64b7595d803d2cf22ac54c1ff87253",
-            "reason": "Replace the generic boundary schematic with two independent obligations over an illustrative development sequence. Restore the named boundary boxes from the reference, enlarge the type, and reduce the whitespace within boxes and between levels. The earlier-check bracket excludes browser execution.",
+            "reason": "Replace the generic boundary schematic with two independent requirements over an illustrative development sequence. Restore the named boundary boxes from the reference, enlarge the type, and reduce the whitespace within boxes and between levels. The earlier-check bracket excludes browser execution.",
             "checks": [
               {
-                "text": "Model\u2013implementation",
+                "text": "Model–implementation",
                 "bold": true,
                 "italic": false
               },
@@ -12161,7 +12161,7 @@
                 "italic": true
               },
               {
-                "text": "do not establish this obligation",
+                "text": "do not establish this requirement",
                 "bold": false,
                 "italic": true
               }
@@ -12542,7 +12542,7 @@
               "geometry_findings": 0,
               "semantic_typography_checks": 14,
               "status": "passed",
-              "visual_review": "Native proof inspected: all three decision-input arrows are solid; footer deleted; text and role shading retained. Box padding and vertical gaps are compacted to about 378 by 354bp, with 9\u201310pt type.",
+              "visual_review": "Native proof inspected: all three decision-input arrows are solid; footer deleted; text and role shading retained. Box padding and vertical gaps are compacted to about 378 by 354bp, with 9–10pt type.",
               "scope": "Verified current native proof; author approved for publication."
             }
           }
@@ -12556,7 +12556,7 @@
       "candidate_sha256": "6e28ee224bad4037d678933c4e92b187e0228e624d79e8ba4b3d433ab4d65fa9",
       "decision": "author-reference redraw",
       "reviewed_visually": true,
-      "reason": "Follow the author reference: protocol root, two parallel obligations, mechanism panels with storage/lock and state-graph icons, and lightly shaded runtime-constraint/model-analysis conclusions. Correct the left obligation to a protected-effect claim as required by the attached notes.",
+      "reason": "Follow the author reference: protocol root, two parallel requirements, mechanism panels with storage/lock and state-graph icons, and lightly shaded runtime-constraint/model-analysis conclusions. Correct the left requirement to a protected-effect claim as required by the attached notes.",
       "previous_review": "book/editorial/figure-redraws-20261113/match-mechanism-before-recovery/typography-review.json",
       "checks": [
         {
@@ -12565,7 +12565,7 @@
           "italic": false
         },
         {
-          "text": "Two obligations and how DocAble addresses them",
+          "text": "Two requirements and how DocAble addresses them",
           "bold": false,
           "italic": true
         },
@@ -12645,7 +12645,7 @@
           "italic": false
         },
         {
-          "text": "(checks the protocol\u2019s behavior)",
+          "text": "(checks the protocol’s behavior)",
           "bold": false,
           "italic": true
         }
@@ -12657,7 +12657,7 @@
           "semantic_role": "Named mechanism or its explanatory role"
         },
         {
-          "candidate_text": "Two obligations and how DocAble addresses them",
+          "candidate_text": "Two requirements and how DocAble addresses them",
           "candidate_style": "italic",
           "semantic_role": "Named mechanism or its explanatory role"
         },
@@ -12737,7 +12737,7 @@
           "semantic_role": "Named mechanism or its explanatory role"
         },
         {
-          "candidate_text": "(checks the protocol\u2019s behavior)",
+          "candidate_text": "(checks the protocol’s behavior)",
           "candidate_style": "italic",
           "semantic_role": "Named mechanism or its explanatory role"
         }
@@ -12786,7 +12786,7 @@
           "italic": true
         },
         {
-          "text": "Quantitative obligation (example)",
+          "text": "Quantitative requirement (example)",
           "bold": false,
           "italic": false
         },
@@ -12923,7 +12923,7 @@
           "semantic_role": "Preserved or requested label, heading, or annotation"
         },
         {
-          "candidate_text": "Quantitative obligation (example)",
+          "candidate_text": "Quantitative requirement (example)",
           "candidate_style": "regular",
           "semantic_role": "Preserved or requested label, heading, or annotation"
         },
@@ -13084,7 +13084,7 @@
                 "italic": true
               },
               {
-                "text": "Quantitative obligation (example)",
+                "text": "Quantitative requirement (example)",
                 "bold": false,
                 "italic": false
               },
@@ -13273,7 +13273,7 @@
                 "semantic_role": "Reference heading, measured quantity, actor, or explanatory annotation"
               },
               {
-                "candidate_text": "Quantitative obligation (example)",
+                "candidate_text": "Quantitative requirement (example)",
                 "candidate_style": "regular",
                 "semantic_role": "Reference heading, measured quantity, actor, or explanatory annotation"
               },
@@ -13471,15 +13471,15 @@
           }
         },
         {
-          "source_text": "obligation",
+          "source_text": "requirement",
           "source_style": "weight 700; normal; source size 20",
           "semantic_role": "named category versus explanatory text",
-          "candidate_text": "Obligation",
+          "candidate_text": "Requirement",
           "candidate_style": "bold",
           "source_locator": {
             "svg": "book/assets/governance-conversion.svg",
             "element_text_path": "/svg/g[3]/text[2]/text()",
-            "text_element_context": "obligation",
+            "text_element_context": "requirement",
             "matching_fragment_count": 1
           }
         },
@@ -13923,17 +13923,17 @@
           "italic": false
         },
         {
-          "text": "Controls \u00b7 Resources",
+          "text": "Controls · Resources",
           "bold": false,
           "italic": true
         },
         {
-          "text": "Requirements and",
+          "text": "Requirements",
           "bold": true,
           "italic": false
         },
         {
-          "text": "obligations",
+          "text": "requirements",
           "bold": true,
           "italic": false
         },
@@ -14018,7 +14018,7 @@
           "italic": true
         },
         {
-          "text": "obligations",
+          "text": "requirements",
           "bold": false,
           "italic": true
         },
@@ -14072,122 +14072,122 @@
         {
           "candidate_text": "Control machinery",
           "candidate_style": "bold",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
-          "candidate_text": "Controls \u00b7 Resources",
+          "candidate_text": "Controls · Resources",
           "candidate_style": "italic",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "Engineering",
           "candidate_style": "bold",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
-          "candidate_text": "obligations",
+          "candidate_text": "requirements",
           "candidate_style": "bold",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "Catalogue",
           "candidate_style": "bold",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "What exists?",
           "candidate_style": "italic",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "Interaction graph",
           "candidate_style": "bold",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "What collides?",
           "candidate_style": "italic",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "Coverage",
           "candidate_style": "bold",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "What is governed?",
           "candidate_style": "italic",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "[A] Squash rule",
           "candidate_style": "regular",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "[B] Diff-size guard",
           "candidate_style": "regular",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "[C] Legacy export check",
           "candidate_style": "regular",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "[A] Squash rule",
           "candidate_style": "regular",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "One atomic commit",
           "candidate_style": "italic",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "Commit set",
           "candidate_style": "regular",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "[B] Diff-size guard",
           "candidate_style": "regular",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "Maximum diff size",
           "candidate_style": "italic",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
-          "candidate_text": "Potentially incompatible obligations",
+          "candidate_text": "Potentially incompatible requirements",
           "candidate_style": "italic",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "Atomic delivery",
           "candidate_style": "regular",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "Bounded change scope",
           "candidate_style": "regular",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "Cost ceiling",
           "candidate_style": "regular",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "Coverage gap",
           "candidate_style": "bold",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         },
         {
           "candidate_text": "Candidate orphan",
           "candidate_style": "bold",
-          "semantic_role": "view label, control, obligation, resource, or diagnostic"
+          "semantic_role": "view label, control, requirement, resource, or diagnostic"
         }
       ]
     },
@@ -14493,7 +14493,7 @@
           "semantic_role": "Heading, explanatory label, or process annotation."
         },
         {
-          "candidate_text": "New obligations",
+          "candidate_text": "New requirements",
           "candidate_style": "italic",
           "semantic_role": "Heading, explanatory label, or process annotation."
         },
@@ -14568,7 +14568,7 @@
           "semantic_role": "Heading, explanatory label, or process annotation."
         },
         {
-          "candidate_text": "Known obligations",
+          "candidate_text": "Known requirements",
           "candidate_style": "italic",
           "semantic_role": "Heading, explanatory label, or process annotation."
         },
@@ -14608,7 +14608,7 @@
           "semantic_role": "Heading, explanatory label, or process annotation."
         }
       ],
-      "reason": "Use intended obligations, conformance, and preservation terminology. Wrap the longer intended-obligations label at the existing type size; extend its stacked card by 5bp within the unchanged panel.",
+      "reason": "Use intended requirements, conformance, and preservation terminology. Wrap the longer intended-obligations label at the existing type size; extend its stacked card by 5bp within the unchanged panel.",
       "checks": [
         {
           "text": "Active Alignment",
@@ -14666,7 +14666,7 @@
           "italic": true
         },
         {
-          "text": "obligations",
+          "text": "requirements",
           "bold": false,
           "italic": true
         },
@@ -14741,7 +14741,7 @@
           "italic": true
         },
         {
-          "text": "Known obligations",
+          "text": "Known requirements",
           "bold": false,
           "italic": true
         },
@@ -14776,7 +14776,7 @@
           "italic": true
         },
         {
-          "text": "Continue preserving obligations",
+          "text": "Continue preserving requirements",
           "bold": false,
           "italic": true
         }
@@ -14797,7 +14797,7 @@
       "revision_history": [
         {
           "date": "2026-11-13",
-          "change": "Matched author reference with two shaded horizontal panels, explanatory columns, stacked models, new versus known obligations, active correction loop, explicit retention handoff, passive preservation loop, and engineering-capital footer. Labels reflowed at native print size; no embedded figure number or caption."
+          "change": "Matched author reference with two shaded horizontal panels, explanatory columns, stacked models, new versus known requirements, active correction loop, explicit retention handoff, passive preservation loop, and engineering-capital footer. Labels reflowed at native print size; no embedded figure number or caption."
         },
         {
           "date": "2026-11-13",
@@ -14805,7 +14805,7 @@
         },
         {
           "date": "2026-11-24",
-          "reason": "Use intended obligations, conformance, and preservation terminology. Wrap the longer intended-obligations label at the existing type size; extend its stacked card by5bp within the unchanged panel.",
+          "reason": "Use intended requirements, conformance, and preservation terminology. Wrap the longer intended-obligations label at the existing type size; extend its stacked card by5bp within the unchanged panel.",
           "previous": {
             "source_sha256": "afb3ea3853b7d387118eb8ada4653f405a8fbcb050b52c90dd8562241ac70e1e",
             "candidate_sha256": "7669f3a9fa369534d8197ea197bb112dfdf101c2c3c3d0c2b7a2d942093e1754",
@@ -14862,7 +14862,7 @@
                 "italic": true
               },
               {
-                "text": "New obligations",
+                "text": "New requirements",
                 "bold": false,
                 "italic": true
               },
@@ -14937,7 +14937,7 @@
                 "italic": true
               },
               {
-                "text": "Known obligations",
+                "text": "Known requirements",
                 "bold": false,
                 "italic": true
               },
@@ -15081,12 +15081,12 @@
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "obligations change.",
+          "candidate_text": "requirements change.",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         }
       ],
-      "reason": "Change step 4 to Reassess and repeat: Extend or revise the kernel as engineering obligations change. Preserve the concentric illustration, layout, and type.",
+      "reason": "Change step 4 to Reassess and repeat: Extend or revise the kernel as engineering requirements change. Preserve the concentric illustration, layout, and type.",
       "checks": [
         {
           "text": "Establish the kernel",
@@ -15164,7 +15164,7 @@
           "italic": false
         },
         {
-          "text": "obligations change.",
+          "text": "requirements change.",
           "bold": false,
           "italic": false
         }
@@ -15227,7 +15227,7 @@
       "revision_history": [
         {
           "date": "2026-11-24",
-          "reason": "Replace the final annotation with Each new obligation constrains subsequent changes. Preserve all other content and type sizes; allow one additional line in the native annotation.",
+          "reason": "Replace the final annotation with Each new requirement constrains subsequent changes. Preserve all other content and type sizes; allow one additional line in the native annotation.",
           "previous": {
             "source_sha256": "d7a68818b3a2575c2a3ea2e8403e4ac8372229d09faa91aa63248ad4b12ad748",
             "candidate_sha256": "f5287474ed912abdcdd37d95a3b78ba1ff1425d4347d5cf59b8d5e18f54fb142",
@@ -15335,7 +15335,7 @@
         },
         {
           "date": "2026-11-24",
-          "change": "Change step 4 to Reassess and repeat: Extend or revise the kernel as engineering obligations change. Preserve the concentric illustration, layout, and type.",
+          "change": "Change step 4 to Reassess and repeat: Extend or revise the kernel as engineering requirements change. Preserve the concentric illustration, layout, and type.",
           "previous": {
             "source": "book/assets/alignment-kernel.svg",
             "candidate": "book/tikz/figures/alignment-kernel.tex",
@@ -15422,7 +15422,7 @@
                 }
               }
             ],
-            "reason": "Replace the final annotation with Each new obligation constrains subsequent changes. Preserve all other content and type sizes; allow one additional line in the native annotation.",
+            "reason": "Replace the final annotation with Each new requirement constrains subsequent changes. Preserve all other content and type sizes; allow one additional line in the native annotation.",
             "checks": [
               {
                 "text": "Establish the kernel",
@@ -15490,7 +15490,7 @@
                 "italic": false
               },
               {
-                "text": "Each new obligation",
+                "text": "Each new requirement",
                 "bold": false,
                 "italic": false
               },
@@ -15660,19 +15660,19 @@
         },
         {
           "semantic_role": "Panel label, worker state, or reference bullet",
-          "candidate_text": "Pages 1\u201310",
+          "candidate_text": "Pages 1–10",
           "candidate_style": "regular",
           "authorization": "Author-requested working-set triptych,2026-11-11"
         },
         {
           "semantic_role": "Panel label, worker state, or reference bullet",
-          "candidate_text": "Pages 11\u201320",
+          "candidate_text": "Pages 11–20",
           "candidate_style": "regular",
           "authorization": "Author-requested working-set triptych,2026-11-11"
         },
         {
           "semantic_role": "Panel label, worker state, or reference bullet",
-          "candidate_text": "Pages 21\u201330",
+          "candidate_text": "Pages 21–30",
           "candidate_style": "regular",
           "authorization": "Author-requested working-set triptych,2026-11-11"
         },
@@ -15720,7 +15720,7 @@
         },
         {
           "semantic_role": "Panel label, worker state, or reference bullet",
-          "candidate_text": "\u2022",
+          "candidate_text": "•",
           "candidate_style": "regular",
           "authorization": "Author-requested working-set triptych,2026-11-11"
         },
@@ -15786,7 +15786,7 @@
         },
         {
           "semantic_role": "Panel label, worker state, or reference bullet",
-          "candidate_text": "the chunk\u2019s structure",
+          "candidate_text": "the chunk’s structure",
           "candidate_style": "regular",
           "authorization": "Author-requested working-set triptych,2026-11-11"
         },
@@ -16091,19 +16091,19 @@
               },
               {
                 "semantic_role": "Panel label, worker state, or reference bullet",
-                "candidate_text": "Pages 1\u201310",
+                "candidate_text": "Pages 1–10",
                 "candidate_style": "regular",
                 "authorization": "Author-requested working-set triptych,2026-11-11"
               },
               {
                 "semantic_role": "Panel label, worker state, or reference bullet",
-                "candidate_text": "Pages 11\u201320",
+                "candidate_text": "Pages 11–20",
                 "candidate_style": "regular",
                 "authorization": "Author-requested working-set triptych,2026-11-11"
               },
               {
                 "semantic_role": "Panel label, worker state, or reference bullet",
-                "candidate_text": "Pages 21\u201330",
+                "candidate_text": "Pages 21–30",
                 "candidate_style": "regular",
                 "authorization": "Author-requested working-set triptych,2026-11-11"
               },
@@ -16151,7 +16151,7 @@
               },
               {
                 "semantic_role": "Panel label, worker state, or reference bullet",
-                "candidate_text": "\u2022",
+                "candidate_text": "•",
                 "candidate_style": "regular",
                 "authorization": "Author-requested working-set triptych,2026-11-11"
               },
@@ -16217,7 +16217,7 @@
               },
               {
                 "semantic_role": "Panel label, worker state, or reference bullet",
-                "candidate_text": "the chunk\u2019s structure",
+                "candidate_text": "the chunk’s structure",
                 "candidate_style": "regular",
                 "authorization": "Author-requested working-set triptych,2026-11-11"
               },
@@ -16341,17 +16341,17 @@
                 "italic": false
               },
               {
-                "text": "Pages 1\u201310",
+                "text": "Pages 1–10",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "Pages 11\u201320",
+                "text": "Pages 11–20",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "Pages 21\u201330",
+                "text": "Pages 21–30",
                 "bold": false,
                 "italic": false
               },
@@ -16391,7 +16391,7 @@
                 "italic": false
               },
               {
-                "text": "\u2022",
+                "text": "•",
                 "bold": false,
                 "italic": false
               },
@@ -16446,7 +16446,7 @@
                 "italic": false
               },
               {
-                "text": "the chunk\u2019s structure",
+                "text": "the chunk’s structure",
                 "bold": false,
                 "italic": false
               },
@@ -16526,8 +16526,8 @@
               "geometry_audit_sha256": "75a0020edd79c16b41b1c1e6ec45f48cce378429fa5b0df4f032ddb4beed5d95",
               "typography_audit_sha256": "5b3625eef150bfa9b8027cb627a5011864bac19e721fa7d906f04dcd1a478bf0",
               "source_geometry_checks": [
-                "three equal142\u00d7546bp panels",
-                "three equal108\u00d762bp page workers"
+                "three equal142×546bp panels",
+                "three equal108×62bp page workers"
               ],
               "status": "passed"
             },
@@ -16599,17 +16599,17 @@
                 "italic": false
               },
               {
-                "text": "Pages 1\u201310",
+                "text": "Pages 1–10",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "Pages 11\u201320",
+                "text": "Pages 11–20",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "Pages 21\u201330",
+                "text": "Pages 21–30",
                 "bold": false,
                 "italic": false
               },
@@ -16649,7 +16649,7 @@
                 "italic": false
               },
               {
-                "text": "\u2022",
+                "text": "•",
                 "bold": false,
                 "italic": false
               },
@@ -16704,7 +16704,7 @@
                 "italic": false
               },
               {
-                "text": "the chunk\u2019s structure",
+                "text": "the chunk’s structure",
                 "bold": false,
                 "italic": false
               },
@@ -16775,8 +16775,8 @@
               "geometry_findings": 0,
               "status": "passed",
               "source_geometry_checks": [
-                "three equal142\u00d7430bp panels",
-                "three equal108\u00d745bp page workers"
+                "three equal142×430bp panels",
+                "three equal108×45bp page workers"
               ],
               "proof_sha256": "49660aa71104877005307191ffe74523e86ba4c59210f3dfdb60c03aacd20979",
               "inspection": "Visually inspected compact layout; fonts, labels, connections, and peer alignment retained."
@@ -17268,7 +17268,7 @@
           "italic": false
         },
         {
-          "text": "A \u2192B \u2192D \u2192F",
+          "text": "A →B →D →F",
           "bold": true,
           "italic": false
         },
@@ -17541,7 +17541,7 @@
                 "italic": false
               },
               {
-                "text": "A \u2192B \u2192D \u2192F",
+                "text": "A →B →D →F",
                 "bold": true,
                 "italic": false
               },
@@ -17677,7 +17677,7 @@
           "italic": false
         },
         {
-          "text": "4.10 s\u2020",
+          "text": "4.10 s†",
           "bold": false,
           "italic": false
         },
@@ -17717,7 +17717,7 @@
           "italic": false
         },
         {
-          "text": "*Estimated; \u2020 measured.",
+          "text": "*Estimated; † measured.",
           "bold": false,
           "italic": false
         }
@@ -17845,7 +17845,7 @@
                 "italic": false
               },
               {
-                "text": "(validators, rules, \u2026)",
+                "text": "(validators, rules, …)",
                 "bold": false,
                 "italic": false
               },
@@ -17855,7 +17855,7 @@
                 "italic": false
               },
               {
-                "text": "(types, properties, \u2026)",
+                "text": "(types, properties, …)",
                 "bold": false,
                 "italic": false
               },
@@ -18291,7 +18291,7 @@
           "italic": false
         },
         {
-          "text": "primitive density \u00b7 repeated shapes",
+          "text": "primitive density · repeated shapes",
           "bold": false,
           "italic": false
         },
@@ -18356,7 +18356,7 @@
           "italic": false
         },
         {
-          "text": "Enforce selected obligations",
+          "text": "Enforce selected requirements",
           "bold": true,
           "italic": false
         },
@@ -18383,7 +18383,7 @@
           "semantic_role": "recovery stage, artifact, or process annotation"
         },
         {
-          "candidate_text": "primitive density \u00b7 repeated shapes component / boundary view",
+          "candidate_text": "primitive density · repeated shapes component / boundary view",
           "candidate_style": "regular",
           "semantic_role": "recovery stage, artifact, or process annotation"
         },
@@ -18485,7 +18485,7 @@
           "previous": {
             "source_sha256": "c6f960f8fe5baa1a28ae86844ab4e05dd879c04dc5a1a352d0cfb3037d6e6bac",
             "candidate_sha256": "6ab5cdbc864f9ec1febf5339f9dd1af3460b19d187d950c09d8da79f0f4c0f0a",
-            "reason": "Stage/artifact labels use bold 9.5\u201310 pt; Weak signals is bold while its examples are regular 9 pt. Accept/exempt, Codemod, next pass, the enforcement examples, and the side annotation are italic. Typed vocabulary and Explicit relations are regular10pt descriptions. No post-render scaling.",
+            "reason": "Stage/artifact labels use bold 9.5–10 pt; Weak signals is bold while its examples are regular 9 pt. Accept/exempt, Codemod, next pass, the enforcement examples, and the side annotation are italic. Typed vocabulary and Explicit relations are regular10pt descriptions. No post-render scaling.",
             "checks": [
               {
                 "text": "EXISTING CODEBASE",
@@ -18498,7 +18498,7 @@
                 "italic": false
               },
               {
-                "text": "primitive density \u00b7 repeated shapes component / boundary view",
+                "text": "primitive density · repeated shapes component / boundary view",
                 "bold": false,
                 "italic": false
               },
@@ -18626,7 +18626,7 @@
         },
         {
           "date": "2026-11-24",
-          "reason": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from344.08bp to262bp with unchanged9\u201310pt labels.",
+          "reason": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from344.08bp to262bp with unchanged9–10pt labels.",
           "previous": {
             "source_sha256": "5caa0fd2f3b9db6daae956f59d433a86d874cc2e6768c41bd8df9bb2f6df6224",
             "candidate_sha256": "ddfa535923433229760ac718963d62056bc293a2521b371016025aa506e19c10",
@@ -18643,7 +18643,7 @@
                 "italic": false
               },
               {
-                "text": "primitive density \u00b7 repeated shapes",
+                "text": "primitive density · repeated shapes",
                 "bold": false,
                 "italic": false
               },
@@ -18713,7 +18713,7 @@
                 "italic": false
               },
               {
-                "text": "Enforce selected obligations",
+                "text": "Enforce selected requirements",
                 "bold": true,
                 "italic": false
               },
@@ -18771,7 +18771,7 @@
           "previous": {
             "source_sha256": "7ef06d61b037294505350a07cfaea1de77a70d0675dc5ebfadd306f7ec60ed30",
             "candidate_sha256": "ed466f739c203b60a9209796cfc0ea398ebc5d88c1acfd00f5bae37c1bef7c69",
-            "reason": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from 344.08bp to 262bp with unchanged 9\u201310pt labels.",
+            "reason": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from 344.08bp to 262bp with unchanged 9–10pt labels.",
             "checks": [
               {
                 "text": "EXISTING CODEBASE",
@@ -18784,7 +18784,7 @@
                 "italic": false
               },
               {
-                "text": "primitive density \u00b7 repeated shapes",
+                "text": "primitive density · repeated shapes",
                 "bold": false,
                 "italic": false
               },
@@ -18849,7 +18849,7 @@
                 "italic": false
               },
               {
-                "text": "Enforce selected obligations",
+                "text": "Enforce selected requirements",
                 "bold": true,
                 "italic": false
               },
@@ -18914,18 +18914,18 @@
           ]
         },
         {
-          "source_text": "Findings \u2192 0",
+          "source_text": "Findings → 0",
           "source_style": {
             "font-weight": "700",
             "font-style": "normal",
             "font-size": "24"
           },
           "semantic_role": "concept/category versus explanation",
-          "candidate_text": "Findings \u2192 0",
+          "candidate_text": "Findings → 0",
           "candidate_style": "bold",
           "source_fragments": [
             {
-              "text": "Findings \u2192 0",
+              "text": "Findings → 0",
               "style": {
                 "font-weight": "700",
                 "font-style": "normal",
@@ -19144,7 +19144,7 @@
           "semantic_role": "Heading, explanatory label, or process annotation."
         },
         {
-          "candidate_text": "obligations",
+          "candidate_text": "requirements",
           "candidate_style": "bold",
           "semantic_role": "Heading, explanatory label, or process annotation."
         },
@@ -19234,7 +19234,7 @@
           "semantic_role": "Heading, explanatory label, or process annotation."
         },
         {
-          "candidate_text": "Evaluate affected obligations with required evidence",
+          "candidate_text": "Evaluate affected requirements with required evidence",
           "candidate_style": "italic",
           "semantic_role": "Heading, explanatory label, or process annotation."
         }
@@ -19287,7 +19287,7 @@
           "italic": false
         },
         {
-          "text": "Potentially affected obligations",
+          "text": "Potentially affected requirements",
           "bold": true,
           "italic": false
         },
@@ -19327,7 +19327,7 @@
           "italic": false
         },
         {
-          "text": "Changes can revise obligations",
+          "text": "Changes can revise requirements",
           "bold": false,
           "italic": true
         },
@@ -19357,7 +19357,7 @@
           "italic": false
         },
         {
-          "text": "Accept the change, revise it, or reconsider an obligation",
+          "text": "Accept the change, revise it, or reconsider a requirement",
           "bold": false,
           "italic": false
         }
@@ -19380,11 +19380,11 @@
       "revision_history": [
         {
           "date": "2026-11-13",
-          "change": "Replaced the two-boundary timeline with author-supplied model-aware change-impact structure. Worker concurrency connects related execution, memory, and latency models to potentially affected obligations and required evidence. Model and obligation boxes are shaded, with no legend. Vertical flow arrows and split/join rails align on one spine. The later validation-bottleneck episode is retained."
+          "change": "Replaced the two-boundary timeline with author-supplied model-aware change-impact structure. Worker concurrency connects related execution, memory, and latency models to potentially affected requirements and required evidence. Model and requirement boxes are shaded, with no legend. Vertical flow arrows and split/join rails align on one spine. The later validation-bottleneck episode is retained."
         },
         {
           "date": "2026-11-13",
-          "change": "Replaced the two-boundary timeline with author-supplied model-aware change-impact structure. Worker concurrency connects related execution, memory, and latency models to potentially affected obligations and required evidence. Three shaded horizontal bands group models, obligations, and evidence. Single vertical arrows connect the bands on one spine; no individual split rails or legend. The later validation-bottleneck episode is retained."
+          "change": "Replaced the two-boundary timeline with author-supplied model-aware change-impact structure. Worker concurrency connects related execution, memory, and latency models to potentially affected requirements and required evidence. Three shaded horizontal bands group models, requirements, and evidence. Single vertical arrows connect the bands on one spine; no individual split rails or legend. The later validation-bottleneck episode is retained."
         },
         {
           "date": "2026-11-24",
@@ -19392,7 +19392,7 @@
           "previous": {
             "source_sha256": "0482e9a0a46aa71b0921c725a2ba66c8714904d709f9b90577d318fa1183ff2e",
             "candidate_sha256": "eed25139d1248ca523caf3b378b0452ed3f1cfe7f18ece54192d6aa11768aa59",
-            "reason": "Replaced the two-boundary timeline with author-supplied model-aware change-impact structure. Worker concurrency connects related execution, memory, and latency models to potentially affected obligations and required evidence. Three shaded horizontal bands group models, obligations, and evidence. Single vertical arrows connect the bands on one spine; no individual split rails or legend. The later validation-bottleneck episode is retained.",
+            "reason": "Replaced the two-boundary timeline with author-supplied model-aware change-impact structure. Worker concurrency connects related execution, memory, and latency models to potentially affected requirements and required evidence. Three shaded horizontal bands group models, requirements, and evidence. Single vertical arrows connect the bands on one spine; no individual split rails or legend. The later validation-bottleneck episode is retained.",
             "checks": [
               {
                 "text": "Proposed change",
@@ -19465,7 +19465,7 @@
                 "italic": false
               },
               {
-                "text": "obligations",
+                "text": "requirements",
                 "bold": true,
                 "italic": false
               },
@@ -19555,7 +19555,7 @@
                 "italic": false
               },
               {
-                "text": "Evaluate affected obligations with required evidence",
+                "text": "Evaluate affected requirements with required evidence",
                 "bold": false,
                 "italic": true
               }
@@ -20037,12 +20037,12 @@
         },
         {
           "semantic_role": "Author-requested header treatment/date range",
-          "candidate_text": "July\u2013October",
+          "candidate_text": "July–October",
           "candidate_style": "regular",
           "authorization": "Author Figure5.2 correction,2026-11-11"
         }
       ],
-      "reason": "Author approved Figure5.2 with removal of the retrospective footer. Remove that line in both native and original SVG, crop the unused SVG footer space, and preserve the approved bare uppercase headings, July\u2013October final row, all other wording, fonts, rows, and timeline topology. Publication approval is recorded separately by the integrating agent.",
+      "reason": "Author approved Figure5.2 with removal of the retrospective footer. Remove that line in both native and original SVG, crop the unused SVG footer space, and preserve the approved bare uppercase headings, July–October final row, all other wording, fonts, rows, and timeline topology. Publication approval is recorded separately by the integrating agent.",
       "checks": [
         {
           "text": "Deployment / iteration / optimization",
@@ -20093,7 +20093,7 @@
           "italic": false
         },
         {
-          "text": "July\u2013October",
+          "text": "July–October",
           "bold": false,
           "italic": false
         }
@@ -20129,7 +20129,7 @@
       "revision_history": [
         {
           "date": "2026-11-11",
-          "reason": "Author-requested Figure5.2 revision: replace boxed column headings with bare ALL-CAPS STAGE / DATES, PRESSURE, and CONSEQUENCE above one horizontal rule; extend the final row from July\u2013September to July\u2013October. All other words, row positions, emphasis, and timeline topology are unchanged. SVG is hand-authored with no generator; its visible date and accessible description are updated. Pending author review.",
+          "reason": "Author-requested Figure5.2 revision: replace boxed column headings with bare ALL-CAPS STAGE / DATES, PRESSURE, and CONSEQUENCE above one horizontal rule; extend the final row from July–September to July–October. All other words, row positions, emphasis, and timeline topology are unchanged. SVG is hand-authored with no generator; its visible date and accessible description are updated. Pending author review.",
           "previous": {
             "source": "book/assets/build-stages-timeline.svg",
             "candidate": "book/tikz/figures/build-stages-timeline.tex",
@@ -20422,7 +20422,7 @@
         },
         {
           "date": "2026-11-11",
-          "reason": "Author approved Figure5.2 with removal of the retrospective footer. Remove that line in both native and original SVG, crop the unused SVG footer space, and preserve the approved bare uppercase headings, July\u2013October final row, all other wording, fonts, rows, and timeline topology. Publication approval is recorded separately by the integrating agent.",
+          "reason": "Author approved Figure5.2 with removal of the retrospective footer. Remove that line in both native and original SVG, crop the unused SVG footer space, and preserve the approved bare uppercase headings, July–October final row, all other wording, fonts, rows, and timeline topology. Publication approval is recorded separately by the integrating agent.",
           "previous": {
             "source": "book/assets/build-stages-timeline.svg",
             "candidate": "book/tikz/figures/build-stages-timeline.tex",
@@ -20671,12 +20671,12 @@
               },
               {
                 "semantic_role": "Author-requested header treatment/date range",
-                "candidate_text": "July\u2013October",
+                "candidate_text": "July–October",
                 "candidate_style": "regular",
                 "authorization": "Author Figure5.2 correction,2026-11-11"
               }
             ],
-            "reason": "Author-requested Figure5.2 revision: replace boxed column headings with bare ALL-CAPS STAGE / DATES, PRESSURE, and CONSEQUENCE above one horizontal rule; extend the final row from July\u2013September to July\u2013October. All other words, row positions, emphasis, and timeline topology are unchanged. SVG is hand-authored with no generator; its visible date and accessible description are updated. Pending author review.",
+            "reason": "Author-requested Figure5.2 revision: replace boxed column headings with bare ALL-CAPS STAGE / DATES, PRESSURE, and CONSEQUENCE above one horizontal rule; extend the final row from July–September to July–October. All other words, row positions, emphasis, and timeline topology are unchanged. SVG is hand-authored with no generator; its visible date and accessible description are updated. Pending author review.",
             "checks": [
               {
                 "text": "Deployment / iteration / optimization",
@@ -20731,7 +20731,7 @@
                 "italic": false
               },
               {
-                "text": "July\u2013October",
+                "text": "July–October",
                 "bold": false,
                 "italic": false
               }
@@ -21474,7 +21474,7 @@
           "semantic_role": "Role, capability, responsibility, or qualitative axis label."
         },
         {
-          "candidate_text": "consequential obligations,",
+          "candidate_text": "consequential requirements,",
           "candidate_style": "regular",
           "semantic_role": "Role, capability, responsibility, or qualitative axis label."
         },
@@ -21587,7 +21587,7 @@
           "italic": false
         },
         {
-          "text": "consequential obligations,",
+          "text": "consequential requirements,",
           "bold": false,
           "italic": false
         },
@@ -21725,7 +21725,7 @@
           "italic": true
         },
         {
-          "text": "representation \u00b7 coverage \u00b7 coherence \u00b7 economy",
+          "text": "representation · coverage · coherence · economy",
           "bold": false,
           "italic": true
         },
@@ -21862,7 +21862,7 @@
           "semantic_role": "panel heading, annotation or legend"
         },
         {
-          "candidate_text": "representation \u00b7 coverage \u00b7 coherence \u00b7 economy",
+          "candidate_text": "representation · coverage · coherence · economy",
           "candidate_style": "italic",
           "semantic_role": "panel heading, annotation or legend"
         },
@@ -22060,7 +22060,7 @@
       "candidate_sha256": "eb3e11a01b22f69160506ed3dd0247ccc860986b62ab0332f65ed8069e70e488",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Revised encoding and obligation labels; two-line annotations retain existing typography and avoid crowding.",
+      "reason": "Revised encoding and requirement labels; two-line annotations retain existing typography and avoid crowding.",
       "validation": {
         "date": "2026-12-01",
         "status": "passed",
@@ -22102,7 +22102,7 @@
           "italic": false
         },
         {
-          "text": "Encoded obligations",
+          "text": "Encoded requirements",
           "bold": false,
           "italic": false
         },
@@ -22122,12 +22122,12 @@
           "italic": false
         },
         {
-          "text": "fulfill encoded obligations",
+          "text": "fulfill encoded requirements",
           "bold": false,
           "italic": false
         },
         {
-          "text": "Engineers establish and authorize obligations.",
+          "text": "Engineers establish and authorize requirements.",
           "bold": true,
           "italic": false
         },
@@ -22157,7 +22157,7 @@
           "italic": false
         },
         {
-          "text": "Region satisfying encoded obligations",
+          "text": "Region satisfying encoded requirements",
           "bold": true,
           "italic": false
         },
@@ -22239,7 +22239,7 @@
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "fulfill encoded obligations",
+          "candidate_text": "fulfill encoded requirements",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
@@ -22390,7 +22390,7 @@
                 "italic": false
               },
               {
-                "text": "fulfill encoded obligations",
+                "text": "fulfill encoded requirements",
                 "bold": false,
                 "italic": false
               },
@@ -22507,7 +22507,7 @@
                 "semantic_role": "Heading, explanatory label, or process annotation."
               },
               {
-                "candidate_text": "fulfill encoded obligations",
+                "candidate_text": "fulfill encoded requirements",
                 "candidate_style": "regular",
                 "semantic_role": "Heading, explanatory label, or process annotation."
               },
@@ -22787,7 +22787,7 @@
       "candidate_sha256": "43bf9ed096364d7dd4f0d168fd2db8843299b29cc3019ec7666a4dc118f14f66",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Separate the value of explicit engineering from how much of an obligation can be transferred to reliable machinery.",
+      "reason": "Separate the value of explicit engineering from how much of a requirement can be transferred to reliable machinery.",
       "validation": {
         "page": 1,
         "width_bp": 449.972,
@@ -22845,7 +22845,7 @@
           "italic": false
         },
         {
-          "text": "Example: Prototype formatting\u2014 automate when it is cheap enough to maintain.",
+          "text": "Example: Prototype formatting— automate when it is cheap enough to maintain.",
           "bold": false,
           "italic": true
         },
@@ -22855,7 +22855,7 @@
           "italic": false
         },
         {
-          "text": "Example: Historic building design\u2014 document its fit with standards and precedent.",
+          "text": "Example: Historic building design— document its fit with standards and precedent.",
           "bold": false,
           "italic": true
         },
@@ -22865,7 +22865,7 @@
           "italic": false
         },
         {
-          "text": "Example: Service dependency\u2014 block changes that violate the modeled dependency rule.",
+          "text": "Example: Service dependency— block changes that violate the modeled dependency rule.",
           "bold": false,
           "italic": true
         }
@@ -22917,7 +22917,7 @@
           "semantic_role": "panel heading, annotation or legend"
         },
         {
-          "candidate_text": "Example: Prototype formatting\u2014 automate when it is cheap enough to maintain.",
+          "candidate_text": "Example: Prototype formatting— automate when it is cheap enough to maintain.",
           "candidate_style": "italic",
           "semantic_role": "panel heading, annotation or legend"
         },
@@ -22927,7 +22927,7 @@
           "semantic_role": "panel heading, annotation or legend"
         },
         {
-          "candidate_text": "Example: Historic building design\u2014 document its fit with standards and precedent.",
+          "candidate_text": "Example: Historic building design— document its fit with standards and precedent.",
           "candidate_style": "italic",
           "semantic_role": "panel heading, annotation or legend"
         },
@@ -22937,7 +22937,7 @@
           "semantic_role": "panel heading, annotation or legend"
         },
         {
-          "candidate_text": "Example: Service dependency\u2014 block changes that violate the modeled dependency rule.",
+          "candidate_text": "Example: Service dependency— block changes that violate the modeled dependency rule.",
           "candidate_style": "italic",
           "semantic_role": "panel heading, annotation or legend"
         }
@@ -23048,7 +23048,7 @@
           "italic": false
         },
         {
-          "text": "knowledge and obligations",
+          "text": "knowledge and",
           "bold": false,
           "italic": false
         },
@@ -23188,7 +23188,7 @@
           "italic": false
         },
         {
-          "text": "Determine the product \u00b7 Direct and evaluate realization \u00b7 Preserve engineering knowledge",
+          "text": "Determine the product · Direct and evaluate realization · Preserve engineering knowledge",
           "bold": false,
           "italic": false
         }
@@ -23265,7 +23265,7 @@
           "semantic_role": "heading, annotation, or item"
         },
         {
-          "candidate_text": "knowledge and obligations",
+          "candidate_text": "knowledge and requirements",
           "candidate_style": "regular",
           "semantic_role": "heading, annotation, or item"
         },
@@ -23405,7 +23405,7 @@
           "semantic_role": "heading, annotation, or item"
         },
         {
-          "candidate_text": "Determine the product \u00b7 Direct and evaluate realization \u00b7 Preserve engineering knowledge",
+          "candidate_text": "Determine the product · Direct and evaluate realization · Preserve engineering knowledge",
           "candidate_style": "regular",
           "semantic_role": "heading, annotation, or item"
         }
@@ -23471,7 +23471,7 @@
           "italic": false
         },
         {
-          "text": "Types \u00b7 DSLs",
+          "text": "Types · DSLs",
           "bold": false,
           "italic": false
         },
@@ -23486,7 +23486,7 @@
           "italic": false
         },
         {
-          "text": "Memory \u00b7 planning state",
+          "text": "Memory · planning state",
           "bold": true,
           "italic": false
         },
@@ -23526,7 +23526,7 @@
           "italic": false
         },
         {
-          "text": "Tools \u00b7 interfaces",
+          "text": "Tools · interfaces",
           "bold": true,
           "italic": false
         },
@@ -23556,7 +23556,7 @@
           "italic": false
         },
         {
-          "text": "enforce selected obligations",
+          "text": "enforce selected requirements",
           "bold": false,
           "italic": true
         },
@@ -23566,7 +23566,7 @@
           "italic": false
         },
         {
-          "text": "representations \u00b7 tools \u00b7 procedures \u00b7 evidence \u00b7 constraints \u00b7 controls",
+          "text": "representations · tools · procedures · evidence · constraints · controls",
           "bold": false,
           "italic": true
         },
@@ -23628,7 +23628,7 @@
           "semantic_role": "heading, annotation, or item"
         },
         {
-          "candidate_text": "Types \u00b7 DSLs",
+          "candidate_text": "Types · DSLs",
           "candidate_style": "regular",
           "semantic_role": "heading, annotation, or item"
         },
@@ -23643,7 +23643,7 @@
           "semantic_role": "heading, annotation, or item"
         },
         {
-          "candidate_text": "Memory \u00b7 planning state",
+          "candidate_text": "Memory · planning state",
           "candidate_style": "bold",
           "semantic_role": "heading, annotation, or item"
         },
@@ -23683,7 +23683,7 @@
           "semantic_role": "heading, annotation, or item"
         },
         {
-          "candidate_text": "Tools \u00b7 interfaces",
+          "candidate_text": "Tools · interfaces",
           "candidate_style": "bold",
           "semantic_role": "heading, annotation, or item"
         },
@@ -23713,7 +23713,7 @@
           "semantic_role": "heading, annotation, or item"
         },
         {
-          "candidate_text": "enforce selected obligations",
+          "candidate_text": "enforce selected requirements",
           "candidate_style": "italic",
           "semantic_role": "heading, annotation, or item"
         },
@@ -23723,7 +23723,7 @@
           "semantic_role": "heading, annotation, or item"
         },
         {
-          "candidate_text": "representations \u00b7 tools \u00b7 procedures \u00b7 evidence \u00b7 constraints \u00b7 controls",
+          "candidate_text": "representations · tools · procedures · evidence · constraints · controls",
           "candidate_style": "italic",
           "semantic_role": "heading, annotation, or item"
         },
@@ -23910,7 +23910,7 @@
           ]
         },
         {
-          "source_text": "OBSERVE \u2192 REACT",
+          "source_text": "OBSERVE → REACT",
           "source_style": {
             "font-weight": "700",
             "font-style": "normal",
@@ -23921,7 +23921,7 @@
           "candidate_style": "bold",
           "source_fragments": [
             {
-              "text": "OBSERVE \u2192 REACT",
+              "text": "OBSERVE → REACT",
               "style": {
                 "font-weight": "700",
                 "font-style": "normal",
@@ -23985,7 +23985,7 @@
           "bold": true
         },
         {
-          "text": "OBSERVE\u2013REACT",
+          "text": "OBSERVE–REACT",
           "bold": true
         },
         {
@@ -23993,7 +23993,7 @@
           "bold": true
         },
         {
-          "text": "obligations get discharged",
+          "text": "requirements are satisfied",
           "bold": false,
           "italic": false
         }
@@ -24478,7 +24478,7 @@
           "bold": true
         },
         {
-          "text": "state the obligations",
+          "text": "state the requirements",
           "bold": false,
           "italic": false
         }
@@ -25135,7 +25135,7 @@
           "bold": true
         },
         {
-          "text": "capacity \u00b7 scope",
+          "text": "capacity · scope",
           "bold": false,
           "italic": false
         }
@@ -25612,7 +25612,7 @@
           ]
         },
         {
-          "source_text": "\u201cWhat makes this false?\u201d",
+          "source_text": "“What makes this false?”",
           "source_style": {
             "font-weight": "700",
             "font-style": "normal",
@@ -25623,7 +25623,7 @@
           "candidate_style": "bold",
           "source_fragments": [
             {
-              "text": "\u201cWhat makes this false?\u201d",
+              "text": "“What makes this false?”",
               "style": {
                 "font-weight": "700",
                 "font-style": "normal",
@@ -25899,18 +25899,18 @@
           ]
         },
         {
-          "source_text": "DERIVE THE OBLIGATION SET",
+          "source_text": "DERIVE THE REQUIREMENT SET",
           "source_style": {
             "font-weight": "700",
             "font-style": "normal",
             "font-size": "20"
           },
           "semantic_role": "concept/category versus explanation",
-          "candidate_text": "DERIVE THE OBLIGATION SET",
+          "candidate_text": "DERIVE THE REQUIREMENT SET",
           "candidate_style": "bold",
           "source_fragments": [
             {
-              "text": "DERIVE THE OBLIGATION SET",
+              "text": "DERIVE THE REQUIREMENT SET",
               "style": {
                 "font-weight": "700",
                 "font-style": "normal",
@@ -26036,7 +26036,7 @@
             "font-size": "20"
           },
           "semantic_role": "concept/category versus explanation",
-          "candidate_text": "DERIVE; DON\u2019T COPY",
+          "candidate_text": "DERIVE; DON’T COPY",
           "candidate_style": "bold",
           "source_fragments": [
             {
@@ -26126,7 +26126,7 @@
           "bold": true
         },
         {
-          "text": "DERIVE THE OBLIGATION SET",
+          "text": "DERIVE THE REQUIREMENT SET",
           "bold": true
         },
         {
@@ -26146,7 +26146,7 @@
           "bold": true
         },
         {
-          "text": "DERIVE; DON\u2019T COPY",
+          "text": "DERIVE; DON’T COPY",
           "bold": true
         },
         {
@@ -26510,18 +26510,18 @@
       "candidate_sha256": "81a4470b21a784a770425f879db780c56a1294b482b9cb7d10bfe7e78963a8bc",
       "evidence": [
         {
-          "source_text": "\u2026 the next check sees it \u2014 coupled to the interface, not yesterday's answer",
+          "source_text": "… the next check sees it — coupled to the interface, not yesterday's answer",
           "source_style": {
             "font-weight": "700",
             "font-style": "normal",
             "font-size": "20"
           },
           "semantic_role": "concept/category versus explanation",
-          "candidate_text": "The next check sees the change: coupled to the interface, not yesterday\u2019s answer.",
+          "candidate_text": "The next check sees the change: coupled to the interface, not yesterday’s answer.",
           "candidate_style": "bold",
           "source_fragments": [
             {
-              "text": "\u2026 the next check sees it \u2014 coupled to the interface, not yesterday's answer",
+              "text": "… the next check sees it — coupled to the interface, not yesterday's answer",
               "style": {
                 "font-weight": "700",
                 "font-style": "normal",
@@ -26536,7 +26536,7 @@
           ]
         },
         {
-          "source_text": "\u2026 the snapshot does not \u2014 the check trusts a stale answer",
+          "source_text": "… the snapshot does not — the check trusts a stale answer",
           "source_style": {
             "font-weight": "700",
             "font-style": "normal",
@@ -26547,7 +26547,7 @@
           "candidate_style": "bold",
           "source_fragments": [
             {
-              "text": "\u2026 the snapshot does not \u2014 the check trusts a stale answer",
+              "text": "… the snapshot does not — the check trusts a stale answer",
               "style": {
                 "font-weight": "700",
                 "font-style": "normal",
@@ -26562,18 +26562,18 @@
           ]
         },
         {
-          "source_text": "GOOD \u00b7 query at the point of use",
+          "source_text": "GOOD · query at the point of use",
           "source_style": {
             "font-weight": "700",
             "font-style": "normal",
             "font-size": "20"
           },
           "semantic_role": "concept/category versus explanation",
-          "candidate_text": "GOOD \u00b7 query at the point of use",
+          "candidate_text": "GOOD · query at the point of use",
           "candidate_style": "bold",
           "source_fragments": [
             {
-              "text": "GOOD \u00b7 query at the point of use",
+              "text": "GOOD · query at the point of use",
               "style": {
                 "font-weight": "700",
                 "font-style": "normal",
@@ -26588,18 +26588,18 @@
           ]
         },
         {
-          "source_text": "GOOD \u00b7 query at the point of use",
+          "source_text": "GOOD · query at the point of use",
           "source_style": {
             "font-weight": "700",
             "font-style": "normal",
             "font-size": "20"
           },
           "semantic_role": "Parallel contrast heading: candidate BAD heading mirrors the original bold GOOD heading; BAD is not itself printed in the source SVG.",
-          "candidate_text": "BAD \u00b7 copied snapshot",
+          "candidate_text": "BAD · copied snapshot",
           "candidate_style": "bold",
           "source_fragments": [
             {
-              "text": "GOOD \u00b7 query at the point of use",
+              "text": "GOOD · query at the point of use",
               "style": {
                 "font-weight": "700",
                 "font-style": "normal",
@@ -26614,18 +26614,18 @@
           ]
         },
         {
-          "source_text": "query \u2014 no second editable truth",
+          "source_text": "query — no second editable truth",
           "source_style": {
             "font-weight": "700",
             "font-style": "italic",
             "font-size": "20"
           },
           "semantic_role": "live-query relation contrasted with copied snapshot",
-          "candidate_text": "query \u2014 no second editable truth",
+          "candidate_text": "query — no second editable truth",
           "candidate_style": "bold italic",
           "source_fragments": [
             {
-              "text": "query \u2014 no second editable truth",
+              "text": "query — no second editable truth",
               "style": {
                 "font-weight": "700",
                 "font-style": "italic",
@@ -26643,7 +26643,7 @@
       "reason": "Restored source category/result weight and explanatory italics selectively; ordinary actions and explanatory bodies stay regular. Shapes, fills, routing and reference targets preserved; only minimal text widths expanded where heavier labels needed room.",
       "checks": [
         {
-          "text": "The next check sees the change: coupled to the interface, not yesterday\u2019s answer.",
+          "text": "The next check sees the change: coupled to the interface, not yesterday’s answer.",
           "bold": true
         },
         {
@@ -26651,15 +26651,15 @@
           "bold": true
         },
         {
-          "text": "GOOD \u00b7 query at the point of use",
+          "text": "GOOD · query at the point of use",
           "bold": true
         },
         {
-          "text": "BAD \u00b7 copied snapshot",
+          "text": "BAD · copied snapshot",
           "bold": true
         },
         {
-          "text": "query \u2014 no second editable truth",
+          "text": "query — no second editable truth",
           "bold": true,
           "italic": true
         },
@@ -26818,21 +26818,21 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "seams \u00b7 failure edges \u00b7 invariants",
+          "source_text": "seams · failure edges · invariants",
           "source_style": "font-style=italic",
           "semantic_role": "Explanatory qualifier or relation, subordinate to category label",
-          "candidate_text": "seams \u00b7 failure edges \u00b7 invariants",
+          "candidate_text": "seams · failure edges · invariants",
           "candidate_style": "italic"
         },
         {
-          "source_text": "tests \u00b7 checks that actually exist",
+          "source_text": "tests · checks that actually exist",
           "source_style": "font-style=italic",
           "semantic_role": "Explanatory qualifier or relation, subordinate to category label",
-          "candidate_text": "tests \u00b7 checks that actually exist",
+          "candidate_text": "tests · checks that actually exist",
           "candidate_style": "italic"
         },
         {
-          "source_text": "Measure the required set minus the present evidence \u2014 not the evidence you happen to have written.",
+          "source_text": "Measure the required set minus the present evidence — not the evidence you happen to have written.",
           "source_style": "font-style=italic",
           "semantic_role": "Explanatory qualifier or relation, subordinate to category label",
           "candidate_text": "Required set minus present evidence.",
@@ -26847,7 +26847,7 @@
           "italic": false
         },
         {
-          "text": "tests \u00b7 checks that actually exist",
+          "text": "tests · checks that actually exist",
           "bold": false,
           "italic": true
         },
@@ -26959,14 +26959,14 @@
       "candidate_sha256": "c02d5fc8760d4eb87503a2d4096b89ab5dd6e953de53725ec14c15b62bf79d00",
       "evidence": [
         {
-          "source_text": "OPEN \u00b7 any route",
+          "source_text": "OPEN · any route",
           "source_style": "font-weight=700",
           "semantic_role": "Open unknown routes versus bounded named seam and finite verbs",
           "candidate_text": "OPEN",
           "candidate_style": "bold"
         },
         {
-          "source_text": "CLOSED \u00b7 one named seam",
+          "source_text": "CLOSED · one named seam",
           "source_style": "font-weight=700",
           "semantic_role": "Open unknown routes versus bounded named seam and finite verbs",
           "candidate_text": "CLOSED",
@@ -27163,7 +27163,7 @@
           "candidate_style": "italic"
         },
         {
-          "source_text": "the identity travels with the work \u2014 and can be checked for completeness",
+          "source_text": "the identity travels with the work — and can be checked for completeness",
           "source_style": "font-style=italic",
           "semantic_role": "Explanatory qualifier or relation, subordinate to category label",
           "candidate_text": "identity travels with the work",
@@ -27385,10 +27385,10 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "advisory \u00b7 report-only",
+          "source_text": "advisory · report-only",
           "source_style": "font-weight=700",
           "semantic_role": "Category heading distinguished from explanatory description",
-          "candidate_text": "advisory \u00b7 report-only",
+          "candidate_text": "advisory · report-only",
           "candidate_style": "bold"
         },
         {
@@ -27478,7 +27478,7 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "CHECKED \u00b7 door",
+          "source_text": "CHECKED · door",
           "source_style": "font-weight=700",
           "semantic_role": "Category heading distinguished from explanatory description",
           "candidate_text": "CHECKED",
@@ -27526,7 +27526,7 @@
           "italic": true
         },
         {
-          "text": "ownership \u00b7 seams",
+          "text": "ownership · seams",
           "bold": false,
           "italic": false
         }
@@ -27774,7 +27774,7 @@
           "italic": true
         },
         {
-          "text": "latency \u00b7 cost \u00b7 queue",
+          "text": "latency · cost · queue",
           "bold": false,
           "italic": false
         }
@@ -27814,7 +27814,7 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "CHECKED \u00b7 completion gate",
+          "source_text": "CHECKED · completion gate",
           "source_style": "font-weight=700",
           "semantic_role": "Factual representation, checked gate, and re-derivability contrast with independent prose",
           "candidate_text": "CHECKED",
@@ -28000,7 +28000,7 @@
           "source_text": "humans enforce",
           "source_style": "font-weight=700",
           "semantic_role": "Category heading distinguished from explanatory description",
-          "candidate_text": "Understands \u2014 humans enforce",
+          "candidate_text": "Understands — humans enforce",
           "candidate_style": "bold"
         },
         {
@@ -28025,17 +28025,17 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "few obligations enforced",
+          "source_text": "few requirements enforced",
           "source_style": "font-style=italic",
           "semantic_role": "Explanatory qualifier or relation, subordinate to category label",
-          "candidate_text": "few obligations enforced",
+          "candidate_text": "few requirements enforced",
           "candidate_style": "italic"
         },
         {
-          "source_text": "obligations gated at a boundary",
+          "source_text": "requirements gated at a boundary",
           "source_style": "font-style=italic",
           "semantic_role": "Explanatory qualifier or relation, subordinate to category label",
-          "candidate_text": "obligations gated at a boundary",
+          "candidate_text": "requirements gated at a boundary",
           "candidate_style": "italic"
         }
       ],
@@ -28047,7 +28047,7 @@
           "italic": false
         },
         {
-          "text": "few obligations enforced",
+          "text": "few requirements enforced",
           "bold": false,
           "italic": true
         },
@@ -28285,7 +28285,7 @@
           "italic": true
         },
         {
-          "text": "hypotheses \u00b7 needs",
+          "text": "hypotheses · needs",
           "bold": false,
           "italic": false
         }
@@ -28521,7 +28521,7 @@
           "italic": false
         },
         {
-          "text": "architecture \u00b7 behavior",
+          "text": "architecture · behavior",
           "bold": false,
           "italic": false
         }
@@ -28617,10 +28617,10 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "experience \u00b7 failures \u00b7 evidence \u00b7 governance conversion",
+          "source_text": "experience · failures · evidence · governance conversion",
           "source_style": "font-style=italic",
           "semantic_role": "Explanatory qualifier or relation, subordinate to category label",
-          "candidate_text": "experience \u00b7 failures \u00b7 evidence \u00b7 governance conversion",
+          "candidate_text": "experience · failures · evidence · governance conversion",
           "candidate_style": "italic"
         }
       ],
@@ -28637,7 +28637,7 @@
           "italic": false
         },
         {
-          "text": "identity \u00b7 provenance",
+          "text": "identity · provenance",
           "bold": false,
           "italic": false
         }
@@ -28705,10 +28705,10 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "ASSURANCE OBLIGATION",
+          "source_text": "ASSURANCE REQUIREMENT",
           "source_style": "font-weight=700",
           "semantic_role": "Category heading distinguished from explanatory description",
-          "candidate_text": "ASSURANCE OBLIGATION",
+          "candidate_text": "ASSURANCE REQUIREMENT",
           "candidate_style": "bold"
         },
         {
@@ -28974,7 +28974,7 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "Value \u00d7 feasible governability",
+          "source_text": "Value × feasible governability",
           "source_style": "font-weight=700",
           "semantic_role": "Linked source locator and concept title distinguish card heading from summary prose",
           "candidate_text": "Value $\\times$ feasible governability",
@@ -29386,10 +29386,10 @@
       "candidate_sha256": "d1f4fe31bbc543b5846be7f88e15f327caa573b68bc9945fef8853fa87b72107",
       "evidence": [
         {
-          "source_text": "backend/ +941,120 / \u2212286,378",
+          "source_text": "backend/ +941,120 / −286,378",
           "source_style": "font-weight=700",
           "semantic_role": "Extreme mechanization/backend contribution called out separately from series definitions",
-          "candidate_text": "Mechanization backend: +941,120 / \u2212286,378 lines.",
+          "candidate_text": "Mechanization backend: +941,120 / −286,378 lines.",
           "candidate_style": "bold"
         }
       ],
@@ -29441,7 +29441,7 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "grounded \u2014 DocAble (software) evidence",
+          "source_text": "grounded — DocAble (software) evidence",
           "source_style": "font-style=italic",
           "semantic_role": "Grounded versus inferred evidence status",
           "candidate_text": "grounded: DocAble",
@@ -29455,14 +29455,14 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "repos \u00b7 diffs \u00b7 PRs",
+          "source_text": "repos · diffs · PRs",
           "source_style": "font-style=italic",
           "semantic_role": "Concrete examples beneath stage label",
-          "candidate_text": "repos \u00b7 diffs \u00b7 PRs",
+          "candidate_text": "repos · diffs · PRs",
           "candidate_style": "italic"
         },
         {
-          "source_text": "documents \u00b7 records",
+          "source_text": "documents · records",
           "source_style": "font-weight=700",
           "semantic_role": "Knowledge-work source objects",
           "candidate_text": "documents / records",
@@ -29476,10 +29476,10 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "PdfModel \u00b7 JobId \u00b7",
+          "source_text": "PdfModel · JobId ·",
           "source_style": "font-style=italic",
           "semantic_role": "Illustrative vocabulary entries",
-          "candidate_text": "PdfModel \u00b7 JobId",
+          "candidate_text": "PdfModel · JobId",
           "candidate_style": "italic"
         },
         {
@@ -29510,7 +29510,7 @@
           "italic": true
         },
         {
-          "text": "repos \u00b7 diffs \u00b7 PRs",
+          "text": "repos · diffs · PRs",
           "bold": false,
           "italic": true
         },
@@ -30593,7 +30593,7 @@
       "candidate_sha256": "9e16def8f970cd14b951ae70c9abcc4b0afa204ab8760b4bc441b59898b03ef3",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Row labels are bold 9.5 pt with italic 9 pt role annotations. Node titles are bold 9.5\u201310 pt, with Implementation bold 9 pt. Scope/phase qualifiers and inventories are italic. Body text remains 9 pt; no text is scaled down. Native fonts are authored at these sizes; no post-render scaling.",
+      "reason": "Row labels are bold 9.5 pt with italic 9 pt role annotations. Node titles are bold 9.5–10 pt, with Implementation bold 9 pt. Scope/phase qualifiers and inventories are italic. Body text remains 9 pt; no text is scaled down. Native fonts are authored at these sizes; no post-render scaling.",
       "validation": {
         "date": "2026-11-12",
         "scope": "Isolated one-figure production-pipeline proof; not a full-book render. Review-only candidate; existing publication decision is untouched.",
@@ -30796,17 +30796,17 @@
           "italic": false
         },
         {
-          "text": "models \u00b7 rules \u00b7 procedures \u00b7 examples",
+          "text": "models · rules · procedures · examples",
           "bold": false,
           "italic": true
         },
         {
-          "text": "Standing instructions \u2014 available throughout",
+          "text": "Standing instructions — available throughout",
           "bold": true,
           "italic": false
         },
         {
-          "text": "mission \u00b7 compact method \u00b7 compact policy",
+          "text": "mission · compact method · compact policy",
           "bold": false,
           "italic": false
         }
@@ -30988,17 +30988,17 @@
           "semantic_role": "region/component/property or control relation"
         },
         {
-          "candidate_text": "models \u00b7 rules \u00b7 procedures \u00b7 examples",
+          "candidate_text": "models · rules · procedures · examples",
           "candidate_style": "italic",
           "semantic_role": "explanatory subtitle"
         },
         {
-          "candidate_text": "Standing instructions \u2014 available throughout",
+          "candidate_text": "Standing instructions — available throughout",
           "candidate_style": "bold",
           "semantic_role": "region/component/property or control relation"
         },
         {
-          "candidate_text": "mission \u00b7 compact method \u00b7 compact policy",
+          "candidate_text": "mission · compact method · compact policy",
           "candidate_style": "regular",
           "semantic_role": "facility, implication, example or exchange label"
         }
@@ -31037,7 +31037,7 @@
         },
         {
           "semantic_role": "Author-requested chart labels",
-          "candidate_text": "Consumers of \u22652 models",
+          "candidate_text": "Consumers of ≥2 models",
           "candidate_style": "regular",
           "authorization": "Author Figure5.3 correction,2026-11-11"
         },
@@ -31070,7 +31070,7 @@
           "italic": false
         },
         {
-          "text": "Consumers of \u22652 models",
+          "text": "Consumers of ≥2 models",
           "bold": false,
           "italic": false
         },
@@ -31104,7 +31104,7 @@
       "revision_history": [
         {
           "date": "2026-11-11",
-          "reason": "Author-requested Figure5.3 clarification: both shaded periods now say No records; Multi-model becomes Consumers of \u22652 models. The four-item legend uses one column so the longer label fits at the existing 10pt size. The evidence-ledger definition confirms distinct registered consumers of at least two models. All coordinates, data, line styles, and panel geometry are unchanged. Pending author review.",
+          "reason": "Author-requested Figure5.3 clarification: both shaded periods now say No records; Multi-model becomes Consumers of ≥2 models. The four-item legend uses one column so the longer label fits at the existing 10pt size. The evidence-ledger definition confirms distinct registered consumers of at least two models. All coordinates, data, line styles, and panel geometry are unchanged. Pending author review.",
           "previous": {
             "source": "book/assets/docable-seip-longitudinal-261109.svg",
             "candidate": "book/tikz/figures/docable-seip-longitudinal-261109.tex",
@@ -31175,7 +31175,7 @@
           }
         }
       ],
-      "reason": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32\u201339 remain unreviewed. The final week contains December 3\u20136 only.",
+      "reason": "Four measures over 38 complete project weeks and partial week 39: work commits, models and checks, retained dispatches, and reviewed Epic completions. Early shading denotes missing records. Epic weeks 32–39 remain unreviewed. The final week contains December 3–6 only.",
       "reviewed_visually": true
     },
     {
@@ -31642,14 +31642,14 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "target \u00b7 operation \u00b7 arguments",
+          "source_text": "target · operation · arguments",
           "source_style": {
             "font-size": "10",
             "font-weight": "400",
             "font-style": "normal"
           },
           "semantic_role": "strategy or explanation",
-          "candidate_text": "target \u00b7 operation \u00b7 arguments",
+          "candidate_text": "target · operation · arguments",
           "candidate_style": "regular"
         },
         {
@@ -31675,14 +31675,14 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "resolve \u00b7 check preconditions \u00b7 apply \u00b7 record",
+          "source_text": "resolve · check preconditions · apply · record",
           "source_style": {
             "font-size": "10",
             "font-weight": "400",
             "font-style": "normal"
           },
           "semantic_role": "strategy or explanation",
-          "candidate_text": "resolve \u00b7 check preconditions \u00b7 apply \u00b7 record",
+          "candidate_text": "resolve · check preconditions · apply · record",
           "candidate_style": "regular"
         },
         {
@@ -31697,14 +31697,14 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "Typed PDF objects \u00b7 format-specific implementation",
+          "source_text": "Typed PDF objects · format-specific implementation",
           "source_style": {
             "font-size": "9.5",
             "font-weight": "400",
             "font-style": "normal"
           },
           "semantic_role": "strategy or explanation",
-          "candidate_text": "Typed PDF objects \u00b7 format-specific implementation",
+          "candidate_text": "Typed PDF objects · format-specific implementation",
           "candidate_style": "regular"
         },
         {
@@ -31719,14 +31719,14 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "remediated document \u00b7 applied-operation provenance",
+          "source_text": "remediated document · applied-operation provenance",
           "source_style": {
             "font-size": "9.5",
             "font-weight": "400",
             "font-style": "normal"
           },
           "semantic_role": "strategy or explanation",
-          "candidate_text": "remediated document \u00b7 applied-operation provenance",
+          "candidate_text": "remediated document · applied-operation provenance",
           "candidate_style": "regular"
         },
         {
@@ -31774,7 +31774,7 @@
           "candidate_style": "italic"
         }
       ],
-      "reason": "New paired artwork shares the same label text and semantic emphasis at 9.5\u201310.5 pt. Body faces are inherited from the production book style; color proof uses bundled static Source Sans 3 faces.",
+      "reason": "New paired artwork shares the same label text and semantic emphasis at 9.5–10.5 pt. Body faces are inherited from the production book style; color proof uses bundled static Source Sans 3 faces.",
       "checks": [
         {
           "text": "REASONING STRATEGIES",
@@ -31822,7 +31822,7 @@
           "italic": false
         },
         {
-          "text": "target \u00b7 operation \u00b7 arguments",
+          "text": "target · operation · arguments",
           "bold": false,
           "italic": false
         },
@@ -31837,7 +31837,7 @@
           "italic": false
         },
         {
-          "text": "resolve \u00b7 check preconditions \u00b7 apply \u00b7 record",
+          "text": "resolve · check preconditions · apply · record",
           "bold": false,
           "italic": false
         },
@@ -31847,7 +31847,7 @@
           "italic": false
         },
         {
-          "text": "Typed PDF objects \u00b7 format-specific implementation",
+          "text": "Typed PDF objects · format-specific implementation",
           "bold": false,
           "italic": false
         },
@@ -31857,7 +31857,7 @@
           "italic": false
         },
         {
-          "text": "remediated document \u00b7 applied-operation provenance",
+          "text": "remediated document · applied-operation provenance",
           "bold": false,
           "italic": false
         },
@@ -32288,14 +32288,14 @@
           "candidate_style": "bold"
         },
         {
-          "source_text": "Project \u00b7 phase",
+          "source_text": "Project · phase",
           "source_style": {
             "font-size": "10.5",
             "font-weight": "400",
             "font-style": "normal"
           },
           "semantic_role": "contents or supporting activity",
-          "candidate_text": "Project \u00b7 phase",
+          "candidate_text": "Project · phase",
           "candidate_style": "regular"
         },
         {
@@ -32427,7 +32427,7 @@
           "italic": false
         },
         {
-          "text": "Project \u00b7 phase",
+          "text": "Project · phase",
           "bold": false,
           "italic": false
         },
@@ -32676,7 +32676,7 @@
           "italic": false
         },
         {
-          "text": "obligations met?",
+          "text": "requirements met?",
           "bold": false,
           "italic": false
         },
@@ -33055,14 +33055,14 @@
           "candidate_style": "regular"
         },
         {
-          "source_text": "obligations met?",
+          "source_text": "requirements met?",
           "source_style": {
             "font-size": "10",
             "font-weight": "400",
             "font-style": "normal"
           },
           "semantic_role": "model, mechanism, evidence or relation label",
-          "candidate_text": "obligations met?",
+          "candidate_text": "requirements met?",
           "candidate_style": "regular"
         },
         {
@@ -33558,17 +33558,17 @@
           "italic": false
         },
         {
-          "text": "Architecture \u00b7 Behavior \u00b7 Policy",
+          "text": "Architecture · Behavior · Policy",
           "bold": false,
           "italic": true
         },
         {
-          "text": "Selected Obligations",
+          "text": "Selected Requirements",
           "bold": true,
           "italic": false
         },
         {
-          "text": "Properties \u00b7 Bounds \u00b7 Rules",
+          "text": "Properties · Bounds · Rules",
           "bold": false,
           "italic": true
         },
@@ -33598,7 +33598,7 @@
           "italic": true
         },
         {
-          "text": "modeled obligations",
+          "text": "modeled requirements",
           "bold": false,
           "italic": true
         },
@@ -33608,7 +33608,7 @@
           "italic": false
         },
         {
-          "text": "Proposed actions \u00b7 Implementation",
+          "text": "Proposed actions · Implementation",
           "bold": false,
           "italic": true
         },
@@ -33695,17 +33695,17 @@
           "semantic_role": "Named mechanism or its explanatory role"
         },
         {
-          "candidate_text": "Architecture \u00b7 Behavior \u00b7 Policy",
+          "candidate_text": "Architecture · Behavior · Policy",
           "candidate_style": "italic",
           "semantic_role": "Named mechanism or its explanatory role"
         },
         {
-          "candidate_text": "Selected Obligations",
+          "candidate_text": "Selected Requirements",
           "candidate_style": "bold",
           "semantic_role": "Named mechanism or its explanatory role"
         },
         {
-          "candidate_text": "Properties \u00b7 Bounds \u00b7 Rules",
+          "candidate_text": "Properties · Bounds · Rules",
           "candidate_style": "italic",
           "semantic_role": "Named mechanism or its explanatory role"
         },
@@ -33735,7 +33735,7 @@
           "semantic_role": "Named mechanism or its explanatory role"
         },
         {
-          "candidate_text": "modeled obligations",
+          "candidate_text": "modeled requirements",
           "candidate_style": "italic",
           "semantic_role": "Named mechanism or its explanatory role"
         },
@@ -33745,7 +33745,7 @@
           "semantic_role": "Named mechanism or its explanatory role"
         },
         {
-          "candidate_text": "Proposed actions \u00b7 Implementation",
+          "candidate_text": "Proposed actions · Implementation",
           "candidate_style": "italic",
           "semantic_role": "Named mechanism or its explanatory role"
         },
@@ -33980,14 +33980,14 @@
           "candidate_style": "regular"
         },
         {
-          "source_text": "obligations",
+          "source_text": "requirements",
           "source_style": {
             "font-size": "10",
             "font-weight": "400",
             "font-style": "normal"
           },
           "semantic_role": "node or relationship label",
-          "candidate_text": "obligations",
+          "candidate_text": "requirements",
           "candidate_style": "regular"
         },
         {
@@ -34246,7 +34246,7 @@
           "italic": false
         },
         {
-          "text": "obligations",
+          "text": "requirements",
           "bold": false,
           "italic": false
         },
@@ -34428,7 +34428,7 @@
           "italic": false
         },
         {
-          "text": "Models + obligations",
+          "text": "Models + requirements",
           "bold": false,
           "italic": false
         },
@@ -34443,7 +34443,7 @@
           "italic": false
         },
         {
-          "text": "until obligations hold",
+          "text": "until requirements hold",
           "bold": false,
           "italic": false
         },
@@ -34655,14 +34655,14 @@
           "candidate_style": "regular"
         },
         {
-          "source_text": "Models + obligations",
+          "source_text": "Models + requirements",
           "source_style": {
             "font-size": "10",
             "font-weight": "400",
             "font-style": "normal"
           },
           "semantic_role": "node or relationship explanation",
-          "candidate_text": "Models + obligations",
+          "candidate_text": "Models + requirements",
           "candidate_style": "regular"
         },
         {
@@ -34688,14 +34688,14 @@
           "candidate_style": "regular"
         },
         {
-          "source_text": "until obligations hold",
+          "source_text": "until requirements hold",
           "source_style": {
             "font-size": "10",
             "font-weight": "400",
             "font-style": "normal"
           },
           "semantic_role": "node or relationship explanation",
-          "candidate_text": "until obligations hold",
+          "candidate_text": "until requirements hold",
           "candidate_style": "regular"
         },
         {
@@ -35580,7 +35580,7 @@
       "questions": [],
       "checks": [
         {
-          "text": "\u00a75.1 The Dynamics of MAGE",
+          "text": "§5.1 The Dynamics of MAGE",
           "bold": true,
           "italic": false
         },
@@ -35605,7 +35605,7 @@
           "italic": false
         },
         {
-          "text": "\u00a75.2 One Problem, Many Models",
+          "text": "§5.2 One Problem, Many Models",
           "bold": true,
           "italic": false
         },
@@ -35630,7 +35630,7 @@
           "italic": false
         },
         {
-          "text": "\u00a75.3 Brownfield Engineering",
+          "text": "§5.3 Brownfield Engineering",
           "bold": true,
           "italic": false
         },
@@ -35650,7 +35650,7 @@
           "italic": false
         },
         {
-          "text": "\u00a75.4 Engineering the Environment",
+          "text": "§5.4 Engineering the Environment",
           "bold": true,
           "italic": false
         },
@@ -35746,7 +35746,7 @@
             "reason": "Author-directed compact four-quadrant map with a bidirectional Model/Realize/Evaluate triangle. Remove redundant captions, circle and central title. Natural text heights replace excessive blank space; all labels retain9.5pt and activity names11.5pt. Diagonals encode the deliberately triangular, unordered relationship.",
             "checks": [
               {
-                "text": "\u00a74.1 The Dynamics of MAGE",
+                "text": "§4.1 The Dynamics of MAGE",
                 "bold": true,
                 "italic": false
               },
@@ -35771,7 +35771,7 @@
                 "italic": false
               },
               {
-                "text": "\u00a74.2 One Problem, Many Models",
+                "text": "§4.2 One Problem, Many Models",
                 "bold": true,
                 "italic": false
               },
@@ -35796,7 +35796,7 @@
                 "italic": false
               },
               {
-                "text": "\u00a74.3 Brownfield Engineering",
+                "text": "§4.3 Brownfield Engineering",
                 "bold": true,
                 "italic": false
               },
@@ -35816,7 +35816,7 @@
                 "italic": false
               },
               {
-                "text": "\u00a74.4 Engineering the Environment",
+                "text": "§4.4 Engineering the Environment",
                 "bold": true,
                 "italic": false
               },
@@ -35865,7 +35865,7 @@
         },
         {
           "date": "2026-12-06",
-          "reason": "Review synchronized with chapter renumbering: headings now \u00a75.1\u2013\u00a75.4.",
+          "reason": "Review synchronized with chapter renumbering: headings now §5.1–§5.4.",
           "previous": {
             "source_sha256": "df9dc852fdb4daa8aafc2f0edf800355290b995edb4554d5140f9645269d752b",
             "candidate_sha256": "7facbe391aa4d0c112c74eeb1c1fa2b3c90d8fe9b7b11e444b9b4c72434f829f",
@@ -36093,7 +36093,7 @@
           "italic": false
         },
         {
-          "text": "Obligations and intent",
+          "text": "Requirements and intent",
           "bold": false,
           "italic": true
         },
@@ -36103,17 +36103,17 @@
           "italic": false
         },
         {
-          "text": "\u2022 Check model properties",
+          "text": "• Check model properties",
           "bold": false,
           "italic": false
         },
         {
-          "text": "\u2022 Find counterexamples",
+          "text": "• Find counterexamples",
           "bold": false,
           "italic": false
         },
         {
-          "text": "\u2022 Check proofs",
+          "text": "• Check proofs",
           "bold": false,
           "italic": false
         },
@@ -36123,17 +36123,17 @@
           "italic": false
         },
         {
-          "text": "\u2022 Types and configuration",
+          "text": "• Types and configuration",
           "bold": false,
           "italic": false
         },
         {
-          "text": "\u2022 Transition rules",
+          "text": "• Transition rules",
           "bold": false,
           "italic": false
         },
         {
-          "text": "\u2022 Code or structures",
+          "text": "• Code or structures",
           "bold": false,
           "italic": false
         },
@@ -36143,17 +36143,17 @@
           "italic": false
         },
         {
-          "text": "\u2022 Tests and expected results",
+          "text": "• Tests and expected results",
           "bold": false,
           "italic": false
         },
         {
-          "text": "\u2022 Runtime monitors",
+          "text": "• Runtime monitors",
           "bold": false,
           "italic": false
         },
         {
-          "text": "\u2022 Data validators",
+          "text": "• Data validators",
           "bold": false,
           "italic": false
         },
@@ -36228,7 +36228,7 @@
           "italic": false
         },
         {
-          "text": "\u2022 Verification requirements",
+          "text": "• Verification requirements",
           "bold": false,
           "italic": false
         }
@@ -36244,7 +36244,7 @@
             "candidate_sha256": "4101e73790c7bdd494fe0f08538523c4f2cf79fee33ff618364a09a51b39b7fd",
             "decision": "new",
             "reviewed_visually": true,
-            "reason": "Three parallel uses share an engineering model. Model analysis terminates in model evidence; implementation and derived checks feed implementation evaluation and a distinct evidence result. A separate semantic-commitment strip explicitly applies to all three uses, avoiding a maturity ladder. Readable10pt text and short bullet labels replace the reference image\u2019s miniature paragraphs.",
+            "reason": "Three parallel uses share an engineering model. Model analysis terminates in model evidence; implementation and derived checks feed implementation evaluation and a distinct evidence result. A separate semantic-commitment strip explicitly applies to all three uses, avoiding a maturity ladder. Readable10pt text and short bullet labels replace the reference image’s miniature paragraphs.",
             "validation": {
               "date": "2026-11-24",
               "proof": "book/_design/drafts/ch3-mechanization-20261124/proof.pdf",
@@ -36267,7 +36267,7 @@
                 "italic": false
               },
               {
-                "text": "Obligations and intent",
+                "text": "Requirements and intent",
                 "bold": false,
                 "italic": true
               },
@@ -36277,17 +36277,17 @@
                 "italic": false
               },
               {
-                "text": "\u2022 Check model properties",
+                "text": "• Check model properties",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "\u2022 Find counterexamples",
+                "text": "• Find counterexamples",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "\u2022 Check proofs",
+                "text": "• Check proofs",
                 "bold": false,
                 "italic": false
               },
@@ -36297,17 +36297,17 @@
                 "italic": false
               },
               {
-                "text": "\u2022 Types and configuration",
+                "text": "• Types and configuration",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "\u2022 Transition rules",
+                "text": "• Transition rules",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "\u2022 Code or structures",
+                "text": "• Code or structures",
                 "bold": false,
                 "italic": false
               },
@@ -36317,17 +36317,17 @@
                 "italic": false
               },
               {
-                "text": "\u2022 Tests and expected results",
+                "text": "• Tests and expected results",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "\u2022 Runtime monitors",
+                "text": "• Runtime monitors",
                 "bold": false,
                 "italic": false
               },
               {
-                "text": "\u2022 Data validators",
+                "text": "• Data validators",
                 "bold": false,
                 "italic": false
               },
@@ -36412,7 +36412,7 @@
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "Obligations and intent",
+          "candidate_text": "Requirements and intent",
           "candidate_style": "italic",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
@@ -36422,17 +36422,17 @@
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "\u2022 Check model properties",
+          "candidate_text": "• Check model properties",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "\u2022 Find counterexamples",
+          "candidate_text": "• Find counterexamples",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "\u2022 Check proofs",
+          "candidate_text": "• Check proofs",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
@@ -36442,17 +36442,17 @@
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "\u2022 Types and configuration",
+          "candidate_text": "• Types and configuration",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "\u2022 Transition rules",
+          "candidate_text": "• Transition rules",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "\u2022 Code or structures",
+          "candidate_text": "• Code or structures",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
@@ -36462,17 +36462,17 @@
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "\u2022 Tests and expected results",
+          "candidate_text": "• Tests and expected results",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "\u2022 Runtime monitors",
+          "candidate_text": "• Runtime monitors",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "\u2022 Data validators",
+          "candidate_text": "• Data validators",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
@@ -36547,7 +36547,7 @@
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         },
         {
-          "candidate_text": "\u2022 Verification requirements",
+          "candidate_text": "• Verification requirements",
           "candidate_style": "regular",
           "semantic_role": "Current heading, label, or annotation; checked against current proof only when validation passes."
         }
@@ -37028,7 +37028,7 @@
       "receipt": "book/tikz/receipts/teaching-project.json",
       "checks": [
         {
-          "text": "External obligation",
+          "text": "External requirement",
           "bold": true,
           "italic": false
         },
@@ -37048,7 +37048,7 @@
           "italic": false
         },
         {
-          "text": "Establish product obligations",
+          "text": "Establish product requirements",
           "bold": true,
           "italic": false
         },
@@ -37078,7 +37078,7 @@
           "italic": false
         },
         {
-          "text": "Models \u00b7 realization \u00b7 evidence",
+          "text": "Models · realization · evidence",
           "bold": false,
           "italic": false
         },
@@ -37125,7 +37125,7 @@
       ],
       "evidence": [
         {
-          "candidate_text": "External obligation",
+          "candidate_text": "External requirement",
           "candidate_style": "bold",
           "semantic_role": "Concept heading",
           "source_style": "Paired SVG/native type"
@@ -37149,7 +37149,7 @@
           "source_style": "Paired SVG/native type"
         },
         {
-          "candidate_text": "Establish product obligations",
+          "candidate_text": "Establish product requirements",
           "candidate_style": "bold",
           "semantic_role": "Concept heading",
           "source_style": "Paired SVG/native type"
@@ -37185,7 +37185,7 @@
           "source_style": "Paired SVG/native type"
         },
         {
-          "candidate_text": "Models \u00b7 realization \u00b7 evidence",
+          "candidate_text": "Models · realization · evidence",
           "candidate_style": "regular",
           "semantic_role": "Explanation or feedback",
           "source_style": "Paired SVG/native type"
@@ -37253,15 +37253,15 @@
         "candidate_sha256": "303757ac6fd075136e049882794687cad6627187640324b68d17716224ee1b3e",
         "evidence": [
           {
-            "source_text": "ENGINEERING OBLIGATION",
+            "source_text": "ENGINEERING REQUIREMENT",
             "source_style": "weight 700; normal; source size 21",
             "semantic_role": "named category versus explanatory text",
-            "candidate_text": "ENGINEERING OBLIGATION",
+            "candidate_text": "ENGINEERING REQUIREMENT",
             "candidate_style": "bold",
             "source_locator": {
               "svg": "book/assets/constraint-vs-sensor.svg",
               "element_text_path": "/svg/text[1]/text()",
-              "text_element_context": "ENGINEERING OBLIGATION",
+              "text_element_context": "ENGINEERING REQUIREMENT",
               "matching_fragment_count": 1
             }
           },
@@ -37292,7 +37292,7 @@
             }
           },
           {
-            "source_text": "typed enum \u00b7 permission \u00b7 narrow API",
+            "source_text": "typed enum · permission · narrow API",
             "source_style": "weight normal; italic; source size 19.2",
             "semantic_role": "named category versus explanatory text",
             "candidate_text": "typed enum; permission; narrow API",
@@ -37300,12 +37300,12 @@
             "source_locator": {
               "svg": "book/assets/constraint-vs-sensor.svg",
               "element_text_path": "/svg/text[8]/text()",
-              "text_element_context": "typed enum \u00b7 permission \u00b7 narrow API",
+              "text_element_context": "typed enum · permission · narrow API",
               "matching_fragment_count": 1
             }
           },
           {
-            "source_text": "metric \u00b7 trace \u00b7 call scan \u00b7 log",
+            "source_text": "metric · trace · call scan · log",
             "source_style": "weight normal; italic; source size 19.2",
             "semantic_role": "named category versus explanatory text",
             "candidate_text": "metric; trace; call scan; log",
@@ -37313,7 +37313,7 @@
             "source_locator": {
               "svg": "book/assets/constraint-vs-sensor.svg",
               "element_text_path": "/svg/text[11]/text()",
-              "text_element_context": "metric \u00b7 trace \u00b7 call scan \u00b7 log",
+              "text_element_context": "metric · trace · call scan · log",
               "matching_fragment_count": 1
             }
           },
@@ -37331,10 +37331,10 @@
             }
           }
         ],
-        "reason": "Existing mechanism role headings retain bold capitals; restore obligation and branch-answer hierarchy, and italic examples.",
+        "reason": "Existing mechanism role headings retain bold capitals; restore requirement and branch-answer hierarchy, and italic examples.",
         "checks": [
           {
-            "text": "ENGINEERING OBLIGATION",
+            "text": "ENGINEERING REQUIREMENT",
             "bold": true,
             "italic": false
           },
@@ -37999,7 +37999,7 @@
           ]
         },
         {
-          "source_text": "pass decomposition \u2014 the nodes already project",
+          "source_text": "pass decomposition — the nodes already project",
           "source_style": {
             "font-weight": "400",
             "font-style": "italic",
@@ -38010,7 +38010,7 @@
           "candidate_style": "italic",
           "source_fragments": [
             {
-              "text": "pass decomposition \u2014 the nodes already project",
+              "text": "pass decomposition — the nodes already project",
               "style": {
                 "font-weight": "400",
                 "font-style": "italic",
@@ -38025,7 +38025,7 @@
           ]
         },
         {
-          "source_text": "repeated traversal \u00b7 shared-state reads \u00b7 direct mutation \u00b7 special cases",
+          "source_text": "repeated traversal · shared-state reads · direct mutation · special cases",
           "source_style": {
             "font-weight": "400",
             "font-style": "italic",
@@ -38036,7 +38036,7 @@
           "candidate_style": "italic",
           "source_fragments": [
             {
-              "text": "repeated traversal \u00b7 shared-state reads \u00b7 direct mutation \u00b7 special cases",
+              "text": "repeated traversal · shared-state reads · direct mutation · special cases",
               "style": {
                 "font-weight": "400",
                 "font-style": "italic",
@@ -38103,7 +38103,7 @@
           ]
         },
         {
-          "source_text": "critical paths \u00b7 boundedness \u00b7 latency \u00b7 coverage",
+          "source_text": "critical paths · boundedness · latency · coverage",
           "source_style": {
             "font-weight": "400",
             "font-style": "italic",
@@ -38114,7 +38114,7 @@
           "candidate_style": "italic",
           "source_fragments": [
             {
-              "text": "critical paths \u00b7 boundedness \u00b7 latency \u00b7 coverage",
+              "text": "critical paths · boundedness · latency · coverage",
               "style": {
                 "font-weight": "400",
                 "font-style": "italic",
@@ -38343,18 +38343,18 @@
             ]
           },
           {
-            "source_text": "ENFORCE SELECTED OBLIGATIONS",
+            "source_text": "ENFORCE SELECTED REQUIREMENTS",
             "source_style": {
               "font-weight": "700",
               "font-style": "normal",
               "font-size": "17"
             },
             "semantic_role": "concept/category versus explanation",
-            "candidate_text": "ENFORCE SELECTED OBLIGATIONS",
+            "candidate_text": "ENFORCE SELECTED REQUIREMENTS",
             "candidate_style": "bold",
             "source_fragments": [
               {
-                "text": "ENFORCE SELECTED OBLIGATIONS",
+                "text": "ENFORCE SELECTED REQUIREMENTS",
                 "style": {
                   "font-weight": "700",
                   "font-style": "normal",
@@ -38571,7 +38571,7 @@
             "bold": true
           },
           {
-            "text": "ENFORCE SELECTED OBLIGATIONS",
+            "text": "ENFORCE SELECTED REQUIREMENTS",
             "bold": true
           },
           {

@@ -4,7 +4,7 @@
        TOP track  — REPRESENTATION strengthening: informal -> structured -> executable (consumed).
        BOTTOM track — CONSEQUENCE / enforcement: guidance -> correspondence -> under enforcement.
      The claim is that the tracks are INDEPENDENT: a representation can move right (more structured,
-     more consumable) without every claim becoming a gate; enforcement attaches to SELECTED obligations
+     more consumable) without every claim becoming a gate; enforcement attaches to SELECTED requirements
      along the separate lower track. One dashed vertical connector on the right, from Executable to
      Under enforcement, marks that selective attachment and carries a short plain label to its left —
      no red, no italic annotation, so the figure keeps a single visual vocabulary and the C6/C7 gates
@@ -20,11 +20,11 @@
     representation strengthening, left to right: an informal model (prose, wiki, diagram), then a
     structured model (a typed shape a tool can parse), then an executable model (one a tool actually
     consumes). The lower track is consequence, left to right: guidance that is read if useful, then
-    correspondence where the join is checked and drift is surfaced, then selected obligations placed
+    correspondence where the join is checked and drift is surfaced, then selected requirements placed
     under enforcement. The two tracks are independent: a representation can strengthen along the upper
     track without every claim becoming a gate. A single dashed connector runs down from the
-    executable-representation stage to the under-enforcement stage, labelled selected obligations
-    come under enforcement, marking that enforcement attaches to selected obligations separately, when
+    executable-representation stage to the under-enforcement stage, labelled selected requirements
+    come under enforcement, marking that enforcement attaches to selected requirements separately, when
     it is warranted.</desc>
 
   <defs>
@@ -63,7 +63,7 @@
   <!-- edge: executable .. under-enforcement -->
   <path d="M755,186 L755,298" fill="none" stroke="#1c1917" stroke-width="2.4"
         stroke-dasharray="7 5" marker-end="url(#ra-ah)"/>
-  <text x="735" y="236" text-anchor="end" font-size="16" fill="#57534e">selected obligations</text>
+  <text x="735" y="236" text-anchor="end" font-size="16" fill="#57534e">selected requirements</text>
   <text x="735" y="258" text-anchor="end" font-size="16" fill="#57534e">come under enforcement</text>
 
   <!-- rep chip 1: informal -->
@@ -94,9 +94,9 @@
   <!-- auth chip 3: under enforcement -->
   <rect id="under-enforcement" x="624" y="300" width="262" height="74" rx="9" fill="#dbe6ef" stroke="#2f5169" stroke-width="2.6"/>
   <text x="755" y="334" text-anchor="middle" font-size="20" font-weight="700" fill="#2f5169">Under enforcement</text>
-  <text x="755" y="358" text-anchor="middle" font-size="19.2" fill="#57534e">selected obligations gated</text>
+  <text x="755" y="358" text-anchor="middle" font-size="19.2" fill="#57534e">selected requirements gated</text>
 
   <!-- reading line -->
   <text x="480" y="430" text-anchor="middle" font-size="19.2" font-style="italic" fill="#57534e">Independent tracks: representation can strengthen without being enforced;</text>
-  <text x="480" y="450" text-anchor="middle" font-size="19.2" font-style="italic" fill="#57534e">enforcement attaches only to selected obligations.</text>
+  <text x="480" y="450" text-anchor="middle" font-size="19.2" font-style="italic" fill="#57534e">enforcement attaches only to selected requirements.</text>
 </svg>

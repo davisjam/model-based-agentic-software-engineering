@@ -1,7 +1,7 @@
 {
   "source": "book/assets/c4-derive-obligation-set.svg",
   "claim": "*Required set minus present evidence.* The model derives what must be assured; that required set is compared against existing evidence; the intersection is covered, and the remainder is a gap that raises a finding.",
-  "topology": "A vertical flow. A model derives the set of things that must be assured — what must be tested.\n    That required set is compared against the evidence that actually exists. The comparison splits into two:\n    obligations that are covered, and obligations with no matching evidence. The gap is not measured from tests\n    written; it is the required set minus the present evidence, and each uncovered obligation becomes a finding.",
+  "topology": "A vertical flow. A model derives the set of things that must be assured — what must be tested.\n    That required set is compared against the evidence that actually exists. The comparison splits into two:\n    requirements that are covered, and requirements with no matching evidence. The gap is not measured from tests\n    written; it is the required set minus the present evidence, and each uncovered requirement becomes a finding.",
   "required_terms": [
     "MODEL",
     "WHAT MUST BE ASSURED seams · failure edges · invariants",
@@ -14,7 +14,7 @@
   "bw_encoding": "Ordinary nodes, artifacts, evidence and outcomes are white. Named roles, position and relation styles provide the necessary distinctions.",
   "redesign": "Layout reflowed for a 15 cm monochrome print column; color categories replaced by labels and boundary weight. Increased required-set/evidence separation by 3.5 mm.",
   "questions": [],
-  "alt": "C.4 Derive what must be assured: generate the obligation set from the model, then subtract existing evidence",
+  "alt": "C.4 Derive what must be assured: generate the requirement set from the model, then subtract existing evidence",
   "style_review": {
     "guidelines": "book/tikz/README.md#publisher-grayscale-drawing-guidelines",
     "guidelines_sha256": "3af65468a482a3e5611f65ab9dbacab2a02a4692c8ab81082588af424ca0293c",

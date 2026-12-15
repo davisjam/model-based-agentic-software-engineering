@@ -80,7 +80,7 @@
       "primary_unit": "part:alignment",
       "verb": "construct",
       "obj": "the governed environment — its layers, its up-front and learned mechanisms, its lifecycles, and its metrics",
-      "statement": "After this Part, the reader can construct a governed engineering environment: place a control at the right layer of the agent stack, separate up-front obligations from what the work teaches, write lifecycles and runbooks, and measure one level deeper.",
+      "statement": "After this Part, the reader can construct a governed engineering environment: place a control at the right layer of the agent stack, separate up-front requirements from what the work teaches, write lifecycles and runbooks, and measure one level deeper.",
       "provenance": "declared",
       "anchor": "Alignment chapter arc: agent-stack -> semantic-gap -> governed-environment (up-front / governance conversion) -> lifecycles/runbooks -> metrics -> when-guardrails-collide."
     },
@@ -147,7 +147,7 @@
       "primary_unit": "the-agent-stack",
       "verb": "choose",
       "obj": "an intervention boundary with sufficient evidence and control, distinguishing placement from enforcement strength and feedback timing",
-      "statement": "After this section, the reader can choose the earliest boundary where an obligation can be evaluated and enforced, distinguish placement from enforcement strength, and explain how placement affects the timeliness of feedback.",
+      "statement": "After this section, the reader can choose the earliest boundary where a requirement can be evaluated and enforced, distinguish placement from enforcement strength, and explain how placement affects the timeliness of feedback.",
       "provenance": "derived",
       "anchor": "point: enforcement-can-act-at-several-boundaries-choose-where-the-obligation-is-visible / place-enforcement-at-the-earliest-boundary-where-the-obligation-is-legible-and-decidable / the-four-boundaries-do-not-form-a-monotonic-scale / every-boundary-determines-where-feedback-can-return"
     },
@@ -155,8 +155,8 @@
       "granularity": "chapter",
       "primary_unit": "models-and-the-semantic-gap",
       "verb": "explain",
-      "obj": "the distinction among guidance, correspondence, conformance, and acceptance, and the need for independent obligations and adequate evidence",
-      "statement": "After this section, the reader can distinguish guidance from enforcement and correspondence from conformance and acceptance, explain why agreement alone does not establish correctness, and evaluate whether an independent obligation and its evidence justify acceptance.",
+      "obj": "the distinction among guidance, correspondence, conformance, and acceptance, and the need for independent requirements and adequate evidence",
+      "statement": "After this section, the reader can distinguish guidance from enforcement and correspondence from conformance and acceptance, explain why agreement alone does not establish correctness, and evaluate whether an independent requirement and its evidence justify acceptance.",
       "provenance": "derived",
       "anchor": "point: guidance-influences-behavior-enforcement-constrains-consequences / an-obligation-can-test-one-of-three-relations / a-drift-check-establishes-agreement-not-that-the-correspondence-is-right / proof-strength-applies-to-the-proposition-proved-not-to-its-adequacy",
       "secondary_units": [
@@ -167,8 +167,8 @@
       "granularity": "chapter",
       "primary_unit": "governance-conversion",
       "verb": "distinguish",
-      "obj": "obligations known up front from those the work teaches, and convert a recurring failure into the durable structure it was missing as engineering capital",
-      "statement": "After this chapter, the reader can separate obligations known up front from those the work teaches, convert a recurring failure into the durable structure it was missing — a model, invariant, sensor, validator, or authority — as engineering capital, and place any obligation among residual, judgment-required, observed-only, or governed.",
+      "obj": "requirements known up front from those the work teaches, and convert a recurring failure into the durable structure it was missing as engineering capital",
+      "statement": "After this chapter, the reader can separate requirements known up front from those the work teaches, convert a recurring failure into the durable structure it was missing — a model, invariant, sensor, validator, or authority — as engineering capital, and place any requirement among residual, judgment-required, observed-only, or governed.",
       "provenance": "derived",
       "anchor": "point: a-governed-environment-grows-from-known-obligations-and-from-what-the-work-teaches / the-conversion-lands-in-one-of-five-places / governance-conversion-forms-engineering-capital-the-positive-stock / where-a-goal-lands-turns-on-three-questions-starting-with-explicit-in-usable-form",
       "secondary_units": [
@@ -198,7 +198,7 @@
       "primary_unit": "when-guardrails-collide",
       "verb": "analyze",
       "obj": "accumulated control machinery through three views — catalogue, interaction graph, and coverage — and grow, reconcile, and retire controls so the machinery stays coherent",
-      "statement": "After this chapter, the reader can govern accumulated control machinery through three views — a catalogue of what exists, an interaction graph of what collides over a shared resource, and a coverage relation of obligations against mechanisms — and grow, reconcile, and retire controls so the machinery stays coherent.",
+      "statement": "After this chapter, the reader can govern accumulated control machinery through three views — a catalogue of what exists, an interaction graph of what collides over a shared resource, and a coverage relation of requirements against mechanisms — and grow, reconcile, and retire controls so the machinery stays coherent.",
       "provenance": "derived",
       "anchor": "point: every-control-reasonable-alone-the-system-of-controls-still-wrong / the-catalogue-gives-each-control-a-stable-identity / a-catalogue-and-a-graph-do-not-say-what-should-be-governed-but-is-not / conversion-is-reactive-coverage-is-proactive-a-healthy-environment-needs-both"
     },
@@ -207,7 +207,7 @@
       "primary_unit": "context-is-the-first-modeling-problem",
       "verb": "choose",
       "obj": "the scope and detail that an engineering question requires",
-      "statement": "After this section, the reader can choose what a model must preserve for its intended users, identify assumptions that limit its use, and distinguish implementation obligations from scaffolding and choices that can be delegated.",
+      "statement": "After this section, the reader can choose what a model must preserve for its intended users, identify assumptions that limit its use, and distinguish implementation requirements from scaffolding and choices that can be delegated.",
       "provenance": "declared",
       "anchor": "point: a-model-is-a-reduction-not-an-approximation / explicit-models-record-accepted-intent / capability-moves-the-specification-boundary-not-the-obligation / there-is-no-model-of-the-system",
       "secondary_units": [
@@ -299,7 +299,7 @@
       "granularity": "chapter",
       "primary_unit": "inside-docables-software-factory",
       "verb": "explain",
-      "obj": "the accessibility obligations and production requirements that shaped DocAble and its factory",
+      "obj": "the accessibility requirements and production requirements that shaped DocAble and its factory",
       "statement": "After this chapter, the reader can explain how document-accessibility requirements shaped both the service and the production system governing changes to it.",
       "provenance": "declared",
       "anchor": "The opening product/factory distinction, heading:nearly-free (The Problem), docable-requirements, and point:requirements-explain-the-size."
@@ -309,7 +309,7 @@
       "primary_unit": "inside-docables-software-factory",
       "verb": "map",
       "obj": "the project stages, their changing engineering pressures, and the scope of the longitudinal measurements",
-      "statement": "After this chapter, the reader can relate DocAble’s development stages to the obligations they exposed and distinguish measurements of activity and structure from effectiveness.",
+      "statement": "After this chapter, the reader can relate DocAble’s development stages to the requirements they exposed and distinguish measurements of activity and structure from effectiveness.",
       "provenance": "declared",
       "anchor": "heading:the-build-in-stages; build-stages-timeline; heading:the-build-measured-weekly; heading:support-ratio-curve."
     },
@@ -446,7 +446,7 @@
       "granularity": "chapter",
       "primary_unit": "evaluating-docable",
       "verb": "assess",
-      "obj": "DocAble’s product results, production costs, maintenance obligations, and the scope of the evaluation evidence",
+      "obj": "DocAble’s product results, production costs, maintenance requirements, and the scope of the evaluation evidence",
       "statement": "After this chapter, the reader can assess DocAble’s reported quality and cost results, distinguish production effort from labor savings, and identify remaining product, maintenance, and evidentiary limitations.",
       "provenance": "declared",
       "anchor": "point:evaluation-covers-product-cost-and-maintenance; docable-human-remediation-results; heading:runtime-and-cost; heading:what-the-economics-establish; heading:liability."

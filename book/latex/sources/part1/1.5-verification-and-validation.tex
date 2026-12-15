@@ -8,12 +8,12 @@ A bridge may meet its specified load-bearing capacity and still be inadequate fo
 % mage-box-prefix: Definition —
 \begin{bookbox}{Definition}{Verification, validation, and assurance}
 \label{definition-verification-validation}
-\textbf{Verification} establishes whether an artifact satisfies specified requirements or obligations. \textbf{Validation} establishes whether it is fit for its intended use in its intended environment.
+\textbf{Verification} establishes whether an artifact satisfies specified requirements. \textbf{Validation} establishes whether it is fit for its intended use in its intended environment.
 
 \textbf{Evidence} supplies grounds for assessing a claim. \textbf{Assurance} is justified confidence in specified claims. \textbf{Acceptance} is a judgment that the available evidence and residual uncertainty justify proceeding with a product or change.
 \end{bookbox}
 
-Verification and validation can examine intermediate artifacts as well as completed products. Engineers can verify that a design preserves an interface obligation, or validate a proposed requirement by investigating whether it addresses the user's need. The distinction concerns the question asked, rather than the technique used. A prototype, review, analysis, or operational observation can contribute to either objective~\citep{nasa2016systems}. \autoref{engineering-vv} contrasts the two questions across three kinds of product.
+Verification and validation can examine intermediate artifacts as well as completed products. Engineers can verify that a design preserves an interface requirement, or validate a proposed requirement by investigating whether it addresses the user's need. The distinction concerns the question asked, rather than the technique used. A prototype, review, analysis, or operational observation can contribute to either objective~\citep{nasa2016systems}. \autoref{engineering-vv} contrasts the two questions across three kinds of product.
 
 \begin{table}[htbp]
 \centering
@@ -21,7 +21,7 @@ Verification and validation can examine intermediate artifacts as well as comple
 \toprule
 Product & Verification failure & Validation failure despite conformance \\
 \midrule
-Bridge & A member fails its specified load-bearing obligation. & The specified capacity is inadequate for intended traffic. \\
+Bridge & A member fails its specified load-bearing requirement. & The specified capacity is inadequate for intended traffic. \\
 Medical device & The delivered dose falls outside its specified tolerance. & The specified dosing regimen is unsuitable for the intended patient population. \\
 Software service & Response time exceeds its specified bound. & The specified response time is too slow for the workflow. \\
 \bottomrule
@@ -69,4 +69,4 @@ Acceptance is an engineering decision informed by evidence and the consequences 
 % Evidence: lecture-validation-09 | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Fall 2026 - ECE30861 - Davis (1_30) (2).txt | lines: 145–225 | kind: author recollection, adapted and approved
 At IBM, as a release approached, my manager would assemble the engineers and ask, “Can we ship this?” Each of us had to state whether we were comfortable putting our name to the product and explain why. “No” was an acceptable answer, but it needed a reason. Customers had scheduled downtime and arranged their staffing around the release, so postponement had costs. We sometimes accepted known, low-severity defects after judging that they would not substantially impair the customer’s use of the product. As part of the test team, I once recommended delaying a release because we had recently observed a serious defect that we could not reproduce. That combination of severity and uncertainty persuaded us to postpone the release. We had to explain which defects mattered enough to stop delivery and what evidence supported that judgment.
 
-Maintaining that judgment as the product changes requires knowing which obligations, decisions, and evidence depend on one another.
+Maintaining that judgment as the product changes requires knowing which requirements, decisions, and evidence depend on one another.

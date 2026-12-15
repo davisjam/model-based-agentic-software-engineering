@@ -14,8 +14,8 @@
     "universe": {
       "section_ids": 216,
       "concepts": 71,
-      "labels": 93,
-      "refs": 94,
+      "labels": 94,
+      "refs": 95,
       "chapters": 95,
       "parts": 10,
       "points": 480,
@@ -169,7 +169,7 @@
       "dependents": [
         {
           "view": "outcomes",
-          "element": "governance-conversion::distinguish-obligations-known-up-front-from-those-th",
+          "element": "governance-conversion::distinguish-requirements-known-up-front-from-those-t",
           "role": "primary-unit"
         }
       ]
@@ -179,7 +179,7 @@
       "dependents": [
         {
           "view": "outcomes",
-          "element": "inside-docables-software-factory::explain-the-accessibility-obligations-and-produc",
+          "element": "inside-docables-software-factory::explain-the-accessibility-requirements-and-produ",
           "role": "primary-unit"
         },
         {
@@ -479,7 +479,7 @@
         },
         {
           "view": "outcomes",
-          "element": "governance-conversion::distinguish-obligations-known-up-front-from-those-th",
+          "element": "governance-conversion::distinguish-requirements-known-up-front-from-those-t",
           "role": "secondary-unit"
         }
       ]

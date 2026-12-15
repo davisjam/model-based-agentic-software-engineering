@@ -1464,6 +1464,18 @@
       "kind": "comparison-table",
       "location": "part6",
       "rationale": "Identifies how the same engineering activities apply to product and factory; the table supplies concrete examples."
+    },
+    "requirements::Dimensions of engineering requirements": {
+      "tier": "C",
+      "kind": "reference-table",
+      "location": "part1",
+      "rationale": "Compact reference for the largely independent dimensions of requirements; surrounding prose develops their implications."
+    },
+    "mage-by-example::Four categories of requirements": {
+      "tier": "C",
+      "kind": "reference-table",
+      "location": "part2",
+      "rationale": "Names the four categories that organize the worked DocAble example."
     }
   },
   "historical_tiers": {

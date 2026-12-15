@@ -5,8 +5,8 @@ edge/.style={-{Stealth[length=2mm]},line width=.6pt},optional/.style={edge,dashe
 every node/.style={text=black,execute at begin node={\hyphenpenalty=10000\exhyphenpenalty=10000}}]
 \node[box,text width=4.5cm,minimum height=2.2cm] (change) at (-3,0) {\textbf{CHANGE MODEL}\\ ticket / issue\\ observation · intent};
 \node[box,text width=4.5cm,minimum height=2.2cm] (knowledge) at (3,0) {\textbf{SYSTEM KNOWLEDGE}\\ architecture · behavior · ownership\\ contracts · dependencies};
-\node[box,text width=6cm] (p0) at (0,-3.25) {\textbf{DIAGNOSIS \& CONTEXT LOCALIZATION}\\ root cause · responsible concepts\\ relevant models · obligations};
-\node[box,text width=6cm] (p1) at (0,-5.625) {\textbf{REALIZATION SPACE}\\ choices left open by governing obligations};
+\node[box,text width=6cm] (p0) at (0,-3.25) {\textbf{DIAGNOSIS \& CONTEXT LOCALIZATION}\\ root cause · responsible concepts\\ relevant models · requirements};
+\node[box,text width=6cm] (p1) at (0,-5.625) {\textbf{REALIZATION SPACE}\\ choices left open by governing requirements};
 \draw[edge] (p0) -- (p1);
 \node[box,text width=6cm] (p2) at (0,-7.5) {realization};
 \draw[edge] (p1) -- (p2);

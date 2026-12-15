@@ -152,7 +152,7 @@
       "closing": {
         "kind": "synthesis"
       },
-      "note": "The introductory DocAble case establishes the accessibility obligations, development arrangement, and contextual judgments needed to understand the running example. The obligations table accompanies the accessibility requirements, and the user-facing glimpse supports the contextual examples. The last paragraph concludes what those examples require; §1.4 supplies its own transition through the code-inspection experiment.",
+      "note": "The introductory DocAble case establishes the accessibility requirements, development arrangement, and contextual judgments needed to understand the running example. The requirements table accompanies the accessibility requirements, and the user-facing glimpse supports the contextual examples. The last paragraph concludes what those examples require; §1.4 supplies its own transition through the code-inspection experiment.",
       "opening_anchor": "The engineering methodology described in this book emerged from six months of",
       "closing_anchor": "the author’s content, and record what it changed and what remains uncertain.",
       "delivers": {
@@ -160,7 +160,7 @@
         "artifacts": [
           {
             "type": "worked-example",
-            "name": "the introductory DocAble case: accessibility obligations and the user-facing result",
+            "name": "the introductory DocAble case: accessibility requirements and the user-facing result",
             "anchor": "docable-glimpse"
           }
         ],
@@ -186,7 +186,7 @@
       "closing": {
         "kind": "transition"
       },
-      "note": "The code-inspection experiment leads into the classroom observation, the origin of trained capabilities, concrete scientific evidence of reasoning and internal representations, four engineering properties, and the engineer’s authority over an explicit environment. The model/harness/system distinction is preserved, with a redesigned machinery figure; the final argument distinguishes inspectable external representations from internal learned representations. The reasoning-horizon and enforcement discussions now name their corresponding problems at their conclusions; the product calculation supports Enforcement. The inexpensive-reasoning discussion places human fallibility alongside agentic capacity, and FlowCheck supplies a concrete example of an obligation lost across natural-language iterations.",
+      "note": "The code-inspection experiment leads into the classroom observation, the origin of trained capabilities, concrete scientific evidence of reasoning and internal representations, four engineering properties, and the engineer’s authority over an explicit environment. The model/harness/system distinction is preserved, with a redesigned machinery figure; the final argument distinguishes inspectable external representations from internal learned representations. The reasoning-horizon and enforcement discussions now name their corresponding problems at their conclusions; the product calculation supports Enforcement. The inexpensive-reasoning discussion places human fallibility alongside agentic capacity, and FlowCheck supplies a concrete example of a requirement lost across natural-language iterations.",
       "opening_anchor": "In developing DocAble, I deliberately inspected almost none of the code the",
       "closing_anchor": "how should engineering intent be enforced over autonomous work",
       "delivers": {
@@ -265,7 +265,7 @@
       "closing": {
         "kind": "synthesis"
       },
-      "note": "Opens with the cost of reconstructing project knowledge. The engineer selects the subject, scope, and level of detail, distinguishes observed facts from obligations, and determines which implementation choices to leave open. The closing tests the model for adequacy and parsimony.",
+      "note": "Opens with the cost of reconstructing project knowledge. The engineer selects the subject, scope, and level of detail, distinguishes observed facts from requirements, and determines which implementation choices to leave open. The closing tests the model for adequacy and parsimony.",
       "opening_anchor": "The knowledge an agent needs about a particular system is distributed across",
       "closing_anchor": "question it settles, not by how much of the system it represents.",
       "delivers": {
@@ -464,7 +464,7 @@
       "closing": {
         "kind": "transition"
       },
-      "note": "From Engineering Models to Enforcement follows Chapter 2 with guidance versus enforcement, correspondence/conformance/acceptance, independent obligations and adequate evidence, then the DocAble correspondence-to-enforcement episode. The closing introduces the machinery that makes findings consequential.",
+      "note": "From Engineering Models to Enforcement follows Chapter 2 with guidance versus enforcement, correspondence/conformance/acceptance, independent requirements and adequate evidence, then the DocAble correspondence-to-enforcement episode. The closing introduces the machinery that makes findings consequential.",
       "opening_anchor": "Chapter 2 asked four questions about each model:",
       "closing_anchor": "We next examine the machinery that can provide those restrictions, observations, and decisions.",
       "delivers": {
@@ -504,7 +504,7 @@
         "kind": "transition"
       },
       "note": "Governance Mechanisms introduces constraints, sensors, and gates through the billing example, then develops construction and validation, mechanism selection, and preservation of engineering freedom. Tolerances, underconstraint/overconstraint, and the limits of mechanical enforcement complete the selection discussion. The closing asks where the selected mechanisms should act.",
-      "opening_anchor": "An obligation and its evidence do not yet specify how the engineering environment should act.",
+      "opening_anchor": "A requirement and its evidence do not yet specify how the engineering environment should act.",
       "closing_anchor": "A suitable check can still be ineffective if the necessary evidence is unavailable at the point where it runs.",
       "delivers": {
         "concepts": [
@@ -544,7 +544,7 @@
       "closing": {
         "kind": "transition"
       },
-      "note": "Where Obligations Can Be Enforced follows mechanism selection with intervention boundaries, the semantic gap and earliest decidable boundary, placement versus strength and feedback, then DocAble, Docker, and Spotify examples. The closing turns from individual mechanism design to obligations learned as engineering proceeds.",
+      "note": "Where Requirements Can Be Enforced follows mechanism selection with intervention boundaries, the semantic gap and earliest decidable boundary, placement versus strength and feedback, then DocAble, Docker, and Spotify examples. The closing turns from individual mechanism design to requirements learned as engineering proceeds.",
       "opening_anchor": "The preceding section distinguished what governance mechanisms do.",
       "closing_anchor": "New behavior, failures, and changes in requirements will expose decisions that the environment does not yet preserve.",
       "delivers": {
@@ -584,7 +584,7 @@
       "closing": {
         "kind": "transition"
       },
-      "note": "Growing the Governed Environment distinguishes structure encoded from known obligations from governance conversion as work exposes new obligations. Organizational learning, the five categories of missing engineering structure, and engineering capital explain why the environment accumulates machinery. Where Enforcement Stops now belongs to mechanism selection in Section 3.2. The closing introduces interactions and maintenance of accumulated controls.",
+      "note": "Growing the Governed Environment distinguishes structure encoded from known requirements from governance conversion as work exposes new requirements. Organizational learning, the five categories of missing engineering structure, and engineering capital explain why the environment accumulates machinery. Where Enforcement Stops now belongs to mechanism selection in Section 3.2. The closing introduces interactions and maintenance of accumulated controls.",
       "opening_anchor": "Some rules we know before we start. An API must require authentication.",
       "closing_anchor": "The next section examines how to model and maintain the controls themselves.",
       "delivers": {
@@ -621,7 +621,7 @@
       "closing": {
         "kind": "transition"
       },
-      "note": "When Controls Become a System models the accumulated governance machinery through its catalogue, interaction graph, and coverage view. The DocAble hook-ordering example establishes that controls have resource and interaction obligations of their own. The closing applies the Modeling Principle to the GEE and leads to Chapter 4’s joint evolution of product and environment.",
+      "note": "When Controls Become a System models the accumulated governance machinery through its catalogue, interaction graph, and coverage view. The DocAble hook-ordering example establishes that controls have resource and interaction requirements of their own. The closing applies the Modeling Principle to the GEE and leads to Chapter 4’s joint evolution of product and environment.",
       "opening_anchor": "As governance mechanisms accumulate, they become control machinery:",
       "closing_anchor": "Chapter 4 examines how engineers develop and revise these models and controls together while building a changing product.",
       "delivers": {
@@ -699,7 +699,7 @@
       "closing": {
         "kind": "transition"
       },
-      "note": "The author separated product/factory evaluation from construction and operation. The section retains the human-reference corpus and qualifications, runtime/inference measures, limited general-purpose-agent comparison, startup/marginal/carrying-cost distinction, stale-model incident, maintenance obligations, and single-case limitations. Its ending motivates comparison with other organizational arrangements. The subsequent flow pass states the evaluation criterion directly in its opening and leaves the subsections to introduce their own questions.",
+      "note": "The author separated product/factory evaluation from construction and operation. The section retains the human-reference corpus and qualifications, runtime/inference measures, limited general-purpose-agent comparison, startup/marginal/carrying-cost distinction, stale-model incident, maintenance requirements, and single-case limitations. Its ending motivates comparison with other organizational arrangements. The subsequent flow pass states the evaluation criterion directly in its opening and leaves the subsections to introduce their own questions.",
       "opening_anchor": "The engineering machinery described in the preceding section made substantial delegation possible.",
       "closing_anchor": "capacity in other software organizations, what changes in the surrounding production system?",
       "delivers": {
@@ -737,7 +737,7 @@
         "artifacts": [
           {
             "type": "worked-example",
-            "name": "Six unequal public factory reconstructions: institutional obligations, inherited pipelines, shared knowledge, review capacity, harness evaluation, and integrated permissions",
+            "name": "Six unequal public factory reconstructions: institutional requirements, inherited pipelines, shared knowledge, review capacity, harness evaluation, and integrated permissions",
             "anchor": null
           }
         ],

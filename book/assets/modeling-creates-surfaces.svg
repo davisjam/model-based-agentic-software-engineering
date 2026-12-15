@@ -3,7 +3,7 @@
      REVISION per v8 editor guidance (2.8-8): show BOTH paths, rhyming with the front-matter grammar
      figure. A DIRECT path — territory/action acted on directly, a local observable obligation — and a
      MODEL-MEDIATED path — territory -> abstraction -> model -> explicit property, a richer semantic
-     obligation. The two land SIDE BY SIDE on one ALIGNMENT (constraint / sensor / gate), which
+     requirement. The two land SIDE BY SIDE on one ALIGNMENT (constraint / sensor / gate), which
      leads to CONSEQUENCE. Model-mediated is NOT the only path. Grammar: gray #57534e = territory/action;
      blue #2f5169 = the model chain and its explicit property; rust #9a3f12 = Alignment; green #155c38 =
      consequence. Hand-authored (a fork-and-join, two inputs onto one mechanism). -->
@@ -12,8 +12,8 @@
      font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
   <title id="mcTitle">Modeling makes properties available to Alignment — but is not the only path</title>
   <desc id="mcDesc">Two paths join at one Alignment. The direct path: a territory or action is acted on
-    directly, a local observable obligation. The model-mediated path: territory is reduced by abstraction to
-    a model, which makes an explicit property available, a richer semantic obligation. Both land side by
+    directly, a local observable requirement. The model-mediated path: territory is reduced by abstraction to
+    a model, which makes an explicit property available, a richer semantic requirement. Both land side by
     side on one Alignment — constraint, sensor, gate — which leads to consequence. Governance can
     act directly; models add reach but are not required.</desc>
 
@@ -43,7 +43,7 @@
   <!-- edge: territory-action -> alignment -->
   <path d="M270,316 L270,408" fill="none" stroke="#57534e" stroke-width="2.6" marker-end="url(#mc-kk)"/>
   <text x="196" y="360" text-anchor="start" font-size="14.4" font-weight="700" fill="#57534e">acted on directly</text>
-  <text x="196" y="377" text-anchor="start" font-size="14.4" font-style="italic" fill="#57534e">local observable obligation</text>
+  <text x="196" y="377" text-anchor="start" font-size="14.4" font-style="italic" fill="#57534e">local observable requirement</text>
 
   <!-- ===== RIGHT: MODEL-MEDIATED PATH ===== -->
   <text x="535" y="72" text-anchor="middle" font-size="14.4" font-weight="700" letter-spacing="1" fill="#2f5169">MODEL-MEDIATED PATH</text>
@@ -66,7 +66,7 @@
   <!-- edge: explicit-property -> alignment -->
   <path d="M450,308 L450,408" fill="none" stroke="#2f5169" stroke-width="2.6" marker-end="url(#mc-b)"/>
   <text x="524" y="360" text-anchor="end" font-size="14.4" font-weight="700" fill="#2f5169">available to</text>
-  <text x="524" y="377" text-anchor="end" font-size="14.4" font-style="italic" fill="#2f5169">richer semantic obligation</text>
+  <text x="524" y="377" text-anchor="end" font-size="14.4" font-style="italic" fill="#2f5169">richer semantic requirement</text>
 
   <!-- ===== THE JOIN: ALIGNMENT ===== -->
   <rect id="alignment" x="225" y="410" width="270" height="66" rx="10" fill="#faf1e6" stroke="#9a3f12" stroke-width="2.8"/>

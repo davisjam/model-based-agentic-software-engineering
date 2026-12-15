@@ -99,7 +99,7 @@
         "the engineered environment"
       ],
       "role_test": "Is the referent the project\u2019s deliberate arrangement of representations, tools, processes, permissions, and checks, including how harness facilities are configured and used and structures outside the harness? This is the engineered-environment concept registered in book/index-terms.md; the factory vocabulary retains engineering-environment as its local node ID.",
-      "negative_rule": "Distinguish facilities from their engineering use: a harness provides hooks; the engineered environment includes the checks installed through them, plus structures outside the harness. Do not equate the general environment with its governed form, which enforces selected obligations. The factory is the production system; the environment describes the conditions arranged for the work.",
+      "negative_rule": "Distinguish facilities from their engineering use: a harness provides hooks; the engineered environment includes the checks installed through them, plus structures outside the harness. Do not equate the general environment with its governed form, which enforces selected requirements. The factory is the production system; the environment describes the conditions arranged for the work.",
       "exemplars": [
         "the existing engineering environment shaped how the work could be realized",
         "the same harness used with different project checks and permissions"

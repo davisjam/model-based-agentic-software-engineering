@@ -149,7 +149,7 @@ Supporting resources include build and handoff templates (`templates/`) for case
 
 ### Governing Principle
 
-Establish the healthy state first, then classify deviations from it. Route each symptom to a lifecycle and run the corresponding procedure. When diagnosis reveals that a model, mechanism, or obligation should change, return that engineering decision to self-governance. Automate deterministic steps; prepare irreducible judgments for escalation.
+Establish the healthy state first, then classify deviations from it. Route each symptom to a lifecycle and run the corresponding procedure. When diagnosis reveals that a model, mechanism, or requirement should change, return that engineering decision to self-governance. Automate deterministic steps; prepare irreducible judgments for escalation.
 
 ### Layout
 

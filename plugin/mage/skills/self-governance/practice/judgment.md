@@ -84,11 +84,11 @@ validation campaign.
 
 ## Cost of formalization — authority versus lightweight guidance
 
-**Guidance aims; authority binds consequences.** A brief, convention, or example influences an agent
+**Guidance aims; enforcement binds consequences.** A brief, convention, or example influences an agent
 but can be misread or ignored. A type, permission, validator-backed gate, or constrained API acts
-outside that cooperation. Do not make authority the automatic destination of every piece of guidance.
+outside that cooperation. Do not make enforcement the automatic destination of every piece of guidance.
 
-Make an obligation authoritative when three things hold at once: the obligation is **stable**, the
+Make a requirement enforceable when three things hold at once: the requirement is **stable**, the
 mechanism can **evaluate it at the right semantic boundary**, and the **cost of violation** justifies
 the restriction. Keep it lightweight where judgment is still unsettled, or where mechanization would
 cost more than the failure it prevents. A phrase like *must never happen* is a signal, not proof that a

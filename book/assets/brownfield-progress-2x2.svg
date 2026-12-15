@@ -3,7 +3,7 @@
      figure in Appendix D. It replaces the old "ungoverned drains to governed" gauge, which reinstated
      the false Modeling->Alignment dependency (treating "unmodelled" as "ungoverned"). The corrected
      picture keeps two INDEPENDENT axes:
-       COLUMNS — ENFORCEMENT REACH: how much of the important obligation surface is constrained, sensed,
+       COLUMNS — ENFORCEMENT REACH: how much of the important requirement surface is constrained, sensed,
                  validated, or gated at a boundary (thin -> strong).
        ROWS    — REPRESENTATION REACH: how much of the important system can be reasoned about through
                  trustworthy externalized structure (thin -> rich).
@@ -24,7 +24,7 @@
      font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
   <title id="bpTitle">Two independent axes of brownfield progress: representation reach crossed with enforcement reach</title>
   <desc id="bpDesc">A two-by-two matrix with two independent axes. The columns are enforcement reach —
-    how much of the obligation surface is constrained, sensed, validated, or gated at a boundary —
+    how much of the requirement surface is constrained, sensed, validated, or gated at a boundary —
     running thin on the left to strong on the right. The rows are representation reach — how much of the
     important system can be reasoned about through trustworthy externalized structure — running rich on
     the top to thin on the bottom. The four cells name a real state rather than a maturity score. Rich
@@ -45,9 +45,9 @@
   <!-- ===================== COLUMN AXIS — ENFORCEMENT REACH ===================== -->
   <text x="565" y="98" text-anchor="middle" font-size="18.8" font-weight="700" fill="#2f5169">ENFORCEMENT REACH</text>
   <text x="415" y="136" text-anchor="middle" font-size="20" font-weight="700" fill="#2f5169">thin</text>
-  <text x="415" y="158" text-anchor="middle" font-size="18.8" font-style="italic" fill="#57534e">few obligations enforced</text>
+  <text x="415" y="158" text-anchor="middle" font-size="18.8" font-style="italic" fill="#57534e">few requirements enforced</text>
   <text x="715" y="136" text-anchor="middle" font-size="20" font-weight="700" fill="#2f5169">strong</text>
-  <text x="715" y="158" text-anchor="middle" font-size="18.8" font-style="italic" fill="#57534e">obligations gated at a boundary</text>
+  <text x="715" y="158" text-anchor="middle" font-size="18.8" font-style="italic" fill="#57534e">requirements gated at a boundary</text>
 
   <!-- ===================== ROW AXIS — REPRESENTATION REACH ===================== -->
   <text x="34" y="400" text-anchor="middle" font-size="18.8" font-weight="700" fill="#1f7a4d" transform="rotate(-90 34 400)">REPRESENTATION REACH</text>

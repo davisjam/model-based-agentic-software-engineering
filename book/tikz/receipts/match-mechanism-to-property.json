@@ -1,10 +1,10 @@
 {
   "source": "book/assets/match-mechanism-to-property.svg",
   "claim": "\\emph{Two protections in DocAble's job-recovery protocol.} A durable compare-and-set prevents competing workers from acquiring the same claim for a protected effect. A bounded explicit-state checker examines recovery interleavings, including whether a stale release can clear a newer worker's claim. The runtime constraint directly restricts execution; the checker evaluates the modeled protocol. Tests provide separate evidence about the implementation.",
-  "topology": "Follow the author reference: protocol root, two parallel obligations, mechanism panels with storage/lock and state-graph icons, and lightly shaded runtime-constraint/model-analysis conclusions. Correct the left obligation to a protected-effect claim as required by the attached notes.",
+  "topology": "Follow the author reference: protocol root, two parallel requirements, mechanism panels with storage/lock and state-graph icons, and lightly shaded runtime-constraint/model-analysis conclusions. Correct the left requirement to a protected-effect claim as required by the attached notes.",
   "required_terms": [
     "DocAble: Job-Recovery Protocol",
-    "Two obligations and how DocAble addresses them",
+    "Two requirements and how DocAble addresses them",
     "Prevent duplicate claims",
     "Only one worker may acquire an effect claim.",
     "Preserve correct recovery",
@@ -23,7 +23,7 @@
     "(checks the protocol's behavior)"
   ],
   "bw_encoding": "White root, obligations, and mechanism panels; light-gray protection conclusions.",
-  "alt": "DocAble job-recovery protocol with two obligations and two protections. At left, only one worker may acquire an effect claim; atomic compare-and-set restricts acquisition to the required stored state. At right, a stale release must not clear a newer claim; an explicit-state checker explores bounded interleavings. The lower boxes distinguish runtime constraint from model analysis.",
+  "alt": "DocAble job-recovery protocol with two requirements and two protections. At left, only one worker may acquire an effect claim; atomic compare-and-set restricts acquisition to the required stored state. At right, a stale release must not clear a newer claim; an explicit-state checker explores bounded interleavings. The lower boxes distinguish runtime constraint from model analysis.",
   "historical_receipt": "book/editorial/figure-redraws-20261113/match-mechanism-before-recovery/match-mechanism-to-property.json",
   "questions": [],
   "qa": {

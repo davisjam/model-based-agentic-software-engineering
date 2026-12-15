@@ -1,11 +1,11 @@
 {
   "source": "book/assets/permitted-vs-acceptable.svg",
-  "claim": "*Obligations and permitted realizations.* The obligations jointly admit an acceptable region; the controls jointly permit another. Where permitted exceeds acceptable, unacceptable realizations slip through — underconstraint; where acceptable exceeds permitted, acceptable alternatives are excluded — overconstraint.",
+  "claim": "*Requirements and permitted realizations.* The requirements jointly admit an acceptable region; the controls jointly permit another. Where permitted exceeds acceptable, unacceptable realizations slip through — underconstraint; where acceptable exceeds permitted, acceptable alternatives are excluded — overconstraint.",
   "topology": "Two overlapping outlined sets A (acceptable) and P (permitted), with acceptable-only, common, and permitted-only regions.",
   "required_terms": [
     "SOFTWARE REALIZATION SPACE",
     "Acceptable",
-    "satisfies all obligations",
+    "satisfies all requirements",
     "Permitted",
     "controls allow it",
     "Overconstraint",

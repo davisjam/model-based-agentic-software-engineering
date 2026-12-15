@@ -1,7 +1,7 @@
 {
   "source": "book/assets/probability-in-the-software-factory.svg",
-  "claim": "*Probability in the software factory.* Engineers encode consequential intent; agents and machinery fulfill the encoded obligations. The two probability terms condition on representation R, omitted for legibility. The encoded property also defines the acceptable region for realizations, allowing independent evidence to inform admission or rejection.",
-  "topology": "Engineering intent → Encoded property → Fabricator → Realization. Separate brackets identify P(E) correct encoding and P(F|E) fulfillment of encoded obligations. Encoded property also points downward to supply tolerance; realization points downward for measurement. A candidate inside the acceptable subset leads to admitted change; a candidate outside leads to revise/reject. No measurement or acceptance arrow returns to the fabricator.",
+  "claim": "*Probability in the software factory.* Engineers encode consequential intent; agents and machinery fulfill the encoded requirements. The two probability terms condition on representation R, omitted for legibility. The encoded property also defines the acceptable region for realizations, allowing independent evidence to inform admission or rejection.",
+  "topology": "Engineering intent → Encoded property → Fabricator → Realization. Separate brackets identify P(E) correct encoding and P(F|E) fulfillment of encoded requirements. Encoded property also points downward to supply tolerance; realization points downward for measurement. A candidate inside the acceptable subset leads to admitted change; a candidate outside leads to revise/reject. No measurement or acceptance arrow returns to the fabricator.",
   "required_terms": [
     "SOFTWARE FACTORY",
     "PROCESS DESIGN:",
@@ -12,7 +12,7 @@
     "Fabricator",
     "Realization",
     "correct encoding",
-    "fulfill encoded obligations",
+    "fulfill encoded requirements",
     "Engineers authorize intent.",
     "Agents and machinery realize encoded intent.",
     "Supplies the tolerance",
@@ -30,7 +30,7 @@
   "bw_encoding": "Light gray identifies the encoded property and the acceptable subset it defines. The containing Possible realizations region and ordinary production/output nodes remain white. No broad outer factory enclosure or decorative header boxes.",
   "redesign": "Replace the agent-only realization annotation with Agents and machinery realize encoded intent. Preserve all geometry and typography.",
   "questions": [],
-  "alt": "Engineering intent is encoded as obligations. Adequate encoding and fulfillment are separate events. Encoded obligations define the region against which realizations are evaluated; independent evidence informs admission or rejection.",
+  "alt": "Engineering intent is encoded as requirements. Adequate encoding and fulfillment are separate events. Encoded requirements define the region against which realizations are evaluated; independent evidence informs admission or rejection.",
   "qa": {
     "date": "2026-11-24",
     "status": "passed",

@@ -4,7 +4,7 @@
 
 A service can know a dependency’s URL and still be unable to call it. DocAble’s deployment failure illustrates the problem: service addresses are wired without the corresponding invocation grants. Calls reach the cloud authorization boundary and fail before application code runs. Repairing one missing grant restores one call; deriving wiring and permissions from connected representations gives later changes a way to preserve their agreement.
 
-The originating obligations are that intended service calls remain available and that unauthorized calls remain prohibited. Generated wiring and grants must be judged against both: making a call succeed is insufficient if the repair grants unnecessary access.
+The originating requirements are that intended service calls remain available and that unauthorized calls remain prohibited. Generated wiring and grants must be judged against both: making a call succeed is insufficient if the repair grants unnecessary access.
 
 ## Conceptual Design
 
@@ -23,7 +23,7 @@ Shared service identities connect the architectural contract, deployment configu
 <!-- table: *Engineering models for deployment.* Shared service identities connect intended calls, deployed endpoints, and runtime principals. The derived grant plan specifies permissions; separate evidence checks correspondence and application. [short: Engineering models for deployment] -->
 | **Model** | **Engineering question** | **Representation** | **Relationships / consumers** |
 |---|---|---|---|
-| Service architecture | Which services may call which APIs? | Typed caller–callee edges, API identities, authentication obligations. | Shared service identities connect intended calls to deployment facts; parity checks compare declarations. |
+| Service architecture | Which services may call which APIs? | Typed caller–callee edges, API identities, authentication requirements. | Shared service identities connect intended calls to deployment facts; parity checks compare declarations. |
 | Deployment dependencies | Which deployed endpoints must be wired? | Environment-scoped service names, dependency relationships, URL configuration. | Deployment consumes the map; the planner resolves each logical callee to its deployed resource. |
 | Runtime identity | Under which principal does each caller execute? | Service-to-principal mapping for the selected environment. | Joins a logical caller to the identity used by cloud authorization. |
 | Grant plan | Which concrete permissions are required? | Derived principal–callee–role bindings, retaining logical callers. | Application consumes the plan; results and authorization probes provide different evidence about its effects. |
@@ -60,7 +60,7 @@ For each attempted binding, retain the callee, runtime principal, logical caller
 
 ### Construct the Path and Transfer Authority {.unnumbered}
 
-Construction begins with the deployed arrangement. The existing configuration identifies which resources supply URL wiring, service names, and runtime identities. Each intended call needs a stable identity and an authentication obligation. Similar names do not establish that a service address, runtime principal, and permission describe the same relationship.
+Construction begins with the deployed arrangement. The existing configuration identifies which resources supply URL wiring, service names, and runtime identities. Each intended call needs a stable identity and an authentication requirement. Similar names do not establish that a service address, runtime principal, and permission describe the same relationship.
 
 The typed model can initially serve as a verified mirror. Its projection is compared with the maintained deployment map, and discrepancies require reconciliation. DocAble’s parity check detects a missing dependency edge, but cannot decide which declaration is correct.
 
@@ -82,4 +82,4 @@ For an analogous deployment, choose evidence for the question actually being acc
 
 The arrangement generalizes to other permissions derived from architectural relationships, including network policies, database privileges, and message-broker access. Its applicability depends on stable identities connecting intended communication to deployed resources and runtime principals. The principal limitation is that a correct permission plan does not establish its installation or enforcement. Those require evidence at the corresponding operational boundary. If existing configuration is already authoritative and economical to maintain, a checked analytical view may be sufficient; migration to a new source of authority needs a benefit of its own.
 
-Generated configuration introduces another correspondence obligation: the artifact consumed must match the current model. DocAble’s Dockerfile generator has a blocking check that regenerates each file’s contents and compares them with the committed version. Its generated allowlists for document-format access illustrate the remaining risk: the C# checks consume the generated JSON, but the inspected arrangement has no equivalent regeneration-and-comparison gate for that file. A checker can therefore enforce a stale allowance correctly. For a generated artifact, connect its model, generator, freshness check, and actual consumer; checking that the consumer reads the file does not establish that the file is current.
+Generated configuration introduces another correspondence requirement: the artifact consumed must match the current model. DocAble’s Dockerfile generator has a blocking check that regenerates each file’s contents and compares them with the committed version. Its generated allowlists for document-format access illustrate the remaining risk: the C# checks consume the generated JSON, but the inspected arrangement has no equivalent regeneration-and-comparison gate for that file. A checker can therefore enforce a stale allowance correctly. For a generated artifact, connect its model, generator, freshness check, and actual consumer; checking that the consumer reads the file does not establish that the file is current.

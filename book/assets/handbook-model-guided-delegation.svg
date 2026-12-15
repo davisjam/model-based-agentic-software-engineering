@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1062" viewBox="0 0 440 354" role="img" aria-labelledby="title desc"><title id="title">Governed delegation with parallel dispatch and completion decisions</title><desc id="desc">The work order and component/constraint models feed bounded context selection. Lifecycle policy and reconciled phase state feed the dispatch decision: is the assignment authorized? A refused assignment does not execute without repair or a valid override. An authorized agent preserves durable work, which is both inspected at completion and evaluated by independent checks. Checks produce review evidence; the completion decision asks whether obligations are satisfied. Interrupted or unresolved work is inspected and reconciled before redispatch. Absence of state is not evidence of DONE.</desc><defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4.7" refY="2.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="black"/></marker></defs><rect width="440" height="354" fill="white"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1062" viewBox="0 0 440 354" role="img" aria-labelledby="title desc"><title id="title">Governed delegation with parallel dispatch and completion decisions</title><desc id="desc">The work order and component/constraint models feed bounded context selection. Lifecycle policy and reconciled phase state feed the dispatch decision: is the assignment authorized? A refused assignment does not execute without repair or a valid override. An authorized agent preserves durable work, which is both inspected at completion and evaluated by independent checks. Checks produce review evidence; the completion decision asks whether requirements are satisfied. Interrupted or unresolved work is inspected and reconciled before redispatch. Absence of state is not evidence of DONE.</desc><defs><marker id="arrow" markerWidth="5" markerHeight="5" refX="4.7" refY="2.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L5,2.5 L0,5 Z" fill="black"/></marker></defs><rect width="440" height="354" fill="white"/>
 <path d="M65,40 L65,55" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
 <path d="M160,20 L145,20 L145,72 L130,72" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
 <path d="M65,89 L65,105" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
@@ -12,11 +12,11 @@
 <text x="385" y="155" text-anchor="start" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">complete</text>
 <text x="385" y="167" text-anchor="start" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">or partial</text>
 <path d="M345,215 L345,226 L145,226 L145,195 L130,195" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
-<path d="M400,215 L400,238 L250,238 L250,253.07" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
+<path d="M400,215 L400,238 L250,238 L250,251.2" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
 <path d="M65,215 L65,250" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
 <text x="73" y="238" text-anchor="start" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">produce</text>
-<path d="M130,268 L162,268" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
-<path d="M282,268 L315,268" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
+<path d="M130,268 L152,268" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
+<path d="M292,268 L315,268" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
 <text x="298.5" y="261" text-anchor="middle" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">accept</text>
 <path d="M222,296 L222,315" fill="none" stroke="black" stroke-width="0.8" marker-end="url(#arrow)"/>
 <text x="228" y="309" text-anchor="start" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">unresolved</text>
@@ -56,9 +56,9 @@
 <rect x="0" y="250" width="130" height="36" rx="0" fill="white" stroke="black" stroke-width="0.8"/>
 <text x="65.0" y="265.4" text-anchor="middle" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">Review evidence</text>
 <text x="65.0" y="277.4" text-anchor="middle" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">checks + other findings</text>
-<polygon points="222,240.0 282.0,268 222,296.0 162.0,268" fill="white" stroke="black" stroke-width="1.6"/>
+<polygon points="222,240.0 292.0,268 222,296.0 152.0,268" fill="white" stroke="black" stroke-width="1.6"/>
 <text x="222" y="265.4" text-anchor="middle" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">Completion?</text>
-<text x="222" y="277.4" text-anchor="middle" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">obligations met?</text>
+<text x="222" y="277.4" text-anchor="middle" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">requirements met?</text>
 <rect x="315" y="250" width="120" height="36" rx="0" fill="white" stroke="black" stroke-width="0.8"/>
 <text x="375.0" y="265.4" text-anchor="middle" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">Accepted completion</text>
 <text x="375.0" y="277.4" text-anchor="middle" font-family="Source Sans 3,Arial,sans-serif" font-size="10" font-weight="normal" fill="black">phase state updated</text>

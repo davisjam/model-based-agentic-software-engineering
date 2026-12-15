@@ -5,7 +5,7 @@
   "required_terms": [
     "EXISTING CODEBASE",
     "Candidate locations:",
-    "primitive density \u00b7 repeated shapes",
+    "primitive density · repeated shapes",
     "component and boundary analysis",
     "Classify findings",
     "Candidates identify",
@@ -18,7 +18,7 @@
     "Implementation cleanup",
     "Refactor or clean up",
     "Update code that uses the model",
-    "Enforce selected obligations",
+    "Enforce selected requirements",
     "Improved models and controls",
     "next pass"
   ],
@@ -104,7 +104,7 @@
         "italic": false
       },
       {
-        "text": "primitive density \u00b7 repeated shapes",
+        "text": "primitive density · repeated shapes",
         "bold": false,
         "italic": false
       },
@@ -233,10 +233,10 @@
     "guidelines_sha256": "b550647e84038a0dec6c6143e732b0bf52b2c7dfa7a46ce352e8be48ecb4ba48",
     "status": "reviewed",
     "fill": "Only Latent concept and Stronger model substrate use light gray, identifying a model concept discovered and the substrate reinforced. All other nodes remain white. The unboxed key explains this role.",
-    "bold": "Stage/artifact labels use bold 9.5\u201310 pt; Weak signals is bold while its examples are regular 9 pt. Accept/exempt, Codemod, next pass, the enforcement examples, and the side annotation are italic. Typed vocabulary and Explicit relations are regular10pt descriptions. No post-render scaling.",
+    "bold": "Stage/artifact labels use bold 9.5–10 pt; Weak signals is bold while its examples are regular 9 pt. Accept/exempt, Codemod, next pass, the enforcement examples, and the side annotation are italic. Typed vocabulary and Explicit relations are regular10pt descriptions. No post-render scaling.",
     "routing": "Existing codebase flows through weak signals to Partition findings. Three branches lead to Legitimate shape then Accept/exempt; Latent concept then Name the model, Typed vocabulary/Explicit relations, Migrate consumers, Narrower enforcement, and Stronger model substrate; Mechanical debt then Codemod. A smooth next-pass return connects stronger substrate to existing codebase. It does not return to the weak-signal detector.",
     "shape": "Modestly rounded rectangles denote findings, steps, and artifacts; consistent gray fill identifies the discovered concept and reinforced model substrate.",
-    "visual_review": "Native and SVG proofs inspected at print size and2\u00d7. Three partition branches have equal container widths and aligned rows; the latent concept is central. Light gray encodes only recovered model concept and stronger substrate. The loop occupies the right perimeter without crossing nodes or the small key. Whole-word labels retain9\u201310pt size. No internal figure heading/caption or unused connector exists.",
+    "visual_review": "Native and SVG proofs inspected at print size and2×. Three partition branches have equal container widths and aligned rows; the latent concept is central. Light gray encodes only recovered model concept and stronger substrate. The loop occupies the right perimeter without crossing nodes or the small key. Whole-word labels retain9–10pt size. No internal figure heading/caption or unused connector exists.",
     "book_references": [],
     "routing_exceptions": "A curved perimeter return deliberately denotes iterative recovery without implying a second process branch.",
     "compaction_review": {
@@ -292,7 +292,7 @@
       "icons_and_symbols": "Three-way partition is explicit. Gray role is explained by a small unboxed key; no ornamental symbols added.",
       "links_and_groups": "Existing codebase flows through weak signals to Partition findings. Three branches lead to Legitimate shape then Accept/exempt; Latent concept then Name the model, Typed vocabulary/Explicit relations, Migrate consumers, Narrower enforcement, and Stronger model substrate; Mechanical debt then Codemod. A smooth next-pass return connects stronger substrate to existing codebase. It does not return to the weak-signal detector.",
       "annotation_placement": "Weak signals locate potential work sits beside the detection/partition step; next pass labels the perimeter return. Enforcement examples stay inside the enforcement node.",
-      "line_breaks": "Weak-signal examples and typed vocabulary/explicit relations use two lines; category and process headings remain on one line at9.5\u201310pt."
+      "line_breaks": "Weak-signal examples and typed vocabulary/explicit relations use two lines; category and process headings remain on one line at9.5–10pt."
     },
     "font_qa": {
       "rendered_prose_sizes_tex_pt": [
@@ -308,7 +308,7 @@
     "width_bp": 449.97198486328125,
     "height_bp": 350.0539855957031,
     "monochrome": true,
-    "review": "Native and SVG proofs inspected at print size and2\u00d7. Three partition branches have equal container widths and aligned rows; the latent concept is central. Light gray encodes only recovered model concept and stronger substrate. The loop occupies the right perimeter without crossing nodes or the small key. Whole-word labels retain9\u201310pt size. No internal figure heading/caption or unused connector exists.",
+    "review": "Native and SVG proofs inspected at print size and2×. Three partition branches have equal container widths and aligned rows; the latent concept is central. Light gray encodes only recovered model concept and stronger substrate. The loop occupies the right perimeter without crossing nodes or the small key. Whole-word labels retain9–10pt size. No internal figure heading/caption or unused connector exists.",
     "compaction_review": {
       "date": "2026-11-23",
       "reason": "Reduced authored vertical geometry 8%, retaining every label, font size, branch classification, tonal role, and next-pass return; minimum terminal approach retained.",
@@ -360,7 +360,7 @@
     "previous_review": "book/editorial/figure-redraws-20261113/discovering-models-migration-superseded/grayscale-review.json",
     "receipt": "book/tikz/receipts/discovering-models-migration.json",
     "reviewed": true,
-    "rationale": "Only Latent concept and Stronger model substrate use light gray, identifying a model concept discovered and the substrate reinforced. All other nodes remain white. The unboxed key explains this role. Stage/artifact labels use bold 9.5\u201310 pt; Weak signals is bold while its examples are regular 9 pt. Accept/exempt, Codemod, next pass, the enforcement examples, and the side annotation are italic. Typed vocabulary and Explicit relations are regular10pt descriptions. No post-render scaling.",
+    "rationale": "Only Latent concept and Stronger model substrate use light gray, identifying a model concept discovered and the substrate reinforced. All other nodes remain white. The unboxed key explains this role. Stage/artifact labels use bold 9.5–10 pt; Weak signals is bold while its examples are regular 9 pt. Accept/exempt, Codemod, next pass, the enforcement examples, and the side annotation are italic. Typed vocabulary and Explicit relations are regular10pt descriptions. No post-render scaling.",
     "compaction_review": {
       "date": "2026-11-23",
       "reason": "Reduced authored vertical geometry 8%, retaining every label, font size, branch classification, tonal role, and next-pass return; minimum terminal approach retained.",
@@ -381,7 +381,7 @@
         "required_terms": [
           "EXISTING CODEBASE",
           "Weak signals:",
-          "primitive density \u00b7 repeated shapes component / boundary view",
+          "primitive density · repeated shapes component / boundary view",
           "PARTITION FINDINGS",
           "Weak signals locate potential work.",
           "LEGITIMATE SHAPE",
@@ -403,19 +403,19 @@
         "bw_encoding": "Only Latent concept and Stronger model substrate use light gray, identifying a model concept discovered and the substrate reinforced. All other nodes remain white. The unboxed key explains this role.",
         "redesign": "Author-requested redraw moves the latent-concept branch to the center and connects the full recovery sequence to a curved next-pass loop returning to the existing codebase. Weak-signal findings are partitioned into legitimate shapes, latent concepts, and mechanical debt. A small unboxed key explains the two gray model-related nodes. Internal heading and caption are omitted.",
         "questions": [],
-        "alt": "Weak signals from an existing codebase\u2014primitive density, repeated shapes, component/boundary view\u2014locate potential work. Findings are partitioned into three paths: legitimate shape is accepted or exempted; mechanical debt is handled by codemod; latent concept leads to naming a model, defining typed vocabulary and explicit relations, migrating consumers, and narrower enforcement using types, lints, and a drift guard. A stronger model substrate then feeds the next pass over the existing codebase. Only latent concept and stronger model substrate are shaded."
+        "alt": "Weak signals from an existing codebase—primitive density, repeated shapes, component/boundary view—locate potential work. Findings are partitioned into three paths: legitimate shape is accepted or exempted; mechanical debt is handled by codemod; latent concept leads to naming a model, defining typed vocabulary and explicit relations, migrating consumers, and narrower enforcement using types, lints, and a drift guard. A stronger model substrate then feeds the next pass over the existing codebase. Only latent concept and stronger model substrate are shaded."
       }
     },
     {
       "date": "2026-11-24",
-      "reason": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from344.08bp to262bp with unchanged9\u201310pt labels.",
+      "reason": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from344.08bp to262bp with unchanged9–10pt labels.",
       "previous": {
         "claim": "Candidate locations in an existing codebase are classified as appropriate implementation, missing model, or implementation cleanup. A missing model is named and represented, the code that uses it is updated, and selected obligations are enforced. Improved models and controls inform the next pass.",
         "topology": "Candidate locations in an existing codebase are classified as appropriate implementation, missing model, or implementation cleanup. A missing model is named and represented, the code that uses it is updated, and selected obligations are enforced. Improved models and controls inform the next pass.",
         "required_terms": [
           "EXISTING CODEBASE",
           "Candidate locations:",
-          "primitive density \u00b7 repeated shapes",
+          "primitive density · repeated shapes",
           "component / boundary view",
           "Classify findings",
           "Candidates identify",
@@ -520,7 +520,7 @@
           },
           "previous_review": "book/editorial/figure-redraws-20261113/discovering-models-migration-superseded/layout-review.json",
           "contracts": {},
-          "visual_review": "Native and SVG proofs inspected at print size and2\u00d7. Three partition branches have equal container widths and aligned rows; the latent concept is central. Light gray encodes only recovered model concept and stronger substrate. The loop occupies the right perimeter without crossing nodes or the small key. Whole-word labels retain9\u201310pt size. No internal figure heading/caption or unused connector exists.",
+          "visual_review": "Native and SVG proofs inspected at print size and2×. Three partition branches have equal container widths and aligned rows; the latent concept is central. Light gray encodes only recovered model concept and stronger substrate. The loop occupies the right perimeter without crossing nodes or the small key. Whole-word labels retain9–10pt size. No internal figure heading/caption or unused connector exists.",
           "page_layout": {
             "after_dimensions_bp": [
               449.97198486328125,
@@ -548,7 +548,7 @@
           "candidate_sha256": "6ab5cdbc864f9ec1febf5339f9dd1af3460b19d187d950c09d8da79f0f4c0f0a",
           "decision": "refined",
           "reviewed_visually": true,
-          "reason": "Stage/artifact labels use bold 9.5\u201310 pt; Weak signals is bold while its examples are regular 9 pt. Accept/exempt, Codemod, next pass, the enforcement examples, and the side annotation are italic. Typed vocabulary and Explicit relations are regular10pt descriptions. No post-render scaling.",
+          "reason": "Stage/artifact labels use bold 9.5–10 pt; Weak signals is bold while its examples are regular 9 pt. Accept/exempt, Codemod, next pass, the enforcement examples, and the side annotation are italic. Typed vocabulary and Explicit relations are regular10pt descriptions. No post-render scaling.",
           "validation": {
             "date": "2026-11-23",
             "proof": "/tmp/mage-ch4-figure-compact-20261123/proof.pdf",
@@ -596,7 +596,7 @@
               "italic": false
             },
             {
-              "text": "primitive density \u00b7 repeated shapes component / boundary view",
+              "text": "primitive density · repeated shapes component / boundary view",
               "bold": false,
               "italic": false
             },
@@ -698,7 +698,7 @@
               "semantic_role": "recovery stage, artifact, or process annotation"
             },
             {
-              "candidate_text": "primitive density \u00b7 repeated shapes component / boundary view",
+              "candidate_text": "primitive density · repeated shapes component / boundary view",
               "candidate_style": "regular",
               "semantic_role": "recovery stage, artifact, or process annotation"
             },
@@ -805,7 +805,7 @@
         "required_terms": [
           "EXISTING CODEBASE",
           "Candidate locations:",
-          "primitive density \u00b7 repeated shapes",
+          "primitive density · repeated shapes",
           "component / boundary view",
           "Classify findings",
           "Candidates identify",
@@ -823,7 +823,7 @@
           "next pass"
         ],
         "alt": "Candidate locations lead to three classifications: appropriate implementation to accept or exempt; a missing model to construct through types and relationships, update in the code that uses it, and enforce; or implementation cleanup by codemod. Improved models and controls inform the next pass.",
-        "redesign": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from 344.08bp to 262bp with unchanged 9\u201310pt labels.",
+        "redesign": "Combine naming and representation into Construct the model / Types and relationships; combine code update and enforcement. Remove the redundant key while retaining all three classifications and the next-pass loop. Authored height falls from 344.08bp to 262bp with unchanged 9–10pt labels.",
         "qa": {
           "date": "2026-11-24",
           "proof": "book/_design/drafts/ch4-refinement-20261124/figures/discovering-models-migration.pdf",

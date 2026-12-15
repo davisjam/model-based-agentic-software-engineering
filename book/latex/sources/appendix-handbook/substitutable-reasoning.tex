@@ -14,7 +14,7 @@
 
 A system that relies on AI reasoning need not commit its architecture to a particular foundation model or reasoning strategy. Models differ in cost, latency, reliability, and capability, and these properties change as the technology advances. An engineering design that embeds one model, prompt, or orchestration strategy throughout the implementation makes alternatives expensive to evaluate. A better arrangement separates the reasoning that proposes work from the machinery that carries out and evaluates its effects.
 
-Substitution is acceptable only if the required output quality and preservation obligations survive the change. Fix those obligations and the evidence needed to judge them before comparing reasoning strategies; lower cost alone is not evidence that the replacement is suitable.
+Substitution is acceptable only if the required output quality and preservation requirements survive the change. Fix those requirements and the evidence needed to judge them before comparing reasoning strategies; lower cost alone is not evidence that the replacement is suitable.
 
 \section{Conceptual Design}\label{heading:conceptual-design}
 
@@ -35,7 +35,7 @@ Consider an image-description task in the illustrated design. At the narrower su
 
 \section{Engineering Models}\label{heading:engineering-models}
 
-\autoref{handbook-substitution-models} identifies five models and their consumers. Task, operation, and acceptance models define the obligations that must remain stable across substitutions. The workflow model describes how reasoning is organized; the capability and selection model determines which foundation models are eligible for a task. The relationships among these models define the substitution boundaries.
+\autoref{handbook-substitution-models} identifies five models and their consumers. Task, operation, and acceptance models define the requirements that must remain stable across substitutions. The workflow model describes how reasoning is organized; the capability and selection model determines which foundation models are eligible for a task. The relationships among these models define the substitution boundaries.
 
 {\footnotesize
 \begin{longtable}[]{@{}
@@ -43,7 +43,7 @@ Consider an image-description task in the illustrated design. At the narrower su
   >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
   >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}
   >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2500}}@{}}
-\caption[Engineering models for substitutable reasoning]{\emph{Engineering models for substitutable reasoning.} Task, operation, and acceptance models state the domain obligations while the reasoning workflow and selected foundation models may vary. Shared task and target identities connect these representations to their consumers.}\label{handbook-substitution-models}\tabularnewline
+\caption[Engineering models for substitutable reasoning]{\emph{Engineering models for substitutable reasoning.} Task, operation, and acceptance models state the domain requirements while the reasoning workflow and selected foundation models may vary. Shared task and target identities connect these representations to their consumers.}\label{handbook-substitution-models}\tabularnewline
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Model
@@ -70,11 +70,11 @@ Relationships / consumers
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-Task model & What judgment is required, and what makes its result acceptable? & Task identifiers, input/output shapes, semantic obligations, error consequences. & Joins the reasoning workflow to capability selection and task-specific evaluation. \\
+Task model & What judgment is required, and what makes its result acceptable? & Task identifiers, input/output shapes, semantic requirements, error consequences. & Joins the reasoning workflow to capability selection and task-specific evaluation. \\
 Capability and selection model & Which reasoning resources are eligible for a task? & Foundation-model capabilities, task requirements, input traits, measured performance, selection policy. & Task identity joins requirements to candidate foundation models; the selector derives a choice. \\
 Operation model & Which effects may the engine propose? & Typed operations, target references, arguments, preconditions, result meanings. & Targets refer to the domain artifact; the applier resolves and executes supported proposals. \\
 Reasoning workflow model & How is work decomposed, ordered, and assigned? & A pass graph with dependency edges and task assignments, or an agent\textquotesingle s revisable plan. & Execution machinery consumes the workflow; its steps request tasks and propose operations. \\
-Acceptance model & What evidence is required to accept the artifact? & Obligations, evaluation criteria, required evidence, blocking and review conditions. & Evaluators inspect the artifact; a gate or responsible reviewer consumes their findings. \\
+Acceptance model & What evidence is required to accept the artifact? & Requirements, evaluation criteria, required evidence, blocking and review conditions. & Evaluators inspect the artifact; a gate or responsible reviewer consumes their findings. \\
 \end{longtable}
 }
 
@@ -88,16 +88,16 @@ The vocabulary must support legitimate work without becoming an unrestricted pro
 % Evidence: BP-SUBSTITUTION-CONTRACTS | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/BP-SUBSTITUTION-CONTRACTS.md | kind: implementation-and-design
 The \textbf{task contract} defines a semantic judgment requested from a foundation model. DocAble identifies tasks such as image description, OCR transcription, reading-order inference, and heading adjudication, with declared output representations and capability requirements. Such definitions let a consumer request a task while a separate component handles model selection and invocation. They specify what the answer must mean, independently of which model supplies it.
 
-The contract must also express what makes an answer acceptable. For alternative text, the obligation is not simply to produce a nonempty string: the description must convey the image's relevant information without inventing content. For decorative classification, an incorrect judgment may suppress meaningful content entirely. Such asymmetries influence model selection, validation, and the appropriate response to uncertainty.
+The contract must also express what makes an answer acceptable. For alternative text, the requirement is not simply to produce a nonempty string: the description must convey the image's relevant information without inventing content. For decorative classification, an incorrect judgment may suppress meaningful content entirely. Such asymmetries influence model selection, validation, and the appropriate response to uncertainty.
 
 The \textbf{acceptance contract} specifies the evidence required to accept the result. Deterministic checks can identify missing accessibility properties or illegal document structures. Content-preservation checks can detect selected forms of unintended loss. Semantic evaluators or human reviewers assess properties that structural checks cannot decide, such as whether an alternative description accurately conveys an image. The contract must also identify which findings block acceptance and which require engineering judgment.
 
 \subsection*{Workflow, Selection, and Correspondence}
 
 % Evidence: BP-SUBSTITUTION-CONTRACTS | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/BP-SUBSTITUTION-CONTRACTS.md | kind: implementation-and-design
-The \textbf{reasoning workflow model} represents the process used to produce a result. DocAble organizes remediation as a graph of specialized passes. Some passes are algorithmic; others request structural judgments or descriptive content from foundation models. The graph represents dependencies among computations; execution machinery uses those dependencies to determine which work is ready as intermediate results are produced. A planning agent can instead maintain and revise a plan as it inspects the artifact. The workflow may change while task meanings and acceptance obligations remain fixed. A plan is guidance until an executor consumes it; an execution trace records the work actually performed.
+The \textbf{reasoning workflow model} represents the process used to produce a result. DocAble organizes remediation as a graph of specialized passes. Some passes are algorithmic; others request structural judgments or descriptive content from foundation models. The graph represents dependencies among computations; execution machinery uses those dependencies to determine which work is ready as intermediate results are produced. A planning agent can instead maintain and revise a plan as it inspects the artifact. The workflow may change while task meanings and acceptance requirements remain fixed. A plan is guidance until an executor consumes it; an execution trace records the work actually performed.
 
-Assign ownership to the obligations and to the observations used to evaluate them. The responsible engineer authorizes task meanings, permitted operations, and acceptance conditions; measured capability results describe behavior on an identified workload. A selection policy consumes those observations but does not turn them into universal quality guarantees. The choice of a foundation model or a generated repair plan is derived from other representations. That describes its origin, not its authority.
+Assign ownership to the requirements and to the observations used to evaluate them. The responsible engineer authorizes task meanings, permitted operations, and acceptance conditions; measured capability results describe behavior on an identified workload. A selection policy consumes those observations but does not turn them into universal quality guarantees. The choice of a foundation model or a generated repair plan is derived from other representations. That describes its origin, not its authority.
 
 Task identifiers join workflow steps to selection requirements and evaluators. Target identifiers join operation proposals to the current domain artifact. Keep these meanings aligned as schemas, models, and artifacts change: a task renamed without updating its evaluator, or a target resolved against stale structure, breaks correspondence even when the request remains well typed. Check that the executor follows required workflow dependencies and that the gate consumes the evidence the acceptance model requires.
 
@@ -107,7 +107,7 @@ The engine retains freedom to choose among admissible repairs, gather additional
 
 \subsection*{Connect the Models to Their Consumers}\label{heading:connect-the-models-to-their-consumers}
 
-Construction begins with a bounded semantic task: its inputs, output representation, obligations, and evidence of success. The task definition must distinguish errors with different consequences, such as omitting useful alternative text and inventing content that was not present.
+Construction begins with a bounded semantic task: its inputs, output representation, requirements, and evidence of success. The task definition must distinguish errors with different consequences, such as omitting useful alternative text and inventing content that was not present.
 
 The application interface then establishes which effects a reasoning implementation may request. Supported operations have stable targets, explicit preconditions, and results distinguishing application, refusal, and failure. Restricting mutation authority to this interface prevents an alternative reasoner from bypassing the intended controls.
 
@@ -137,7 +137,7 @@ DocAble's substitution pilot gives a general-purpose agent access to existing do
 
 \subsection*{Evaluate the Result}\label{heading:evaluate-the-result}
 
-A successful substitution must preserve the engineering obligations, not merely the interface.
+A successful substitution must preserve the engineering requirements, not merely the interface.
 
 % Evidence: E46 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E46.md | kind: illustration
 Consider alternative text for a scientific figure. A reasoning engine may propose a valid operation that inserts a description, and the document checker may confirm that the image now has alternative text. Yet the description may repeat the figure's title without conveying its contents. The operation is valid and resolves the structural finding, but the accessibility requirement remains unsatisfied.
@@ -157,6 +157,6 @@ For an end-to-end trial, introduce an unsupported operation, a stale target, a m
 
 Specialized reasoning workflows require construction and maintenance but can divide work into tasks that less expensive foundation models perform adequately. General-purpose agents may require less specialized orchestration while consuming more inference resources. The economic choice depends on the quality required, the frequency of the task, and the costs of maintaining the surrounding machinery. As foundation-model capabilities change, an engineer may find it worthwhile to replace a specialized workflow or retain it for predictable, high-volume work.
 
-The same architecture applies beyond document remediation. A planning agent can propose operations against a structured workflow; a classifier can produce typed decisions consumed by a controlled application; a diagnostic agent can recommend repairs whose effects are checked independently. In each case, the engineer determines which decisions may vary with the reasoning implementation and which obligations must remain stable.
+The same architecture applies beyond document remediation. A planning agent can propose operations against a structured workflow; a classifier can produce typed decisions consumed by a controlled application; a diagnostic agent can recommend repairs whose effects are checked independently. In each case, the engineer determines which decisions may vary with the reasoning implementation and which requirements must remain stable.
 
-The boundary need not be perfectly general. A small vocabulary supporting the operations a system actually requires is often more useful than a universal interface that restores unrestricted authority to the reasoner. New work may justify an extension, whose effects must be evaluated against the obligations already protected.
+The boundary need not be perfectly general. A small vocabulary supporting the operations a system actually requires is often more useful than a universal interface that restores unrestricted authority to the reasoner. New work may justify an extension, whose effects must be evaluated against the requirements already protected.

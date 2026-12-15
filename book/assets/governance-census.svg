@@ -13,13 +13,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560"
      role="group" aria-labelledby="gcTitle gcDesc"
      font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
-  <title id="gcTitle">The governance census: governed, under-governance, and governance debt are counts once obligations and mechanisms are enumerated</title>
-  <desc id="gcDesc">Two columns face each other. On the left, Obligations — what must be governed. On the
-    right, Mechanisms — the controls that meet them. A line joins each obligation to the mechanism that
-    covers it. Three quantities fall out of the match, shown as three large outputs. Governed: an obligation
-    met by a mechanism, in green. Under-governance: an obligation with no mechanism, a hole in governance, in
-    red. Governance debt: a mechanism with no obligation, an unjustified control, in muted grey. Once
-    obligations and mechanisms are enumerated, these three become counts rather than opinions — governance
+  <title id="gcTitle">The governance census: governed, under-governance, and governance debt are counts once requirements and mechanisms are enumerated</title>
+  <desc id="gcDesc">Two columns face each other. On the left, Requirements — what must be governed. On the
+    right, Mechanisms — the controls that meet them. A line joins each requirement to the mechanism that
+    covers it. Three quantities fall out of the match, shown as three large outputs. Governed: a requirement
+    met by a mechanism, in green. Under-governance: a requirement with no mechanism, a hole in governance, in
+    red. Governance debt: a mechanism with no requirement, an unjustified control, in muted grey. Once
+    requirements and mechanisms are enumerated, these three become counts rather than opinions — governance
     becomes an engineering artifact. The figure is a bipartite graph, the requirements-traceability analogue.</desc>
 
   <defs>
@@ -33,7 +33,7 @@
   <text x="500" y="70" text-anchor="middle" font-size="20" font-style="italic" fill="#57534e">Governance becomes an engineering artifact — governed, under-governed, and debt are counts, not opinions.</text>
 
   <!-- column headers (both in the rust governance family) -->
-  <text x="228" y="118" text-anchor="middle" font-size="20" font-weight="700" letter-spacing="1" fill="#9a3f12">OBLIGATIONS</text>
+  <text x="228" y="118" text-anchor="middle" font-size="20" font-weight="700" letter-spacing="1" fill="#9a3f12">REQUIREMENTS</text>
   <text x="228" y="140" text-anchor="middle" font-size="20" font-style="italic" fill="#57534e">what must be governed</text>
   <text x="772" y="118" text-anchor="middle" font-size="20" font-weight="700" letter-spacing="1" fill="#9a3f12">MECHANISMS</text>
   <text x="772" y="140" text-anchor="middle" font-size="20" font-style="italic" fill="#57534e">the controls that meet them</text>
@@ -51,14 +51,14 @@
 
   <!-- obligation chips (left, rust) -->
   <rect id="obligation-1" x="128" y="166" width="228" height="48" rx="8" fill="#faf1e6" stroke="#9a3f12" stroke-width="2.4"/>
-  <text x="242" y="196" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Obligation</text>
+  <text x="242" y="196" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Requirement</text>
   <rect id="obligation-2" x="128" y="222" width="228" height="48" rx="8" fill="#faf1e6" stroke="#9a3f12" stroke-width="2.4"/>
-  <text x="242" y="252" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Obligation</text>
+  <text x="242" y="252" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Requirement</text>
   <rect id="obligation-3" x="128" y="278" width="228" height="48" rx="8" fill="#faf1e6" stroke="#9a3f12" stroke-width="2.4"/>
-  <text x="242" y="308" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Obligation</text>
+  <text x="242" y="308" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Requirement</text>
   <!-- the under-governed obligation (no line to any mechanism) -->
   <rect x="128" y="334" width="228" height="48" rx="8" fill="#fbeaea" stroke="#b23b3b" stroke-width="2.6"/>
-  <text x="242" y="364" text-anchor="middle" font-size="20" font-weight="700" fill="#b23b3b">Uncovered obligation</text>
+  <text x="242" y="364" text-anchor="middle" font-size="20" font-weight="700" fill="#b23b3b">Uncovered requirement</text>
 
   <!-- mechanism chips (right, rust) -->
   <rect id="mechanism-1" x="644" y="166" width="228" height="48" rx="8" fill="#faf1e6" stroke="#9a3f12" stroke-width="2.4"/>
@@ -75,13 +75,13 @@
   <text x="500" y="424" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Three counts fall out of the match</text>
   <rect x="22.48"  y="438" width="323.04" height="76" rx="10" fill="#e3f0e7" stroke="#1f7a4d" stroke-width="3"/>
   <text x="184" y="474" text-anchor="middle" font-size="23" font-weight="700" fill="#1f7a4d">GOVERNED</text>
-  <text x="184" y="498" text-anchor="middle" font-size="20" fill="#57534e">obligation met by a mechanism</text>
+  <text x="184" y="498" text-anchor="middle" font-size="20" fill="#57534e">requirement met by a mechanism</text>
   <rect x="343.79" y="438" width="312.42" height="76" rx="10" fill="#fbeaea" stroke="#b23b3b" stroke-width="3"/>
   <text x="500" y="474" text-anchor="middle" font-size="23" font-weight="700" fill="#b23b3b">UNDER-GOVERNANCE</text>
-  <text x="500" y="498" text-anchor="middle" font-size="20" fill="#57534e">obligation with no mechanism</text>
+  <text x="500" y="498" text-anchor="middle" font-size="20" fill="#57534e">requirement with no mechanism</text>
   <rect x="659.79" y="438" width="312.42" height="76" rx="10" fill="#f3efe7" stroke="#57534e" stroke-width="3"/>
   <text x="816" y="474" text-anchor="middle" font-size="23" font-weight="700" fill="#57534e">GOVERNANCE DEBT</text>
-  <text x="816" y="498" text-anchor="middle" font-size="20" fill="#57534e">mechanism with no obligation</text>
+  <text x="816" y="498" text-anchor="middle" font-size="20" fill="#57534e">mechanism with no requirement</text>
 
   <text x="500" y="544" text-anchor="middle" font-size="20" font-style="italic" fill="#57534e">Governance as a bipartite graph — the requirements-traceability analogue.</text>
 </svg>

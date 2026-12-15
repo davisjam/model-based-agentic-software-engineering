@@ -3,8 +3,8 @@
   "_counts": {
     "chapters": 43,
     "sections": 217,
-    "explicit_ids": 135,
-    "derived_ids": 82,
+    "explicit_ids": 136,
+    "derived_ids": 81,
     "missing_topic_sentence": 8,
     "sections_drained": 140,
     "paragraph_points": 476
@@ -131,7 +131,7 @@
           "heading_text": "What Makes a Distinction Consequential?",
           "topic_sentence": "Whether a distinction matters depends on the requirements applicable to the engineering effort.",
           "id_source": "derived",
-          "block_index": 12,
+          "block_index": 18,
           "points": []
         }
       ],
@@ -145,7 +145,7 @@
           "section_id": "bounding-acceptable-realizations",
           "level": 3,
           "heading_text": "Bounding Acceptable Realizations",
-          "topic_sentence": "A specification should resolve the distinctions needed to discharge obligations while preserving useful choices [cite: alspaugh1992a7e].",
+          "topic_sentence": "A specification should resolve the distinctions needed to satisfy requirements while preserving useful choices [cite: alspaugh1992a7e].",
           "id_source": "derived",
           "block_index": 7,
           "points": []
@@ -220,7 +220,7 @@
             },
             {
               "slug": "mage-is-about-that-environment",
-              "text": "A governed engineering environment carries engineering decisions forward by making consequential knowledge available, enforcing selected obligations, and preserving evidence for control.",
+              "text": "A governed engineering environment carries engineering decisions forward by making consequential knowledge available, enforcing selected requirements, and preserving evidence for control.",
               "block_index": 10
             }
           ]
@@ -307,7 +307,7 @@
             },
             {
               "slug": "semantic-interpretation-and-evidence-serve-different-obligations",
-              "text": "Semantic interpretation helps propose changes; reliable document processing and suitable evidence are needed to establish whether the result satisfies the obligations.",
+              "text": "Semantic interpretation helps propose changes; reliable document processing and suitable evidence are needed to establish whether the result satisfies the requirements.",
               "block_index": 20
             }
           ]
@@ -360,7 +360,7 @@
             },
             {
               "slug": "natural-language-delegation-needs-durable-intent",
-              "text": "Natural-language requests can leave consequential choices implicit, and iterative changes can lose earlier obligations; FlowCheck provides a concrete scheduler example.",
+              "text": "Natural-language requests can leave consequential choices implicit, and iterative changes can lose earlier requirements; FlowCheck provides a concrete scheduler example.",
               "block_index": 28
             }
           ]
@@ -416,12 +416,12 @@
         },
         {
           "slug": "the-two-problems-representation-and-enforcement",
-          "text": "The Enforcement Problem asks how important obligations can bind autonomous work without relying on the agent remembering or self-certifying each time; Alignment addresses this problem alongside the Representation Problem already named at the reasoning horizon.",
+          "text": "The Enforcement Problem asks how important requirements can bind autonomous work without relying on the agent remembering or self-certifying each time; Alignment addresses this problem alongside the Representation Problem already named at the reasoning horizon.",
           "block_index": 5
         },
         {
           "slug": "modeling-and-alignment-complement-one-another",
-          "text": "Modeling makes consequential properties explicit and can reduce reconstruction or support assurance; Alignment connects selected obligations to mechanisms that restrict agents’ actions and determine whether work may be accepted. Modeling can improve the information supplied to an agent, while Alignment can improve feedback and prevent acceptance of violations within the enforcing mechanism’s scope.",
+          "text": "Modeling makes consequential properties explicit and can reduce reconstruction or support assurance; Alignment connects selected requirements to mechanisms that restrict agents’ actions and determine whether work may be accepted. Modeling can improve the information supplied to an agent, while Alignment can improve feedback and prevent acceptance of violations within the enforcing mechanism’s scope.",
           "block_index": 10
         },
         {
@@ -493,14 +493,14 @@
         {
           "section_id": "obligations-and-degrees-of-freedom",
           "level": 3,
-          "heading_text": "Obligations and Degrees of Freedom",
+          "heading_text": "Requirements and Degrees of Freedom",
           "topic_sentence": "The tolerances and degrees of freedom introduced in Chapter 1 guide the choice of representation.",
-          "id_source": "derived",
+          "id_source": "explicit",
           "block_index": 37,
           "points": [
             {
               "slug": "reduction-preserves-degrees-of-freedom",
-              "text": "Obligations rarely fix one implementation; a tolerance bounds permitted variation, a degree of freedom is a choice left open.",
+              "text": "Requirements rarely fix one implementation; a tolerance bounds permitted variation, a degree of freedom is a choice left open.",
               "block_index": 38
             },
             {
@@ -514,18 +514,18 @@
           "section_id": "scaffolding-the-implementer",
           "level": 3,
           "heading_text": "Scaffolding the Implementer",
-          "topic_sentence": "An engineering model may establish the obligations without providing enough guidance for a particular implementer to satisfy them.",
+          "topic_sentence": "An engineering model may establish the requirements without providing enough guidance for a particular implementer to satisfy them.",
           "id_source": "derived",
           "block_index": 42,
           "points": [
             {
               "slug": "capability-moves-the-specification-boundary-not-the-obligation",
-              "text": "The engineering problem sets the obligations regardless of the implementer; a more capable human or agent may need less scaffolding but still needs the relevant information in the model or from other evidence.",
+              "text": "The engineering problem sets the requirements regardless of the implementer; a more capable human or agent may need less scaffolding but still needs the relevant information in the model or from other evidence.",
               "block_index": 43
             },
             {
               "slug": "tacit-obligation-vs-genuinely-free",
-              "text": "A tacit obligation can look free; the \"not that\" test reveals a boundary that was never written down.",
+              "text": "A tacit requirement can look free; the \"not that\" test reveals a boundary that was never written down.",
               "block_index": 47
             },
             {
@@ -655,7 +655,7 @@
             },
             {
               "slug": "stronger-semantics-buy-capabilities-and-create-obligations",
-              "text": "Stronger semantics buy capabilities and create obligations; they are not inherently better.",
+              "text": "Stronger semantics buy capabilities and create requirements; they are not inherently better.",
               "block_index": 48
             },
             {
@@ -940,7 +940,7 @@
           "points": [
             {
               "slug": "the-decisive-fact-is-an-absent-edge-between-staged-and-durable",
-              "text": "The recovery obligation lives in the gap between local staging and durable publication: there is no direct FALLBACK_STAGED to DB_UPDATED edge, so the model excludes executions in which the record points at a not-yet-durable artifact.",
+              "text": "The recovery requirement lives in the gap between local staging and durable publication: there is no direct FALLBACK_STAGED to DB_UPDATED edge, so the model excludes executions in which the record points at a not-yet-durable artifact.",
               "block_index": 41
             },
             {
@@ -1378,19 +1378,19 @@
         {
           "section_id": "independent-obligations-and-evidence",
           "level": 2,
-          "heading_text": "Independent Obligations and Evidence",
+          "heading_text": "Independent Requirements and Evidence",
           "topic_sentence": null,
           "id_source": "explicit",
           "block_index": 22,
           "points": [
             {
               "slug": "enforcement-needs-an-independent-obligation-and-a-legible-boundary",
-              "text": "Enforcement needs an obligation independent of the work being judged, and a boundary at which that obligation is legible.",
+              "text": "Enforcement needs a requirement independent of the work being judged, and a boundary at which that requirement is legible.",
               "block_index": 23
             },
             {
               "slug": "an-obligation-may-live-in-a-model-or-directly-in-a-type-or-policy",
-              "text": "An obligation may live in a model, or directly in a type, permission, schema, test, or policy; Alignment does not require a particular representation.",
+              "text": "A requirement may live in a model, or directly in a type, permission, schema, test, or policy; Alignment does not require a particular representation.",
               "block_index": 24
             },
             {
@@ -1400,12 +1400,12 @@
             },
             {
               "slug": "the-distinction-is-description-versus-independent-obligation",
-              "text": "An independently established obligation can govern a model derived from implementation; derivation alone neither establishes nor removes that authority.",
+              "text": "An independently established requirement can govern a model derived from implementation; derivation alone neither establishes nor removes that authority.",
               "block_index": 30
             },
             {
               "slug": "tolerance-independence-comes-from-intent-not-realization",
-              "text": "Where an obligation permits variation, the acceptable region must come from governing intent, not from the realization being judged.",
+              "text": "Where a requirement permits variation, the acceptable region must come from governing intent, not from the realization being judged.",
               "block_index": 32
             }
           ]
@@ -1413,7 +1413,7 @@
         {
           "section_id": "independent-engineering-obligations",
           "level": 3,
-          "heading_text": "Independent Engineering Obligations",
+          "heading_text": "Independent Engineering Requirements",
           "topic_sentence": "Chapter 3 distinguished what a model expresses from the authority it carries.",
           "id_source": "explicit",
           "block_index": 33,
@@ -1434,7 +1434,7 @@
             },
             {
               "slug": "docable-requested-temporal-checking-for-an-obligation-its-models-already-carried",
-              "text": "Fix the required behavior before choosing an analysis; independence concerns the source of the obligation and the implementation judged against it.",
+              "text": "Fix the required behavior before choosing an analysis; independence concerns the source of the requirement and the implementation judged against it.",
               "block_index": 44
             }
           ]
@@ -1443,7 +1443,7 @@
           "section_id": "connecting-models-to-evidence",
           "level": 3,
           "heading_text": "Connecting Models to Evidence",
-          "topic_sentence": "Traceability helps us locate the evidence associated with an obligation.",
+          "topic_sentence": "Traceability helps us locate the evidence associated with a requirement.",
           "id_source": "explicit",
           "block_index": 47,
           "points": [
@@ -1454,7 +1454,7 @@
             },
             {
               "slug": "traceability-connects-intent-realization-evidence-without-enforcement",
-              "text": "Traceability can relate an obligation, its realization, and its evidence without any mechanism enforcing the obligation — a requirement can trace cleanly to a test whose failure is merely reported, and a permission boundary can enforce firmly without a rich traceability model.",
+              "text": "Traceability can relate a requirement, its realization, and its evidence without any mechanism enforcing the requirement — a requirement can trace cleanly to a test whose failure is merely reported, and a permission boundary can enforce firmly without a rich traceability model.",
               "block_index": 49
             },
             {
@@ -1479,7 +1479,7 @@
             },
             {
               "slug": "the-chapter-supplied-both-requirements-next-question-is-what-the-mechanism-does",
-              "text": "Independent obligations and adequate evidence prepare the reader to choose enforcement mechanisms.",
+              "text": "Independent requirements and adequate evidence prepare the reader to choose enforcement mechanisms.",
               "block_index": 64
             }
           ]
@@ -1531,7 +1531,7 @@
             },
             {
               "slug": "a-sensor-is-only-as-good-as-its-observability",
-              "text": "Evidence must preserve the distinctions needed to judge the obligation, such as caller identity, destination, and architectural component.",
+              "text": "Evidence must preserve the distinctions needed to judge the requirement, such as caller identity, destination, and architectural component.",
               "block_index": 27
             },
             {
@@ -1556,7 +1556,7 @@
             },
             {
               "slug": "the-alignment-principle-stated-whole",
-              "text": "The Alignment Principle, stated whole: make engineering obligations enforceable by encoding them into mechanisms — constrain, sense, evaluate, admit — that can enforce them; an agent can misunderstand or forget an obligation while its enforcing mechanisms continue to operate.",
+              "text": "The Alignment Principle, stated whole: make engineering requirements enforceable by encoding them into mechanisms — constrain, sense, evaluate, admit — that can enforce them; an agent can misunderstand or forget a requirement while its enforcing mechanisms continue to operate.",
               "block_index": 46
             }
           ]
@@ -1565,7 +1565,7 @@
           "section_id": "constructing-and-evaluating-governance-mechanisms",
           "level": 2,
           "heading_text": "Constructing and Validating Mechanisms",
-          "topic_sentence": "Knowing a mechanism’s function does not establish that it enforces the intended obligation.",
+          "topic_sentence": "Knowing a mechanism’s function does not establish that it enforces the intended requirement.",
           "id_source": "explicit",
           "block_index": 48,
           "points": []
@@ -1574,7 +1574,7 @@
           "section_id": "alignment-by-construction",
           "level": 3,
           "heading_text": "Alignment by Construction",
-          "topic_sentence": "One way to preserve an engineering obligation is to restrict how an implementation can be constructed or changed.",
+          "topic_sentence": "One way to preserve an engineering requirement is to restrict how an implementation can be constructed or changed.",
           "id_source": "explicit",
           "block_index": 50,
           "points": [
@@ -1585,7 +1585,7 @@
             },
             {
               "slug": "selected-structure-can-be-generated-from-a-model",
-              "text": "A generator can embody selected obligations in implementation structure; this requires a valid model, a property-preserving transformation, and protection against bypass.",
+              "text": "A generator can embody selected requirements in implementation structure; this requires a valid model, a property-preserving transformation, and protection against bypass.",
               "block_index": 55
             }
           ]
@@ -1600,12 +1600,12 @@
           "points": [
             {
               "slug": "human-process-instantiates-the-same-roles-logging-senses-reviewer-validates-approver-gates",
-              "text": "Humans or agents may review an obligation, construct a bespoke check, or build reusable machinery that evaluates obligations expressed in a model.",
+              "text": "Humans or agents may review a requirement, construct a bespoke check, or build reusable machinery that evaluates requirements expressed in a model.",
               "block_index": 61
             },
             {
               "slug": "agents-can-construct-checking-and-enforcement-machinery",
-              "text": "Agents can construct checkers or controls for explicit obligations; generating a checker does not establish the checked implementation's correctness.",
+              "text": "Agents can construct checkers or controls for explicit requirements; generating a checker does not establish the checked implementation's correctness.",
               "block_index": 69
             }
           ]
@@ -1647,7 +1647,7 @@
           "points": [
             {
               "slug": "a-modeled-obligation-does-not-imply-one-enforcement",
-              "text": "Generation, runtime constraints, tests, and model checking supply different kinds of restriction or evidence and can be combined for the obligation at hand.",
+              "text": "Generation, runtime constraints, tests, and model checking supply different kinds of restriction or evidence and can be combined for the requirement at hand.",
               "block_index": 115
             }
           ]
@@ -1696,7 +1696,7 @@
           "section_id": "deriving-verification-requirements",
           "level": 3,
           "heading_text": "Deriving Verification Requirements",
-          "topic_sentence": "In the recovery protocol, I chose different verification techniques for different obligations.",
+          "topic_sentence": "In the recovery protocol, I chose different verification techniques for different requirements.",
           "id_source": "explicit",
           "block_index": 132,
           "points": []
@@ -1705,7 +1705,7 @@
           "section_id": "establishing-that-a-required-operation-occurred",
           "level": 3,
           "heading_text": "Establishing That a Required Operation Occurred",
-          "topic_sentence": "We can sometimes protect an obligation more effectively by requiring an authorized operation than by trying to enumerate every forbidden alternative.",
+          "topic_sentence": "We can sometimes protect a requirement more effectively by requiring an authorized operation than by trying to enumerate every forbidden alternative.",
           "id_source": "explicit",
           "block_index": 139,
           "points": [
@@ -1755,7 +1755,7 @@
           "points": [
             {
               "slug": "preserving-freedom-has-positive-value",
-              "text": "Controls can exclude alternatives that satisfy the stated obligations; cheap implementation makes more of those alternatives worth exploring.",
+              "text": "Controls can exclude alternatives that satisfy the stated requirements; cheap implementation makes more of those alternatives worth exploring.",
               "block_index": 158
             },
             {
@@ -1765,7 +1765,7 @@
             },
             {
               "slug": "realization-space-underconstraint-vs-overconstraint",
-              "text": "Obligations accept the region A, controls permit the region P; underconstraint is P minus A, overconstraint is A minus P.",
+              "text": "Requirements accept the region A, controls permit the region P; underconstraint is P minus A, overconstraint is A minus P.",
               "block_index": 162
             },
             {
@@ -1785,17 +1785,17 @@
           "points": [
             {
               "slug": "where-a-goal-lands-turns-on-three-questions-starting-with-explicit-in-usable-form",
-              "text": "Where a goal lands turns on three questions; the first is whether the obligation is explicit in a form the environment can use.",
+              "text": "Where a goal lands turns on three questions; the first is whether the requirement is explicit in a form the environment can use.",
               "block_index": 172
             },
             {
               "slug": "the-residual-is-an-obligation-nobody-made-explicit-enough-for-the-environment-to-use",
-              "text": "The residual is an obligation nobody made explicit enough for the environment to use.",
+              "text": "The residual is a requirement nobody made explicit enough for the environment to use.",
               "block_index": 175
             },
             {
               "slug": "an-explicit-obligation-may-still-resist-cheap-mechanical-evaluation",
-              "text": "An explicit obligation may still resist cheap mechanical evaluation — an honest boundary, not failed Alignment.",
+              "text": "An explicit requirement may still resist cheap mechanical evaluation — an honest boundary, not failed Alignment.",
               "block_index": 178
             },
             {
@@ -1805,17 +1805,17 @@
             },
             {
               "slug": "a-governed-obligation-carries-a-binding-consequence-appropriate-to-its-risk",
-              "text": "A governed obligation is enforced in a form appropriate to the engineering decision.",
+              "text": "A governed requirement is enforced in a form appropriate to the engineering decision.",
               "block_index": 182
             },
             {
               "slug": "stronger-alignment-is-not-narrower-tolerance",
-              "text": "Making a tolerance explicit does not mean tightening it; stronger Alignment means dependable enforcement of the obligation engineers chose, not a narrower acceptable set.",
+              "text": "Making a tolerance explicit does not mean tightening it; stronger Alignment means dependable enforcement of the requirement engineers chose, not a narrower acceptable set.",
               "block_index": 184
             },
             {
               "slug": "three-different-reasons-non-enforcement-is-sometimes-the-engineered-result",
-              "text": "An obligation can stop short of a gate for three different reasons; non-enforcement is sometimes the engineered result.",
+              "text": "A requirement can stop short of a gate for three different reasons; non-enforcement is sometimes the engineered result.",
               "block_index": 186
             }
           ]
@@ -1837,7 +1837,7 @@
           "points": [
             {
               "slug": "enforcement-can-act-at-several-boundaries-choose-where-the-obligation-is-visible",
-              "text": "An obligation can be enforced at several boundaries; choose where it is visible and a mechanism can enforce it.",
+              "text": "A requirement can be enforced at several boundaries; choose where it is visible and a mechanism can enforce it.",
               "block_index": 3
             },
             {
@@ -1852,7 +1852,7 @@
             },
             {
               "slug": "the-third-boundary-is-the-work-unit-a-meaningful-unit-of-many-actions",
-              "text": "The second enforcement boundary is the work unit, where whole-work obligations become legible.",
+              "text": "The second enforcement boundary is the work unit, where whole-work requirements become legible.",
               "block_index": 14
             },
             {
@@ -1872,7 +1872,7 @@
           "points": [
             {
               "slug": "an-obligation-can-be-perfectly-stated-and-unenforceable-at-the-boundary-you-check",
-              "text": "An obligation can be stated clearly and still be unenforceable at the boundary where you try to check it.",
+              "text": "A requirement can be stated clearly and still be unenforceable at the boundary where you try to check it.",
               "block_index": 25
             },
             {
@@ -1887,12 +1887,12 @@
             },
             {
               "slug": "place-enforcement-at-the-earliest-boundary-where-the-obligation-is-legible-and-decidable",
-              "text": "Place enforcement at the earliest boundary with sufficient evidence to evaluate the obligation and enforce the decision.",
+              "text": "Place enforcement at the earliest boundary with sufficient evidence to evaluate the requirement and enforce the decision.",
               "block_index": 39
             },
             {
               "slug": "the-part-two-rhyme-coarsest-representation-earliest-boundary",
-              "text": "The rhyme: Modeling chooses the reduction that answers the question without carrying unnecessary detail; Alignment chooses the earliest boundary where the obligation is legible.",
+              "text": "The rhyme: Modeling chooses the reduction that answers the question without carrying unnecessary detail; Alignment chooses the earliest boundary where the requirement is legible.",
               "block_index": 44
             }
           ]
@@ -1931,7 +1931,7 @@
           "section_id": "enforcement-boundaries-in-practice",
           "level": 2,
           "heading_text": "Enforcement Boundaries in Practice",
-          "topic_sentence": "The appropriate boundary depends on the obligation and the evidence needed to evaluate it.",
+          "topic_sentence": "The appropriate boundary depends on the requirement and the evidence needed to evaluate it.",
           "id_source": "explicit",
           "block_index": 63,
           "points": []
@@ -1946,14 +1946,14 @@
         {
           "section_id": "up-front-encode-what-you-already-know",
           "level": 2,
-          "heading_text": "Establishing Known Obligations",
-          "topic_sentence": "Some engineering obligations are known before implementation begins.",
+          "heading_text": "Establishing Known Requirements",
+          "topic_sentence": "Some engineering requirements are known before implementation begins.",
           "id_source": "explicit",
           "block_index": 12,
           "points": [
             {
               "slug": "up-front-encode-obligations-you-can-state-before-the-work-begins",
-              "text": "Establish mechanisms for known obligations when violations are costly or evaluation recurs.",
+              "text": "Establish mechanisms for known requirements when violations are costly or evaluation recurs.",
               "block_index": 14
             }
           ]
@@ -1973,12 +1973,12 @@
             },
             {
               "slug": "the-mechanism-that-discovers-need-not-carry-the-enforcement",
-              "text": "The mechanism that discovers an obligation need not be the one that ultimately enforces it; Chapter 5 follows that migration.",
+              "text": "The mechanism that discovers a requirement need not be the one that ultimately enforces it; Chapter 5 follows that migration.",
               "block_index": 24
             },
             {
               "slug": "the-conversion-lands-in-one-of-five-places",
-              "text": "A failure can expose missing representation, obligation, evidence, evaluation, or enforcement.",
+              "text": "A failure can expose missing representation, requirement, evidence, evaluation, or enforcement.",
               "block_index": 26
             },
             {
@@ -2042,7 +2042,7 @@
       "preamble_points": [
         {
           "slug": "a-governed-environment-grows-from-known-obligations-and-from-what-the-work-teaches",
-          "text": "A governed environment grows from known obligations and engineering experience; governance conversion preserves lessons from failures in reusable models, procedures, and controls.",
+          "text": "A governed environment grows from known requirements and engineering experience; governance conversion preserves lessons from failures in reusable models, procedures, and controls.",
           "block_index": 1
         }
       ]
@@ -2055,13 +2055,13 @@
           "section_id": "model-interactions-between-controls",
           "level": 2,
           "heading_text": "Modeling the Control Machinery",
-          "topic_sentence": "[ref:census-trio] illustrates three useful representations of the control machinery: a catalogue of the mechanisms, a graph of their interactions, and a view of their coverage of engineering obligations.",
+          "topic_sentence": "[ref:census-trio] illustrates three useful representations of the control machinery: a catalogue of the mechanisms, a graph of their interactions, and a view of their coverage of engineering requirements.",
           "id_source": "explicit",
           "block_index": 7,
           "points": [
             {
               "slug": "the-catalogue-gives-each-control-a-stable-identity",
-              "text": "Catalogue each control: a stable identity, the boundary it acts at, the resources it touches, the obligation it serves, and its governance role.",
+              "text": "Catalogue each control: a stable identity, the boundary it acts at, the resources it touches, the requirement it serves, and its governance role.",
               "block_index": 8
             },
             {
@@ -2101,7 +2101,7 @@
             },
             {
               "slug": "diagnose-the-conflict-kind-before-weakening-an-obligation",
-              "text": "Not every conflict between controls reflects a conflict between the obligations they enforce; incompatible obligations require revisiting requirements, while interfering mechanisms may be changed without weakening either obligation.",
+              "text": "Not every conflict between controls reflects a conflict between the requirements they enforce; incompatible requirements require revisiting requirements, while interfering mechanisms may be changed without weakening either requirement.",
               "block_index": 25
             }
           ]
@@ -2109,8 +2109,8 @@
         {
           "section_id": "coverage-of-engineering-obligations",
           "level": 3,
-          "heading_text": "Coverage of Engineering Obligations",
-          "topic_sentence": "To find an uncovered obligation, start from the obligations engineers expect the environment to govern.",
+          "heading_text": "Coverage of Engineering Requirements",
+          "topic_sentence": "To find an uncovered requirement, start from the requirements engineers expect the environment to govern.",
           "id_source": "explicit",
           "block_index": 28,
           "points": [
@@ -2121,12 +2121,12 @@
             },
             {
               "slug": "coverage-is-a-requirements-traceability-problem-gap-vs-orphan",
-              "text": "Coverage is a small requirements-traceability problem: an obligation with no adequate mechanism is a coverage gap; a mechanism with no obligation is an orphan.",
+              "text": "Coverage is a small requirements-traceability problem: a requirement with no adequate mechanism is a coverage gap; a mechanism with no requirement is an orphan.",
               "block_index": 31
             },
             {
               "slug": "gap-is-under-governance-orphan-is-governance-debt-neither-automatically-bad",
-              "text": "A coverage gap is an uncovered obligation; an orphan is a mechanism with no current purpose. Neither is automatically bad — an orphan is a finding to reconcile, not proof to delete.",
+              "text": "A coverage gap is an uncovered requirement; an orphan is a mechanism with no current purpose. Neither is automatically bad — an orphan is a finding to reconcile, not proof to delete.",
               "block_index": 32
             }
           ]
@@ -2141,7 +2141,7 @@
           "points": [
             {
               "slug": "governance-interaction-graph-candidate-conflict-condition",
-              "text": "DocAble adapts a classical read/write conflict test to identify potential access conflicts at a shared event; the governance model records resolutions and must also account for incompatible obligations.",
+              "text": "DocAble adapts a classical read/write conflict test to identify potential access conflicts at a shared event; the governance model records resolutions and must also account for incompatible requirements.",
               "block_index": 42
             },
             {
@@ -2161,7 +2161,7 @@
           "points": [
             {
               "slug": "conversion-is-reactive-coverage-is-proactive-a-healthy-environment-needs-both",
-              "text": "New obligations and system changes motivate adding, revising, or retiring controls.",
+              "text": "New requirements and system changes motivate adding, revising, or retiring controls.",
               "block_index": 52
             },
             {
@@ -2215,7 +2215,7 @@
           "section_id": "alignment-changes-the-system",
           "level": 2,
           "heading_text": "Active and Passive Alignment",
-          "topic_sentence": "In Chapter 4, we examined how models and governance mechanisms can protect engineering obligations during implementation.",
+          "topic_sentence": "In Chapter 4, we examined how models and governance mechanisms can protect engineering requirements during implementation.",
           "id_source": "explicit",
           "block_index": 6,
           "points": []
@@ -2302,7 +2302,7 @@
         {
           "section_id": "memory-did-not-stop-mattering",
           "level": 3,
-          "heading_text": "Memory as an Obligation for Subsequent Changes",
+          "heading_text": "Memory as a Requirement for Subsequent Changes",
           "topic_sentence": "I had prioritized memory because running out of it prevented DocAble from processing a document at all, whereas inefficient execution made processing slower or more expensive.",
           "id_source": "explicit",
           "block_index": 34,
@@ -2383,7 +2383,7 @@
         {
           "section_id": "models-get-falsified-the-obligation-survives",
           "level": 3,
-          "heading_text": "Revising Models without Abandoning Obligations",
+          "heading_text": "Revising Models without Abandoning Requirements",
           "topic_sentence": "The memory model also made predictions that I could test independently of the implementation’s apparent success.",
           "id_source": "explicit",
           "block_index": 83,
@@ -2392,7 +2392,7 @@
         {
           "section_id": "what-carries-forward",
           "level": 3,
-          "heading_text": "Preserving Performance Obligations",
+          "heading_text": "Preserving Performance Requirements",
           "topic_sentence": "As I developed these models, I had to decide which of their properties should constrain subsequent engineering.",
           "id_source": "explicit",
           "block_index": 89,
@@ -2675,7 +2675,7 @@
             },
             {
               "slug": "requirements-explain-the-size",
-              "text": "Production use required preservation, reviewable changes, standards-grounded evaluation, and dependable operation alongside semantic reasoning; these obligations shaped the product and its engineering environment.",
+              "text": "Production use required preservation, reviewable changes, standards-grounded evaluation, and dependable operation alongside semantic reasoning; these requirements shaped the product and its engineering environment.",
               "block_index": 21
             }
           ]
@@ -2704,7 +2704,7 @@
             },
             {
               "slug": "cost-was-only-one-reason-not-to-hand-the-document-to-the-model",
-              "text": "The initial semantic capability supported building a remediation system around the foundation model; preservation, reviewability, conformance, dependable operation, and practical cost remained engineering obligations.",
+              "text": "The initial semantic capability supported building a remediation system around the foundation model; preservation, reviewability, conformance, dependable operation, and practical cost remained engineering requirements.",
               "block_index": 28
             }
           ]
@@ -2814,7 +2814,7 @@
           "points": [
             {
               "slug": "source-code-stopped-being-an-adequate-interface",
-              "text": "Models of workflows, ownership, and resource bounds connect to consumers that supply context, derive configuration, and check obligations.",
+              "text": "Models of workflows, ownership, and resource bounds connect to consumers that supply context, derive configuration, and check requirements.",
               "block_index": 69
             }
           ]
@@ -3124,7 +3124,7 @@
           "points": [
             {
               "slug": "cloudflare-turns-standards-prose-into-statements-with-stable-identity",
-              "text": "Cloudflare represents institutional obligations as individually identified statements that can be tracked through revision and applied at several stages of engineering work.",
+              "text": "Cloudflare represents institutional requirements as individually identified statements that can be tracked through revision and applied at several stages of engineering work.",
               "block_index": 9
             },
             {
@@ -3317,7 +3317,7 @@
       "preamble_points": [
         {
           "slug": "one-system-one-engineer-one-problem-so-how-do-others-do-it",
-          "text": "The longitudinal DocAble case is compared with organizations possessing different teams, processes, institutional knowledge and obligations; the four factory questions organize the comparison.",
+          "text": "The longitudinal DocAble case is compared with organizations possessing different teams, processes, institutional knowledge and requirements; the four factory questions organize the comparison.",
           "block_index": 1
         },
         {
@@ -3363,7 +3363,7 @@
             },
             {
               "slug": "the-probabilities-belong-to-a-production-system",
-              "text": "The probabilities belong to a production system: the factory of Chapter 5, redrawn with each step of the realization path carrying the probability that it succeeds and the encoded obligations supplying the properties the result is evaluated against.",
+              "text": "The probabilities belong to a production system: the factory of Chapter 5, redrawn with each step of the realization path carrying the probability that it succeeds and the encoded requirements supplying the properties the result is evaluated against.",
               "block_index": 17
             }
           ]
@@ -3398,7 +3398,7 @@
           "points": [
             {
               "slug": "stronger-reasoners-can-recover-meaning",
-              "text": "A capable reasoner may satisfy an omitted obligation without making the encoding adequate; unavailable information still requires evidence or an engineering decision.",
+              "text": "A capable reasoner may satisfy an omitted requirement without making the encoding adequate; unavailable information still requires evidence or an engineering decision.",
               "block_index": 28
             },
             {
@@ -3418,12 +3418,12 @@
           "points": [
             {
               "slug": "capable-agents-can-raise-the-encoding-term-through-feedback",
-              "text": "Engineers and agents can collaboratively discover and express obligations, improving encoding as well as realization while retaining engineering authority.",
+              "text": "Engineers and agents can collaboratively discover and express requirements, improving encoding as well as realization while retaining engineering authority.",
               "block_index": 38
             },
             {
               "slug": "the-bound-does-not-argue-for-complete-specification",
-              "text": "Useful freedom lets agents choose satisfactory realizations while engineers specify consequential obligations; complete specification is not the objective.",
+              "text": "Useful freedom lets agents choose satisfactory realizations while engineers specify consequential requirements; complete specification is not the objective.",
               "block_index": 40
             }
           ]
@@ -3666,7 +3666,7 @@
           "points": [
             {
               "slug": "p2-representation-enabled-enforcement",
-              "text": "Representations can make selected obligations independently evaluable, while Alignment binds those evaluations to admission.",
+              "text": "Representations can make selected requirements independently evaluable, while Alignment binds those evaluations to admission.",
               "block_index": 27
             }
           ]
@@ -3686,7 +3686,7 @@
             },
             {
               "slug": "independent-assurance-has-covered-obligations-and-errors",
-              "text": "A sound mechanism excludes its covered failure class; practical assurance must also account for scope, false rejection, missed failures and wrong obligations.",
+              "text": "A sound mechanism excludes its covered failure class; practical assurance must also account for scope, false rejection, missed failures and wrong requirements.",
               "block_index": 36
             }
           ]
@@ -3695,13 +3695,13 @@
           "section_id": "the-determinization-frontier",
           "level": 3,
           "heading_text": "The Determinization Frontier",
-          "topic_sentence": "Modeling can change which obligations admit such mechanisms.",
+          "topic_sentence": "Modeling can change which requirements admit such mechanisms.",
           "id_source": "explicit",
           "block_index": 39,
           "points": [
             {
               "slug": "representation-can-turn-reconstruction-into-a-predicate",
-              "text": "A representation can expose the relation that a repeatable predicate needs, reducing per-instance semantic reconstruction for a covered obligation.",
+              "text": "A representation can expose the relation that a repeatable predicate needs, reducing per-instance semantic reconstruction for a covered requirement.",
               "block_index": 40
             },
             {
@@ -3759,7 +3759,7 @@
         {
           "section_id": "reuse-across-tasks-and-obligations",
           "level": 3,
-          "heading_text": "Reuse Across Tasks and Obligations",
+          "heading_text": "Reuse Across Tasks and Requirements",
           "topic_sentence": "Engineering capital can earn its return in two ways.",
           "id_source": "explicit",
           "block_index": 65,
@@ -3825,7 +3825,7 @@
             },
             {
               "slug": "capacity-environment-substitution-and-complementarity-remain-open",
-              "text": "Whether better environments substitute for raw reasoning capability or complement it is empirical and can vary across obligations and task families.",
+              "text": "Whether better environments substitute for raw reasoning capability or complement it is empirical and can vary across requirements and task families.",
               "block_index": 90
             }
           ]
@@ -3881,7 +3881,7 @@
         },
         {
           "slug": "governability-is-explicit-evidenced-evaluable",
-          "text": "Mechanizability concerns reliable mechanical evaluation; consequential obligations can instead require explicit evidence and expert judgment.",
+          "text": "Mechanizability concerns reliable mechanical evaluation; consequential requirements can instead require explicit evidence and expert judgment.",
           "block_index": 7
         },
         {
@@ -3943,7 +3943,7 @@
           "points": [
             {
               "slug": "natural-language-descriptions-are-models-so-compare-against-strong-baselines",
-              "text": "Compare structured representations with equivalent prose to isolate form; study elicitation separately to learn whether engineers encode better obligations.",
+              "text": "Compare structured representations with equivalent prose to isolate form; study elicitation separately to learn whether engineers encode better requirements.",
               "block_index": 22
             },
             {
@@ -4018,7 +4018,7 @@
             },
             {
               "slug": "human-review-compares-fixed-attention-and-misleading-evidence",
-              "text": "Compare review surfaces at equal time budgets with access to code, including false reassurance from incorrect obligations or stale evidence.",
+              "text": "Compare review surfaces at equal time budgets with access to code, including false reassurance from incorrect requirements or stale evidence.",
               "block_index": 54
             }
           ]
@@ -4053,7 +4053,7 @@
           "points": [
             {
               "slug": "optimal-investment-is-unknown-and-conditions-move",
-              "text": "The policy, costs and GEE transitions are uncalibrated; changes in foundation models, tasks and obligations can change which engineering investments pay.",
+              "text": "The policy, costs and GEE transitions are uncalibrated; changes in foundation models, tasks and requirements can change which engineering investments pay.",
               "block_index": 71
             }
           ]
@@ -4100,7 +4100,7 @@
             },
             {
               "slug": "agent-governance-research-is-another-antecedent",
-              "text": "Agent-governance research translates obligations into controls across design-time, runtime, and assurance layers, evaluates actions against path-dependent policies, and integrates enforcement into an agent's operating environment; MAGE's governance-conversion process adds how implementation reveals missing obligations.",
+              "text": "Agent-governance research translates requirements into controls across design-time, runtime, and assurance layers, evaluates actions against path-dependent policies, and integrates enforcement into an agent's operating environment; MAGE's governance-conversion process adds how implementation reveals missing requirements.",
               "block_index": 16
             },
             {
@@ -4155,7 +4155,7 @@
             },
             {
               "slug": "better-reasoners-move-effort-toward-choosing-distinctions-not-away-from-encoding-them",
-              "text": "Better reasoners leave more legitimate freedom unresolved; even perfect realization does not establish that the encoding captures the right obligations, so capability does not retire engineering responsibility.",
+              "text": "Better reasoners leave more legitimate freedom unresolved; even perfect realization does not establish that the encoding captures the right requirements, so capability does not retire engineering responsibility.",
               "block_index": 43
             },
             {
@@ -4180,12 +4180,12 @@
             },
             {
               "slug": "cheap-controls-let-engineering-tolerate-freedom-without-granting-it-authority",
-              "text": "If strong controls become cheap, engineers can tolerate more freedom in realization without granting that freedom equal authority over consequences; effort then moves toward choosing which obligations deserve enforcement, placing the controls, and judging the residual risk.",
+              "text": "If strong controls become cheap, engineers can tolerate more freedom in realization without granting that freedom equal authority over consequences; effort then moves toward choosing which requirements deserve enforcement, placing the controls, and judging the residual risk.",
               "block_index": 48
             },
             {
               "slug": "combinations-land-differently-for-different-properties-of-one-system",
-              "text": "Real environments combine the trajectories, often differently for different properties of the same system, so the unit of analysis is usually the engineering question or obligation rather than the development methodology.",
+              "text": "Real environments combine the trajectories, often differently for different properties of the same system, so the unit of analysis is usually the engineering question or requirement rather than the development methodology.",
               "block_index": 53
             },
             {
@@ -4357,7 +4357,7 @@
           "points": [
             {
               "slug": "failure-traits-named",
-              "text": "Transfer is limited by tacit or embodied knowledge, reflexive effects, context-dependent obligations, missing intervention boundaries or evidence, and poor economics of maintaining representations.",
+              "text": "Transfer is limited by tacit or embodied knowledge, reflexive effects, context-dependent requirements, missing intervention boundaries or evidence, and poor economics of maintaining representations.",
               "block_index": 31
             }
           ]
@@ -4439,7 +4439,7 @@
             },
             {
               "slug": "production-system-competence-shapes-authority",
-              "text": "Agentic production adds the production system to the competence authority requires: domain understanding that cannot evaluate the production system, and orchestration expertise that cannot judge the software's obligations, are each insufficient to accept the work.",
+              "text": "Agentic production adds the production system to the competence authority requires: domain understanding that cannot evaluate the production system, and orchestration expertise that cannot judge the software's requirements, are each insufficient to accept the work.",
               "block_index": 22
             }
           ]

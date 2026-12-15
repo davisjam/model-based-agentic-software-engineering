@@ -44355,3 +44355,195 @@ Reason: The intermediate-artifact examples and the range of evidence sources alr
 ```latex
 Verification and validation can examine intermediate artifacts as well as completed products. Engineers can verify that a design preserves an interface obligation, or validate a proposed requirement by investigating whether it addresses the user's need. The distinction concerns the question asked, rather than the technique used or the date on which evidence is collected. A prototype, review, analysis, or operational observation can contribute to either objective~\citep{nasa2016systems}. \autoref{engineering-vv} contrasts the two questions across three kinds of product.
 ```
+
+
+## 2026-12-15 — Unify requirements vocabulary
+
+Source revision: f7ad97e01. The author requested removal of engineering obligation as a separate formal term, preserving its distinctions through requirements. Original glossary and Requirements section retained below.
+
+### book/latex/sources/frontmatter/0.4-the-books-language.tex
+
+```latex
+% mage-auto-heading: engineering
+% mage-auto-heading: software-agents
+% mage-auto-heading: mage
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-title: Orientation and Reference -->
+
+% <!-- chapter-title: Glossary -->
+
+% <!-- noqa: book-section-cap — glossary; each group is an intentional scannable list of terms under one heading -->
+
+\chapter{Glossary}
+
+This glossary groups the book’s vocabulary under Engineering, Software Agents, and MAGE.
+
+\section{Engineering}\label{heading:engineering}
+
+\textbf{Engineering.} The discipline of exercising informed \emph{control} over consequential systems and accepting \emph{responsibility} for their outcomes. \emph{Control} means retaining sufficient command of a system to understand and direct it, evaluate the evidence for its consequential properties, recognize when its assumptions fail, and intervene when necessary. \emph{Responsibility} means remaining answerable for the consequential decisions made under one\textquotesingle s authority and for the resulting system. Engineering does not require personally performing every act of implementation, and work may be delegated to other humans or to machine intelligence. Engineering is defined by the control, evidence, expertise, and responsibility exercised, regardless of whether the work belongs to a conventionally named engineering discipline. Software engineering applies this discipline to software systems.
+
+\textbf{Engineering judgment.} The use of technical knowledge, evidence, and experience to decide what matters in an engineering situation and what action is justified. It includes choosing appropriate models and assumptions, assessing whether evidence is sufficient, and weighing the consequences for people affected by the system~\citep{petroski1994judgment, swenson2025judgment}. Competence in making these decisions, together with accountability for their consequences, helps justify society entrusting engineers with authority over consequential systems~\citep{engineeringcouncil2026ethics}.
+
+\textbf{Authority.} Who is entitled to exercise engineering judgment: to decide what a system must do, permit or refuse an action, and answer for the result? Authority is a matter of decision rights and responsibility, held by a person or institution and delegated deliberately. It is distinct from \emph{enforcement}---the mechanisms through which the environment holds work to an obligation---and from an \emph{authoritative source}, the canonical origin of a fact.
+
+\textbf{Software engineering.} The engineering discipline associated with the creation and modification of software systems. Due to the flexibility of the engineering medium, software engineering is unusual in the rate of change of the engineered system.
+
+\textbf{Requirement.} An obligation applicable to an engineering effort because it has been accepted as a commitment or imposed by an authority or circumstance the effort must respect. A candidate requirement is a proposed obligation under consideration.
+
+\textbf{Engineering obligation.} A condition the product or engineering work must satisfy. Requirements establish obligations; specification, architecture, design, and professional practice can establish further obligations through which they are discharged. Obligations may arise externally---from users, regulations, standards, contracts, or operating environments---or internally, from decisions about architecture, behavior, quality, or process. An obligation is evaluable when the environment can obtain evidence about whether it holds. It is enforceable when that evidence can be connected to a mechanism that prevents or refuses violations within a declared scope. Enforcement is the application of that mechanism.
+
+\textbf{Consequential.} A distinction is consequential to an engineering effort if it can materially affect satisfaction of an applicable requirement.
+
+\textbf{Property and quality attribute.} A property is a characteristic or condition of a system, its environment, or their behavior that can be stated and evaluated. A quality attribute is a dimension of suitability, such as performance, reliability, security, or maintainability, along which requirements can be expressed.
+
+\textbf{Specification.} A statement of obligations the product must satisfy under stated conditions. An environmental assumption states a condition taken to hold outside the product when reasoning about those obligations.
+
+% <!-- index-def: tolerance -->
+
+% <!-- index-def: degrees-of-freedom -->
+
+\textbf{Tolerance and degree of freedom.} Engineering obligations need not determine a single acceptable implementation. Tolerances describe the bounds of acceptable variation; degrees of freedom describe the choices remaining within those bounds. Note that an unmodeled choice may not truly be free. If some alternatives would violate an unwritten engineering obligation, the choice remains constrained even if the model does not express that constraint.
+
+\textbf{Architecture, design, and realization.} Architecture is a system's consequential organization: its major parts, their responsibilities and interfaces, and the rules governing their interactions. Design chooses mechanisms by which a part fulfills its responsibility within the obligations, affordances, and constraints it inherits. Realization embodies engineering decisions in a product. Implementation is their realization in software.
+
+\textbf{Model.} A purposeful simplification of a system that preserves what matters for a particular engineering question. By leaving other details out, a model makes the relevant properties easier to understand and reason about than the system itself. A model may record what exists or has been observed (\emph{descriptive}), express what is desired (\emph{prescriptive}), or combine both. Separately, a model may be the designated source of truth for particular facts or engineering decisions (\emph{authoritative}). An authoritative prescription establishes obligations; whether the implementation conforms to them and whether they are enforced are separate questions.
+
+\textbf{Verification and validation.} Verification establishes whether an artifact satisfies specified requirements or obligations. Validation establishes whether it is fit for its intended use in its intended environment.
+
+\textbf{Evidence, assurance, and acceptance.} Evidence supplies grounds for assessing a claim. Assurance is justified confidence in specified claims. Acceptance is a judgment that the available evidence and residual uncertainty justify proceeding with a product or change.
+
+\textbf{Traceability.} The ability to follow explicit relationships among requirements, engineering decisions and representations, realizations, and evidence, including their origins and revisions. Relationships may be maintained manually or through machine-readable links. A link can remain intact while its meaning has gone stale: a test may still carry a requirement's identifier after it has stopped testing that requirement.
+
+\section{Software Agents}\label{heading:software-agents}
+
+\textbf{Agent.} An AI system that pursues an open-ended or underspecified task through multiple steps, exercising judgment about what to do next and using tools in response to intermediate results. This book is focused specifically on the use of ``coding agents'' in a software development context.
+
+\textbf{Agentic harness.} The runtime that turns a foundation model’s reasoning into action by managing context, invoking tools, and returning results to the model. It may expose hooks at which additional code can run. How those facilities are configured and used is part of the engineered environment.
+
+% <!-- index-def: churn -->
+
+\textbf{Churn.} Work spent rediscovering context, undoing recent changes, repairing regressions, or reconciling inconsistencies instead of advancing the system.
+
+% <!-- index-def: commodity-intelligence -->
+
+\textbf{Commodity intelligence.} General-purpose machine intelligence available cheaply and at enough scale that implementation becomes less scarce relative to engineering judgment. The term describes an economic change, not a claim that such intelligence is free, unlimited, excellent, or sufficient for engineering.
+
+\textbf{Foundation model.} The trained model at the bottom of the agent stack. Its capabilities and context capacity shape the harness and engineered environment around it.
+
+\textbf{Reasoning.} The use of available information to draw inferences, evaluate alternatives, and work toward a solution. A reasoning horizon is the practical limit of the work a reasoner and its supporting machinery can carry through reliably, given the available representations and resources. For an agent, this depends on the foundation model together with the harness and engineered environment.
+
+\textbf{Scaffolding.} Additional guidance or structure that helps a particular implementer satisfy an engineering obligation without changing the obligation itself. More capable implementers may require less scaffolding to satisfy the same obligation.
+
+\textbf{Skills and tools.} Capabilities exposed through an agentic harness that extend what an agent can do. A skill provides reusable guidance for a recurring class of work; a tool provides a capability the agent can invoke rather than approximate through reasoning.
+
+\section{MAGE}\label{heading:mage}
+
+\textbf{Agentic engineering.} The engineering of systems and environments in which autonomous agents perform consequential work. MAGE develops one approach, using software engineering as its principal example.
+
+\textbf{Alignment (MAGE).} The engineering activity of establishing and preserving satisfaction of selected engineering obligations through models and governance mechanisms. Conformance is the relationship in which an implementation satisfies an obligation; Alignment establishes and protects that relationship through constraints, evidence, and admission mechanisms. It does not require changing the foundation model's objectives or behavior.
+
+Active alignment uses models and governance mechanisms to bring a system into conformance with selected obligations. Passive alignment protects that conformance during subsequent engineering. The alignment kernel comprises the models and controls that protect properties an upcoming engineering transformation must preserve. Engineers can extend or revise the kernel as the system and its obligations change. Chapters \magevalue{chapter:alignment|num} and \magevalue{chapter:one-problem-many-models|num} develop these ideas.
+
+% <!-- index-def: compounding -->
+
+\textbf{Engineering capital.} Durable engineering structure---models, packaged procedures, mechanisms, canonical documentation, and other reusable assets---that makes later work cheaper or less uncertain. Governance conversion creates such structure; it becomes capital when later work benefits from it, and depreciates when it no longer fits the system or costs more to maintain than it returns.
+
+\textbf{Governance.} Deciding what autonomous work must know, what it may do, what evidence it must produce, and what mechanisms will hold those decisions over time.
+
+\textbf{Governance conversion.} Turning a lesson from a recurring failure, repeated judgment, or observed gap into durable engineering structure that future work inherits. The structure may be an engineering model, packaged procedure, or mechanism that enforces an obligation. The conversion lets later work use the resulting structure without reconstructing the original judgment.
+
+\textbf{Governance mechanisms.} Repeatable structures in the engineered environment that constrain agentic work, produce evidence about it, or control whether it may proceed. This book distinguishes three kinds of mechanisms.
+
+\begin{itemize}
+\item
+  \textit{Constraint.} Restricts available actions or states.
+\item
+  \textit{Sensor.} Observes the work or system and produces evidence about artifacts, proposed actions, or executions.
+\item
+  \textit{Gate.} Evaluates whether an action or result may proceed and enforces the decision.
+\end{itemize}
+
+\textbf{Governed Engineering Environment.} The engineered environment surrounding autonomous work, comprising the existing system and the representations, tools, processes, permissions, and controls through which engineers direct and govern its development. Repeatable mechanisms enforce selected engineering obligations, allowing consequential decisions to persist across successive agents and changes.
+
+\textbf{Model drift.} Disagreement between a model and the system, evidence, or other representation to which it is meant to correspond. The disagreement identifies a correspondence problem whose resolution may require engineering judgment, especially if it is unclear which view is authoritative. Reconciliation often requires aligning the system with the engineering intent captured in the model. See also: \textit{Ratcheteering}.
+
+\textbf{Modeling Principle.} Externalize knowledge and intent into engineering models that both engineers and agents can reason through. Appropriate representations make otherwise intractable engineering questions manageable and make additional properties available for Alignment.
+
+% <!-- index-def: ratcheteering -->
+
+\textbf{Ratcheteering.} The practice of introducing an authoritative engineering model that deliberately disagrees with an existing system, then directing agents to change the implementation until it conforms to the model. Rather than adapting the model to describe the existing implementation, the engineer uses the model to establish how the system should be structured or behave. See also: \textit{Model drift}.
+
+\textbf{Semantic gap.} The distance between where an engineering obligation arises and where the environment has enough meaning and evidence to decide whether the obligation is satisfied. The gap explains why some checks must wait until a later boundary, when enough of the system has been assembled to evaluate the obligation.
+
+\textbf{Software factory.} The engineered system through which software changes are realized from engineering intent and evaluated, admitted, deployed, and improved. Whereas the Governed Engineering Environment emphasizes how autonomous work is governed, the software factory emphasizes the organization of production. \magevalue{chapter:software-factories} develops this perspective.
+
+```
+
+### book/latex/sources/part1/1.2-requirements.tex
+
+```latex
+% <!-- part-title: Engineering -->
+% <!-- chapter-title: Requirements -->
+% <!-- print-keep-with-next: 10 -->
+\chapter{Requirements}\label{chapter:1.2-requirements}
+
+Requirements connect the purposes a product serves to the obligations its engineers must satisfy. A town requesting a wider bridge may need to accommodate increasing traffic, reduce congestion, or improve access for emergency vehicles. Understanding the need may reveal alternatives to widening the bridge.
+
+% Reused/adapted from Handbook, Requirements, opening and discovery sections.
+The requirements engineer is therefore not a stenographer. A user usually describes a solution they can imagine, using the vocabulary of systems they already know. Different stakeholders may want different things. Important needs may remain implicit until something violates them. Requirements work involves discovery, interpretation, negotiation, and revision as engineers learn what the product should accomplish~\citep{nuseibeh2000roadmap,kostova2019canvas}.
+
+% Evidence: lecture-requirements-01 | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Davis - 9_8 - Requirements.txt | lines: 710–877 | kind: adapted teaching prose
+Whom should we ask? Start with the people requesting and using the product, but follow the consequences beyond them. A product also affects the people who operate, maintain, and eventually retire it, and may affect people who never choose to use it. We do not begin with a complete list of these people. Ask each person who else would be affected, examine what happens to the product throughout its life, and investigate the difficulties encountered with similar products. Each conversation may reveal someone whose needs we had not considered.
+
+% <!-- box-family: definition -->
+% mage-box-prefix: Definition —
+\begin{bookbox}{Definition}{Requirements and obligations}
+\label{definition-requirement}
+A \textbf{requirement} is an obligation applicable to an engineering effort because it has been accepted as a commitment or imposed by an authority or circumstance the effort must respect. A \textbf{candidate requirement} is a proposed obligation under consideration.
+
+An \textbf{engineering obligation} is a condition the product or engineering work must satisfy. Requirements establish obligations; specification, architecture, design, and professional practice can establish further obligations through which they are discharged.
+\end{bookbox}
+
+Requirements engineering involves both discovering what would create value and deciding what can responsibly be promised. Engineers may accept, revise, defer, or reject candidate requirements. Binding external obligations are different: engineers must satisfy them, obtain an authorized change, alter the undertaking, or decline the work. Laws, contracts, professional duties, and operating conditions can impose obligations that users never request.
+
+% Evidence: lecture-requirements-02 | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Davis - 9_8 - Requirements.txt | lines: 1390–1580 | kind: hypothetical adaptation
+Suppose your manager gives you a spreadsheet of requirements and asks how long it would take and how much it would cost to build the system it describes. Before committing to a delivery plan, how confident are you that these are the requirements the system should satisfy? Ask how the spreadsheet was assembled. Discuss it with the people whose work the system will support. Their requests may conflict, omit important exceptions, or assume different ways of working. Investigating those differences may change what you propose to build, and therefore what you can responsibly promise about its cost and delivery.
+
+Requirements include both desired behavior and the qualities that make that behavior suitable. A \emph{functional requirement} might require a service to notify an operator when processing fails. A \emph{quality requirement} might constrain response time, reliability, security, or maintainability. These categories help engineers look beyond a feature list~\citep{iso25010-2023}. A service that performs every requested operation but discloses confidential records may satisfy its functional requirements while violating a security requirement.
+
+Authority and precision are different properties. A requirement can be binding while leaving important engineering decisions open. ``Operators must be able to recover interrupted jobs'' expresses an obligation, but does not establish which interruptions must be tolerated, what information must survive, or how quickly recovery must complete. Establishing those details requires understanding the operating circumstances and what evidence would demonstrate satisfactory recovery. Requirements engineering standards address this continuing work and the information it produces~\citep{iso29148-2018}.
+
+% <!-- print-keep-with-next: 10 -->
+\subsection{What Makes a Distinction Consequential?}
+
+Whether a distinction matters depends on the requirements applicable to the engineering effort. Suppose a document-processing worker must fit within a memory budget that keeps operating cost acceptable. Loading the whole document or processing it through a bounded stream can then be a consequential choice. In another application, both alternatives may fit comfortably within the relevant limits. The algorithms have not changed; their engineering significance has.
+
+% <!-- box-family: definition -->
+% mage-box-prefix: Definition —
+\begin{bookbox}{Definition}{Consequentiality and properties}
+\label{definition-consequentiality}
+A distinction is \textbf{consequential} to an engineering effort if it can materially affect satisfaction of an applicable requirement.
+
+A \textbf{property} is a characteristic or condition of a system, its environment, or their behavior that can be stated and evaluated. A \textbf{quality attribute} is a dimension of suitability, such as performance, reliability, security, or maintainability, along which requirements can be expressed.
+\end{bookbox}
+
+This relational conception also applies to decisions and knowledge. A decision is consequential when its alternatives can affect requirement satisfaction; knowledge is consequential when making or evaluating such a decision depends on it. Criticality concerns the importance of an obligation, and severity concerns the consequences of a particular failure. Calling a choice consequential does not establish that every mistake involving it would be catastrophic.
+
+Risk-driven engineering offers a related basis for deciding where to concentrate effort. Boehm organizes development around resolving risks, while Fairbanks uses architectural risk to guide the selection and extent of modeling~\citep{boehm1988spiral,fairbanks2010}. In safety engineering, Leveson connects unacceptable losses and hazards to constraints on system behavior~\citep{leveson2011}. These approaches direct attention to decisions whose consequences warrant investigation, rather than demanding equal precision for every detail.
+
+% Evidence: lecture-requirements-03 | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Davis - 9_8 - Requirements.txt | lines: 920–1017, 1196–1313 | kind: adapted teaching prose; retains existing prototyping lesson
+But how do we know which decisions matter when the requirements have not all been stated? Some requirements are tacit: people who use a system know what it must do without ever stating it to its engineers. Other needs become apparent only when people encounter an unfamiliar situation or try a new way of working. An absent requirement record therefore does not establish that a choice is immaterial. Observing users, examining failures, and building prototypes can help us discover what matters.
+
+% Evidence: lecture-requirements-26 | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Davis - 9_8 - Requirements.txt | lines: 1196–1313 | kind: hypothetical adaptation; second-pass proposal approved for Chapter 1
+Suppose you decide to investigate a customer's needs by building a prototype of a proposed tool. How much of the tool must work for the customer to try it and discover what would help? An attractive screen may help you discuss the interface, but it will not show whether the customer can use the tool to complete a task. The prototype might need to accept a real document, perform one representative operation, and return the result to the application in which the customer works. It need not yet support every document format or every operation. What you want to learn determines which parts must work and how much implementation is worth undertaking before returning to the customer. What we learn from a prototype can inform the requirements without making the prototype itself the specification or the product. Engineers must extract what they learned and decide which obligations apply to subsequent work.
+
+```
+
+### Chapter 1 opening motivation
+
+Source: `book/latex/sources/part1/00-part-intro.tex`, revision f7ad97e01. Replaced the vocabulary-only roadmap with the author’s rationale for beginning with engineering.
+
+```latex
+This chapter establishes the engineering vocabulary we will use throughout the book: requirements, specification, architecture, design, verification and validation, and the relationships among them. For fuller treatments, see Sommerville's \emph{Software Engineering} and the INCOSE \emph{Systems Engineering Handbook}~\citep{sommerville2016,incose2023handbook}.
+```

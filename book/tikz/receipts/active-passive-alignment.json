@@ -1,7 +1,7 @@
 {
   "source": "book/assets/active-passive-alignment.svg",
-  "claim": "Two stacked shaded panels. Active alignment uses models with intended obligations to compare and detect gaps, modify the system with agents, and evaluate and check alignment, repeating until conformance and producing an aligned system. Retain the models and mechanisms after success. Passive alignment evaluates proposed changes against the same models and known obligations, admitting or rejecting changes and continuing to preserve obligations. The retained models, mechanisms, and governance are engineering capital for subsequent changes.",
-  "topology": "Two stacked shaded panels. Active alignment uses models with intended obligations to compare and detect gaps, modify the system with agents, and evaluate and check alignment, repeating until conformance and producing an aligned system. Retain the models and mechanisms after success. Passive alignment evaluates proposed changes against the same models and known obligations, admitting or rejecting changes and continuing to preserve obligations. The retained models, mechanisms, and governance are engineering capital for subsequent changes.",
+  "claim": "Two stacked shaded panels. Active alignment uses models with intended requirements to compare and detect gaps, modify the system with agents, and evaluate and check alignment, repeating until conformance and producing an aligned system. Retain the models and mechanisms after success. Passive alignment evaluates proposed changes against the same models and known requirements, admitting or rejecting changes and continuing to preserve requirements. The retained models, mechanisms, and governance are engineering capital for subsequent changes.",
+  "topology": "Two stacked shaded panels. Active alignment uses models with intended requirements to compare and detect gaps, modify the system with agents, and evaluate and check alignment, repeating until conformance and producing an aligned system. Retain the models and mechanisms after success. Passive alignment evaluates proposed changes against the same models and known requirements, admitting or rejecting changes and continuing to preserve requirements. The retained models, mechanisms, and governance are engineering capital for subsequent changes.",
   "required_terms": [
     "Active Alignment",
     "(convergence)",
@@ -14,7 +14,7 @@
     "mechanisms keep the",
     "system aligned.",
     "Intended",
-    "obligations",
+    "requirements",
     "Compare",
     "and detect",
     "gaps",
@@ -29,19 +29,19 @@
     "Repeat until conformance",
     "Once active alignment succeeds,",
     "retain the models and mechanisms.",
-    "Known obligations",
+    "Known requirements",
     "Proposed",
     "Evaluate the",
     "change against",
     "the models",
     "Updated",
     "Admit or reject",
-    "Continue preserving obligations"
+    "Continue preserving requirements"
   ],
   "bw_encoding": "Light-gray panels distinguish the two alignment modes; stacks denote retained models.",
   "redesign": "Use intended obligations, conformance, and preservation terminology. Wrap the longer intended-obligations label at the existing type size; extend its stacked card by 5bp within the unchanged panel.",
   "questions": [],
-  "alt": "Two stacked shaded panels. Active alignment uses models with intended obligations to compare and detect gaps, modify the system with agents, and evaluate and check alignment, repeating until conformance and producing an aligned system. Retain the models and mechanisms after success. Passive alignment evaluates proposed changes against the same models and known obligations, admitting or rejecting changes and continuing to preserve obligations. The retained models, mechanisms, and governance are engineering capital for subsequent changes.",
+  "alt": "Two stacked shaded panels. Active alignment uses models with intended requirements to compare and detect gaps, modify the system with agents, and evaluate and check alignment, repeating until conformance and producing an aligned system. Retain the models and mechanisms after success. Passive alignment evaluates proposed changes against the same models and known requirements, admitting or rejecting changes and continuing to preserve requirements. The retained models, mechanisms, and governance are engineering capital for subsequent changes.",
   "qa": {
     "date": "2026-11-24",
     "proof": "book/_design/drafts/ch4-refinement-20261124/figures/active-passive-alignment.pdf",

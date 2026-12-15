@@ -8,7 +8,7 @@
      role="img" aria-labelledby="bgeTitle bgeDesc"
      font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
   <title id="bgeTitle">Bootstrapping a governed environment: domain expertise, the self-governance skill, and coding intelligence together produce the governed environment</title>
-  <desc id="bgeDesc">A top-to-bottom pipeline of four stages. The domain practitioner supplies the obligations,
+  <desc id="bgeDesc">A top-to-bottom pipeline of four stages. The domain practitioner supplies the requirements,
     evidence, and residual judgment that matter. The self-governance skill supplies the MAGE procedure — models,
     boundaries, enforcement, procedure — for reasoning about them. Coding intelligence realizes the resulting models,
     guidance, and controls: schemas, types, hooks, validators, gates. The result is a governed engineering
@@ -23,7 +23,7 @@
   <!-- 1. domain practitioner (gray = human expertise) -->
   <rect x="120" y="28" width="460" height="72" rx="10" fill="#f6f4ef" stroke="#57534e" stroke-width="2.2"/>
   <text x="350" y="62" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">DOMAIN PRACTITIONER</text>
-  <text x="350" y="88" text-anchor="middle" font-size="17" fill="#57534e">obligations · evidence · residual judgment</text>
+  <text x="350" y="88" text-anchor="middle" font-size="17" fill="#57534e">requirements · evidence · residual judgment</text>
 
   <line x1="350" y1="100" x2="350" y2="130" stroke="#57534e" stroke-width="2.2" marker-end="url(#bge-ah)"/>
 

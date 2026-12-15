@@ -13,12 +13,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 575" width="1040" height="575"
      role="img" aria-labelledby="erwTitle erwDesc"
      font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
-  <title id="erwTitle">Engineering recurring work: a governed environment both supports reasoning and enforces selected obligations, and the cycle iterates</title>
+  <title id="erwTitle">Engineering recurring work: a governed environment both supports reasoning and enforces selected requirements, and the cycle iterates</title>
   <desc id="erwDesc">Recurring engineering work exposes a judgment and is handled by engineering the environment. The
     environment supports the reasoner — models, knowledge, examples, procedures, context, skills, tools, evidence — and
-    enforces selected obligations — constraints, validators, permissions, gates, checks. A dashed arrow from
+    enforces selected requirements — constraints, validators, permissions, gates, checks. A dashed arrow from
     support to enforcement marks the recurring move of adding enforcement where feasible. The governed engineering
-    environment then hosts realization, enforcement mechanisms act on selected obligations, and work is realized. A
+    environment then hosts realization, enforcement mechanisms act on selected requirements, and work is realized. A
     return edge runs from realized work back to recurring engineering work: its lower portion observes outcomes and
     failures, and its upper portion improves the environment — the governance conversion of Section 3.4, where recurring
     judgment can be encoded economically.</desc>
@@ -62,7 +62,7 @@
 
   <!-- 4b. enforce selected obligations (rust) -->
   <rect x="556" y="194" width="328" height="132" rx="10" fill="#faf1e6" stroke="#9a3f12" stroke-width="2.4"/>
-  <text x="720" y="222" text-anchor="middle" font-size="17" font-weight="700" fill="#9a3f12">ENFORCE SELECTED OBLIGATIONS</text>
+  <text x="720" y="222" text-anchor="middle" font-size="17" font-weight="700" fill="#9a3f12">ENFORCE SELECTED REQUIREMENTS</text>
   <g font-size="15.5" fill="#1c1917" text-anchor="middle">
     <text x="720" y="252">constraints · validators</text>
     <text x="720" y="278">permissions · gates</text>
@@ -86,7 +86,7 @@
   <rect x="210" y="376" width="520" height="96" rx="10" fill="#e7edf3" stroke="#2f5169" stroke-width="2.4"/>
   <text x="470" y="404" text-anchor="middle" font-size="17" font-weight="700" fill="#2f5169">GOVERNED ENGINEERING ENVIRONMENT</text>
   <text x="470" y="430" text-anchor="middle" font-size="15" fill="#1c1917">reasoner attempts realization</text>
-  <text x="470" y="454" text-anchor="middle" font-size="15" fill="#1c1917">mechanisms enforce selected obligations</text>
+  <text x="470" y="454" text-anchor="middle" font-size="15" fill="#1c1917">mechanisms enforce selected requirements</text>
 
   <line x1="470" y1="472" x2="470" y2="500" stroke="#57534e" stroke-width="2.2" marker-end="url(#erw-ah)"/>
 

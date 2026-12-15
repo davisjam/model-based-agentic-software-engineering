@@ -7,7 +7,7 @@
        solid arrow  = permitted / actual relationship (ink #2b2825)
        dashed arrow = derived / predicted relationship (muted #57534e)   [not used here]
        arrow + X    = prohibited relationship (light rule struck with a red #b23b3b X)
-       [bracket]    = a property / obligation annotation (muted #57534e)
+       [bracket]    = a property / requirement annotation (muted #57534e)
      Palette: page #fdfcf9, ink #1c1917/#2b2825, muted #57534e, accent-negative #b23b3b, box fill #f6f4ef. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300"
      role="group" aria-labelledby="tsTitle tsDesc"

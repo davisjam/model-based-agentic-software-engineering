@@ -6,13 +6,13 @@ As agents produce changes faster, the cost of evaluating those changes can becom
 
 Selecting fewer checks requires evidence that the reduced set is adequate. An omitted dependency can cause a relevant check to be skipped, allowing a regression to escape. Moreover, selecting checks is not the same as executing them: the validation machinery must actually honor the selection, and the acceptance decision must interpret the corresponding results.
 
-The evidence needed after a change comes from the product requirements and internal obligations it may affect. Selecting a test because it covers changed code is useful only insofar as that coverage supports the relevant claims. Missing requirement-to-check relationships can therefore invalidate an otherwise correct impact calculation.
+The evidence needed after a change follows from the product and engineering-process requirements it may affect. Selecting a test because it covers changed code is useful only insofar as that coverage supports the relevant claims. Missing requirement-to-check relationships can therefore invalidate an otherwise correct impact calculation.
 
 ## Conceptual Design
 
 The engineering opportunity is to derive validation from models of change impact. A component model identifies the implementation elements involved; relationships among components identify potentially affected subsystems; declarations of validation coverage identify the checks to run. This arrangement can reduce repeated validation without requiring the engineer or agent to choose tests manually. The design below uses DocAble’s change-impact selector as a concrete example.
 
-[ref:handbook-model-based-test-selection] illustrates the design. A proposed change is resolved through component and subsystem models to a declared set of potentially affected subsystems. Their validation obligations determine which tests and analyses should execute. Unmapped changes or recognized gaps in the impact model require broader validation. Separate analyses evaluate the selector itself, including comparisons with results from the full suite.
+[ref:handbook-model-based-test-selection] illustrates the design. A proposed change is resolved through component and subsystem models to a declared set of potentially affected subsystems. Their validation requirements determine which tests and analyses should execute. Unmapped changes or recognized gaps in the impact model require broader validation. Separate analyses evaluate the selector itself, including comparisons with results from the full suite.
 
 <!-- label: handbook-model-based-test-selection -->
 <!-- figure: assets/handbook-model-based-test-selection.svg | *Model-based regression-test selection.* Component and dependency models derive affected subsystems, and validation coverage maps them to checks. Execution records and findings feed an acceptance gate under an explicit policy. Dependency analyses and full-suite comparisons challenge the selection; conservative fallback covers recognized uncertainty, not every unmodeled dependency. [short: Model-based regression-test selection] -->
@@ -33,11 +33,11 @@ The model relationships are summarized in [ref:handbook-selection-models].
 |---|---|---|---|
 | Component model | Where do changed implementation elements belong? | File-to-component identities and component-to-subsystem membership. | The impact query reuses the component resolver; stable identities join the other models. |
 | Dependency model | Where could a change have consequences? | Declared component relationships and separately recovered project/import dependencies. | Declared relationships inform impact; recovered edges challenge the declaration. |
-| Validation coverage model | Which checks evaluate each obligation or subsystem? | Validation-unit scope labels and supporting links to obligations or coverage observations. | Unit labels translate affected subsystems into checks; observations challenge coverage claims. |
+| Validation coverage model | Which checks evaluate each requirement or subsystem? | Validation-unit scope labels and supporting links to requirements or coverage observations. | Unit labels translate affected subsystems into checks; observations challenge coverage claims. |
 | Change-impact model | Which subsystems may this change affect? | Derived affected-set declaration, derivation paths, widening hints, full-run requirement. | Computed from changed files and maintained relationships; consumed by unit selection and selector validation. |
 | Validation execution model | What must run, and how do findings govern acceptance? | Selected check identities, execution modes, required results, and acceptance policy. | Executor consumes the selection; execution records support correspondence checks and gate decisions. |
 
-A change-impact model relates implementation elements to the subsystems and obligations they may affect. DocAble’s component model identifies ownership and structural relationships within its codebase. A validation model groups components into subsystems, including PDF processing, Office document processing, the web application, and deployment infrastructure. The selector reuses the component model’s path resolver rather than maintaining a second account of component membership.
+A change-impact model relates implementation elements to the subsystems and requirements they may affect. DocAble’s component model identifies ownership and structural relationships within its codebase. A validation model groups components into subsystems, including PDF processing, Office document processing, the web application, and deployment infrastructure. The selector reuses the component model’s path resolver rather than maintaining a second account of component membership.
 
 Given a set of changed files, the selector resolves each file to its component and derives the declared affected subsystems. Each validation unit declares the subsystems it evaluates. The selection rule includes a unit when its scope intersects the affected set. This is a decision about what should execute; the executor must consume it.
 
@@ -45,7 +45,7 @@ DocAble uses maintained component relationships to select checks and separately 
 
 The **change-impact model** is a derived view for a particular change: an affected-subsystem declaration together with its derivation and any requirement for full validation. Derivation does not by itself confer authority. The engineer decides where the evidence justifies allowing that declaration to control a reduced run. The **validation execution model** then specifies required execution and the policy for interpreting findings. Execution records describe what actually executes; compare them with the selected set and the permitted broader modes.
 
-Give component ownership, dependency declarations, and validation-unit scope explicit maintainers. A file move must preserve or update its component identity; a new cross-component call may widen impact; a check that acquires another responsibility needs a revised scope declaration. Observed coverage can challenge those declarations but cannot establish that an unobserved relationship is absent. These correspondence obligations keep the joins useful as the system changes.
+Give component ownership, dependency declarations, and validation-unit scope explicit maintainers. A file move must preserve or update its component identity; a new cross-component call may widen impact; a check that acquires another responsibility needs a revised scope declaration. Observed coverage can challenge those declarations but cannot establish that an unobserved relationship is absent. These correspondence requirements keep the joins useful as the system changes.
 
 The executor can choose scheduling and parallelism where the declared dependencies permit. It may run a deliberately broader set under the acceptance policy. Neither choice authorizes silently dropping a required check or changing what a finding means for admission.
 
@@ -90,7 +90,7 @@ The incident distinguishes **selection**, **execution**, and **interpretation**.
 
 ### Challenge the Impact Declaration {.unnumbered}
 
-The selection must supply the required evidence for every validation obligation the change can affect. Because the impact model can omit relationships, DocAble’s validation machinery challenges its declarations with several sources of evidence.
+The selection must supply the required evidence for every validation requirement the change can affect. Because the impact model can omit relationships, DocAble’s validation machinery challenges its declarations with several sources of evidence.
 
 Static dependency analysis constructs a separate estimate of potentially affected subsystems. For C# code, it follows reverse project references; for Python, it follows reverse module imports. The validation condition requires the subsystems reached by this analysis to be included in the selector’s declaration:
 
@@ -128,4 +128,4 @@ The comparison depends on actual work executed, including validation latency, co
 
 The appropriate granularity depends on the system. A small project may gain little from selective validation because its complete test suite is inexpensive. A large repository with costly integration tests may justify a detailed model of change impact. Where the consequences of an omission are severe, conservative selection or full validation may remain preferable.
 
-The same method can select performance, security, or deployment checks when models connect proposed changes to the obligations those checks evaluate.
+The same method can select performance, security, or deployment checks when models connect proposed changes to the requirements those checks evaluate.

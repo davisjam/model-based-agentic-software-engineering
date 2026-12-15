@@ -24,7 +24,7 @@
      "capability": "Add semantics — behavioral, process, physical, scenario — so the representation says what shape the system should have.",
      "capability_question": "What shape is the system meant to have?"},
     {"id": "explicit-invariants", "order": 5, "label": "Explicit properties (invariants)", "lean": "alignment",
-     "capability": "State invariants and obligations over the model — what must be true — so intent stops being implicit.",
+     "capability": "State invariants and requirements over the model — what must be true — so intent stops being implicit.",
      "capability_question": "What must be true over the model?"},
     {"id": "model-derived-analysis", "order": 6, "label": "Model-derived analysis", "lean": "alignment",
      "capability": "Query, target, generate, predict, and verify from the model — it settles engineering questions, not just describes them.",

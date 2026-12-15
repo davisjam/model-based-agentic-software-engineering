@@ -4,8 +4,8 @@
  note/.style={font=\magefigurefont\fontsize{10}{12}\selectfont,inner sep=0pt,align=left},
  edge/.style={->,line width=.65pt},ordering/.style={->,dashed,line width=.7pt}]
 \hyphenpenalty=10000
-\node[box,minimum width=94bp,minimum height=48bp] (o0l) at (49,25) {\textbf{OBLIGATION}\\Atomic delivery};
-\node[box,minimum width=94bp,minimum height=48bp] (o0r) at (163,25) {\textbf{OBLIGATION}\\Bounded change\\scope};
+\node[box,minimum width=94bp,minimum height=48bp] (o0l) at (49,25) {\textbf{REQUIREMENT}\\Atomic delivery};
+\node[box,minimum width=94bp,minimum height=48bp] (o0r) at (163,25) {\textbf{REQUIREMENT}\\Bounded change\\scope};
 \node[box,minimum width=94bp,minimum height=40bp] (c0l) at (49,124) {\textbf{CONTROL}\\Squash rule};
 \node[box,minimum width=94bp,minimum height=40bp] (c0r) at (163,124) {\textbf{CONTROL}\\Diff-size guard};
 \node[box,minimum width=118bp,minimum height=40bp] (r0) at (106,205) {\textbf{RESOURCE}\\Commit set};
@@ -17,8 +17,8 @@
 \draw[edge] (163,144) -- (163,170) -- (132,170) -- (132,185);
 \node[note,anchor=west] at (55,158) {reads};
 \node[note,anchor=west] at (169,158) {reads};
-\node[box,minimum width=94bp,minimum height=48bp] (o228l) at (277,25) {\textbf{OBLIGATION}\\Formatting\\consistency};
-\node[box,minimum width=94bp,minimum height=48bp] (o228r) at (391,25) {\textbf{OBLIGATION}\\Code quality};
+\node[box,minimum width=94bp,minimum height=48bp] (o228l) at (277,25) {\textbf{REQUIREMENT}\\Formatting\\consistency};
+\node[box,minimum width=94bp,minimum height=48bp] (o228r) at (391,25) {\textbf{REQUIREMENT}\\Code quality};
 \node[box,minimum width=94bp,minimum height=40bp] (c228l) at (277,124) {\textbf{CONTROL}\\Formatter};
 \node[box,minimum width=94bp,minimum height=40bp] (c228r) at (391,124) {\textbf{CONTROL}\\Lint check};
 \node[box,minimum width=118bp,minimum height=40bp] (r228) at (334,205) {\textbf{RESOURCE}\\Source files};

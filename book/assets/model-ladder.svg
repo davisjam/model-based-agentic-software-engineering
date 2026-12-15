@@ -25,7 +25,7 @@
     catalogs, skills, registries. Rung three, Structured relationships — typed entities and edges,
     dependencies, ownership, lineage, that tools traverse. Rung four, System semantics — add behavioral,
     process, and scenario meaning: the system's intended shape. Rung five, Explicit properties (invariants)
-    — state invariants and obligations over the model. Rung six, Model-derived analysis — query, target,
+    — state invariants and requirements over the model. Rung six, Model-derived analysis — query, target,
     generate, predict, and verify from the model. Rung seven, Traceability — join model elements
     bidirectionally to the implementation, and back. Rung eight, Mechanically maintained correspondence —
     the environment refuses to let model and territory silently diverge. The ladder is purely
@@ -78,7 +78,7 @@
   <rect x="150" y="300" width="540" height="66" rx="8" fill="#c6e2d0" stroke="#1f7a4d" stroke-width="2.2"/>
   <text x="176" y="338" font-size="20" font-weight="700" fill="#155c38">5</text>
   <text x="206" y="322" font-size="20" font-weight="700" fill="#1c1917">Explicit properties (invariants)</text>
-  <text x="206" y="342" font-size="20" fill="#57534e">State invariants and obligations</text>
+  <text x="206" y="342" font-size="20" fill="#57534e">State invariants and requirements</text>
   <text x="206" y="360" font-size="20" fill="#57534e">over the model.</text>
 
   <!-- rung 4 — System semantics -->

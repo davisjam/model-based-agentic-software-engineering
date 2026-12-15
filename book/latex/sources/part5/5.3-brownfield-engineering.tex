@@ -14,9 +14,9 @@
 In \magevalue{sec:interlude-one-problem-many-models}, I constructed models to answer new engineering questions about DocAble. Another kind of modeling problem arises when we want to recover knowledge already present in a system, but scattered across its implementation, tests, documentation, and the memories of its engineers.
 
 % Evidence: Adobe conversation 2026-12-11, proposal 6 | source: book/data/local-evidence/adobe-conversation-2026-12-11/transcript.md | time: 10:00–11:10 | kind: author interpretation, developed through subsequent editorial clarification
-Recovering models from an existing system can reveal reasons to change the system before proceeding with further development. As we extract its concepts, relationships, and obligations, we may discover that its abstractions fit the problem poorly or that successive changes have made the design unnecessarily complicated. We need not preserve those decisions merely because they appear in the implementation. The recovery work may show that substantial refactoring, a different architecture, or even a fresh implementation would better serve the requirements. Brooks's advice in \emph{The Mythical Man-Month} to “plan to throw one away”~\citep{brooks1995} raises a useful question here: have we learned enough from the existing system to build it better?
+Recovering models from an existing system can reveal reasons to change the system before proceeding with further development. As we extract its concepts, relationships, and requirements, we may discover that its abstractions fit the problem poorly or that successive changes have made the design unnecessarily complicated. We need not preserve those decisions merely because they appear in the implementation. The recovery work may show that substantial refactoring, a different architecture, or even a fresh implementation would better serve the requirements. Brooks's advice in \emph{The Mythical Man-Month} to “plan to throw one away”~\citep{brooks1995} raises a useful question here: have we learned enough from the existing system to build it better?
 
-Commodity intelligence changes when doing so is economically rational. A redesign that once required too much implementation effort may now cost less than continuing to work around the existing design. Recovering the models helps us make that comparison: we can identify which obligations still apply, which design decisions should change, and what evidence we will need to evaluate the result. Agents can then help refactor or replace the implementation using this clearer account of the system. The point of model recovery is therefore not simply to describe what we already have. It can help us decide what is worth keeping before we build any more upon it.
+Commodity intelligence changes when doing so is economically rational. A redesign that once required too much implementation effort may now cost less than continuing to work around the existing design. Recovering the models helps us make that comparison: we can identify which requirements still apply, which design decisions should change, and what evidence we will need to evaluate the result. Agents can then help refactor or replace the implementation using this clearer account of the system. The point of model recovery is therefore not simply to describe what we already have. It can help us decide what is worth keeping before we build any more upon it.
 
 \section{Discovering Latent Models}\label{heading:recover-latent-models}
 
@@ -46,7 +46,7 @@ Removing the old methods prevented later callers from using those signatures, an
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{book/latex/assets/discovering-models-migration-a4d6667ebf.pdf}
-\caption{\emph{Discovering latent models in an existing system.} Candidate locations require investigation, not prescribed remedies. Repeated concepts worth modeling gain explicit representations; consumers migrate to them, and narrower checks can enforce selected obligations. Each pass leaves a stronger basis for subsequent recovery.}
+\caption{\emph{Discovering latent models in an existing system.} Candidate locations require investigation, not prescribed remedies. Repeated concepts worth modeling gain explicit representations; consumers migrate to them, and narrower checks can enforce selected requirements. Each pass leaves a stronger basis for subsequent recovery.}
 \label{discovering-latent-models}
 \end{figure}
 
@@ -66,7 +66,7 @@ As a preliminary step, I directed the agents to introduce a shared policy model 
 
 \section{From Recovered Models to Enforcement}\label{heading:reconcile-the-map-and-the-territory}
 
-Recall the distinction between correspondence and conformance introduced in \autoref{4.1-from-engineering-models-to-enforcement:heading:agreement-is-not-correctness}. When a recovered model disagrees with the implementation, we have identified a discrepancy, but we have not necessarily identified a violation. Before changing either artifact, we must determine what the system ought to do and whether the model represents that obligation adequately.
+Recall the distinction between correspondence and conformance introduced in \autoref{4.1-from-engineering-models-to-enforcement:heading:agreement-is-not-correctness}. When a recovered model disagrees with the implementation, we have identified a discrepancy, but we have not necessarily identified a violation. Before changing either artifact, we must determine what the system ought to do and whether the model represents that requirement adequately.
 
 % <!-- box-family: inset -->
 
@@ -85,12 +85,12 @@ Suppose a recovered architecture diagram appears to route every database access 
 \item
   \textbf{Does the model omit relevant detail?} The diagram may group several components into one service, so its arrows do not establish which internal calls pass through the repository layer. Inspect those calls before inferring a violation.
 \item
-  \textbf{Is the implementation wrong?} If the repository boundary is an intended obligation and applies to this call, the direct call violates it. Correct the implementation.
+  \textbf{Is the implementation wrong?} If the repository boundary is an intended requirement and applies to this call, the direct call violates it. Correct the implementation.
 \item
-  \textbf{Has the originating obligation changed?} The direct call may implement a newer requirement that the diagram has not incorporated. Establish which requirement now applies, then reconsider the model and implementation together.
+  \textbf{Has the originating requirement changed?} The direct call may implement a newer requirement that the diagram has not incorporated. Establish which requirement now applies, then reconsider the model and implementation together.
 \end{itemize}
 
-Resolve the current obligation, the authority of each artifact, and the model\textquotesingle s scope before acting. Changing code to satisfy a mistaken model can introduce a defect; changing the model merely to match defective code can hide one. Reconciliation requires deciding which explanation fits the disagreement.
+Resolve the current requirement, the authority of each artifact, and the model\textquotesingle s scope before acting. Changing code to satisfy a mistaken model can introduce a defect; changing the model merely to match defective code can hide one. Reconciliation requires deciding which explanation fits the disagreement.
 \end{bookbox}
 
 Once we have established the intended property, we may discover that the implementation contains many violations of it. Immediately rejecting every violation could prevent otherwise useful engineering work. We can instead introduce enforcement incrementally.
@@ -102,12 +102,12 @@ Once we have established the intended property, we may discover that the impleme
 When introducing new checks into DocAble, I often used a three-stage procedure: Audit, Drain, Promote. We encountered this sequence in \autoref{4.1-from-engineering-models-to-enforcement:heading:docable-from-correspondence-to-enforcement}, when I repaired the coverage of DocAble\textquotesingle s Office computation checks before making them blocking.
 
 \begin{enumerate}
-\item \textbf{Audit.} Introduce a check that identifies violations without yet rejecting work on their account. Examine the findings to determine whether the proposed obligation and its evaluation mechanism are appropriate.
-\item \textbf{Drain.} Direct agents to resolve the existing violations. Where necessary, revise the model or establish explicit exceptions for cases the original obligation did not adequately describe.
-\item \textbf{Promote.} Once the implementation satisfies the obligation, require the check to pass before accepting the relevant change, so that subsequent work cannot reintroduce the violations it detects.
+\item \textbf{Audit.} Introduce a check that identifies violations without yet rejecting work on their account. Examine the findings to determine whether the proposed requirement and its evaluation mechanism are appropriate.
+\item \textbf{Drain.} Direct agents to resolve the existing violations. Where necessary, revise the model or establish explicit exceptions for cases the original requirement did not adequately describe.
+\item \textbf{Promote.} Once the implementation satisfies the requirement, require the check to pass before accepting the relevant change, so that subsequent work cannot reintroduce the violations it detects.
 \end{enumerate}
 
-Auditing establishes where the implementation and the proposed obligation disagree. Draining is a form of active alignment. Promoting the check establishes passive alignment for subsequent changes. Cloudflare reports a similar practice: introduce policy checks in advisory mode, repair existing violations, and enforce them once the codebase is clean~\citep{reimann2026codex}.
+Auditing establishes where the implementation and the proposed requirement disagree. Draining is a form of active alignment. Promoting the check establishes passive alignment for subsequent changes. Cloudflare reports a similar practice: introduce policy checks in advisory mode, repair existing violations, and enforce them once the codebase is clean~\citep{reimann2026codex}.
 
 % <!-- box-family: definition -->
 % mage-box-prefix: Definition —
@@ -119,8 +119,8 @@ Auditing establishes where the implementation and the proposed obligation disagr
 Audit, Drain, Promote is one way to undertake such a transformation.
 
 % Evidence: E30 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E30.md | kind: audit-and-mechanism
-In DocAble, the primitive-density threshold could block acceptance when an internal-boundary finding remained, but an explicit exemption could permit appropriate primitive-heavy code. The detector identified code that warranted investigation; I still had to decide whether it needed an exemption, cleanup, or a recovered model. The lint enforced the threshold and its exemptions; it did not verify that this review had occurred. More specific controls could then protect the obligations discovered during that investigation.
+In DocAble, the primitive-density threshold could block acceptance when an internal-boundary finding remained, but an explicit exemption could permit appropriate primitive-heavy code. The detector identified code that warranted investigation; I still had to decide whether it needed an exemption, cleanup, or a recovered model. The lint enforced the threshold and its exemptions; it did not verify that this review had occurred. More specific controls could then protect the requirements discovered during that investigation.
 
 \engineeringlesson{We can improve an engineering environment while continuing to use it. Introducing checks in advisory mode, resolving existing violations, and then enforcing the checks allows us to strengthen governance incrementally.}
 
-Brownfield engineering does not require us to recover a complete model of the system before changing it. We can recover the knowledge needed for the next engineering problem, reconcile it with our intent, and protect the resulting obligations as we proceed. \autoref{chapter:appendix-b-brownfield-migration} develops a practical migration procedure based on these activities.
+Brownfield engineering does not require us to recover a complete model of the system before changing it. We can recover the knowledge needed for the next engineering problem, reconcile it with our intent, and protect the resulting requirements as we proceed. \autoref{chapter:appendix-b-brownfield-migration} develops a practical migration procedure based on these activities.

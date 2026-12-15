@@ -1,12 +1,12 @@
 {
   "source": "book/assets/three-relations.svg",
-  "claim": "Model agreement, obligation satisfaction, and admission. Correspondence concerns agreement between an engineering model and its implementation; conformance concerns satisfaction of an independent obligation represented in the model. Acceptance is the GEE\u2019s decision to permit the implementation to proceed, based on applicable controls and evidence that may extend beyond the model shown. Evidence for one relation does not establish the others.",
-  "topology": "Correspondence, conformance, and acceptance relate implementation to an engineering model, an obligation, and admission. Validation asks whether the modeled obligations are adequate for requirements and intended use.",
+  "claim": "Model agreement, requirement satisfaction, and admission. Correspondence concerns agreement between an engineering model and its implementation; conformance concerns satisfaction of an independent requirement represented in the model. Acceptance is the GEE’s decision to permit the implementation to proceed, based on applicable controls and evidence that may extend beyond the model shown. Evidence for one relation does not establish the others.",
+  "topology": "Correspondence, conformance, and acceptance relate implementation to an engineering model, a requirement, and admission. Validation asks whether the modeled requirements are adequate for requirements and intended use.",
   "required_terms": [],
   "bw_encoding": "Gray identifies the environment header, its represented obligation, and the three relation labels.",
-  "redesign": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment\u2019s controls and evidence requirements.",
+  "redesign": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment’s controls and evidence requirements.",
   "questions": [],
-  "alt": "Correspondence, conformance, and acceptance relate implementation to an engineering model, an obligation, and admission. Validation asks whether the modeled obligations are adequate for requirements and intended use.",
+  "alt": "Correspondence, conformance, and acceptance relate implementation to an engineering model, a requirement, and admission. Validation asks whether the modeled requirements are adequate for requirements and intended use.",
   "qa": {
     "page": 1,
     "width_bp": 449.972,
@@ -25,7 +25,7 @@
     "candidate_sha256": "515d8f75419a968a5a81c06a783daf1342662fd551aed8756915bec43ef56657",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment\u2019s controls and evidence requirements.",
+    "reason": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment’s controls and evidence requirements.",
     "validation": {
       "page": 1,
       "width_bp": 449.972,
@@ -63,7 +63,7 @@
     "candidate_sha256": "515d8f75419a968a5a81c06a783daf1342662fd551aed8756915bec43ef56657",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment\u2019s controls and evidence requirements.",
+    "reason": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment’s controls and evidence requirements.",
     "validation": {
       "page": 1,
       "width_bp": 449.972,
@@ -266,7 +266,7 @@
     "candidate_sha256": "515d8f75419a968a5a81c06a783daf1342662fd551aed8756915bec43ef56657",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment\u2019s controls and evidence requirements.",
+    "reason": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment’s controls and evidence requirements.",
     "validation": {
       "page": 1,
       "width_bp": 449.972,
@@ -296,7 +296,7 @@
     "candidate_sha256": "515d8f75419a968a5a81c06a783daf1342662fd551aed8756915bec43ef56657",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment\u2019s controls and evidence requirements.",
+    "reason": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment’s controls and evidence requirements.",
     "validation": {
       "page": 1,
       "width_bp": 449.972,
@@ -336,7 +336,7 @@
     "candidate_sha256": "515d8f75419a968a5a81c06a783daf1342662fd551aed8756915bec43ef56657",
     "decision": "refined",
     "reviewed_visually": true,
-    "reason": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment\u2019s controls and evidence requirements.",
+    "reason": "Distinguish agreement with the model, satisfaction of an independent obligation, and admission under the wider environment’s controls and evidence requirements.",
     "validation": {
       "page": 1,
       "width_bp": 449.972,

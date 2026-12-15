@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="592" height="473.333" viewBox="0 0 444 355" role="img" aria-labelledby="title desc" font-family="'Source Sans 3', sans-serif">
 <title id="title">Probability in the software factory</title>
-<desc id="desc">Engineering intent is encoded as obligations and fulfilled through a fabricator to produce a realization. Encoded obligations define a region of possible realizations; independent measurement informs admission or rejection without establishing encoding adequacy.</desc>
+<desc id="desc">Engineering intent is encoded as requirements and fulfilled through a fabricator to produce a realization. Encoded requirements define a region of possible realizations; independent measurement informs admission or rejection without establishing encoding adequacy.</desc>
 <defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#1c1917"/></marker></defs>
 <g fill="#1c1917" font-family="'Source Sans 3', sans-serif" font-size="9">
 <text x="222" y="15" font-size="11" text-anchor="middle" font-weight="700">SOFTWARE FACTORY</text>
@@ -16,7 +16,7 @@
 <text x="54" y="98" font-size="10" text-anchor="middle">intent</text>
 <rect x="124" y="74" width="84" height="30" rx="4" fill="#f6f4ef" stroke="#1c1917" stroke-width="0.7"/>
 <text x="166" y="87" font-size="10" text-anchor="middle">Encoded</text>
-<text x="166" y="98" font-size="10" text-anchor="middle">obligations</text>
+<text x="166" y="98" font-size="10" text-anchor="middle">requirements</text>
 <rect x="236" y="74" width="84" height="30" rx="4" fill="white" stroke="#1c1917" stroke-width="0.7"/>
 <text x="278" y="93" font-size="10" text-anchor="middle">Fabricator</text>
 <rect x="348" y="74" width="84" height="30" rx="4" fill="white" stroke="#1c1917" stroke-width="0.7"/>
@@ -32,9 +32,9 @@
 <text x="109" y="129" text-anchor="middle" font-size="12" font-style="italic" font-family="'serif', 'Source Sans 3'">P(E)</text>
 <text x="109" y="144" font-size="9" text-anchor="middle">adequate encoding</text>
 <text x="278" y="129" text-anchor="middle" font-size="12" font-style="italic" font-family="'serif', 'Source Sans 3'">P(F | E)</text>
-<text x="278" y="144" font-size="9" text-anchor="middle">fulfill encoded obligations</text>
+<text x="278" y="144" font-size="9" text-anchor="middle">fulfill encoded requirements</text>
 <text x="80" y="168" font-size="9" text-anchor="middle" font-weight="700">Engineers establish and</text>
-<text x="80" y="179" font-size="9" text-anchor="middle" font-weight="700">authorize obligations.</text>
+<text x="80" y="179" font-size="9" text-anchor="middle" font-weight="700">authorize requirements.</text>
 <text x="283" y="172" font-size="9" text-anchor="middle">Agents and machinery realize encoded intent.</text>
 <path d="M166,105 L166,218" fill="none" stroke="#1c1917" stroke-width="0.8" marker-end="url(#arrow)"/>
 <text x="178" y="190" font-size="9" text-anchor="start">Supplies</text>
@@ -47,7 +47,7 @@
 <text x="278.5" y="234" font-size="10" text-anchor="middle" font-weight="700">POSSIBLE REALIZATIONS</text>
 <rect x="151" y="244" width="180" height="45" rx="4" fill="#f6f4ef" stroke="#1c1917" stroke-width="0.7"/>
 <text x="241" y="255" font-size="10" text-anchor="middle" font-weight="700">Region satisfying</text>
-<text x="241" y="266" font-size="10" text-anchor="middle" font-weight="700">encoded obligations</text>
+<text x="241" y="266" font-size="10" text-anchor="middle" font-weight="700">encoded requirements</text>
 <circle cx="185" cy="279" r="1.8" fill="#1c1917"/>
 <circle cx="226" cy="282" r="1.8" fill="#1c1917"/>
 <circle cx="267" cy="278" r="1.8" fill="#1c1917"/>

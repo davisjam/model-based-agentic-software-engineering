@@ -78,7 +78,7 @@
     {
       "id": "three-not-knowings-cause-churn",
       "order": 5,
-      "statement": "Weak representation forces repeated reconstruction; inadequate evidence or enforcement leaves consequential obligations dependent on repeated judgment.",
+      "statement": "Weak representation forces repeated reconstruction; inadequate evidence or enforcement leaves consequential requirements dependent on repeated judgment.",
       "seeds": [
         3
       ],
@@ -95,7 +95,7 @@
     {
       "id": "govern-the-environment",
       "order": 6,
-      "statement": "Build the environment first: encode each obligation as a mechanism the environment enforces \u2014 mechanized, not remembered \u2014 so quality is a property of the ground.",
+      "statement": "Build the environment first: encode each requirement as a mechanism the environment enforces — mechanized, not remembered — so quality is a property of the ground.",
       "seeds": [
         5
       ],
@@ -142,7 +142,7 @@
     {
       "id": "alignment-principle",
       "order": 8,
-      "statement": "Make selected engineering obligations enforceable through constraints that restrict actions or states, sensors that produce evidence, and gates that evaluate evidence and control whether work may proceed. Alignment can act directly on actions and artifacts; explicit models enlarge the properties those mechanisms state and check.",
+      "statement": "Make selected engineering requirements enforceable through constraints that restrict actions or states, sensors that produce evidence, and gates that evaluate evidence and control whether work may proceed. Alignment can act directly on actions and artifacts; explicit models enlarge the properties those mechanisms state and check.",
       "seeds": [
         5
       ],
@@ -164,7 +164,7 @@
     {
       "id": "principles-treat-the-causes",
       "order": 9,
-      "statement": "The principles are distinct: Modeling makes consequential knowledge explicit; Alignment enforces obligations. Every Alignment mechanism rests on some conception of acceptable realization (tacit, locally encoded, or externalized), which MAGE externalizes when consequential.",
+      "statement": "The principles are distinct: Modeling makes consequential knowledge explicit; Alignment enforces requirements. Every Alignment mechanism rests on some conception of acceptable realization (tacit, locally encoded, or externalized), which MAGE externalizes when consequential.",
       "seeds": [
         4,
         5

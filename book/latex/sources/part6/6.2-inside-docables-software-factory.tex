@@ -20,7 +20,7 @@
 % <!-- point: a-factory-contains-more-than-its-fabricators | DocAble's governed engineering environment was part of a factory that also included people, agents, processes, and arrangements governing engineering decisions. -->
 
 % Evidence: E01 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E01.md | kind: author-account
-Chapters \magevalue{chapter:modeling|num}--\magevalue{chapter:one-problem-many-models|num} examined engineering decisions that shaped DocAble and the models and controls used to govern its development. Here the focus shifts from the product to the factory that produced it. DocAble is a document-accessibility remediation service; its software factory is the engineered system through which I directed coding agents to build and change that service, evaluated their work, and decided which changes to accept. The governed engineering environment (GEE) developed in the preceding chapters formed part of this factory: its models represented the product and selected engineering obligations, while its tools and controls helped agents perform work and established which changes could be accepted. The factory also included the people and agents performing the work, the processes through which changes moved, and the arrangements governing engineering decisions.
+Chapters \magevalue{chapter:modeling|num}--\magevalue{chapter:one-problem-many-models|num} examined engineering decisions that shaped DocAble and the models and controls used to govern its development. Here the focus shifts from the product to the factory that produced it. DocAble is a document-accessibility remediation service; its software factory is the engineered system through which I directed coding agents to build and change that service, evaluated their work, and decided which changes to accept. The governed engineering environment (GEE) developed in the preceding chapters formed part of this factory: its models represented the product and selected engineering requirements, while its tools and controls helped agents perform work and established which changes could be accepted. The factory also included the people and agents performing the work, the processes through which changes moved, and the arrangements governing engineering decisions.
 
 % Evidence: E12 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E12.md | kind: measurement
 % Evidence: E34 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E34.md | kind: dated-case-evidence
@@ -34,7 +34,7 @@ New work came from my goals for the system, user feedback, production failures, 
 
 % <!-- point: product-decisions-became-factory-obligations | Process design organized work and tolerance preserved consequential requirements while agents retained implementation freedom; failures could require changes to both the product and its factory. -->
 
-That division of work required process design and tolerance. Work had to be selected, planned, dispatched, integrated, and evaluated without making me the bottleneck for every implementation decision. At the same time, agents needed freedom to choose implementations without being free to violate consequential requirements. The factory therefore developed models, procedures, tools, and controls that carried selected decisions into later work. Document preservation was a requirement on the product; preventing agentic changes from bypassing its mutation interfaces became a derived obligation on the factory. Similar decisions gave the factory requirements of its own as I learned what was necessary to retain engineering control. Failures often required two repairs: correcting the product and changing the factory to prevent or reject the same class of failure in subsequent agentic work.
+That division of work required process design and tolerance. Work had to be selected, planned, dispatched, integrated, and evaluated without making me the bottleneck for every implementation decision. At the same time, agents needed freedom to choose implementations without being free to violate consequential requirements. The factory therefore developed models, procedures, tools, and controls that carried selected decisions into later work. Document preservation was a requirement on the product; preventing agentic changes from bypassing its mutation interfaces became a derived engineering-process requirement on the factory. Similar decisions gave the factory requirements of its own as I learned what was necessary to retain engineering control. Failures often required two repairs: correcting the product and changing the factory to prevent or reject the same class of failure in subsequent agentic work.
 
 % <!-- point: the-division-of-work-is-the-factory-examined | The case follows factory development from initial requirements through production operation; implementation, institutional use, and observed failures exposed engineering decisions that needed to persist. -->
 
@@ -56,13 +56,13 @@ The requirements were ordinary production-software requirements. What was unusua
 
 % <!-- point: the-eight-requirements-stated-where-they-work | The eight requirements briefly introduced in {{sec:mage-by-example}} are stated in full here as the requirements that guided DocAble’s development. | terms: governance-target-product -->
 
-\autoref{chapter:2.3-mage-by-example} briefly introduced the obligations. \autoref{docable-requirements} states them in full: eight requirements that guided DocAble\textquotesingle s development.
+\autoref{chapter:2.3-mage-by-example} briefly introduced the requirements. \autoref{docable-requirements} states them in full: eight requirements that guided DocAble\textquotesingle s development.
 
 {\footnotesize
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.3200}}
   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.6800}}@{}}
-\caption[The DocAble requirements]{Principal product and operational requirements for DocAble. R1--R8 summarize the obligations introduced by kind in \magevalue{sec:mage-by-example}; they are not a complete specification of the product or its factory.}\label{docable-requirements}\tabularnewline
+\caption[The DocAble requirements]{Principal product and operational requirements for DocAble. R1--R8 summarize the requirements introduced by kind in \magevalue{sec:mage-by-example}; they are not a complete specification of the product or its factory.}\label{docable-requirements}\tabularnewline
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
 Requirement
@@ -85,7 +85,7 @@ DocAble must\ldots{}
 R1 · Multi-format remediation & Remediate educational documents in the formats people actually use, including Office (PowerPoint, Word, Excel) and PDF. \\
 R2 · Semantic remediation & Perform semantic repairs that require understanding document content, not only syntactic, deterministic transformations. \\
 R3 · Preserve the document & Retain content, appearance, and behavior except where remediation requires a change. \\
-R4 · Standards-grounded accessibility & Evaluate and repair documents against their governing obligations (WCAG 2.1 AA), not proxy checker scores. \\
+R4 · Standards-grounded accessibility & Evaluate and repair documents against their governing requirements (WCAG 2.1 AA), not proxy checker scores. \\
 R5 · Evidence & Record what accessibility requirement motivated each change and what evidence supports the resulting document state. \\
 R6 · Reviewability & Make outputs auditably traceable: consequential automated changes are inspectable and, where appropriate, reversible. \\
 R7 · Production operation & Process real documents at practical sizes, costs, and latency. \\
@@ -93,11 +93,11 @@ R8 · Institutional deployment & Operate as a deployed service that scales to th
 \end{longtable}
 }
 
-% <!-- point: requirements-explain-the-size | Production use required preservation, reviewable changes, standards-grounded evaluation, and dependable operation alongside semantic reasoning; these obligations shaped the product and its engineering environment. | terms: governance-target-product -->
+% <!-- point: requirements-explain-the-size | Production use required preservation, reviewable changes, standards-grounded evaluation, and dependable operation alongside semantic reasoning; these requirements shaped the product and its engineering environment. | terms: governance-target-product -->
 
-The requirements extend well beyond semantic reasoning. A foundation model could supply a capability that had previously been missing, but using it in a production service required document preservation, reviewable changes, standards-grounded evaluation, and dependable operation. These obligations shaped both the product and the engineering environment through which I built it.
+The requirements extend well beyond semantic reasoning. A foundation model could supply a capability that had previously been missing, but using it in a production service required document preservation, reviewable changes, standards-grounded evaluation, and dependable operation. These requirements shaped both the product and the engineering environment through which I built it.
 
-These requirements occupy different levels from the mechanisms that satisfy them. The intended purpose is to make educational materials usable by people with disabilities; accessibility standards supply external obligations. R1--R8 summarize principal demands on the service. Mutation boundaries, recovery ordering, and resource bounds are internal engineering obligations chosen to support those demands. The factory has obligations of its own: delegated work must preserve the product's requirements, produce suitable evidence, and integrate without losing dependable operation. Keeping these levels distinct lets us ask whether a control serves its intended purpose as well as whether it operates correctly.
+The requirements concern both the product and its factory and arise at different levels of engineering, applying the distinctions in \autoref{engineering-requirement-dimensions}. The intended purpose is to make educational materials usable by people with disabilities; accessibility standards supply external requirements. R1--R8 summarize principal demands on the service. Requirements for mutation boundaries, recovery ordering, and resource bounds are derived through engineering decisions to support those demands. The factory also has engineering-process requirements: delegated work must preserve the product's requirements, produce suitable evidence, and integrate without losing dependable operation. Tracing these relationships lets us ask whether a control serves its intended purpose as well as whether it operates correctly.
 
 \section{Developing the Product and Factory}\label{heading:building-the-factory}
 
@@ -108,7 +108,7 @@ These requirements occupy different levels from the mechanisms that satisfy them
 % Evidence: E01 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E01.md | kind: author-account
 I tested the uncertain capability first. I gave a multimodal foundation model pictures of mathematical equations, technical slides, and handwritten notes. It produced useful transcriptions and alternative text. Generative AI appeared capable of performing the semantic reasoning I needed.
 
-% <!-- point: cost-was-only-one-reason-not-to-hand-the-document-to-the-model | The initial semantic capability supported building a remediation system around the foundation model; preservation, reviewability, conformance, dependable operation, and practical cost remained engineering obligations. -->
+% <!-- point: cost-was-only-one-reason-not-to-hand-the-document-to-the-model | The initial semantic capability supported building a remediation system around the foundation model; preservation, reviewability, conformance, dependable operation, and practical cost remained engineering requirements. -->
 
 I decided not to make the foundation model the whole remediation system. To use its semantic capability in a service, I would also have to establish document preservation, reviewable changes, conformance, dependable operation, and practical cost.
 
@@ -139,13 +139,13 @@ A fast factory producing poor software would fail the test. So would a high-qual
 % Evidence: E01 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E01.md | kind: author-account
 DocAble's development began with PowerPoint remediation, then expanded to Word, Excel, and PDF as colleagues brought other documents (R1). Each format exposed assumptions that the initial implementation had not tested. Deploying the service introduced authentication, resource management, and institutional workloads (R8). Users then identified outputs that passed existing checkers while failing to preserve semantic equivalence, prompting stronger accessibility validation (R4). When the Department of Justice extended the compliance deadline, I redirected effort toward production hardening (R7).
 
-\autoref{build-stages-timeline} traces these changes in the product and the engineering problems they introduced. The stages distinguish new obligations rather than merely increasing quantities of implementation.
+\autoref{build-stages-timeline} traces these changes in the product and the engineering problems they introduced. The stages distinguish new requirements rather than merely increasing quantities of implementation.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{book/latex/assets/build-stages-timeline-a24e34269b.pdf}
 % Evidence: E34 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E34.md | kind: dated-case-evidence
-\caption[DocAble's development]{\emph{DocAble's development.} The service expanded from a feasibility probe through format support, institutional deployment, and production hardening. Each stage introduced engineering obligations that shaped both the product and the factory used to develop it.}
+\caption[DocAble's development]{\emph{DocAble's development.} The service expanded from a feasibility probe through format support, institutional deployment, and production hardening. Each stage introduced engineering requirements that shaped both the product and the factory used to develop it.}
 \label{build-stages-timeline}
 \end{figure}
 
@@ -181,7 +181,7 @@ The final snapshot identifies \magevalue{seip_models} model modules, \magevalue{
 In Week 11, I began a deliberate campaign to replace repeated agent audits with deterministic checks. My notes from May 22 and 24 document the accompanying typing, lint-authoring, and repair work. \autoref{realization-over-time}~(b) shows the subsequent growth in static checks.
 
 % Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: author-account
-As the collection of models and controls grew, I began investigating which originating obligations they served. The requirements-traceability work introduced an independently authored requirements population, tried a small structured encoding, and moved its trace checks from an advisory trial to blocking registration. At the December 6 snapshot, the registry contained 22 active requirements organized through six user stories, with 39 links to engineering models, 25 verifier references, and seven enforcer references. A census of internal models alone could not establish this coverage. The work also corrected an early diagnosis: an apparently missing recovery obligation already had related controls in several model families. The problem included recovering and connecting existing knowledge, not simply adding controls.
+As the collection of models and controls grew, I began investigating which originating requirements they served. The requirements-traceability work introduced an independently authored requirements population, tried a small structured encoding, and moved its trace checks from an advisory trial to blocking registration. At the December 6 snapshot, the registry contained 22 active requirements organized through six user stories, with 39 links to engineering models, 25 verifier references, and seven enforcer references. A census of internal models alone could not establish this coverage. The work also corrected an early diagnosis: an apparently missing recovery requirement already had related controls in several model families. The problem included recovering and connecting existing knowledge, not simply adding controls.
 
 \subsection{The Support Ratio}\label{heading:support-ratio-curve}
 
@@ -195,7 +195,7 @@ The source composition gives a different view of the investment (\autoref{suppor
 % Evidence: E34 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E34.md | kind: dated-case-evidence
 Call apparatus divided by production the \textbf{support ratio}. At weeks 11, 21, and 31 it was approximately 2.6, 3.6, and 3.8, respectively; it reached about 4.5 at week 17. At the December 6 snapshot, the ratio was \magevalue{seip_support_ratio}.
 
-The size of the apparatus also says little about the scope of its application. One checker may protect a single obligation, while another may govern hundreds of obligations expressed in a common model. The coverage of the latter can grow without a corresponding increase in checking code.
+The size of the apparatus also says little about the scope of its application. One checker may protect a single requirement, while another may govern hundreds of requirements expressed in a common model. The coverage of the latter can grow without a corresponding increase in checking code.
 
 \begin{figure}[htbp]
 \centering
@@ -224,9 +224,9 @@ Sustaining that delegation posed a second problem. Once the change volume exceed
 
 % <!-- section-terms: modeling-principle, alignment-principle, governed-engineering-environment -->
 
-% <!-- point: source-code-stopped-being-an-adequate-interface | Models of workflows, ownership, and resource bounds connect to consumers that supply context, derive configuration, and check obligations. | terms: modeling-principle -->
+% <!-- point: source-code-stopped-being-an-adequate-interface | Models of workflows, ownership, and resource bounds connect to consumers that supply context, derive configuration, and check requirements. | terms: modeling-principle -->
 
-The supporting apparatus recorded in \autoref{support-ratio-curve} includes models of service workflows, state ownership, and resource bounds, together with their consumers. Agents use these models as context. Tools also use them to generate configuration or check whether a change preserves a declared obligation.
+The supporting apparatus recorded in \autoref{support-ratio-curve} includes models of service workflows, state ownership, and resource bounds, together with their consumers. Agents use these models as context. Tools also use them to generate configuration or check whether a change preserves a declared requirement.
 
 \subsection{Engineering Models}\label{heading:what-the-factory-knows}
 
@@ -276,7 +276,7 @@ Supervisory consequence
 
 % Evidence: E36 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E36.md | kind: implementation-and-analysis
 % Evidence: E37 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E37.md | kind: implementation-and-analysis
-Can a job always terminate legally? & Cross-service state model with per-obligation facts & Exhaustive-state checkers; worker transition tables & Progress and termination can be checked over explicit states and transitions \\
+Can a job always terminate legally? & Cross-service state model with per-requirement facts & Exhaustive-state checkers; worker transition tables & Progress and termination can be checked over explicit states and transitions \\
 % Evidence: E26 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E26.md | kind: model-and-measurement
 % Evidence: E27 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E27.md | kind: model-and-measurement
 How much memory can a job need? & Peak-memory bound and derived deployment tier & Deployment configuration; regression tests on the bound & The resource bound can be inspected without reconstructing allocation behavior \\
@@ -323,7 +323,7 @@ In \cref{chapter:3.6-system-knowledge}, we saw how connections among models help
 \begin{itemize}
 % Evidence: E36 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E36.md | kind: dated-case-evidence
 % Evidence: AA2 | source: book/data/local-evidence/automated-alignment-11242026/records/AA2.md | kind: implementation
-\item \textbf{Property facts → verification tier → required artifact → admission} (\cref{4.2-governance-mechanisms:heading:deriving-verification-requirements}). The factory uses modeled properties of each behavioral obligation to determine what kind of verification artifact it requires: a property test, an explicit-state checker, or a temporal specification. A reusable gate checks that the required artifact exists, although it does not establish that the verification has been performed. I need not choose a verification technique anew for every obligation expressed in this modeling vocabulary.
+\item \textbf{Property facts → verification tier → required artifact → admission} (\cref{4.2-governance-mechanisms:heading:deriving-verification-requirements}). The factory uses modeled properties of each behavioral requirement to determine what kind of verification artifact it requires: a property test, an explicit-state checker, or a temporal specification. A reusable gate checks that the required artifact exists, although it does not establish that the verification has been performed. I need not choose a verification technique anew for every requirement expressed in this modeling vocabulary.
 
 % Evidence: E10 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E10.md | kind: implementation
 \item \textbf{Service relationships × deployment wiring × runtime identity → access-grant plan} (\cref{3.6-system-knowledge:heading:docable-connecting-engineering-models} and \cref{chapter:appendix-a-model-driven-deployment}). The factory combines these three representations to determine which service accounts require permission to invoke which services. I need not reconstruct those permissions by hand for each deployment.
@@ -345,7 +345,7 @@ The same infrastructure supported the execution redesign in \autoref{5.2-one-pro
 
 % Evidence: AA1 | source: book/data/local-evidence/automated-alignment-11242026/records/AA1.md | kind: implementation
 % Evidence: AA2 | source: book/data/local-evidence/automated-alignment-11242026/records/AA2.md | kind: implementation
-These arrangements are familiar in model-based engineering, where a modeling language and its associated machinery can serve many engineering problems. I developed similar arrangements incrementally within DocAble. Adding another component boundary extends what the architectural checker governs; adding another behavioral obligation extends the population for which the factory derives verification requirements. Once the machinery exists, I can express additional engineering decisions in the models without commissioning a new mechanism for each one.
+These arrangements are familiar in model-based engineering, where a modeling language and its associated machinery can serve many engineering problems. I developed similar arrangements incrementally within DocAble. Adding another component boundary extends what the architectural checker governs; adding another behavioral requirement extends the population for which the factory derives verification requirements. Once the machinery exists, I can express additional engineering decisions in the models without commissioning a new mechanism for each one.
 
 \subsection{Substituting the Reasoning Engine}\label{heading:exploring-alternative-reasoning-engines}
 
@@ -411,7 +411,7 @@ A planning agent develops an \emph{epic}: a persistent work order recording the 
 
 % Evidence: E39 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E39.md | kind: dated-case-evidence
 % Evidence: E60 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E60.md | kind: author-practice-and-artifacts
-The phase dependencies determine which agents can work concurrently, as \autoref{docable-work-order-flow} shows. The orchestrator dispatches ready phases into isolated Git worktrees. Each agent first inspects its assigned component and records a refined plan, including target files, in its first commit. Before changing the implementation, it supplies those files to \emph{Query Repo}, which retrieves the associated models, invariants, tests, and static checks. A pre-commit check requires a record that this discovery occurred. Known obligations can therefore inform the agent's implementation choices from the outset.
+The phase dependencies determine which agents can work concurrently, as \autoref{docable-work-order-flow} shows. The orchestrator dispatches ready phases into isolated Git worktrees. Each agent first inspects its assigned component and records a refined plan, including target files, in its first commit. Before changing the implementation, it supplies those files to \emph{Query Repo}, which retrieves the associated models, invariants, tests, and static checks. A pre-commit check requires a record that this discovery occurred. Known requirements can therefore inform the agent's implementation choices from the outset.
 
 % Evidence: E60 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E60.md | kind: author-practice-and-artifacts
 \begin{figure}[htbp]

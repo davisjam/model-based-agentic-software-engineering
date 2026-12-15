@@ -3,11 +3,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560"
      role="img" aria-labelledby="c4Title c4Desc"
      font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
-  <title id="c4Title">C.4 Derive what must be assured: generate the obligation set from the model, then subtract existing evidence</title>
+  <title id="c4Title">C.4 Derive what must be assured: generate the requirement set from the model, then subtract existing evidence</title>
   <desc id="c4Desc">A vertical flow. A model derives the set of things that must be assured — what must be tested.
     That required set is compared against the evidence that actually exists. The comparison splits into two:
-    obligations that are covered, and obligations with no matching evidence. The gap is not measured from tests
-    written; it is the required set minus the present evidence, and each uncovered obligation becomes a finding.</desc>
+    requirements that are covered, and requirements with no matching evidence. The gap is not measured from tests
+    written; it is the required set minus the present evidence, and each uncovered requirement becomes a finding.</desc>
 
   <defs>
     <marker id="c4-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">

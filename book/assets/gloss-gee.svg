@@ -9,11 +9,11 @@
 
   <!-- ===== TOP: the engineering obligation (rust = obligation / doctrine) ===== -->
   <rect id="obligation" x="350" y="72" width="300" height="64" rx="10" fill="#f6ece5" stroke="#9a3f12" stroke-width="2.2" />
-  <text x="500" y="102" text-anchor="middle" font-size="20" font-weight="bold" fill="#9a3f12">ENGINEERING OBLIGATION</text>
+  <text x="500" y="102" text-anchor="middle" font-size="20" font-weight="bold" fill="#9a3f12">ENGINEERING REQUIREMENT</text>
   <text x="500" y="124" text-anchor="middle" font-size="20" font-style="italic" fill="#57534e">what must hold</text>
 
-  <!-- edge: gov-mechanism -> obligation, labelled 'supports enforcement' (not a bare flow arrow); the caption states
-       that an obligation the environment enforces actually constrains the work -->
+  <!-- edge: gov-mechanism -> requirement, labelled 'supports enforcement' (not a bare flow arrow); the caption states
+       that a requirement the environment enforces actually constrains the work -->
   <path d="M500,212 L500,140" fill="none" stroke="#57534e" stroke-width="2.4" marker-end="url(#gee-ah)" />
   <text x="514" y="182" font-size="20" font-style="italic" fill="#78716c">supports enforcement</text>
 

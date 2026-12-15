@@ -16,7 +16,7 @@
 % <!-- point: the-direction-also-runs-in-reverse | An exploratory implementation can expose constraints, tradeoffs, state distinctions, dependencies, and bounds that were not evident in the initial design. | terms: modeling-principle, degrees-of-freedom -->
 % <!-- point: human-authority-is-not-human-invention | The agent may supply a design insight; the engineer takes responsibility for adopting it by evaluating it against the system's requirements. | terms: modeling-principle -->
 
-We can model a system before we build it, after we build it, or while we build it. A requirement can supply an obligation before any code exists. An existing system and the people who maintain it can supply observed dependencies and the reasons for preserving some of them. An agent building a prototype may discover a state distinction that nobody thought to specify. The engineer can start from any of the sources in \autoref{multiple-routes-to-engineering-models} and judge what each establishes about the system, including which properties later implementations must preserve.
+We can model a system before we build it, after we build it, or while we build it. We can establish requirements and model their implications before any code exists. An existing system and the people who maintain it can supply observed dependencies and the reasons for preserving some of them. An agent building a prototype may discover a state distinction that nobody thought to specify. The engineer can start from any of the sources in \autoref{multiple-routes-to-engineering-models} and judge what each establishes about the system, including which properties later implementations must preserve.
 
 % <!-- point: model-origins-and-uses | Models support engineering design, direct agent work, and supply properties against which results can be checked. | terms: modeling-principle -->
 
@@ -25,7 +25,7 @@ However a model originates, its value depends on what engineers can do with it. 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{book/latex/assets/multiple-routes-to-engineering-models-abe57356fe.pdf}
-\caption{\emph{Multiple routes to engineering models.} A model may be constructed from requirements and intent, recovered from existing systems and experience, or discovered through agent exploration. However it arrives, the model carries engineering knowledge and the selected obligations drawn from it, and it can support three uses: engineers reason and design through it, agents are directed by it, and results are evaluated and checked against it. A model recovered from an implementation describes what exists; engineers judge whether its design is desirable and which discovered properties should become obligations. Further engineering discoveries may motivate new or revised models. The arrows describe sources and uses, not a prescribed chronological sequence.}
+\caption{\emph{Multiple routes to engineering models.} A model may be constructed from requirements and intent, recovered from existing systems and experience, or discovered through agent exploration. However it arrives, the model carries engineering knowledge and may express selected requirements. It can support three uses: engineers reason and design through it, agents are directed by it, and results are evaluated and checked against it. A model recovered from an implementation describes what exists; engineers judge whether its design is desirable and which discovered properties should become requirements. Further engineering discoveries may motivate new or revised models. The arrows describe sources and uses, not a prescribed chronological sequence.}
 \label{multiple-routes-to-engineering-models}
 \end{figure}
 
@@ -38,9 +38,9 @@ Models also change as engineers learn more about a system. Measurements may reve
 
 You need not construct an engineering model yourself before giving it to an agent. Recall from \cref{2.4-the-agentic-substrate:heading:foundation-models-the-source-of-commodity-intelligence} that foundation models acquire knowledge of established engineering practices and common classes of systems. We can use that knowledge to help determine what needs to be modeled.
 
-Suppose you are designing a distributed job-processing system. Ask an agent what engineering questions you should consider. It might identify questions about job ownership, concurrent execution, retries, resource consumption, and recovery from worker failure. Ask it to propose models through which you could investigate these questions. You can then examine those models together, identify missing distinctions, supply information about your particular system, and decide which properties should become engineering obligations.
+Suppose you are designing a distributed job-processing system. Ask an agent what engineering questions you should consider. It might identify questions about job ownership, concurrent execution, retries, resource consumption, and recovery from worker failure. Ask it to propose models through which you could investigate these questions. You can then examine those models together, identify missing distinctions, supply information about your particular system, and decide which properties should become engineering requirements.
 
-The engineer and agent may also design the product and its supporting engineering machinery together. While considering a recovery policy, we can ask what evidence would distinguish a successful recovery from a lost job, what state the implementation should expose, and which model would make the relevant interleavings tractable. The resulting design may become easier to implement and easier to evaluate. The engineer need not be the sole author of these models or mechanisms; the responsibility is to judge their adequacy and decide which obligations they should express.
+The engineer and agent may also design the product and its supporting engineering machinery together. While considering a recovery policy, we can ask what evidence would distinguish a successful recovery from a lost job, what state the implementation should expose, and which model would make the relevant interleavings tractable. The resulting design may become easier to implement and easier to evaluate. The engineer need not be the sole author of these models or mechanisms; the responsibility is to judge their adequacy and decide which requirements they should express.
 
 \section{The Modeling Repertoire for Engineering}\label{heading:the-engineering-modeling-repertoire}
 
@@ -146,7 +146,7 @@ DocAble's requirements registry illustrates a useful intermediate commitment. It
 Increasing semantic commitment need not change when the engineering decision is made; it changes how much of that decision later reasoners and tools must reconstruct. The choice also has consequences for Alignment. A representation with sufficiently defined semantics may allow us to derive implementation artifacts and checks mechanically, rather than ask an engineer or agent to interpret its meaning each time. \autoref{4.2-governance-mechanisms:heading:semantic-commitment-and-mechanization} examines this opportunity.
 
 % <!-- point: semantic-precision-is-not-generative-completeness | Semantic precision and generative completeness are different properties. | terms: semantic-commitment, degrees-of-freedom -->
-% <!-- point: stronger-semantics-buy-capabilities-and-create-obligations | Stronger semantics buy capabilities and create obligations; they are not inherently better. | terms: semantic-commitment, degrees-of-freedom -->
+% <!-- point: stronger-semantics-buy-capabilities-and-create-obligations | Stronger semantics buy capabilities and create requirements; they are not inherently better. | terms: semantic-commitment, degrees-of-freedom -->
 % <!-- point: the-spectrum-in-concrete-artifacts | Concrete artifacts illustrate the range; the rows are examples, not maturity levels. | terms: semantic-commitment, degrees-of-freedom -->
 % <!-- point: the-columns-are-not-one-progression | Stronger commitment aids mechanical interpretation; it moves interpretation burden rather than removing it. | terms: semantic-commitment -->
 
@@ -222,7 +222,7 @@ Whatever the tooling, models become more useful when engineers and agents can qu
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{book/latex/assets/question-to-consequence-progression-25598a02ec.pdf}
-\caption{\emph{From engineering question to engineering consequence.} The representation determines which analyses become tractable. Their results can inform a design decision, expose a property for checking, or both. \magevalue{chapter:alignment} takes up the separate question of which obligations should be enforced.}
+\caption{\emph{From engineering question to engineering consequence.} The representation determines which analyses become tractable. Their results can inform a design decision, expose a property for checking, or both. \magevalue{chapter:alignment} takes up the separate question of which requirements should be enforced.}
 \label{question-to-consequence-progression}
 \end{figure}
 

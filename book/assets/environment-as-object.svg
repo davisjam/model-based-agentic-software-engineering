@@ -20,7 +20,7 @@
   <desc id="eaoDesc">Two panels contrast what is being engineered. In the left panel, what you try first,
     the engineer works on the agent — prompting, fine-tuning, wrapping it — and a target ring marks the
     agent as the object of engineering; the environment underneath is a passive backdrop. In the right
-    panel, what MAGE teaches, the engineer works on the environment: obligations and mechanisms are bound into
+    panel, what MAGE teaches, the engineer works on the environment: requirements and mechanisms are bound into
     a governed engineering environment, and the target ring now marks the environment as the object of
     engineering; the agent simply operates inside it. The move is that the object of engineering jumps from
     the agent to the governed environment the agent operates in.</desc>
@@ -78,7 +78,7 @@
 
   <!-- obligations -> mechanisms bound INTO the environment -->
   <rect id="obligations" x="576" y="288" width="150" height="52" rx="8" fill="#faf1e6" stroke="#9a3f12" stroke-width="2.4"/>
-  <text x="651" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Obligations</text>
+  <text x="651" y="320" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Requirements</text>
   <!-- edge: obligations -> mechanisms -->
   <path d="M726,314 L766,314" fill="none" stroke="#9a3f12" stroke-width="2.4" marker-end="url(#eao-accent)"/>
   <rect id="mechanisms" x="768" y="288" width="156" height="52" rx="8" fill="#faf1e6" stroke="#9a3f12" stroke-width="2.4"/>

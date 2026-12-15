@@ -33,7 +33,7 @@
       "title": "Harness engineering (environment supersets weights)",
       "x": "Foundation-model capability has been read off the model weights.",
       "y": "Recent work locates coding-agent capability in the runtime harness — tools, middleware, memory — more than the prompt; Lin et al. ablate the gain to tools/middleware/long-term memory, not the system prompt.",
-      "z": "MAGE treats the harness as ONE layer of a governed environment, not a synonym for it — the environment encodes obligations the harness alone does not.",
+      "z": "MAGE treats the harness as ONE layer of a governed environment, not a synonym for it — the environment encodes requirements the harness alone does not.",
       "target_locations": [
         "reasoning-horizon"
       ],

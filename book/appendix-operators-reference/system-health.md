@@ -2,7 +2,7 @@
 
 *Is the environment operating correctly right now?*
 
-Begin with outcomes. Check whether accepted work is landing, governed obligations are holding, validators and gates are checking what they are supposed to check, and human intervention or rollback has risen unexpectedly. Use churn, coverage, drift, and other local measures only to diagnose changes in those outcomes.
+Begin with outcomes. Check whether accepted work is landing, governed requirements are holding, validators and gates are checking what they are supposed to check, and human intervention or rollback has risen unexpectedly. Use churn, coverage, drift, and other local measures only to diagnose changes in those outcomes.
 
 ### Three readings
 
@@ -16,7 +16,7 @@ Use churn, validator coverage, correspondence failures, and queue pressure only 
   SYSTEM HEALTH               "Is the environment healthy right now?"
   ───────────────────────────────────────────────────────────────────
   Durable throughput       accepted work survives
-  Defect / policy escape   governed obligations hold
+  Defect / policy escape   governed requirements hold
   Human intervention       repeated attention is bounded
   ───────────────────────────────────────────────────────────────────
   Diagnose with:

@@ -124,7 +124,7 @@
           "slug": "symbol-anchored-traceability-graph",
           "role": "DERIVE — link every model to its lint, its code entry-point, its proof, and its related models as a typed graph whose every edge a lint re-checks.",
           "failure": "The connections between a model and the code it governs live in someone's head; when the code moves, the model-to-code link breaks invisibly and no gate fires.",
-          "mechanism": "Each edge terminates on a resolvable symbol, never a line number, and is a derived obligation a lint re-checks at scan time — so a moved symbol that breaks an edge becomes mechanically visible.",
+          "mechanism": "Each edge terminates on a resolvable symbol, never a line number, and is a derived requirement a lint re-checks at scan time — so a moved symbol that breaks an edge becomes mechanically visible.",
           "seam": "The highest rung of parity. Where the gate ASSERTS a model matches reality, the graph DERIVES the join so parity is unnecessary for those edges — a derived edge cannot drift, because moving the code either keeps the symbol resolvable or reddens the scan.",
           "durability": "Durable — symbol-anchored edges survive refactors that line numbers would not. Its cost is authoring the edges once; it fails only where an edge is declared but never re-checked, which the graph's own lint forbids.",
           "resolves": true
@@ -157,7 +157,7 @@
     {
       "id": "assurance",
       "name": "Assurance",
-      "goal": "Turn a concurrent behavioral spec into checked assurance: model the lifecycle as composed state machines, derive from it every test obligation, discharge each at the rigor its shape demands — an exhaustive proof for a safety or liveness invariant, a deterministic lint for a linear one — then map coverage back onto the model so an unexercised invariant is a visible gap, not a guess.",
+      "goal": "Turn a concurrent behavioral spec into checked assurance: model the lifecycle as composed state machines, derive from it every test requirement, discharge each at the rigor its shape demands — an exhaustive proof for a safety or liveness invariant, a deterministic lint for a linear one — then map coverage back onto the model so an unexercised invariant is a visible gap, not a guess.",
       "capabilities": [
         "Establish completion on re-derived evidence",
         "Constrain where and how agents act"
@@ -168,8 +168,8 @@
           "slug": "composed-state-machine-model",
           "role": "SPEC — model a concurrent lifecycle as a set of typed state machines running at once, and name the predicates that must hold ACROSS them as first-class invariants.",
           "failure": "Concurrency correctness lives as scattered ad-hoc guards; the invariants that must hold across components are never named, so no one can say what 'correct' even means, let alone check it.",
-          "mechanism": "Model the lifecycle as composed state machines, name each cross-machine predicate as an invariant, and derive each invariant's verification obligation from its shape — a safety predicate earns an exhaustive state-space check, a liveness one a temporal check, a linear one a property test.",
-          "seam": "Opens the stack. It is the spec every later part discharges: the census reads its invariants to build the obligation set, the prover reads their temporal form to pick a checker, the coverage map projects tests back onto these same nodes.",
+          "mechanism": "Model the lifecycle as composed state machines, name each cross-machine predicate as an invariant, and derive each invariant's verification requirement from its shape — a safety predicate earns an exhaustive state-space check, a liveness one a temporal check, a linear one a property test.",
+          "seam": "Opens the stack. It is the spec every later part discharges: the census reads its invariants to build the requirement set, the prover reads their temporal form to pick a checker, the coverage map projects tests back onto these same nodes.",
           "durability": "Durable — a typed state-machine model is the standard way to make concurrency legible, and it leans on no 2026 model capability. Its cost is authoring the machines and the invariants; it is only as honest as the parity gate that keeps the model equal to the running code.",
           "resolves": true
         },
@@ -177,9 +177,9 @@
           "slug": "model-derived-test-obligation-census",
           "role": "CENSUS — derive the set of things that SHOULD be tested from the models: every external seam to fuzz, every failure edge to inject, every invariant to check.",
           "failure": "Coverage is a percentage over the lines someone happened to write a test for; an entire untested seam or failure edge is invisible because nothing knows it was owed a test.",
-          "mechanism": "Walk the models to derive the obligation set — the seams, edges, and invariants that demand a test — and lint the GAP between that derived set and the tests that actually exist.",
-          "seam": "Reads the SPEC's invariants and seams and turns them into a work-list. It hands the prover and the lints a NAMED backlog of obligations, so 'what still needs verifying' is a query over the model, not a memory.",
-          "durability": "Durable — deriving obligations from a typed model is deterministic and re-runs on every change. Its cost is the derivation rules; it fails only where an obligation kind is not yet modeled, which widens the census rather than breaking it.",
+          "mechanism": "Walk the models to derive the requirement set — the seams, edges, and invariants that demand a test — and lint the GAP between that derived set and the tests that actually exist.",
+          "seam": "Reads the SPEC's invariants and seams and turns them into a work-list. It hands the prover and the lints a NAMED backlog of requirements, so 'what still needs verifying' is a query over the model, not a memory.",
+          "durability": "Durable — deriving requirements from a typed model is deterministic and re-runs on every change. Its cost is the derivation rules; it fails only where a requirement kind is not yet modeled, which widens the census rather than breaking it.",
           "resolves": true
         },
         {
@@ -187,7 +187,7 @@
           "role": "PROVE — give each invariant a temporal form — safety (`[]P`, always) or liveness (`P ~> Q`, eventually) — and let that form route WHICH exhaustive checker verifies it.",
           "failure": "A concurrency invariant is 'tested' by a sampled unit test that walks a handful of interleavings; the one interleaving that violates it is never sampled, and the bug ships proven-absent.",
           "mechanism": "Tag each invariant with its temporal-logic form and make the form the routing input: a safety predicate is discharged by an exhaustive state-space model-check, a liveness one by a temporal checker — proven by the method its shape demands, not by a sample.",
-          "seam": "Consumes the SPEC's invariants and the CENSUS's obligation set. It is the heavy-rigor tier: the invariants whose shape is HAIRY get an exhaustive proof here, leaving the linear ones for the deterministic lints beside it.",
+          "seam": "Consumes the SPEC's invariants and the CENSUS's requirement set. It is the heavy-rigor tier: the invariants whose shape is HAIRY get an exhaustive proof here, leaving the linear ones for the deterministic lints beside it.",
           "durability": "Durable — an exhaustive check over a bounded state space does not decay, though its cost grows with the space. It fails where the model abstracts away the detail that carried the bug, bounded by how faithfully the SPEC mirrors the code.",
           "resolves": true
         },
@@ -196,7 +196,7 @@
           "role": "LINT — a fleet of blocking semantic checks over the tool's own source (banned APIs, silent-catch bans, typed-seam violations) that fail the build on invariant violations the compiler and review miss (folded from the semantic-lint stack).",
           "failure": "A recurring class of mistake keeps re-entering through review; a convention says 'don't do that,' but a convention decays under a fleet and the class re-appears one commit at a time.",
           "mechanism": "A blocking check reads structure — not a regex over surface text — and rejects the violation at commit time, moving a recurring judgment out of review and into a deterministic gate.",
-          "seam": "The linear-rigor tier beside the prover. Where PROVE discharges the HAIRY invariants exhaustively, LINT discharges the LINEAR ones deterministically at commit — the two together cover the obligation set the CENSUS derived, each at the rigor its invariant's shape demands.",
+          "seam": "The linear-rigor tier beside the prover. Where PROVE discharges the HAIRY invariants exhaustively, LINT discharges the LINEAR ones deterministically at commit — the two together cover the requirement set the CENSUS derived, each at the rigor its invariant's shape demands.",
           "durability": "Durable — a deterministic structural check does not decay and fires on every commit. Its guarantee is only as good as the level it targets, which the next part holds.",
           "resolves": true
         },

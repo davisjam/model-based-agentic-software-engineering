@@ -43,7 +43,7 @@
       "title": "Testing Representation Leverage (P1)",
       "kind": "frontier",
       "status": "open",
-      "one_line": "Distinguish representation form from obligation completeness, and compare designed, recovered, and invented representations.",
+      "one_line": "Distinguish representation form from requirement completeness, and compare designed, recovered, and invented representations.",
       "source_section": "7.4-research-agenda",
       "related_propositions": [
         "P1-representation-leverage"

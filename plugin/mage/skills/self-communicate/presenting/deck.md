@@ -78,8 +78,7 @@ Before introducing a new concept, name what has changed:
 - an assumption;
 - an observation;
 - a failure;
-- a proposed design;
-- an engineering obligation.
+- a proposed design.
 
 Prefer modifying an established system diagram over introducing an unrelated new diagram when the system itself has not changed.
 

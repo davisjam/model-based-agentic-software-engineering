@@ -1,14 +1,14 @@
 {
   "source": "book/assets/specified-region.svg",
   "chapter": "2.1-context-is-the-first-modeling-problem",
-  "claim": "*Obligation, scaffolding, and degrees of freedom.* The engineering obligation establishes the minimum consequential content that must be preserved. A particular agent may require additional scaffolding to interpret and satisfy that obligation reliably. Greater agent capability can reduce this scaffolding and leave more implementation choices open, but it does not change the obligation itself.",
-  "topology": "The supervised region contains engineering obligations and scaffolding. The obligation boundary follows the problem and accepted commitments. The supervision boundary depends on obligations, agent capability, and engineering machinery. Advisory scaffolding does not itself remove choices left to the implementer.",
+  "claim": "*Requirement, scaffolding, and degrees of freedom.* The engineering requirement establishes the minimum consequential content that must be preserved. A particular agent may require additional scaffolding to interpret and satisfy that requirement reliably. Greater agent capability can reduce this scaffolding and leave more implementation choices open, but it does not change the requirement itself.",
+  "topology": "The supervised region contains engineering requirements and scaffolding. The requirement boundary follows the problem and accepted commitments. The supervision boundary depends on requirements, agent capability, and engineering machinery. Advisory scaffolding does not itself remove choices left to the implementer.",
   "required_terms": [
-    "ENGINEERING OBLIGATION",
+    "ENGINEERING REQUIREMENT",
     "SCAFFOLDING",
     "DEGREES OF FREEDOM",
     "SUPERVISED REGION",
-    "Obligation boundary",
+    "Requirement boundary",
     "Supervision boundary",
     "Choices left to the implementer",
     "Stronger agents need less scaffolding"
@@ -16,7 +16,7 @@
   "bw_encoding": "Only the fixed engineering obligation uses 8%; scaffolding, free choices and outer territory are white.",
   "redesign": "Author-directed wording refinement: stronger agents need less scaffolding; boundaries are determined by the problem or by obligation and agent capability. Removed the capability-restatement clause. Geometry and relationships retained; color original preserved for comparison.",
   "questions": [],
-  "alt": "The supervised region contains engineering obligations and scaffolding. The obligation boundary follows the problem and accepted commitments. The supervision boundary depends on obligations, agent capability, and engineering machinery. Advisory scaffolding does not itself remove choices left to the implementer.",
+  "alt": "The supervised region contains engineering requirements and scaffolding. The requirement boundary follows the problem and accepted commitments. The supervision boundary depends on requirements, agent capability, and engineering machinery. Advisory scaffolding does not itself remove choices left to the implementer.",
   "review": {
     "reference": "Author Figure 2.2 wording request, 2026-11-11",
     "checks": [
@@ -646,7 +646,7 @@
     {
       "superseded_date": "2026-11-11",
       "candidate_sha256": "941e7d4e61ef6fe70f70ff118aff1bebaf2e41fb201ff1a6fc71549875249daf",
-      "change": "Author requested the left label \u201cStronger agents need less scaffolding\u201d, \u201cDetermined by\u201d on the right, and removal of the capability-restatement clause.",
+      "change": "Author requested the left label “Stronger agents need less scaffolding”, “Determined by” on the right, and removal of the capability-restatement clause.",
       "validation": {
         "date": "2026-11-05",
         "proof": "latex/build/tikz/candidates.pdf",

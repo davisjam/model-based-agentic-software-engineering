@@ -9,7 +9,7 @@ Track five primary readings: durable throughput, defect escape, human-attention 
 | Reading | What to ask | Healthy direction | Useful diagnostics |
 |---|---|---|---|
 | Durable throughput | How much accepted work survives without reopening, rollback, or repeated repair? | More accepted capability without proportional growth in intervention | closure rate; reopen rate; change cadence; churn |
-| Defect escape | What incorrect or policy-violating work crosses the boundary that was supposed to catch it? | Falls for governed obligations | validator findings; escaped defects; rollback/incident rate |
+| Defect escape | What incorrect or policy-violating work crosses the boundary that was supposed to catch it? | Falls for governed requirements | validator findings; escaped defects; rollback/incident rate |
 | Human-attention burden | How much repeated reconstruction, review, or adjudication does each unit of durable work require? | Falls where knowledge or judgment can be made durable; remains where human judgment is deliberate | interventions per landed change; review time; recurring decisions |
 | Representation health | Can the representations being relied upon still answer the questions they claim to answer? | Claimed correspondence holds; stale or uncovered surfaces remain explicit | drift checks; traceability; freshness; coverage/relevance |
 | Engineering-capital return | Does accumulated structure make later work more capable or cheaper than the structure costs to carry? | Reuse and inherited capability rise while carrying cost remains justified | mechanism reuse; recurring-class disappearance; maintenance burden; retirement candidates |

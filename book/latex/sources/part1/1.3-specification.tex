@@ -13,9 +13,9 @@ Engineers must establish that the environmental assumptions hold, that the speci
 % mage-box-prefix: Definition —
 \begin{bookbox}{Definition}{Specification and engineering freedom}
 \label{definition-specification}
-A \textbf{specification} states obligations the product must satisfy under stated conditions. An \textbf{environmental assumption} states a condition taken to hold outside the product when reasoning about those obligations.
+A \textbf{specification} states requirements the product must satisfy under stated conditions. An \textbf{environmental assumption} states a condition taken to hold outside the product when reasoning about those requirements.
 
-A \textbf{constraint} restricts permitted choices, states, or actions. A \textbf{tolerance} specifies acceptable variation in a property. A \textbf{degree of freedom} is a choice deliberately left open because its permitted alternatives are acceptable within the established obligations.
+A \textbf{constraint} restricts permitted choices, states, or actions. A \textbf{tolerance} specifies acceptable variation in a property. A \textbf{degree of freedom} is a choice deliberately left open because its permitted alternatives are acceptable within the established requirements.
 \end{bookbox}
 
 Stating a constraint and enforcing it are separate engineering activities.
@@ -23,12 +23,12 @@ Stating a constraint and enforcing it are separate engineering activities.
 \subsection{Bounding Acceptable Realizations}
 
 % Relocated from old Modeling 2.1, preserving the worked example and figure.
-A specification should resolve the distinctions needed to discharge obligations while preserving useful choices~\citep{alspaugh1992a7e}. Suppose a list of up to 1,000 names must be returned in alphabetical order within 200 milliseconds. \autoref{realization-space} represents possible implementations and two selected obligations. Only implementations within the overlap satisfy both of these obligations. Other obligations, such as preserving every input element, would further restrict the acceptable region. The 200-millisecond tolerance bounds response time; the choice among sorting algorithms that meet all applicable requirements is a degree of freedom.
+A specification should resolve the distinctions needed to satisfy requirements while preserving useful choices~\citep{alspaugh1992a7e}. Suppose a list of up to 1,000 names must be returned in alphabetical order within 200 milliseconds. \autoref{realization-space} represents possible implementations and two selected requirements. Only implementations within the overlap satisfy both of these requirements. Other requirements, such as preserving every input element, would further restrict the acceptable region. The 200-millisecond tolerance bounds response time; the choice among sorting algorithms that meet all applicable requirements is a degree of freedom.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=.8\linewidth]{book/latex/assets/realization-space-2a3916a20a.pdf}
-\caption{\emph{Requirements bound the acceptable implementation space.} Each dot represents a possible implementation for lists of up to 1,000 names. Alphabetical ordering defines the left region, and the 200-millisecond response-time tolerance defines the right. The intersection contains implementations satisfying both illustrated obligations; other obligations, including preservation of the input elements and their multiplicities, further bound the acceptable space.}
+\caption{\emph{Requirements bound the acceptable implementation space.} Each dot represents a possible implementation for lists of up to 1,000 names. Alphabetical ordering defines the left region, and the 200-millisecond response-time tolerance defines the right. The intersection contains implementations satisfying both illustrated requirements; other requirements, including preservation of the input elements and their multiplicities, further bound the acceptable space.}
 \label{realization-space}
 \end{figure}
 
@@ -41,14 +41,14 @@ Each justified constraint excludes some alternatives and leaves others available
 \label{engineering-determination}
 \end{figure}
 
-Engineers may narrow the acceptable realization space through formal analysis, informal judgment, or feedback from successive realizations. A decision discovered through experimentation can subsequently be expressed as an explicit obligation. Keeping alternatives open while learning about them is also an established engineering practice: Ward and colleagues describe how Toyota considers sets of design alternatives and gradually narrows them as knowledge accumulates~\citep{ward1995toyota}.
+Engineers may narrow the acceptable realization space through formal analysis, informal judgment, or feedback from successive realizations. A decision discovered through experimentation can subsequently be expressed as an explicit requirement. Keeping alternatives open while learning about them is also an established engineering practice: Ward and colleagues describe how Toyota considers sets of design alternatives and gradually narrows them as knowledge accumulates~\citep{ward1995toyota}.
 
 % Evidence: progressive-determination-30 | source: book/data/local-evidence/progressive-determinization-2026-12-14/author-feedback/ | kind: author-approved conceptual synthesis
 % <!-- print-keep-with-next: 7 -->
-Progressive determination continues throughout a product's life. Experience with the product exposes previously unrecognized obligations, while extending its capabilities introduces new ones. Engineers revisit earlier commitments, make further decisions, and render previously tacit obligations explicit. The specification can thus become more complete even as the product changes substantially. Ideally, each engineering undertaking leaves a stronger engineering basis for the next.
+Progressive determination continues throughout a product's life. Experience with the product exposes previously unrecognized requirements, while extending its capabilities introduces new ones. Engineers revisit earlier commitments, make further decisions, and render previously tacit requirements explicit. The specification can thus become more complete even as the product changes substantially. Ideally, each engineering undertaking leaves a stronger engineering basis for the next.
 
 An unconstrained choice can have three importantly different meanings. It may be \textbf{unknown}: engineers do not yet understand its consequences well enough to decide. It may be \textbf{tacit}: a consequential boundary exists but has not been made explicit. Or it may genuinely be \textbf{free}: the permitted alternatives are acceptable. Only the third is a deliberate degree of freedom.
 
-Suppose a service needs persistent storage. If either of two databases can satisfy every applicable obligation, engineers may leave the choice open. If one cannot preserve required transactions, the choice is not genuinely free, even if the specification leaves it open. The implementer will eventually make the choice, but omission has not made its consequences acceptable. Conversely, selecting a database unnecessarily may impose migration and maintenance costs without improving the properties the requirements demand.
+Suppose a service needs persistent storage. If either of two databases can satisfy every applicable requirement, engineers may leave the choice open. If one cannot preserve required transactions, the choice is not genuinely free, even if the specification leaves it open. The implementer will eventually make the choice, but omission has not made its consequences acceptable. Conversely, selecting a database unnecessarily may impose migration and maintenance costs without improving the properties the requirements demand.
 
 Constrain a choice when its consequences justify doing so. Preserve freedom when the alternatives are acceptable. Investigate consequential choices whose effects are not yet understood.

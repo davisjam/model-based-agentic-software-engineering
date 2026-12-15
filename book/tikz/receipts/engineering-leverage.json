@@ -1,8 +1,8 @@
 {
   "source": "book/assets/engineering-leverage.svg",
   "chapter": "1.2-the-engineering-object",
-  "claim": "*Where engineering leverage acts.* When engineers write most implementation directly, much of their engineering leverage acts through the code. When agents provide abundant realization capacity, more of that leverage moves into the governed engineering environment\u2014the software analogue of the models, fabrication constraints, process instructions, and acceptance criteria surrounding a 3D printer. The environment becomes one means through which engineers retain control while delegating realization: it represents important engineering intent, constrains realization, and evaluates what the fleet produces. MAGE further contends that a governed engineering environment must become the primary means through which engineers exercise control as realization is increasingly delegated.",
-  "topology": "Direct implementation places the engineer at the implementation. Delegated implementation places an engineered environment between the engineer and agents. The governed environment contains models, obligations, evidence, controls, and infrastructure for autonomous realization.",
+  "claim": "*Where engineering leverage acts.* When engineers write most implementation directly, much of their engineering leverage acts through the code. When agents provide abundant realization capacity, more of that leverage moves into the governed engineering environment—the software analogue of the models, fabrication constraints, process instructions, and acceptance criteria surrounding a 3D printer. The environment becomes one means through which engineers retain control while delegating realization: it represents important engineering intent, constrains realization, and evaluates what the fleet produces. MAGE further contends that a governed engineering environment must become the primary means through which engineers exercise control as realization is increasingly delegated.",
+  "topology": "Direct implementation places the engineer at the implementation. Delegated implementation places an engineered environment between the engineer and agents. The governed environment contains models, requirements, evidence, controls, and infrastructure for autonomous realization.",
   "required_terms": [
     "DIRECT IMPLEMENTATION",
     "DELEGATED IMPLEMENTATION",
@@ -11,7 +11,7 @@
   "bw_encoding": "White ordinary nodes and expanded environment; strong outline locates the engineered lever without shading.",
   "redesign": "Author requested symmetric labels: Primary point of engineering control under Implementation and Engineered Environment. Structure, arrow paths, caption and surrounding prose unchanged. Native and color proofs visually checked.",
   "questions": [],
-  "alt": "Direct implementation places the engineer at the implementation. Delegated implementation places an engineered environment between the engineer and agents. The governed environment contains models, obligations, evidence, controls, and infrastructure for autonomous realization.",
+  "alt": "Direct implementation places the engineer at the implementation. Delegated implementation places an engineered environment between the engineer and agents. The governed environment contains models, requirements, evidence, controls, and infrastructure for autonomous realization.",
   "visual_fidelity_review": {
     "reason": "User identified missing expansion guides, pictograms and external annotations after the grayscale pass.",
     "changes": "Restored the two dotted corner-to-corner expansion guides and framed environment detail box. Primary-object and primary-lever annotations sit outside the nodes. Restored the explanatory footer line and strengthened primary-node borders. Labels and annotations use 11 pt, heading 12 pt.",

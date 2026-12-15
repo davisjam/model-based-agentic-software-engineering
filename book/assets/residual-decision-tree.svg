@@ -3,9 +3,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 504" width="1000" height="504"
      role="img" aria-labelledby="hgTitle hgDesc"
      font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
-  <title id="hgTitle">Where enforcement stops: three questions place any obligation in one of four states —
+  <title id="hgTitle">Where enforcement stops: three questions place any requirement in one of four states —
     residual, judgment required, evaluated only, or governed</title>
-  <desc id="hgDesc">A staircase of three questions. First: is the obligation explicit in a form the
+  <desc id="hgDesc">A staircase of three questions. First: is the requirement explicit in a form the
     environment can use? No leads to RESIDUAL — a reasoner must reconstruct it. Yes leads to the
     second question: can it be evaluated adequately? No leads to JUDGMENT REQUIRED. Yes leads to the third:
     does the environment enforce the result? No leads to EVALUATED ONLY — evidence produced and evaluated, but
@@ -19,7 +19,7 @@
 
   <!-- Q1 -->
   <rect id="q1" x="360" y="30" width="320" height="58" rx="8" fill="#eef2f6" stroke="#2f5169" stroke-width="2"/>
-  <text x="520" y="55" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Is the obligation explicit in a</text>
+  <text x="520" y="55" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">Is the requirement explicit in a</text>
   <text x="520" y="77" text-anchor="middle" font-size="20" font-weight="700" fill="#1c1917">form the environment can use?</text>
 
   <!-- Q1 no -> RESIDUAL -->

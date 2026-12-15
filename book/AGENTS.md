@@ -27,7 +27,7 @@ As implementation gets cheaper, other engineering problems become more visible:
 - representing systems well enough to reason about them;
 - preserving consequential engineering knowledge across changes;
 - determining what evidence is sufficient;
-- enforcing important obligations;
+- enforcing important requirements;
 - coordinating humans and agents;
 - and deciding which choices should remain open.
 
@@ -35,7 +35,7 @@ MAGE responds through three moves:
 
 **Modeling** makes consequential engineering knowledge explicit in representations that humans and agents can reason through.
 
-**Alignment** establishes and preserves satisfaction of selected engineering obligations through models and governance mechanisms. Active alignment establishes conformance; passive alignment protects it. Constraints, evidence, and admission mechanisms make these obligations enforceable.
+**Alignment** establishes and preserves satisfaction of selected engineering requirements through models and governance mechanisms. Active alignment establishes conformance; passive alignment protects it. Constraints, evidence, and admission mechanisms make these requirements enforceable.
 
 **Governance conversion** turns recurring failures and judgment into durable engineering structure that future work inherits.
 
@@ -57,11 +57,15 @@ Modeling changes what the reasoner can know.
 
 Alignment changes what the engineering environment will permit or accept.
 
-A model may expose an obligation without enforcing it. A gate may enforce a rule without supplying a useful model.
+A model may expose a requirement without enforcing it. A gate may enforce a rule without supplying a useful model.
 
 ## Model intent, authority, and conformance
 
-Present these as attributes, not mutually exclusive model types. A model may record what exists or has been observed (**descriptive**), express what is desired (**prescriptive**), or combine both. Engineers separately designate sources of truth for particular facts or engineering decisions (**authoritative**). Authority does not imply that the implementation conforms to an authoritative prescription, and conformance does not imply enforcement. Ratcheteering deliberately introduces obligations the implementation does not yet satisfy. Direct authorship and derivation are separate choices again; neither establishes authority by itself. Teach intent and authority in Chapter 3, then develop conformance and enforcement in Chapter 4. Conformance is a relationship; Alignment is the engineering activity of establishing and preserving satisfaction of obligations. Avoid using “aligned” as an imprecise synonym for conformant. Preserve the canonical Alignment Principle: its emphasis on enforceability specifies how governance protects obligations.
+Present these as attributes, not mutually exclusive model types. A model may record what exists or has been observed (**descriptive**), express what is desired (**prescriptive**), or combine both. Engineers separately designate sources of truth for particular facts or engineering decisions (**authoritative**). Authority does not imply that the implementation conforms to an authoritative prescription, and conformance does not imply enforcement. Ratcheteering deliberately introduces requirements the implementation does not yet satisfy. Direct authorship and derivation are separate choices again; neither establishes authority by itself. Teach intent and authority in Chapter 3, then develop conformance and enforcement in Chapter 4. Conformance is a relationship; Alignment is the engineering activity of establishing and preserving satisfaction of requirements. Avoid using “aligned” as an imprecise synonym for conformant. Preserve the canonical Alignment Principle: its emphasis on enforceability specifies how governance protects requirements.
+
+## Requirements
+
+Use **requirement** for a condition that a product or engineering process must satisfy. Do not introduce “engineering obligation” as a separate formal category. Requirements may originate externally or be established internally; specification, architecture, and design can establish derived requirements. Preserve the distinctions among requirements, the models expressing them, assumptions, evidence, and enforcement. A model may record observations or candidate designs without establishing requirements. Evaluability and enforceability depend on available evidence and machinery. Ordinary legal or professional obligations, proof obligations, quotations, and actual software identifiers may retain their established wording.
 
 ## Degrees of freedom
 
@@ -87,7 +91,7 @@ Better memory management can increase the state the system can use across its wo
 
 ## Engineering environment
 
-Keep **agentic harness** and **engineered environment** distinct. The harness supplies runtime facilities, including context management, tool invocation, and hooks. The engineered environment is the project’s arrangement of representations, tools, processes, permissions, and checks: how those harness facilities are configured and used, plus structures outside the harness. A hook facility belongs to the harness; installing a project check through it is part of engineering the environment. This is a distinction of roles, not necessarily of software packages. A **Governed Engineering Environment** is the form that enforces selected obligations; it is not a synonym for the general environment. Use the existing term IDs `agentic-harness` and `engineered-environment`, whose canonical definitions are in §2.3 and `book/data/definitions.json`.
+Keep **agentic harness** and **engineered environment** distinct. The harness supplies runtime facilities, including context management, tool invocation, and hooks. The engineered environment is the project’s arrangement of representations, tools, processes, permissions, and checks: how those harness facilities are configured and used, plus structures outside the harness. A hook facility belongs to the harness; installing a project check through it is part of engineering the environment. This is a distinction of roles, not necessarily of software packages. A **Governed Engineering Environment** is the form that enforces selected requirements; it is not a synonym for the general environment. Use the existing term IDs `agentic-harness` and `engineered-environment`, whose canonical definitions are in §2.3 and `book/data/definitions.json`.
 
 The environment carries engineering decisions forward through models, APIs, abstractions, tests, static checks, generators, gates, permissions, deployment controls, conventions, and other mechanisms.
 
@@ -99,7 +103,7 @@ Prefer:
 
 over:
 
-> The obligation acquires authority.
+> The requirement acquires authority.
 
 ## Governance mechanisms
 
@@ -107,7 +111,7 @@ Use the vocabulary precisely.
 
 Distinguish three functional categories: **constraints** restrict available actions or states; **sensors** observe artifacts, attempted actions, or executing systems and produce evidence; **gates** evaluate admission conditions and enforce the resulting decisions at a boundary. One implementation can combine these functions. Sensors require observability of the relevant state or behavior, which can include static artifacts as well as executions. Gates can govern runtime actions and resource use as well as development and deployment.
 
-**Evaluation** is the operation of evaluating evidence against an obligation. A validator may report findings without blocking work or supply a gate’s evaluation. Do not classify checking as a fourth peer category or treat a correct verdict alone as enforcement. Explain the policy decision/enforcement distinction with the policy-based access-control sources cited in §4.2.
+**Evaluation** is the operation of evaluating evidence against a requirement. A validator may report findings without blocking work or supply a gate’s evaluation. Do not classify checking as a fourth peer category or treat a correct verdict alone as enforcement. Explain the policy decision/enforcement distinction with the policy-based access-control sources cited in §4.2.
 
 Keep mechanism kind separate from enforcement strength:
 
@@ -206,9 +210,9 @@ When introducing established background, synthesize lines of research and their 
 
 # 5. Keep Alignment concrete
 
-Whenever prose says an obligation is aligned, governed, enforced, or given authority, ask:
+Whenever prose says a requirement is aligned, governed, enforced, or given authority, ask:
 
-1. What is the obligation?
+1. What is the requirement?
 2. Where is it represented?
 3. Which mechanism can see it?
 4. What action does that mechanism take?
@@ -360,13 +364,13 @@ The chapters of MAGE serve different purposes and should not be edited toward a 
 
 ### Chapter 1 — Engineering
 
-**Purpose and reader outcome.** Establish the engineering activities and judgments that MAGE concerns before introducing the change in implementation economics. Teach requirements, consequentiality, specification, architecture, design, realization, verification, validation, assurance, acceptance, and traceability through accessible examples. Distinguish their logical relationships from their chronological order. Requirements may be accepted commitments or externally imposed obligations; an omitted requirement is not automatically a degree of freedom.
+**Purpose and reader outcome.** Establish the engineering activities and judgments that MAGE concerns before introducing the change in implementation economics. Teach requirements, consequentiality, specification, architecture, design, realization, verification, validation, assurance, acceptance, and traceability through accessible examples. Distinguish their logical relationships from their chronological order. Requirements may be accepted commitments or externally imposed requirements; an omitted requirement is not automatically a degree of freedom.
 
 **Voice and organization.** Use the textbook register and compact grouped definitions. Aim for 11–13 typeset pages, with a hard ceiling of 14. General foundations belong here; later chapters apply or extend them rather than repeat their definitions. The opening progression is discipline → disruption → method → practice → theory → profession. Preserve the distinction between conformance to specified intent and fitness for intended use, including in the theory's mathematical scope. Traceability supports investigation and assurance without itself proving satisfaction.
 
 ### Chapter 2 — The New Engineering Problem
 
-**Purpose and reader outcome.** Chapter 2 motivates MAGE by establishing how commodity intelligence changes the engineering problem. It introduces the central distinctions—implementation versus engineering judgment, consequential obligations versus implementation freedom, and Modeling versus Alignment—without requiring readers to understand the machinery developed later. The reader should finish understanding why conventional agent-assisted programming is insufficient for governing large systems, what MAGE proposes instead, and why DocAble provides a useful setting in which to investigate the method.
+**Purpose and reader outcome.** Chapter 2 motivates MAGE by establishing how commodity intelligence changes the engineering problem. It introduces the central distinctions—implementation versus engineering judgment, consequential requirements versus implementation freedom, and Modeling versus Alignment—without requiring readers to understand the machinery developed later. The reader should finish understanding why conventional agent-assisted programming is insufficient for governing large systems, what MAGE proposes instead, and why DocAble provides a useful setting in which to investigate the method.
 
 **Voice and organization.** This is an accessible, engaging opening chapter, closer to a well-written popular technical book than a reference manual. Concrete analogies, familiar engineering examples, rhetorical questions, occasional humor, and first-person observations are welcome. The printer analogy is a deliberate organizing device, not an incidental metaphor. Explanations should proceed from familiar situations toward technical distinctions, introducing terminology only when it becomes useful. Preserve the author’s personality and the narrative of discovery. Avoid premature formalism, excessive qualifications, and exhaustive descriptions of mechanisms developed in later chapters. Concision matters, but not at the expense of an inviting introduction.
 
@@ -378,11 +382,11 @@ The chapters of MAGE serve different purposes and should not be edited toward a 
 
 ### Chapter 4 — Alignment
 
-**Purpose and reader outcome.** Chapter 4 teaches engineers how to make selected engineering obligations enforceable. It develops the relationship among obligations, evidence, constraints, sensors, gates, intervention boundaries, and governance mechanisms. The reader should learn to choose what warrants enforcement, where an obligation becomes decidable, how to evaluate whether a mechanism provides the intended protection, and how to maintain a growing portfolio of controls. The distinction between guidance and enforcement is fundamental, as is the distinction between correspondence, conformance, and acceptance.
+**Purpose and reader outcome.** Chapter 4 teaches engineers how to make selected engineering requirements enforceable. It develops the relationship among requirements, evidence, constraints, sensors, gates, intervention boundaries, and governance mechanisms. The reader should learn to choose what warrants enforcement, where a requirement becomes decidable, how to evaluate whether a mechanism provides the intended protection, and how to maintain a growing portfolio of controls. The distinction between guidance and enforcement is fundamental, as is the distinction between correspondence, conformance, and acceptance.
 
-**Voice and organization.** Preserve Chapter 3’s rigorous, accessible textbook style, but emphasize engineering decisions about evidence and enforcement rather than model construction. Develop each mechanism from the obligation it serves, using small examples to establish its behavior before introducing more complex DocAble applications. Distinguish carefully among what a mechanism observes, what it evaluates, and what it actually prevents or refuses. Scope and limitations of assurance are substantive engineering facts, not boilerplate disclaimers. Formal distinctions, diagrams, and worked examples should make these boundaries intelligible. Avoid implying that more controls are inherently better, that passing checks establishes unrestricted correctness, or that every engineering judgment should be mechanized. Preserve the discussion of engineering freedom alongside enforcement.
+**Voice and organization.** Preserve Chapter 3’s rigorous, accessible textbook style, but emphasize engineering decisions about evidence and enforcement rather than model construction. Develop each mechanism from the requirement it serves, using small examples to establish its behavior before introducing more complex DocAble applications. Distinguish carefully among what a mechanism observes, what it evaluates, and what it actually prevents or refuses. Scope and limitations of assurance are substantive engineering facts, not boilerplate disclaimers. Formal distinctions, diagrams, and worked examples should make these boundaries intelligible. Avoid implying that more controls are inherently better, that passing checks establishes unrestricted correctness, or that every engineering judgment should be mechanized. Preserve the discussion of engineering freedom alongside enforcement.
 
-**Teaching sequence.** Build from Chapter 3’s models to obligations and adequate evidence, then introduce governance mechanisms and the implementation freedom they preserve. Teach placement after the mechanism repertoire, bringing the semantic gap into the discussion of intervention boundaries. Follow with governance conversion and engineering capital, then treat the accumulated controls as a system that itself needs models and maintenance. This is an order for teaching; Chapter 5 shows that engineering work need not follow it as a fixed process.
+**Teaching sequence.** Build from Chapter 3’s models to requirements and adequate evidence, then introduce governance mechanisms and the implementation freedom they preserve. Teach placement after the mechanism repertoire, bringing the semantic gap into the discussion of intervention boundaries. Follow with governance conversion and engineering capital, then treat the accumulated controls as a system that itself needs models and maintenance. This is an order for teaching; Chapter 5 shows that engineering work need not follow it as a fixed process.
 
 **Figures and tables.** Use the standard book figure font at a consistent size, with restrained boldface and italics to distinguish roles. Fit boxes to labels and short explanations; keep detailed reasoning in the prose. Compact diagrams by reducing excess padding, gaps, and connector runs, while preserving readable text and clear arrow approaches. Prefer horizontal arrangements where the relationships permit. Captions should explain the lesson and necessary qualifications rather than transcribe the drawing. Allocate table widths according to content. Verify legibility at final print size; estimated percentage reductions are targets, not reasons to shrink type or lose scope qualifications.
 
@@ -422,7 +426,7 @@ The chapters of MAGE serve different purposes and should not be edited toward a 
 
 **Purpose and reader outcome.** Appendix A is an engineering reference: readers should understand how to construct, evaluate, and adapt an arrangement analogous to the DocAble example. Explain the engineering decisions, representations, interfaces, failure mechanisms, and validation boundaries that another engineer must preserve. Repository archaeology supports technical accuracy and remains available in the ignored evidence archive; its incidental findings do not automatically belong in the published blueprint. Ask of each detail: what does another engineer need to know to make this class of decision?
 
-**Voice and organization.** Use conventional technical writing, closer to a design-pattern catalogue or architecture reference than a repository report. Preserve the eight blueprints and their five-part structure: Problem, Conceptual Design, Engineering Models, Realization, and Adaptation and Limits. Use present tense for the construction and its behavior, identifying historical scope where it matters. Conceptual Design explains the arrangement and its rationale. Realization may use imperative construction and validation instructions. Adaptation and Limits explains where the design transfers, which assumptions must hold or change, and what the mechanisms do not guarantee. Expand compressed instructions when the reader otherwise must infer the engineering relationship. Do not mechanically eliminate imperative verbs: construction and verification procedures may use them. Revise sequences of disconnected instructions when explaining their causal relationships would better teach the design. Avoid repeated generic MAGE cautions and closing lists of obligations disguised as paragraphs.
+**Voice and organization.** Use conventional technical writing, closer to a design-pattern catalogue or architecture reference than a repository report. Preserve the eight blueprints and their five-part structure: Problem, Conceptual Design, Engineering Models, Realization, and Adaptation and Limits. Use present tense for the construction and its behavior, identifying historical scope where it matters. Conceptual Design explains the arrangement and its rationale. Realization may use imperative construction and validation instructions. Adaptation and Limits explains where the design transfers, which assumptions must hold or change, and what the mechanisms do not guarantee. Expand compressed instructions when the reader otherwise must infer the engineering relationship. Do not mechanically eliminate imperative verbs: construction and verification procedures may use them. Revise sequences of disconnected instructions when explaining their causal relationships would better teach the design. Avoid repeated generic MAGE cautions and closing lists of requirements disguised as paragraphs.
 
 **Selecting technical detail.** Preserve architectural figures, model inventories, worked examples, nontrivial algorithms, failure cases, and validation boundaries. Retain domain concepts and meaningful interface names; remove incidental helper, class, and test names from running prose. Code earns its place when its structure conveys a consequential policy or mechanism, such as conditional release or conservative test selection. Explain straightforward loops and simple result records in prose. Label simplified code as pseudocode. Preserve private evidence references beside retained case claims even when their source-level details leave the prose.
 
@@ -444,7 +448,7 @@ The chapters of MAGE serve different purposes and should not be edited toward a 
 
 **Purpose and reader outcome.** Appendix C explains a pedagogical approach to teaching engineering with MAGE. A limited semester must support both learning principles and applying them to substantial problems; inexpensive implementation permits instructors to reconsider the ambition and scope of student projects. Develop regulation-grounded project-based learning as one application of this opportunity, drawing on the existing course and its published account. Do not make unsupported claims about historical courses, novelty, or superior learning outcomes.
 
-**Division of material.** Keep the appendix a concise explanation of educational aims, the existing three-act course structure, authentic project obligations, and evidence of student competence. The Teach with MAGE website supplies reusable instructional materials; the Purdue course instance supplies schedules, pods, milestones, grading, and other operational choices. Recover and connect existing materials before proposing new ones. Preserve the distinction between a sequence of instruction and the iterative engineering activities students undertake.
+**Division of material.** Keep the appendix a concise explanation of educational aims, the existing three-act course structure, authentic project requirements, and evidence of student competence. The Teach with MAGE website supplies reusable instructional materials; the Purdue course instance supplies schedules, pods, milestones, grading, and other operational choices. Recover and connect existing materials before proposing new ones. Preserve the distinction between a sequence of instruction and the iterative engineering activities students undertake.
 
 **Evidence and style.** Use cohesive textbook prose, a compact course-to-book table, and a project figure with visible feedback. Explain how students justify scope, develop a product and its engineering environment, and defend their decisions and evidence. Use course experience as an account of practice, not proof of comparative effectiveness. Keep administrative details and full rubrics online. The appendix should remain useful to instructors who choose different course arrangements.
 
@@ -533,7 +537,7 @@ Before considering a chapter complete, ask:
 - Can it drift from reality, and if so is that addressed?
 
 ## Alignment
-- Are obligations concrete?
+- Are requirements concrete?
 - Are mechanisms named precisely?
 - Are constraints and sensors distinguished?
 - Is enforcement strength clear?
@@ -595,7 +599,7 @@ The reader should be better able to:
 
 - identify the engineering knowledge that matters;
 - choose a representation for it;
-- decide which obligations need enforcement;
+- decide which requirements need enforcement;
 - preserve legitimate degrees of freedom;
 - gather appropriate evidence;
 - and recognize when recurring judgment should become durable engineering structure.

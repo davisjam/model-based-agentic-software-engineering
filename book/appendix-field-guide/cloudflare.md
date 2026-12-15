@@ -6,7 +6,7 @@
 
 #### Verso — Evidence
 
-**What the public record shows.** Cloudflare describes an engineering-standards system in which requirements originating in RFCs are extracted into structured, machine-readable form. Requirements that can be checked mechanically can become custom checks; obligations requiring semantic judgment remain review questions. This separates the authority to establish policy from the machinery that applies it repeatedly.[cite: reimann2026codex]
+**What the public record shows.** Cloudflare describes an engineering-standards system in which requirements originating in RFCs are extracted into structured, machine-readable form. Requirements that can be checked mechanically can become custom checks; requirements whose evaluation depends on semantic judgment remain review questions. This separates the authority to establish policy from the machinery that applies it repeatedly.[cite: reimann2026codex]
 
 Recording policy in a machine-readable form lets later checks apply it without asking someone to reconstruct the requirement each time.
 

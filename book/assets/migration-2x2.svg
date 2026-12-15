@@ -23,12 +23,12 @@
     model early — a known contract earns heavy modeling from the start. Much implementation with
     uncertain intent: recover, then explore — surface the latent structure, then probe the open
     intent. Much implementation with settled intent: recover, reconcile, govern — surface the
-    latent models and controls, reconcile them with the code, and put settled obligations under
+    latent models and controls, reconcile them with the code, and put settled requirements under
     enforcement. The settled column is shaded more strongly than the uncertain column, but the
-    reading is per-obligation rather than project-wide: the more settled a particular obligation,
+    reading is per-obligation rather than project-wide: the more settled a particular requirement,
     the more enforcement it can safely receive, so a security, legal, or safety constraint may be
     settled and enforced even inside an otherwise exploratory product. How much system exists fixes
-    the representation and controls you inherit; how settled a given obligation is fixes how much of
+    the representation and controls you inherit; how settled a given requirement is fixes how much of
     it can safely be made explicit and enforced.</desc>
 
   <text x="460" y="48" text-anchor="middle" font-size="23.92" font-weight="700" fill="#1c1917">Two axes fix where a migration starts</text>

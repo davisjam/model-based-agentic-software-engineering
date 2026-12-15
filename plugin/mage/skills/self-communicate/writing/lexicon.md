@@ -22,7 +22,7 @@ A term of art must earn its place. Prefer an established term when it carries a 
 concept that would otherwise require explanation. Do not prefer jargon merely because a named term exists.
 If ordinary engineering language preserves the meaning, use the ordinary language. In particular,
 distinguish the name of a concept from the language used to describe what happens: *authority* may name a
-property of an obligation while *the gate rejects the change* describes the mechanism. Do not force the
+property of a requirement while *the gate rejects the change* describes the mechanism. Do not force the
 conceptual noun into sentences where a concrete verb is clearer.
 
 Do not let one umbrella term erase useful distinctions. If a word can refer variously to a system,
@@ -273,7 +273,7 @@ Shared with the sibling *self-governance* skill — name these the same way acro
 
 A **governance mechanism** is an engineered mechanism that constrains behavior, produces evidence,
 evaluates evidence, or controls admission (a real one often bundles several: see *governance package*).
-A **control** is a governance mechanism considered in relation to the obligation or risk it addresses.
+A **control** is a governance mechanism considered in relation to the requirement or risk it addresses.
 Both terms are current, with distinct meanings: say **mechanism** (or the kind — **constraint**,
 **sensor**) when naming the artifact itself; say **control** when relating it to what it governs —
 coverage, interactions, conflicts, the portfolio questions.
@@ -281,7 +281,7 @@ coverage, interactions, conflicts, the portfolio questions.
 | Term | When to use it / what it means | Reference |
 |---|---|---|
 | **Governance mechanism** | The umbrella: a discrete named artifact that keeps the fleet's work aligned by *preventing* or *detecting* drift. Names the artifact itself. | [Safety engineering](https://en.wikipedia.org/wiki/Safety_engineering) |
-| **Control** | A governance mechanism considered in relation to the obligation or risk it addresses. The term for portfolio questions — coverage, interactions, conflicts. | [Security controls](https://en.wikipedia.org/wiki/Security_controls) |
+| **Control** | A governance mechanism considered in relation to the requirement or risk it addresses. The term for portfolio questions — coverage, interactions, conflicts. | [Security controls](https://en.wikipedia.org/wiki/Security_controls) |
 | **Constraint** | The *preventing* kind — scopes the agent's action space *within* a loop iteration so the wrong move is unavailable (a typed enum instead of a string; one sole seam). The prevented mistake costs no failed iteration. Usually hard; sometimes a soft aim (a typed model the agent reasons through). | [Software architecture](https://en.wikipedia.org/wiki/Software_architecture) |
 | **Sensor** | The *detecting* kind — catches drift *after* the move, usually failing the loop iteration so the agent must re-iterate to fix it (a lint, a test, a parity gate). Costs iterations. | [Runtime verification](https://en.wikipedia.org/wiki/Runtime_verification) |
 | **Governance package** | A mechanism that bundles several — a soft constraint (a typed model that aims the agent), hard constraints (enums), and sensors (a lint, a drift-parity gate). Name the package and tag its *primary* move; don't force it into one bin. | — |

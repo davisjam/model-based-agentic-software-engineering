@@ -57,7 +57,7 @@ Use [`textbook.md`](textbook.md) for paragraph-level teaching, explanatory lengt
   have gotten from a blog post. Name the thesis — one, at most two — and return to it across chapters, so
   each chapter advances the same argument rather than becoming a fresh essay. In MAGE, use the
   manuscript's current definitions and principles: Modeling represents engineering knowledge for
-  reasoning and mechanization; Alignment establishes and preserves satisfaction of selected obligations.
+  reasoning and mechanization; Alignment establishes and preserves satisfaction of selected requirements.
   The engineering foundations, changed economics, methodology, cases, theory, and professional
   implications contribute different steps to that argument. Do not reduce Modeling to context-window
   optimization or Alignment to passive enforcement. The manuscript is authoritative over historical

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Overlapping-set geometry; outlined membership preserves all three control regions. -->
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-labelledby="figure-title figure-description" font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
-<title id="figure-title">Obligations and permitted realizations — underconstraint and overconstraint as the two mismatches</title>
+<title id="figure-title">Requirements and permitted realizations — underconstraint and overconstraint as the two mismatches</title>
 <desc id="figure-description">Two overlapping outlined sets within the software realization space. A, acceptable realizations, has a solid outline. P, realizations permitted by controls, has a dashed outline. The acceptable-only region is overconstraint: acceptable alternatives excluded. The overlap is preserved freedom: acceptable and permitted. The permitted-only region is underconstraint: unacceptable yet permitted, a correctness risk.</desc>
 <text x="300" y="22" text-anchor="middle" font-size="20" fill="#1c1917" font-weight="700">SOFTWARE REALIZATION SPACE</text>
 <rect x="7" y="35" width="586" height="258" fill="none" stroke="#e4e0d8" stroke-width="2"/>
 <text x="155" y="60" text-anchor="middle" font-size="20" fill="#9a3f12" font-weight="700">A: acceptable</text>
-<text x="155" y="84" text-anchor="middle" font-size="20" fill="#57534e">satisfies all obligations</text>
+<text x="155" y="84" text-anchor="middle" font-size="20" fill="#57534e">satisfies all requirements</text>
 <text x="445" y="60" text-anchor="middle" font-size="20" fill="#1c1917" font-weight="700">P: permitted</text>
 <text x="445" y="84" text-anchor="middle" font-size="20" fill="#57534e">controls allow it</text>
 <ellipse id="acceptable-region" cx="205" cy="188" rx="190" ry="92" fill="none" stroke="#9a3f12" stroke-width="2"/>

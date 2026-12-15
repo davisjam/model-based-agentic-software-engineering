@@ -4,7 +4,7 @@
      role="img" aria-labelledby="h6Title h6Desc"
      font-family="'Source Sans 3', -apple-system, 'Segoe UI', sans-serif">
   <title id="h6Title">Assurance across models and realization</title>
-  <desc id="h6Desc">An obligation becomes an assurance claim. Establishing the claim can require evidence about
+  <desc id="h6Desc">A requirement becomes an assurance claim. Establishing the claim can require evidence about
     modeled properties — architecture, behavior, data flow, access policy, invariants — about the realization —
     implementation, tests, static analysis, runtime evidence, memory safety — or about the correspondence between
     them, which traceability and Alignment supply. The combined evidence and argument establishes the claim.</desc>
@@ -18,7 +18,7 @@
 
   <g text-anchor="middle">
     <rect id="obligation" x="240" y="24" width="160" height="42" rx="8" fill="#f6f4ef" stroke="#57534e" stroke-width="2"/>
-    <text x="320" y="51" font-size="14" font-weight="700" fill="#1c1917">OBLIGATION</text>
+    <text x="320" y="51" font-size="14" font-weight="700" fill="#1c1917">REQUIREMENT</text>
 
     <rect id="assurance-claim" x="210" y="110" width="220" height="44" rx="8" fill="#f6f4ef" stroke="#57534e" stroke-width="2"/>
     <text x="320" y="138" font-size="14" font-weight="700" fill="#1c1917">ASSURANCE CLAIM</text>

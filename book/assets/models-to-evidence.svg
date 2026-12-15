@@ -3,13 +3,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 840" width="1000" height="840"
      role="img" aria-labelledby="meTitle meDesc"
      font-family="'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
-  <title id="meTitle">From models to evidence — a model derives both current facts and the obligation set.</title>
+  <title id="meTitle">From models to evidence — a model derives both current facts and the requirement set.</title>
   <desc id="meDesc">A green model-or-specification box splits into two branches. The left branch derives facts
-    and relations, ending in a current view. The right branch derives obligations — what must hold — into an
-    obligation census. The census flows into a dashed rust select-evidence step, which fans into three neutral
+    and relations, ending in a current view. The right branch derives requirements — what must hold — into an
+    requirement census. The census flows into a dashed rust select-evidence step, which fans into three neutral
     evidence artifacts: test, lint, and search or proof. These merge into a green claim-coverage box. An
     uncovered claim flows on to a dashed red visible-debt box. The point: coverage is meaningful only after the
-    obligations are named, and each claim is matched to evidence appropriate to its shape.</desc>
+    requirements are named, and each claim is matched to evidence appropriate to its shape.</desc>
 
   <defs>
     <marker id="me-ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 z" fill="#57534e"/></marker>
@@ -33,7 +33,7 @@
   <text x="280" y="218" text-anchor="middle" font-size="20" font-weight="700" fill="#155c38">&amp; RELATIONS</text>
 
   <rect id="derive-obligations" x="590" y="170" width="260" height="66" rx="10" fill="#e3f0e7" stroke="#1f7a4d" stroke-width="2"/>
-  <text x="720" y="196" text-anchor="middle" font-size="20" font-weight="700" fill="#155c38">DERIVE OBLIGATIONS</text>
+  <text x="720" y="196" text-anchor="middle" font-size="20" font-weight="700" fill="#155c38">DERIVE REQUIREMENTS</text>
   <text x="720" y="216" text-anchor="middle" font-size="20" font-style="italic" fill="#57534e">what must hold?</text>
 
   <!-- facts branch -> current view (terminal side output, neutral) -->
@@ -46,7 +46,7 @@
   <!-- edge: derive-obligations -> census -->
   <line x1="720" y1="236" x2="720" y2="282" stroke="#57534e" stroke-width="2" marker-end="url(#me-ah)"/>
   <rect id="census" x="590" y="284" width="260" height="52" rx="10" fill="#e3f0e7" stroke="#1f7a4d" stroke-width="2"/>
-  <text x="720" y="316" text-anchor="middle" font-size="20" font-weight="700" fill="#155c38">OBLIGATION CENSUS</text>
+  <text x="720" y="316" text-anchor="middle" font-size="20" font-weight="700" fill="#155c38">REQUIREMENT CENSUS</text>
 
   <!-- census -> select evidence (dashed rust = governance choice) -->
   <!-- edge: census -> select-evidence -->

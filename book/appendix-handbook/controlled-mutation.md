@@ -4,11 +4,11 @@
 
 A repairer may know that a document needs better alternative text without being entitled to change every part of its internal structure. Giving each producer unrestricted write access also makes it difficult to preserve the same restrictions, attribution, and failure behavior as reasoning strategies change. The engineering need is a common application boundary: producers express supported changes, and the machinery that performs them can resolve targets, refuse selected requests, and report what occurred.
 
-Preservation and accountability determine that boundary: the permitted edit must leave unrelated content intact, and the resulting mutation must remain attributable to the work that caused it. These obligations justify the restricted operation vocabulary and its result records.
+Preservation and accountability determine that boundary: the permitted edit must leave unrelated content intact, and the resulting mutation must remain attributable to the work that caused it. These requirements justify the restricted operation vocabulary and its result records.
 
 ## Conceptual Design
 
-[ref:handbook-typed-changeset] follows one proposal through that boundary. The arrangement permits flexible reasoning about what to change while concentrating supported mutations in a controlled writer. The governed artifact must be writable only through the intended boundary for those restrictions to hold. Semantic adequacy remains an obligation beyond successful application.
+[ref:handbook-typed-changeset] follows one proposal through that boundary. The arrangement permits flexible reasoning about what to change while concentrating supported mutations in a controlled writer. The governed artifact must be writable only through the intended boundary for those restrictions to hold. Semantic adequacy remains a requirement beyond successful application.
 
 <!-- label: handbook-typed-changeset -->
 <!-- figure: assets/handbook-typed-changeset.svg | *Controlled mutation separates a proposed edit from its effects.* Supported operations resolve targets against current state and pass selected guards before mutation. Per-operation results include refusals; successful session operations and remediation-pass mutations use distinct attribution channels. A comparison affects admission only when its consumer refuses the prohibited edit; any direct write path lies outside this boundary. [short: Controlled mutation] -->
@@ -59,7 +59,7 @@ Attribution has two channels. A migrated remediation pass supplies its own pass 
 
 ### Enforce Admissibility {#handbook-model-accessibility-policy .unnumbered}
 
-Resolving a current target creates an opportunity to enforce obligations that the producer’s text alone cannot settle. Consider a request to demote a PDF structure to a decorative artifact. In DocAble, the request must identify the source of the decorative verdict. The applier refuses missing verdict evidence, an unresolved target, and structurally informative content such as a heading, a formula, or an element carrying authored alternative or replacement text. These refusals occur before the requested demotion. A mutator’s own conservative decline is also returned as a per-operation failure rather than silently disappearing from the result.
+Resolving a current target creates an opportunity to enforce requirements that the producer’s text alone cannot settle. Consider a request to demote a PDF structure to a decorative artifact. In DocAble, the request must identify the source of the decorative verdict. The applier refuses missing verdict evidence, an unresolved target, and structurally informative content such as a heading, a formula, or an element carrying authored alternative or replacement text. These refusals occur before the requested demotion. A mutator’s own conservative decline is also returned as a per-operation failure rather than silently disappearing from the result.
 
 The policy for interpreting uncertain evidence is a separate component. DocAble’s decorative-confidence vocabulary distinguishes clearly decorative, uncertain, and informational results; only the clearly decorative result permits its internal decorative flag. An absent or unrecognized answer does not become permission to suppress content. That authored policy guides the use of a vision-language model’s judgment, while the applier supplies selected structural refusals. Neither mechanism establishes every image’s instructional importance. An apparently admissible operation may still need semantic evaluation.
 
@@ -73,7 +73,7 @@ The complete path resolves current state, evaluates applicable guards, performs 
 
 Migrate a producer only after naming the behavior that must remain stable. A structured pipeline, a general-purpose agent, or a human editor can propose the same operation vocabulary, but substituting their reasoning is a separate empirical comparison. During interface migration, check the resulting artifact, refusal behavior, attribution identity, and any consumers that classify the producer’s mutation path. Identify any direct write paths when assessing the boundary’s coverage.
 
-A DocAble migration exposes an unexpected compatibility obligation. Moving an alternative-text validation pass behind the common runner would introduce attribution records absent from its previous output and violate the requirement to preserve byte-identical results. The existing route checker also fails to recognize the proposed registry-based path. The migration therefore requires separate decisions about acceptable output changes and the coverage of the checking machinery.
+A DocAble migration exposes an unexpected compatibility requirement. Moving an alternative-text validation pass behind the common runner would introduce attribution records absent from its previous output and violate the requirement to preserve byte-identical results. The existing route checker also fails to recognize the proposed registry-based path. The migration therefore requires separate decisions about acceptable output changes and the coverage of the checking machinery.
 
 ### Verify the Arrangement {.unnumbered}
 

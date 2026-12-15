@@ -6,8 +6,8 @@
   "decision": "revised",
   "revision_date": "2026-11-24",
   "reviewed_visually": true,
-  "claim": "Governed work progresses toward acceptance while model-derived obligations, independent evidence, recovery and human judgment retain distinct roles.",
-  "topology": "Priority, design, work order, agent implementation, acceptance gate and integrated work form one left-to-right workflow. Light-gray engineering models supply scope and context to the work order and model-derived obligations to the gate; independent acceptance evidence enters separately. Failed acceptance returns work for repair. Unresolved human judgment revises the design without bypassing acceptance. On interruption, durable commits and partial artifacts supply recovery, which inspects existing work before implementation resumes.",
+  "claim": "Governed work progresses toward acceptance while model-derived requirements, independent evidence, recovery and human judgment retain distinct roles.",
+  "topology": "Priority, design, work order, agent implementation, acceptance gate and integrated work form one left-to-right workflow. Light-gray engineering models supply scope and context to the work order and model-derived requirements to the gate; independent acceptance evidence enters separately. Failed acceptance returns work for repair. Unresolved human judgment revises the design without bypassing acceptance. On interruption, durable commits and partial artifacts supply recovery, which inspects existing work before implementation resumes.",
   "required_terms": [
     "accept",
     "scope +",
@@ -20,7 +20,7 @@
     "Engineering",
     "models",
     "Model-derived",
-    "obligations",
+    "requirements",
     "Independent",
     "acceptance",
     "evidence",
@@ -43,7 +43,7 @@
   "bw_encoding": "Light-gray rounded model cards identify engineering models and their derived obligations, matching the model surface in three-relations and model-induction-general. Ordinary workflow stages including Design remain white; activities have modest rounded corners, durable artifacts square corners, acceptance a diamond, and independent evidence a double outline. Solid arrows carry progression, repair and recovery; dashed arrows supply model information or evidence.",
   "redesign": "Author-requested vertical compression: 444 x 316 bp to 444 x 279 bp (11.71% less height). Inter-band gaps and feedback rails shorten; all box dimensions, labels, 10pt typography, arrowheads, horizontal positions, and semantic distinctions remain unchanged.",
   "questions": [],
-  "alt": "Priority, design, work order, agent implementation, acceptance gate and integrated work form one left-to-right workflow. Light-gray engineering models supply scope and context to the work order and model-derived obligations to the gate; independent acceptance evidence enters separately. Failed acceptance returns work for repair. Unresolved human judgment revises the design without bypassing acceptance. On interruption, durable commits and partial artifacts supply recovery, which inspects existing work before implementation resumes.",
+  "alt": "Priority, design, work order, agent implementation, acceptance gate and integrated work form one left-to-right workflow. Light-gray engineering models supply scope and context to the work order and model-derived requirements to the gate; independent acceptance evidence enters separately. Failed acceptance returns work for repair. Unresolved human judgment revises the design without bypassing acceptance. On interruption, durable commits and partial artifacts supply recovery, which inspects existing work before implementation resumes.",
   "generator": "book/editorial/appendix-b-workflow-20261120/build.py",
   "review_scope": "Standalone SVG/native proofs and source overflow lint; native geometry/typography results in editorial validation record."
 }

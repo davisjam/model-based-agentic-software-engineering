@@ -19,6 +19,6 @@ The representations include SysML and CAD models, virtual ECUs, and bills of mat
 <!-- label: field-guide-siemens -->
 <!-- figure: assets/field-guide-siemens.svg | *Siemens’s connection to MAGE.* Engineering models support analysis, simulation, and code generation. The cited sources do not establish a general check that rejects disagreement between a model and its implementation. -->
 
-**Connection to MAGE.** Siemens illustrates Modeling through engineering models that preserve requirements and design decisions across changes. Engineers use those models to analyze a system and guide its implementation. MAGE applies this established practice to agentic software engineering and connects the represented obligations to checks that can reject violations.
+**Connection to MAGE.** Siemens illustrates Modeling through engineering models that preserve requirements and design decisions across changes. Engineers use those models to analyze a system and guide its implementation. MAGE applies this established practice to agentic software engineering and connects the represented requirements to checks that can reject violations.
 
 **What the evidence establishes.** The sources describe models, analysis, and verification. They do not establish a general gate that checks whether the implementation agrees with its engineering model.

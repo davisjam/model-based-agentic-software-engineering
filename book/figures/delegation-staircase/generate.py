@@ -18,7 +18,7 @@ def stack(x,y,w,h):
  rect(x+4,y-4,w,h);rect(x+2,y-2,w,h);rect(x,y,w,h)
 
 tex=[r'\begin{tikzpicture}[x=1bp,y=-1bp,>=Latex,font=\magefigurefont\fontsize{9}{11}\selectfont]',r'\hyphenpenalty=10000']
-alt='Three ascending staircase shelves show Co-coder with an ordinary repository; Tech lead with agent review, deterministic checks, ownership zones, and boundary rules; Architect with system models, traceability, and controls. A rising GEE-capability arrow identifies the accumulated models, checks, and controls. Aligned responsibilities progress from reading, judging, and admitting changes to directing work and resolving exceptions, then deciding system structure, consequential obligations, and strategy.'
+alt='Three ascending staircase shelves show Co-coder with an ordinary repository; Tech lead with agent review, deterministic checks, ownership zones, and boundary rules; Architect with system models, traceability, and controls. A rising GEE-capability arrow identifies the accumulated models, checks, and controls. Aligned responsibilities progress from reading, judging, and admitting changes to directing work and resolving exceptions, then deciding system structure, consequential requirements, and strategy.'
 svg=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 260" width="446" height="260" role="img" aria-labelledby="title desc" font-family="\'Source Sans 3\', sans-serif">','<title id="title">DocAble’s delegation staircase</title>','<desc id="desc">'+alt+'</desc>'];checks=[]
 def polygon(points,fill='black!5',color='#f2f2f2',stroke=True):
  tex.append(r'\path[fill='+fill+(',draw=black,line width=.8pt' if stroke else '')+'] '+' -- '.join(f'({x},{y})' for x,y in points)+' -- cycle;')
@@ -38,7 +38,7 @@ txt(256,25,'MY ROLE',13,True)
 txt(155,75,'3. ARCHITECT',12,True,left=True);txt(155,92,'System models, traceability,',9.5,left=True);txt(155,105,'and controls',9.5,left=True)
 txt(119,141,'2. TECH LEAD',12,True,left=True);txt(119,159,'Agent review, deterministic checks,',9.5,left=True);txt(119,172,'ownership zones, and boundary rules',9.5,left=True)
 txt(82,211,'1. CO-CODER',12,True,left=True);txt(82,230,'Ordinary repository',10,left=True)
-for y,t in [(74,'Decide system structure,'),(88,'consequential obligations,'),(102,'and strategy'),(148,'Direct work and'),(162,'resolve exceptions'),(211,'Read, judge, and'),(225,'admit changes')]:txt(330,y,t,9.5,left=True)
+for y,t in [(74,'Decide system structure,'),(88,'consequential requirements,'),(102,'and strategy'),(148,'Direct work and'),(162,'resolve exceptions'),(211,'Read, judge, and'),(225,'admit changes')]:txt(330,y,t,9.5,left=True)
 tex.append(r'\end{tikzpicture}');svg.append('</svg>')
 (r/'book/tikz/figures/mage-staircase.tex').write_text('\n'.join(tex)+'\n');(r/'book/assets/mage-staircase.svg').write_text('\n'.join(svg)+'\n')
 f=r/'book/tikz/typography-review.json';d=json.loads(f.read_text());next(x for x in d['figures'] if x['source']=='book/assets/mage-staircase.svg')['checks']=checks;f.write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n')

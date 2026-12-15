@@ -16,7 +16,7 @@
   "bw_encoding": "Light qualitative shading, open shelves, and upward arrow.",
   "redesign": "Matched the author reference with three open staircase shelves, accumulated GEE capability at left, aligned responsibilities at right, and MY ROLE centered over both. Qualitative light shading, no embedded figure number. Native and SVG proofs visually inspected; pending author approval.",
   "questions": [],
-  "alt": "Three ascending staircase shelves show Co-coder with an ordinary repository; Tech lead with agent review, deterministic checks, ownership zones, and boundary rules; Architect with system models, traceability, and controls. A rising GEE-capability arrow identifies the accumulated models, checks, and controls. Aligned responsibilities progress from reading, judging, and admitting changes to directing work and resolving exceptions, then deciding system structure, consequential obligations, and strategy.",
+  "alt": "Three ascending staircase shelves show Co-coder with an ordinary repository; Tech lead with agent review, deterministic checks, ownership zones, and boundary rules; Architect with system models, traceability, and controls. A rising GEE-capability arrow identifies the accumulated models, checks, and controls. Aligned responsibilities progress from reading, judging, and admitting changes to directing work and resolving exceptions, then deciding system structure, consequential requirements, and strategy.",
   "qa": {
     "date": "2026-11-13",
     "proof": "latex/build/tikz/mage-staircase-20261113/candidates.pdf",

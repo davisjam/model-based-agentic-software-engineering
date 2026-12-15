@@ -24,7 +24,7 @@ Publication makes the resulting artifact durable before the job record announces
 
 These commitments use different stores and protect different properties. A valid lease does not authorize every effect. A successful effect claim does not establish that the operation finishes. An artifact may exist without a terminal database record. The figure shows the two completion paths and the points at which recovery must inspect durable state.
 
-The corresponding assurance mechanisms are also distinct. Atomic operations protect selected runtime decisions; explicit-state exploration examines ownership interleavings; temporal analysis examines eventual termination under stated assumptions. \autoref{match-mechanism-to-property} distinguishes these obligations.
+The corresponding assurance mechanisms are also distinct. Atomic operations protect selected runtime decisions; explicit-state exploration examines ownership interleavings; temporal analysis examines eventual termination under stated assumptions. \autoref{match-mechanism-to-property} distinguishes these requirements.
 
 \begin{figure}[htbp]
 \centering
@@ -143,7 +143,7 @@ The authority of an atomic operation therefore depends on its actual predicate. 
 
 DocAble's fallback path preserves the original document when remediation cannot safely produce a changed artifact. It first stages the fallback, then finalizes the artifact in storage, and only afterward records completion in the database. The ordering prevents this path from announcing a completed output before it is available. Its publication states are:
 \texttt{FALLBACK\_STAGED} \(\rightarrow\) \texttt{FALLBACK\_UPLOADED} \(\rightarrow\) \texttt{DB\_UPDATED}.
-These are local recovery states, not one transaction spanning storage and the database. Finalization uploads the artifact when the store is remote; the subsequent database update conditionally changes \texttt{REMEDIATING} to \texttt{COMPLETED\_UNMODIFIED}. A crash can interrupt the sequence between any two steps. \autoref{3.4-behavioral:heading:publishing-a-recovered-result} explains the ordering obligation.
+These are local recovery states, not one transaction spanning storage and the database. Finalization uploads the artifact when the store is remote; the subsequent database update conditionally changes \texttt{REMEDIATING} to \texttt{COMPLETED\_UNMODIFIED}. A crash can interrupt the sequence between any two steps. \autoref{3.4-behavioral:heading:publishing-a-recovered-result} explains the ordering requirement.
 
 \autoref{handbook-job-recovery-failures} identifies the consequential interruption points. An artifact may exist while the job row remains nonterminal, so recovery cannot infer its absence from the row alone. Conversely, a merge claim may survive its worker's crash, so another notification cannot safely repeat the effect merely because the lease expires.
 
@@ -206,4 +206,4 @@ The tests and analyses establish different properties. DocAble's implementation 
 
 The arrangement applies to distributed jobs whose workers may continue after losing ownership. Successive claims must remain distinguishable, and the implementation must identify which effects require exclusive authority. The storage system's atomic operations determine how those claims can be protected.
 
-The principal limitation is that preventing competing claims does not guarantee progress. A worker may acquire exclusive permission and then crash, leaving the work stranded. Conversely, retrying an interrupted operation may repeat an effect that succeeds before completion is recorded. Recovery must distinguish repeatable work from effects requiring reconciliation with durable state. Safety and eventual progress are separate obligations, and each requires its own evidence.
+The principal limitation is that preventing competing claims does not guarantee progress. A worker may acquire exclusive permission and then crash, leaving the work stranded. Conversely, retrying an interrupted operation may repeat an effect that succeeds before completion is recorded. Recovery must distinguish repeatable work from effects requiring reconciliation with durable state. Safety and eventual progress are separate requirements, and each requires its own evidence.
