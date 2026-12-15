@@ -4396,7 +4396,7 @@
             {
               "slug": "authorship-allocation-should-be-explicit-and-governed",
               "text": "How the authorship responsibilities are allocated across roles should be explicit and governed.",
-              "block_index": 9
+              "block_index": 10
             }
           ]
         },
@@ -4406,32 +4406,32 @@
           "heading_text": "Professional authority",
           "topic_sentence": "Being able to build something does not give you the right to build it.",
           "id_source": "derived",
-          "block_index": 13,
+          "block_index": 14,
           "points": [
             {
               "slug": "authority-follows-competence-and-responsibility",
               "text": "Engineering authority follows competence and responsibility; an AI produces artifacts but cannot assume professional responsibility.",
-              "block_index": 14
+              "block_index": 15
             },
             {
               "slug": "licensure-makes-answerability-institutionally-explicit",
               "text": "Professional licensure and responsible charge make engineering answerability institutionally explicit.",
-              "block_index": 16
+              "block_index": 17
             },
             {
               "slug": "oversight-is-part-of-legitimate-engineering-authority",
               "text": "Being able to understand and challenge agentic decisions is part of the basis on which engineering authority is legitimately exercised.",
-              "block_index": 18
+              "block_index": 19
             },
             {
               "slug": "withholding-authority-can-be-a-legitimate-outcome",
               "text": "Withholding authority from a system that cannot be meaningfully overseen is itself a legitimate engineering outcome.",
-              "block_index": 19
+              "block_index": 20
             },
             {
               "slug": "production-system-competence-shapes-authority",
               "text": "Agentic production adds the production system to the competence authority requires: domain understanding that cannot evaluate the production system, and orchestration expertise that cannot judge the software's obligations, are each insufficient to accept the work.",
-              "block_index": 21
+              "block_index": 22
             }
           ]
         },
@@ -4441,27 +4441,27 @@
           "heading_text": "The judgment frontier",
           "topic_sentence": "We began Chapter 1 by distinguishing the engineering of a bridge from its construction.",
           "id_source": "derived",
-          "block_index": 27,
+          "block_index": 28,
           "points": [
             {
               "slug": "engineers-entrusted-with-consequential-work",
               "text": "One social purpose of the engineer is answerability for work too consequential for ordinary individuals; GenAI can push that boundary down.",
-              "block_index": 28
+              "block_index": 29
             },
             {
               "slug": "technical-capability-is-not-social-authority",
               "text": "Technical capability is not social authority: the frontier is what society will let machines judge on our behalf.",
-              "block_index": 30
+              "block_index": 31
             },
             {
               "slug": "resilience-machine-only-capacity-has-no-fallback",
               "text": "Engineering capacity existing only through machine intelligence becomes critical infrastructure with no independent fallback.",
-              "block_index": 32
+              "block_index": 33
             },
             {
               "slug": "resilience-favors-diversity-of-machine-intelligence",
               "text": "Resilience also favors diversity in where machine intelligence resides; local foundation models can provide reserve capacity.",
-              "block_index": 35
+              "block_index": 36
             }
           ]
         },
@@ -4471,37 +4471,37 @@
           "heading_text": "Sign-Off Moves Toward Models and Evidence",
           "topic_sentence": "In the factory Chapter 6 examined, the fleet constructed most of the implementation, maintained selected engineering representations, ran validators, and assembled evidence for the claims the design was supposed to satisfy.",
           "id_source": "derived",
-          "block_index": 37,
+          "block_index": 38,
           "points": [
             {
               "slug": "review-becomes-technical-acceptance-of-models-and-evidence",
               "text": "In the observed factory, human review already became technical acceptance of representations and evidence rather than authorship of the implementation.",
-              "block_index": 38
+              "block_index": 39
             },
             {
               "slug": "implementation-inspection-cannot-remain-primary-assurance",
               "text": "The observed factory demonstrates one arrangement for technical acceptance; whether it generalizes beyond the case remains to be established.",
-              "block_index": 39
+              "block_index": 40
             },
             {
               "slug": "models-and-evidence-are-intermediate-review-surfaces",
               "text": "Models provide intermediate review surfaces and evidence supports their claims; neither is sufficient alone.",
-              "block_index": 41
+              "block_index": 42
             },
             {
               "slug": "models-evidence-governance-engineer-relationship",
               "text": "Models state claims, evidence justifies them, governance sets required evidence and authority, and the engineer stays answerable.",
-              "block_index": 44
+              "block_index": 45
             },
             {
               "slug": "early-evidence-supervisory-engineering-work",
               "text": "A longitudinal study reports a shift in perceived effort toward verification and describes supervisory engineering work; MAGE proposes models and evidence as better surfaces for that supervision.",
-              "block_index": 47
+              "block_index": 48
             },
             {
               "slug": "the-trouble-is-the-requirements",
               "text": "Requirements remain the engineering problem: cheaper realization leaves engineers to decide what the resulting system must satisfy.",
-              "block_index": 51
+              "block_index": 52
             }
           ]
         },
@@ -4511,32 +4511,32 @@
           "heading_text": "From Full-Stack to Full-System Engineering",
           "topic_sentence": "Software has used full-stack engineer to describe someone able to work across multiple implementation layers: interface, application logic, data, infrastructure, and deployment.",
           "id_source": "derived",
-          "block_index": 53,
+          "block_index": 54,
           "points": [
             {
               "slug": "commodity-intelligence-eases-full-stack-breadth",
               "text": "Commodity intelligence can make full-stack breadth across implementation layers easier to obtain.",
-              "block_index": 54
+              "block_index": 55
             },
             {
               "slug": "engineer-must-reason-across-full-system-and-lifecycle",
               "text": "MAGE requires reasoning across the full system and its lifecycle, not merely the implementation stack.",
-              "block_index": 56
+              "block_index": 57
             },
             {
               "slug": "docable-required-breadth-across-interacting-domains",
               "text": "Building DocAble required breadth across regulatory, product, document-format, architectural, validation, and operational concerns.",
-              "block_index": 58
+              "block_index": 59
             },
             {
               "slug": "cheap-implementation-enables-judgment-developing-amplification",
               "text": "Cheap implementation compresses the modeling cycle, so implementation and connection amplification develop engineering judgment rather than deskilling the engineer.",
-              "block_index": 60
+              "block_index": 61
             },
             {
               "slug": "trajectory-from-full-stack-to-full-system",
               "text": "The professional trajectory runs from full-stack toward full-system engineering, the scarcer competence.",
-              "block_index": 64
+              "block_index": 65
             }
           ]
         },
@@ -4546,12 +4546,12 @@
           "heading_text": "What Should We Teach?",
           "topic_sentence": "If the engineer's work shifts toward judging systems, representations, evidence, and consequential tradeoffs, what should software engineering education preserve, and what should it change?",
           "id_source": "derived",
-          "block_index": 66,
+          "block_index": 67,
           "points": [
             {
               "slug": "education-should-shift-toward-representations-and-evidence",
               "text": "A shift toward judging systems, representations, evidence, and tradeoffs raises questions about which educational competencies to preserve or change.",
-              "block_index": 67
+              "block_index": 68
             }
           ]
         },
@@ -4561,47 +4561,47 @@
           "heading_text": "Is there software engineering knowledge you cannot just figure out for yourself?",
           "topic_sentence": "The question for software engineering education is whether there is important software engineering knowledge that practitioners cannot reasonably be expected to figure out for themselves, or whether software engineering is distinct among the engineering disciplines in being predicated on adaptability more than specific expertise.",
           "id_source": "derived",
-          "block_index": 70,
+          "block_index": 71,
           "points": [
             {
               "slug": "does-se-have-durable-knowledge-or-only-adaptability",
               "text": "Perhaps software engineering is adaptability, not durable technical knowledge.",
-              "block_index": 71
+              "block_index": 72
             },
             {
               "slug": "mature-disciplines-accumulate-non-rediscoverable-knowledge",
               "text": "Mature engineering disciplines accumulate knowledge practitioners cannot rediscover alone.",
-              "block_index": 73
+              "block_index": 74
             },
             {
               "slug": "the-skeptical-case-is-stronger-in-software",
               "text": "Much software-engineering wisdom is learnable through experience alone.",
-              "block_index": 75
+              "block_index": 76
             },
             {
               "slug": "many-professionals-succeed-without-formal-se-education",
               "text": "Many successful professionals learned software outside formal education.",
-              "block_index": 77
+              "block_index": 78
             },
             {
               "slug": "alignment-principle-intuition-is-discoverable-through-practice",
               "text": "The Alignment Principle's basic intuition is discoverable through practice.",
-              "block_index": 79
+              "block_index": 80
             },
             {
               "slug": "concession-stops-at-the-foundations-of-computing",
               "text": "The concession does not extend to computing's accumulated foundations.",
-              "block_index": 81
+              "block_index": 82
             },
             {
               "slug": "expertise-is-understanding-abstractions-guarantees-and-limits",
               "text": "Expertise means understanding abstractions, their guarantees, and their limits.",
-              "block_index": 83
+              "block_index": 84
             },
             {
               "slug": "mage-rests-on-the-foundations-rather-than-replacing-them",
               "text": "MAGE rests on these foundations rather than replacing them.",
-              "block_index": 85
+              "block_index": 86
             }
           ]
         },
@@ -4611,22 +4611,22 @@
           "heading_text": "Shift the emphasis",
           "topic_sentence": "The curriculum therefore remains substantially recognizable.",
           "id_source": "derived",
-          "block_index": 87,
+          "block_index": 88,
           "points": [
             {
               "slug": "curriculum-remains-substantially-recognizable",
               "text": "Programming, software engineering, and computing foundations remain essential, including enough implementation fluency to recognize inadequate abstractions.",
-              "block_index": 88
+              "block_index": 89
             },
             {
               "slug": "shift-emphasis-to-abstractions-specification-validation",
               "text": "Shift educational emphasis toward abstractions, specification, validation, modeling, and formal methods.",
-              "block_index": 90
+              "block_index": 91
             },
             {
               "slug": "coordination-becomes-a-technical-concern-at-individual-scale",
               "text": "Coordination becomes a technical concern at individual scale under agentic implementation capacity.",
-              "block_index": 92
+              "block_index": 93
             }
           ]
         },
@@ -4636,27 +4636,27 @@
           "heading_text": "Change what students demonstrate",
           "topic_sentence": "Program objectives may need to change less than daily engineering work does.",
           "id_source": "derived",
-          "block_index": 98,
+          "block_index": 99,
           "points": [
             {
               "slug": "program-objectives-change-little-practice-changes",
               "text": "Purdue student outcomes illustrate enduring engineering capabilities; how students demonstrate those capabilities must change.",
-              "block_index": 99
+              "block_index": 100
             },
             {
               "slug": "assessment-distinguishes-performed-from-directed-work",
               "text": "Assessment must distinguish work students performed from work they directed and evaluated: a successful implementation can show the arrangement worked without showing the student understood it, and the two outcomes require different evidence.",
-              "block_index": 101
+              "block_index": 102
             },
             {
               "slug": "capstone-should-carry-the-engineering-case",
               "text": "A capstone should carry the engineering case, not only a working artifact.",
-              "block_index": 103
+              "block_index": 104
             },
             {
               "slug": "teach-durable-principles-beneath-the-agent-interface",
               "text": "Teach the durable principles beneath the fast-changing agent interface, not the interface itself.",
-              "block_index": 105
+              "block_index": 106
             }
           ]
         },
@@ -4666,17 +4666,17 @@
           "heading_text": "The Entry-Rung Problem",
           "topic_sentence": "How will newly trained engineers enter the profession and become useful members of an engineering organization?",
           "id_source": "derived",
-          "block_index": 107,
+          "block_index": 108,
           "points": [
             {
               "slug": "genai-erodes-the-implementation-apprenticeship",
               "text": "Delegating routine implementation may reduce entry-level opportunities to contribute while developing expertise.",
-              "block_index": 108
+              "block_index": 109
             },
             {
               "slug": "entry-rung-problem-acquiring-judgment-without-implementation-work",
               "text": "The entry-rung problem: how to acquire engineering judgment when routine implementation is abundant.",
-              "block_index": 110
+              "block_index": 111
             }
           ]
         }
