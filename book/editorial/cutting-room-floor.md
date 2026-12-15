@@ -44547,3 +44547,378 @@ Source: `book/latex/sources/part1/00-part-intro.tex`, revision f7ad97e01. Replac
 ```latex
 This chapter establishes the engineering vocabulary we will use throughout the book: requirements, specification, architecture, design, verification and validation, and the relationships among them. For fuller treatments, see Sommerville's \emph{Software Engineering} and the INCOSE \emph{Systems Engineering Handbook}~\citep{sommerville2016,incose2023handbook}.
 ```
+
+
+## Recurring-example consolidation — 15 December 2026
+
+Original passages preserved before applying the author-requested consolidation. Some wording and all retained technical conclusions remain in the manuscript; these records preserve the complete replaced passages.
+
+### book/latex/sources/part1/00-part-intro.tex:12
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Reuse: the building now carries engineering versus construction, needs discovery, architecture, and evaluation. Preserve the three responsibilities.
+
+```latex
+Engineers must do three things. They must determine what a product should accomplish and how it can accomplish it. They must direct its realization and establish whether it is suitable for use. And they must preserve what they learn and decide so that subsequent engineering work can build upon it. The people who engineer a bridge need not be the people who construct it. Drawings, specifications, calculations, and other engineering models allow their decisions to guide that work and remain available when the bridge needs repair or alteration.
+```
+
+### book/latex/sources/part1/1.1-engineering-a-product.tex:6
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Remove the immediate second construction illustration; the preceding opening has just established it.
+
+```latex
+What distinguishes an engineer from someone who produces an artifact? A person may construct a bridge by following instructions, or implement a software component from a detailed design. The engineer must establish that the instructions or design are appropriate for the intended purpose, and that the resulting product is suitable for use. Engineering entails both control over the product and responsibility for its consequences.
+```
+
+### book/latex/sources/part1/1.1-engineering-a-product.tex:21
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Introduce payments through the existing decision-versus-outcome argument; later architecture and tests examine the same requirement. Preserve the reasoning, uncertainty, and authorial voice.
+
+```latex
+Suppose engineers deliver a product after judging the evidence sufficient, and the product later fails. Does that establish that they made a bad decision? We need to examine what they could reasonably have known before proceeding. Perhaps they neglected an affordable test that would have exposed the problem. Perhaps the failure reveals an operating condition they had good reason to consider unlikely. The outcome alone does not distinguish these cases. The converse matters too. If we omit a required recovery test and the service never suffers an outage, its successful operation has not justified the omission. I would therefore examine both the decision and its outcome: which factors the engineers considered, what evidence they obtained, how they assessed the remaining uncertainty, and what subsequent experience teaches them to reconsider. Recording that reasoning gives us a basis for learning from decisions that succeed as well as those that fail.
+```
+
+### book/latex/sources/part1/1.2-requirements.tex:12
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Reuse the building for needs versus proposed solutions; no fictional client history is required.
+
+```latex
+Requirements connect the purposes a product serves to the conditions it must satisfy. A town requesting a wider bridge may need to accommodate increasing traffic, reduce congestion, or improve access for emergency vehicles. Understanding the need may reveal alternatives to widening the bridge.
+```
+
+### book/latex/sources/part1/1.2-requirements.tex:29
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Introduce the common software context once. Preserve architectural derivation, resource allocation, and product/process distinction; prepare the controlled-mutation traceability example.
+
+```latex
+Engineering decisions also establish requirements. An architectural decision to separate two subsystems can establish requirements on their permitted interactions; allocating a response-time budget among components establishes requirements on those components. Such \emph{derived requirements} help satisfy the requirements that justify them. Engineers also establish requirements for the engineering process, such as independent review before release or retention of evidence supporting an acceptance decision. The machinery used to engineer a product therefore has requirements of its own.
+```
+
+### book/latex/sources/part1/1.2-requirements.tex:65
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Keep the present functional/quality distinction and citation. Do not classify content preservation automatically as a quality requirement merely to populate the example.
+
+```latex
+Requirements include both desired behavior and the qualities that make that behavior suitable. A \emph{functional requirement} might require a service to notify an operator when processing fails. A \emph{quality requirement} might constrain response time, reliability, security, or maintainability. These conventional categories are not an exhaustive partition, especially for engineering-process requirements, but they help engineers look beyond a feature list~\citep{iso25010-2023}. A service that performs every requested operation but discloses confidential records may satisfy its functional requirements while violating a security requirement.
+```
+
+### book/latex/sources/part1/1.2-requirements.tex:67
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Make clear that recovery belongs to the same service; preserve the point that a stated requirement can remain underspecified.
+
+```latex
+Authority, explicitness, and precision are different properties of a requirement. A requirement may be binding without having been written down, and writing it down need not resolve every consequential distinction. ``Operators must be able to recover interrupted jobs'' expresses a requirement, but does not establish which interruptions must be tolerated, what information must survive, or how quickly recovery must complete. Establishing those details requires understanding the operating circumstances and what evidence would demonstrate satisfactory recovery. Requirements engineering standards address this continuing work and the information it produces~\citep{iso29148-2018}.
+```
+
+### book/latex/sources/part1/1.2-requirements.tex:72
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: The document service is already established; retain the complete bounded-streaming inference.
+
+```latex
+Whether a distinction matters depends on the requirements applicable to the engineering effort. Suppose a document-processing worker must fit within a memory budget that keeps operating cost acceptable. Loading the whole document or processing it through a bounded stream can then be a consequential choice. In another application, both alternatives may fit comfortably within the relevant limits. The algorithms have not changed; their engineering significance has.
+```
+
+### book/latex/sources/part1/1.2-requirements.tex:91
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Reuse the service for discovery through a prototype. Keep the operational example and the distinction between learning from a prototype and adopting it as the specification.
+
+```latex
+Suppose you decide to investigate a customer's needs by building a prototype of a proposed tool. How much of the tool must work for the customer to try it and discover what would help? An attractive screen may help you discuss the interface, but it will not show whether the customer can use the tool to complete a task. The prototype might need to accept a real document, perform one representative operation, and return the result to the application in which the customer works. It need not yet support every document format or every operation. What you want to learn determines which parts must work and how much implementation is worth undertaking before returning to the customer. What we learn from a prototype can inform the requirements without making the prototype itself the specification or the product. Engineers must extract what they learned and decide which requirements apply to subsequent work.
+
+```
+
+### book/latex/sources/part1/1.3-specification.tex:52
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Refine the earlier recovery example. Establish that the required information has now been determined; preserve the economic cost of an unnecessary database commitment. Sleep monitoring and sorting remain unchanged.
+
+```latex
+Suppose a service needs persistent storage. If either of two databases can satisfy every applicable requirement, engineers may leave the choice open. If one cannot preserve required transactions, the choice is not genuinely free, even if the specification leaves it open. The implementer will eventually make the choice, but omission has not made its consequences acceptable. Conversely, selecting a database unnecessarily may impose migration and maintenance costs without improving the properties the requirements demand.
+```
+
+### book/latex/sources/part1/1.4-architecture-design-and-realization.tex:24
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Apply architecture to the established document service. Request handling and processing are illustrative proposed components, not a claim about DocAble implementation.
+
+```latex
+Software architecture allocates responsibilities and coupling in much the same way. Splitting a service into independently deployed processes changes communication, failure, deployment, and consistency. The new boundary may allow one part to scale independently while making a transaction across both parts harder to implement. Engineers choose the boundary by considering the properties it must support~\citep{parnas1972}. Within each part, design may still choose data structures, algorithms, concurrency, or recovery mechanisms.
+```
+
+### book/latex/sources/part1/1.4-architecture-design-and-realization.tex:28
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Retain the pipe that cannot fit; remove the adjacent second illustration of the same inference. The software analogy has already been developed.
+
+```latex
+Detailed work can show that the inherited organization is inadequate. The plumbing engineer may discover that every pipe capable of providing the required flow is too large for the service space. A software designer may find that no plausible mechanism meets both the assigned memory limit and the required latency. The discovery belongs at the scope of the conflicting commitments. Reopening the architecture or specification makes the problem visible; a hidden workaround can make the engineers' description of the product false~\citep{parnas1986rational}.
+```
+
+### book/latex/sources/part1/1.4-architecture-design-and-realization.tex:30
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Reuse payments for both quantitative composition and missing responsibility. Preserve 500/110 ms. This prepares the existing duplicate-charge evidence discussion.
+
+```latex
+Local decisions also have aggregate consequences. Suppose five sequential components must collectively respond within 500 milliseconds. Each might appear reasonably fast at 110 milliseconds, yet together they exceed the system's response-time budget. Nor does local correctness establish that responsibilities are covered: if two components each assume that the other checks authorization, their composition may leave that requirement unsatisfied. Design must account for the properties arising from interaction as well as those of individual parts~\citep{kazman2000atam}.
+```
+
+### book/latex/sources/part1/1.4-architecture-design-and-realization.tex:32
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Apply the earlier memory distinction during implementation; remove the new unbuildable-joint illustration. The plumbing discussion already demonstrates physical realization informing design.
+
+```latex
+Realization embodies the decisions, but producing the artifact can reveal new design questions. A programmer choosing a representation that determines whether a memory requirement can hold is making a design decision~\citep{reeves1992whatissoftwaredesign}. A fabricator discovering an unbuildable joint has produced evidence about the design. One person or machine can both make decisions and realize them. The distinction concerns the work being performed, rather than a job title.
+
+```
+
+### book/latex/sources/part1/1.5-verification-and-validation.tex:5
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Reuse the plumbing example to distinguish adequate specification from conforming realization. The following comparative table still spans disciplines.
+
+```latex
+A bridge may meet its specified load-bearing capacity and still be inadequate for the traffic it must carry. Conversely, specifying a suitable capacity does not establish that the constructed bridge can bear it. These are the classical questions of \emph{verification and validation} (V\&V): have we built the product right, and have we built the right product~\citep{nasa2016systems}?
+```
+
+### book/latex/sources/part1/1.5-verification-and-validation.tex:24
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Change only the first row of the V&V table. Retain the medical-device and software-service rows, caption, and table structure.
+
+```latex
+Bridge & A member fails its specified load-bearing requirement. & The specified capacity is inadequate for intended traffic. \\
+Medical device & The delivered dose falls outside its specified tolerance. & The specified dosing regimen is unsuitable for the intended patient population. \\
+Software service & Response time exceeds its specified bound. & The specified response time is too slow for the workflow. \\
+\bottomrule
+\end{tabular}
+\caption[Conformance and fitness for use]{Conformance and fitness for use answer different questions. The examples assume that the relevant checks correctly establish what they claim.}
+\label{engineering-vv}
+\end{table}
+```
+
+### book/latex/sources/part1/1.5-verification-and-validation.tex:35
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Make the earlier requirement explicit at the start of the evidence discussion. Preserve component (unit) tests, composition, diagnosis, and the citation.
+
+```latex
+Evidence must address the scope at which the claimed property exists. A component (unit) test may establish that a component recognizes duplicate identifiers; preventing duplicate charges also depends on retries, persistent state, and the payment provider. Evidence about individual components contributes to a system-level claim only through an account of how those components interact~\citep{winters2020}.
+```
+
+### book/latex/sources/part1/1.5-verification-and-validation.tex:52
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Reuse payments for the metric/measurement distinction. Preserve all percentages, times, conditions, and the metrics citation. Do not turn 500 ms into a whole-document remediation deadline.
+
+```latex
+Suppose a service must complete at least 99 percent of requests within 500 milliseconds under specified operating conditions. A performance report gives its 99th-percentile response time as 420 milliseconds. Have we established that the service meets the requirement? We have chosen a metric, the 99th-percentile response time, and obtained a measurement, 420 milliseconds. The metric identifies what we measure and how we summarize the observations. The measurement supplies a value from a particular investigation.\footnote{For a foundational collection on software metrics and their evaluation, see Perlis, Sayward, and Shaw~\citep{perlis1981metrics}.} Choosing an appropriate metric does not establish that we have measured it adequately.
+```
+
+### book/latex/sources/part1/1.5-verification-and-validation.tex:64
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: The assurance case now examines the preservation requirement introduced in §1.2; retain the complete oracle-adequacy discussion.
+
+```latex
+Suppose a document-remediation service claims to preserve document content. Comparing the text before and after processing provides some evidence, but is it sufficient? Text extraction might miss content in images, equations, or annotations. An assurance argument would identify these limitations, explain which additional checks address them, and state what remains unverified. Passing every available test does not establish a claim broader than those tests support.
+\end{bookbox}
+```
+
+### book/latex/sources/part1/1.5-verification-and-validation.tex:67
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: State the established acceptance principle directly, then retain irreversibility and the IBM account. Comparative tables already supply breadth.
+
+```latex
+Acceptance is an engineering decision informed by evidence and the consequences of error~\citep{leveson2011}. An occasional graphical defect in a game and an incorrect dose from a medical device warrant different assurance. Reversibility matters too: a software update cannot undo an injury or make disclosed information private again. Engineers may proceed, obtain stronger evidence, revise the product, or reconsider an earlier commitment.
+```
+
+### book/latex/sources/part1/1.6-traceability.tex:5
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Remove a domain list that adds no new inference. Keep the holiday passage verbatim.
+
+```latex
+Engineering work produces knowledge as well as products. Engineers learn about operating conditions, investigate alternative designs, establish requirements, and obtain evidence about the systems they build. Preserving this knowledge helps sustain informed control as the product and the people working on it change. An engineer modifying a bridge, an aircraft, or a software service needs to understand not only how it was built, but why it was built that way.
+```
+
+### book/latex/sources/part1/1.6-traceability.tex:10
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Invoke the familiar budget and performance measurements to explain change impact. Keep the question about retiring an expensive test.
+
+```latex
+An important part of managing engineering knowledge is maintaining the relationships among requirements, decisions, realizations, and evidence. If a service's response-time requirement changes, engineers need to identify the affected architectural budgets, design decisions, and performance measurements. If a test becomes expensive to maintain, they need to recover the claim it supports before deciding whether to retire it. Requirements traceability addresses this need to follow requirements from their origins through development, deployment, and change~\citep{gotel1994traceability}.
+```
+
+### book/latex/sources/part1/1.6-traceability.tex:21
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Synthesize prior work in the existing traceability figure. Keep the graph, its interpretation, and the independent evidence for preservation and explanations unchanged.
+
+```latex
+\autoref{engineering-traceability} illustrates these relationships for a document-remediation service. Preserving document content and explaining its changes are distinct requirements, yet both can justify a controlled mutation model. A \emph{model} is a purposeful simplification of a system that preserves what matters for a particular engineering question. Here it represents the permitted editing operations and the information needed to account for their effects. Content comparisons supply evidence for preservation; audit records supply evidence for explanations. Missing evidence for one requirement would warrant investigating that relationship, even if the other requirement were well supported.
+```
+
+### book/latex/sources/part1/1.1-engineering-a-product.tex:83
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Keep the physical-engineering comparison consistent with the recurring building example.
+
+```latex
+Bridge & Structural integrity
+```
+
+### book/latex/sources/part6/6.1-software-factory.tex:16
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Approved printer-to-factory transition; replace the repeated explanation of fabrication.
+
+```latex
+Earlier in this book, I compared coding agents to 2D and 3D printers. The comparison was about fabricative technology: unlike a specific-purpose tool such as a stapler, a fabricator can realize a broad range of artifacts from a description of what should be made. But the printer is only one piece of a larger factory: a system that determines what should be made, organizes production, and evaluates whether the result is acceptable.
+```
+
+### book/latex/sources/part7/7.1-toward-a-theory-of-mage.tex:89
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Explicit preservation callback; retain encoding semantics and all four outcomes.
+
+```latex
+An agent can sometimes produce correct software despite an inadequate encoding. Suppose we ask an agent to implement an accessibility-remediation operation for DocAble. We require the operation to preserve the original document's textual content, but may omit that requirement from the encoding available to the agent. Preservation is an established requirement in this example, not a discretionary implementation choice. \autoref{encoding-fulfillment-correctness} compares four possible outcomes.
+```
+
+### book/latex/sources/part7/7.2-what-the-theory-predicts.tex:94
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Use the established architectural requirement in the theoretical argument.
+
+```latex
+Suppose an architectural rule forbids a service from depending on a database directly. Giving the agent a dependency model can help it choose a permitted design. A separate gate can compare the resulting dependency graph with the rule and reject a change that violates it. The first intervention helps the agent produce acceptable work; the second governs what is admitted when production goes wrong. The gate can still reject the forbidden dependency even if the agent never consulted the model.
+```
+
+### book/latex/sources/part8/8.1-reorganization-of-se.tex:20
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Connect the economics of implementation to the engineering-process foundation.
+
+```latex
+But implementation is also how software engineers learn about their designs. Implementation exposes missing abstractions; debugging changes what we believe about behavior; tests expose underspecified requirements; refactoring discovers structure; deployment reveals couplings that static design did not anticipate. Making implementation cheaper can change how we perform all of these activities.
+```
+
+### book/latex/sources/part8/8.1-reorganization-of-se.tex:81
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Develop the building example into work organization; retain Conway, Gas Town, and citations.
+
+```latex
+\textbf{Directing and evaluating realization.} Architecture gives delegated work structure. Conway observed that organizations tend to produce systems whose structures reflect their communication structures~\citep{conway1968}. Commodity intelligence changes the organization through which software is produced. An individual engineer may direct several concurrent implementers, each acquiring engineering knowledge through shared models rather than through conversations with colleagues. Systems such as Gas Town~\citep{gastown} go further, establishing organizations of agents with their own roles, communication pathways, and coordination mechanisms.
+```
+
+### book/latex/sources/part8/8.2-software-rejoins-engineering.tex:13
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Replace the defensive recap with the positive economic implication.
+
+```latex
+\magevalue{chapter:engineering} distinguished engineering activities from the processes through which we organize them. It also distinguished the chronology of engineering decisions from their explicitness. Engineers can establish explicit commitments through prior analysis, experimentation, or feedback from successive realizations. The appropriate process depends partly on the costs of realization, representation, evaluation, and revision.
+```
+
+### book/latex/sources/part8/8.2-software-rejoins-engineering.tex:15
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Remove overlap with the new opening; introduce the historical and economic discussion.
+
+```latex
+Software engineering developed its characteristic practices under a particular balance of these costs. Commodity intelligence changes that balance. We can now reconsider engineering practices that were previously impractical, including more extensive use of explicit models. The question is when those representations help us engineer, rather than whether their use commits us to a particular sequence of activities.
+```
+
+### book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex:27
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Approved correction: building, not a revived recurring bridge scenario. Preserve software citation.
+
+```latex
+Software often offers favorable conditions: inexpensive execution and revision, together with version control, tests, static analysis, permissions, deployment controls, and telemetry. These support the \textbf{controlled change} central to software engineering~\citep{davis2026sehandbook}. A bridge may benefit from cheaper design exploration while remaining expensive to build or alter. A game and an operating system may be equally easy to execute yet differ sharply in what an execution establishes. The evidence in this book comes primarily from software; applying MAGE elsewhere requires examining these properties of the particular work.
+```
+
+### book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex:31
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Keep the structural-model callback consistent.
+
+```latex
+needed to reason about a bridge
+```
+
+### book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex:54
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Use the sleep monitor to connect physical and computational properties; retain evidence limits and transition to knowledge work.
+
+```latex
+The requirements of the product and the properties of its engineering medium determine what must be preserved in that transfer. Mechanical design must account for material behavior and fabrication tolerances; electrical design adds physical behavior and timing to the requirements that simulation and manufacture must preserve. Civil infrastructure may remain in service for decades and be costly to alter. In each case, the requirements, useful representations, evidence, and enforceable boundaries must be chosen for that medium. Software evidence motivates investigation of these arrangements; it does not establish their effectiveness. Conventional engineering shows the transfer most clearly when the outcome is an artifact. The harder test is whether the same control structure survives when the outcome is a decision or action instead.
+```
+
+### book/latex/sources/part8/8.4-the-engineer.tex:153
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Connect the IBM account to present responsibility; keep the following reader exercise.
+
+```latex
+What, then, am I signing off on? A model makes a claim about the system. Independent evidence helps us judge whether that claim holds. Neither is sufficient alone.
+```
+
+### book/latex/sources/part8/8.4-the-engineer.tex:126
+
+Source revision: `3609c060f8eea5ff61132f3523a4c0e7f86aa5b3`. Removal date: 2026-12-15; removal revision: this consolidation commit.
+
+Reason: Repair Chapter 1 callback while retaining the entire personal yard-bridge anecdote, as explicitly requested.
+
+```latex
+by distinguishing the engineering of a bridge from its construction.
+```

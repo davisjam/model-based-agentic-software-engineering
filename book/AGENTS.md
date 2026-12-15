@@ -130,7 +130,7 @@ Use it when its details uniquely demonstrate MAGE concepts such as typed models,
 
 Do not use it merely because it is familiar.
 
-Vary examples across domains when another system can carry the abstraction more cheaply.
+Reuse a small repertoire of recognizable systems when an example develops a new concept: the building and its plumbing, document processing, payments and billing, the sleep monitor, and sorting. Introduce each on demand and give a natural callback when it returns; readers need not remember every earlier detail. For Chapter 1's consolidation, aim for four to seven recurring technical examples and at most two newly introduced scenarios per section. This is a context-switching budget, not a quota for empirical cases, brief comparisons, or mathematical illustrations. Preserve firsthand engineering stories, the yard-bridge anecdote, the holiday example, and other examples that teach a distinct point. Distinguish hypothetical extensions from actual DocAble evidence. Across later chapters, reuse should develop the reasoning rather than merely repeat the setup; independent-reference appendices must remain understandable on their own.
 
 When using DocAble, distinguish among:
 
