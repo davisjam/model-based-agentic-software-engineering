@@ -547,8 +547,8 @@
     {
       "source": "book/latex/sources/appendix-practicing-mage/brownfield-migration.tex",
       "projection": "book/appendix-practicing-mage/brownfield-migration.md",
-      "source_hash": "d91b2bfbde5bc5784a454716ef86a75cbc29d63c9269e3e86a11d4fb6142a23f",
-      "projection_hash": "c91df0363809ca02e96daf9dbf838d71c0d8a151a1e40408f5a4f3045984e7c7"
+      "source_hash": "1263e530b26e1fa286c1c1d0531a004566d8361c10812e44c476fd889a0ae179",
+      "projection_hash": "e4336ed5dc27cd91882cd2a824c54bc9c7380a3bc10785750932d1db5b784160"
     },
     {
       "source": "book/latex/sources/appendix-practicing-mage/getting-started.tex",
@@ -797,8 +797,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.4-the-books-language.tex",
       "projection": "book/frontmatter/0.4-the-books-language.md",
-      "source_hash": "ff7b3ce1752694c826c4c05f4ea7cc2697486302524a9685aeeaace8940b9a98",
-      "projection_hash": "a834ea0cba3dc5b874d927e3e0e025d2c3e191f1971423315cc3b1df825246ec"
+      "source_hash": "56d5b02ee41291c9447d7a8da4c4cf336e8621f42295200aeb867393da2aa5f1",
+      "projection_hash": "a163c168f6b62a2b4ac08005118ebb6e8b1e489b988a504d14f1a5673412a2f0"
     },
     {
       "source": "book/latex/sources/frontmatter/0.5-preface.tex",
@@ -821,14 +821,14 @@
     {
       "source": "book/latex/sources/part1/1.2-requirements.tex",
       "projection": "book/part1/1.2-requirements.md",
-      "source_hash": "79974848d1ca595bdb4b4a1f84aca67224cf321e7fc9f0257246c14e9a5e47c9",
-      "projection_hash": "751975fa684780b08e3de9ef5f9a58f06ca23fe951d27ae538f3a24603a0754f"
+      "source_hash": "2e2da13411a9a413e31ab6c76000e6e3f029189e6fb6613861ea54c0981f3277",
+      "projection_hash": "f9a22c04f20afc1bfcff93fedb89dee11757ccf52f0dc3f12bbc420d72a53850"
     },
     {
       "source": "book/latex/sources/part1/1.3-specification.tex",
       "projection": "book/part1/1.3-specification.md",
-      "source_hash": "89b4dd9b6330f73423d4678836c16fa2c8ff235f11260709b6fa63611667a188",
-      "projection_hash": "9a89eaa3b4eb4b1f7e6ad7554724ea59fbfabeeaffb14f29b6d54dd2c46a0d65"
+      "source_hash": "3837b24e0b6dc4f77aaf4e6a39ce342a7a32663ff0397f5e0021a55f69974b8e",
+      "projection_hash": "6c7314d4b20c6d4d3ee81b88b5d82c34d71d0a3dace0d6b530db5951e164f802"
     },
     {
       "source": "book/latex/sources/part1/1.4-architecture-design-and-realization.tex",
@@ -845,8 +845,8 @@
     {
       "source": "book/latex/sources/part1/1.6-traceability.tex",
       "projection": "book/part1/1.6-traceability.md",
-      "source_hash": "cb7a486ad70e8a55b09c53d7ea62267d5275bd66662e5d3fa74b142ba403dbe8",
-      "projection_hash": "81b0c8bbe262cec1fdbd0910b2eb82128749ced7ebbd06f655568fd7175007a6"
+      "source_hash": "848be393dbdcc954212c2277d086351b9d4192942c869d6e9f8303686e3b09e8",
+      "projection_hash": "5718a8b904ddd6c0a6f805b9b5facfd1da794328880074ab4b97ed87de02abbc"
     },
     {
       "source": "book/latex/sources/part1/1.8-summary.tex",
@@ -899,14 +899,14 @@
     {
       "source": "book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex",
       "projection": "book/part3/3.1-context-is-the-first-modeling-problem.md",
-      "source_hash": "93420e2935487bf945abdae233edcce818d5e7e89c43d239654a6142cba33694",
-      "projection_hash": "3a3c7c0cb6879313ee6446f0ff1d6b34e7c7cc4c7c7e5069aa3eaf00d472d1e7"
+      "source_hash": "7e74bb60baf8b9afe38cc2b6ca96f7c195730e8c6f2b83553d656a54913bc492",
+      "projection_hash": "4719f9d2383d12b138a68a0ac9a8d344559cb2fafa68aa83f9f2b4e110d309b2"
     },
     {
       "source": "book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex",
       "projection": "book/part3/3.2-constructing-and-using-engineering-models.md",
-      "source_hash": "d78c455c60bc7570af8ccf2f07196c897a39a1e8fb027a554092988f700a6a2e",
-      "projection_hash": "d237559538554c02ca7f3a80ae482235de7242fb2b8e7d831c45360439a83505"
+      "source_hash": "df3c5eafe340b067035b639cd54d62d9cd0014fd01e08f6953d3053e85977b80",
+      "projection_hash": "f3d4b024d44151008739361a042acb911c346471187f9305cfafbf4a735a2615"
     },
     {
       "source": "book/latex/sources/part3/3.3-structural.tex",
@@ -953,8 +953,8 @@
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
       "projection": "book/part4/4.2-governance-mechanisms.md",
-      "source_hash": "fa111a0bfb88aafa1080b149552929dda2feded8e847904b4fb4085c01d96a66",
-      "projection_hash": "7fead6bcc62c5f7649963787caf88d2ec1a3156cb993c00d9a4f5dc6d0c54e90"
+      "source_hash": "6b7ca7f938e746e71fcd91321022960a9b6becd895f32e30765e84c2c77dc52c",
+      "projection_hash": "c2c4a60b8f364d04f784d74c211a82f903e70775ac21ae19688dc4c324a89ea2"
     },
     {
       "source": "book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex",
@@ -1025,20 +1025,20 @@
     {
       "source": "book/latex/sources/part6/6.1-software-factory.tex",
       "projection": "book/part6/6.1-software-factory.md",
-      "source_hash": "9cc665afcffe12b699028e233b8c87eaf4cd7750b9f9f6ae79852b4fae1f48f1",
-      "projection_hash": "5316f1ffe6fce448671288d1aa617fedd5447154083292e6edbc174b7991ecb1"
+      "source_hash": "faca4e1e52e5597036cce83563463743ea989c729f58d78ef53dcc62bd7c90c4",
+      "projection_hash": "f1aa2af88d7f2a2b9264a4323fed3ed098e37f61feb338aa7102e51ea6d9a5b6"
     },
     {
       "source": "book/latex/sources/part6/6.2-inside-docables-software-factory.tex",
       "projection": "book/part6/6.2-inside-docables-software-factory.md",
-      "source_hash": "264d12ce0092f0d8f9e4d94787db1722a11d1fdf0a5f66a92ea8fe691b61e793",
-      "projection_hash": "694a844d6e75fda060f0c965c1a00d4703aee2e2604d6f100f181b114879c576"
+      "source_hash": "15d7f255c3c2ec3715fd90bfcc163338d94e886a94ed14e3db6cf6c1d1d28948",
+      "projection_hash": "eeca2d321fcac293d74fb8252636175589f4c7ffc693d39685ee82ffac1caaf8"
     },
     {
       "source": "book/latex/sources/part6/6.3-evaluating-docable.tex",
       "projection": "book/part6/6.3-evaluating-docable.md",
-      "source_hash": "33e61ccfa99e3b498672b0e2851a2f202e0b8bd700e806d28153505bb90e4ba1",
-      "projection_hash": "3b6bea52e6be13c83336b3001156a1299c3a8c33ccb525765f1441f0bf32c34e"
+      "source_hash": "23064c8b356922873c295e1eb4faacb67569d28bd2260357f9615611b19399f4",
+      "projection_hash": "a0e5140d0c8d62b8093ac1746adea9efc672a12e632e29571c6f5eacf90d211f"
     },
     {
       "source": "book/latex/sources/part6/6.4-other-agentic-software-factories.tex",
@@ -1067,8 +1067,8 @@
     {
       "source": "book/latex/sources/part7/7.2-what-the-theory-predicts.tex",
       "projection": "book/part7/7.2-what-the-theory-predicts.md",
-      "source_hash": "a6a5af71afd6f78294d831314f97c39822df45ad84ac535d2ac796100161f99f",
-      "projection_hash": "0daa3543c406f386471f6c806f254db3cd96c4dcca6c08155196ee57fde07b52"
+      "source_hash": "56b3bc2322d6970001adf6c374665f872028e62d2d0ed52749bc458960465745",
+      "projection_hash": "50e64c88441807950bcf6f950166024493e9c766ee7e761a96c47096483af372"
     },
     {
       "source": "book/latex/sources/part7/7.3-scope-conditions.tex",
@@ -1103,8 +1103,8 @@
     {
       "source": "book/latex/sources/part8/8.2-software-rejoins-engineering.tex",
       "projection": "book/part8/8.2-software-rejoins-engineering.md",
-      "source_hash": "57848e71464acf2c279b341e6b71263d832c9d7496020bf91f191bb409abfef2",
-      "projection_hash": "b59accf7528ddcb57bb6102a87e073d96e05179053d341afa5864aab38b8fc9e"
+      "source_hash": "c80a0de843cff868b3eda0b27f44331c937b0471ad7ad858f603fb81190d005a",
+      "projection_hash": "89535fdb089d294fa6d32c88596ea06d1a9dc162b6c62ba0463a37123c64cbce"
     },
     {
       "source": "book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex",
@@ -1115,8 +1115,8 @@
     {
       "source": "book/latex/sources/part8/8.4-the-engineer.tex",
       "projection": "book/part8/8.4-the-engineer.md",
-      "source_hash": "c046cf91ab4c078ae2067dbc340cf58b7329c19a40def3b63761e370ab8b99e1",
-      "projection_hash": "6bdd27c64feebc2e2d0a36611d5b792e82ccab84545a8c516c1fa8dad043645d"
+      "source_hash": "00547f5d5ed19d9fadee807ea330f27002373b3ada6e1159660c25e65688ea6f",
+      "projection_hash": "7f37c279d6c602c76492b1618687ce90e527502505978a4daf843a599fd33e3f"
     },
     {
       "source": "book/latex/sources/part8/8.5-what-cannot-be-delegated.tex",

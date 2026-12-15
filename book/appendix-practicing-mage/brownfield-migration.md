@@ -9,7 +9,7 @@ Model coverage and enforcement are separate questions. A system may have extensi
 
 ### Audit, Synchronize, Govern, Extend {#audit-synchronize-govern-extend}
 
-Apply the four stages in [ref:practicing-brownfield-exits] to one surface at a time. Their exit criteria describe what must become dependable before the next investment can rely on it. They are not dates in a rollout plan. A new discrepancy can send one requirement back to reconciliation while other parts of the environment continue to operate.
+Apply the four stages in [ref:practicing-brownfield-exits] to one surface at a time. Their exit criteria describe what must become dependable before the next investment can rely on it. A new discrepancy can send one requirement back to reconciliation while other parts of the environment continue to operate.
 
 Choose recovery techniques according to the knowledge the work requires:
 

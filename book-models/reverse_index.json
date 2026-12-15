@@ -6104,6 +6104,16 @@
         }
       ]
     },
+    "section-id:evaluating-engineering-models": {
+      "kind": "section-id",
+      "dependents": [
+        {
+          "view": "outline",
+          "element": "3.1-context-is-the-first-modeling-problem::evaluating-engineering-models",
+          "role": "section-anchor"
+        }
+      ]
+    },
     "section-id:evidence-at-the-scope-of-the-property": {
       "kind": "section-id",
       "dependents": [
@@ -6480,16 +6490,6 @@
         {
           "view": "outline",
           "element": "5.2-one-problem-many-models::modeling-memory-residency",
-          "role": "section-anchor"
-        }
-      ]
-    },
-    "section-id:models-are-not-a-silver-bullet": {
-      "kind": "section-id",
-      "dependents": [
-        {
-          "view": "outline",
-          "element": "3.1-context-is-the-first-modeling-problem::models-are-not-a-silver-bullet",
           "role": "section-anchor"
         }
       ]

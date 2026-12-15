@@ -96,6 +96,36 @@ under the repository's cutting-room-floor convention. Word and page changes desc
 they are not targets. After consolidation, read continuously for reasoning, transitions, terminology,
 and whether a new reader can still learn the subject.
 
+## Intellectual confidence and respect for the reader
+
+Target unnecessary defensiveness, not rhetorical redundancy. Protect five functions of prose:
+technical qualification preserves accuracy; pedagogical explanation supports understanding;
+rhetorical organization helps a reader follow the argument sentence by sentence; professional
+argument establishes trust in the author's judgment; memorable formulations and authorial voice
+support retention and engagement.
+
+Protect topic sentences even when the supporting sentences imply their claim. If an opening
+repeats the preceding paragraph, consider making it more specific rather than deleting it.
+Preserve callbacks that apply an established conceptual framework, reasonable anticipatory
+questions, and concise sayings that give a developed principle a memorable form. An early example
+can prepare a methodological distinction before its terminology is introduced. Applying a familiar
+principle to a new engineering object or level of abstraction is transfer, not mere repetition.
+
+Before recommending a cut, identify the sentence's function for a reader encountering the passage
+in sequence. Read the paragraph without it and check its opening, development, conclusion, and
+connections to its neighbors. Assess cumulative qualification at paragraph and section scale:
+several individually accurate denials may communicate their distinctions more clearly through an
+affirmative account of the engineering activity, decision, or consequence. Preserve conditions
+that make a claim true and limitations that affect interpretation of evidence.
+
+Respect the rhetorical purpose of each chapter. Foundational and motivational chapters may
+anticipate reasonable objections to establish the author's credibility. Methodological chapters
+teach distinctions and choices; case chapters discuss decisions and evidence; theoretical chapters
+examine assumptions and alternatives. A professional conclusion should engage competing traditions,
+concede where warranted, and argue for its position. Do not sanitize that debate into neutral
+summary. The goal is a confident textbook and professional monograph, not a minimally redundant
+technical specification.
+
 ## Calibrated editorial examples
 
 These examples come from the MAGE introduction review of 3 November 2026. Item IDs record editorial

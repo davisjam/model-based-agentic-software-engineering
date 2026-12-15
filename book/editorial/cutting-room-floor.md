@@ -45321,3 +45321,166 @@ The deployed implementation determines what the software actually does. Models m
 
 
 ```
+
+
+## Review C — approved confidence edits, 15 December 2026
+
+### C01 — frontmatter/0.4-the-books-language.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 64. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+The term describes an economic change, not a claim that such intelligence is free, unlimited, excellent, or sufficient for engineering.
+```
+
+### C02 — part1/1.2-requirements.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 83. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+Calling a choice consequential does not establish that every mistake involving it would be catastrophic.
+```
+
+### C03 — part1/1.6-traceability.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 26. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+Arrows are read in their labeled direction; the dashed relationship warrants investigation rather than establishing a product defect.
+```
+
+### C04 — part3/3.1-context-is-the-first-modeling-problem.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 104. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+Ultimately, the engineer still determines which results are acceptable and which requirements the chosen implementation must satisfy.
+```
+
+### C05 — part3/3.2-constructing-and-using-engineering-models.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 28. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+The arrows describe sources and uses, not a prescribed chronological sequence.
+```
+
+### C06 — part4/4.2-governance-mechanisms.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 70. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+These functions may be combined in one mechanism; each governs only the requirements and evidence within its scope.
+```
+
+### C07 — part4/4.2-governance-mechanisms.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 133. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+Each mechanism provides assurance only within its scope.
+```
+
+### C08 — part4/4.2-governance-mechanisms.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 207. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+Greater semantic commitment creates more opportunities for mechanization, but does not require us to pursue them.
+```
+
+### C09 — part4/4.2-governance-mechanisms.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 419. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+Measured margin is evidence about available freedom, not a guarantee.
+```
+
+### C10 — part4/4.2-governance-mechanisms.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 423. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+The margin does not prescribe which implementation to choose, nor does it guarantee that a proposed change will remain acceptable.
+```
+
+### C11 — part4/4.2-governance-mechanisms.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 496. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+These are possible dispositions, not equally desirable outcomes.
+```
+
+### C12 — part6/6.1-software-factory.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 102. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+The examples identify decisions and questions for engineering DocAble and its factory; they do not constitute a complete specification of either system.
+```
+
+### C13 — part6/6.2-inside-docables-software-factory.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 65. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+R1--R8 summarize the requirements introduced by kind in \magevalue{sec:mage-by-example}; they are not a complete specification of the product or its factory.
+```
+
+### C14 — part6/6.3-evaluating-docable.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 95. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+The reported comparisons do not establish those broader claims.
+```
+
+### C15 — part7/7.2-what-the-theory-predicts.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 106. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+The cells describe their primary contributions, not an exhaustive account.
+```
+
+### C16 — part8/8.4-the-engineer.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 218. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+This book is not an education study, so the argument that follows is a professional hypothesis rather than a curricular finding.
+```
+
+### C17 — part8/8.4-the-engineer.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 268. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+This does not make every software engineer a project manager. It makes decomposition, dependency management, sequencing, and integration part of the technical problem of converting abundant implementation capacity into coherent engineering progress.
+```
+
+### C18 — appendix-practicing-mage/brownfield-migration.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 16. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+They are not dates in a rollout plan.
+```
+
+### Mixed: progressive determination — part1/1.3-specification.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 35. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+\autoref{engineering-determination} presents this progressive determination as nested regions. It is an idealized account of consistent commitments, not a claim that engineering always narrows choices monotonically. Evidence can show that an earlier decision should change.
+```
+
+### Mixed: model evaluation heading — part3/3.1-context-is-the-first-modeling-problem.tex
+
+Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage near line 147. Removed or recast 15 December 2026 after author approval of Review C. Preserve technical scope and teaching; remove generic defensive repetition.
+
+```latex
+\section{Models Are Not a Silver Bullet}
+```

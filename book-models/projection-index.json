@@ -925,7 +925,7 @@
           },
           {
             "file": "book/web/docs/0.4-the-books-language.md",
-            "occ": 62
+            "occ": 61
           },
           {
             "file": "book/web/docs/0.5-preface.md",
@@ -941,7 +941,7 @@
           },
           {
             "file": "book/web/docs/1.3-specification.md",
-            "occ": 14
+            "occ": 13
           },
           {
             "file": "book/web/docs/1.4-architecture-design-and-realization.md",
@@ -985,7 +985,7 @@
           },
           {
             "file": "book/web/docs/3.1-context-is-the-first-modeling-problem.md",
-            "occ": 47
+            "occ": 48
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
@@ -1109,7 +1109,7 @@
           },
           {
             "file": "book/web/docs/8.4-the-engineer.md",
-            "occ": 120
+            "occ": 123
           },
           {
             "file": "book/web/docs/8.5-what-cannot-be-delegated.md",
@@ -1319,7 +1319,7 @@
           },
           {
             "file": "book-models/models-view.html",
-            "occ": 104
+            "occ": 105
           },
           {
             "file": "catalogue-figure.html",
@@ -2901,7 +2901,7 @@
           },
           {
             "file": "book/web/docs/8.4-the-engineer.md",
-            "occ": 24
+            "occ": 25
           },
           {
             "file": "book/web/docs/9.1-the-part-that-stays-yours.md",
@@ -2977,7 +2977,7 @@
           },
           {
             "file": "book-models/models-view.html",
-            "occ": 7
+            "occ": 8
           },
           {
             "file": "development-workflow.html",

@@ -1,6 +1,6 @@
 # Review C — Intellectual confidence and respect for the reader
 
-Review date: 15 December 2026. **Recommendations only: no Review C manuscript edits have been applied.** This review uses the current sources after the approved example consolidation. It considers the relevant passages and their surroundings across Chapters 1–8 and the published Appendices A–C; it is not a claim to have classified every sentence. Retained but unpublished field-guide sources are excluded.
+Review date: 15 December 2026. **Status: C01–C18 and the two explicit mixed-case recasts landed after author approval; C16 and C17 use the revised copy below. Supplemental proposals remain separate and unlanded.** This review uses the current sources after the approved example consolidation. It considers the relevant passages and their surroundings across Chapters 1–8 and the published Appendices A–C; it is not a claim to have classified every sentence. Retained but unpublished field-guide sources are excluded.
 
 The governing distinction is functional. A negative construction can state a theorem's assumptions, teach a distinction, or rehearse an unnecessary defense. Searching for “does not,” “need not,” or “not necessarily” finds candidates, not defects.
 
@@ -62,7 +62,7 @@ I would also retain §5.2's callback from metric to measurement, followed by its
 
 ## C — Clear candidates for deletion or tightening
 
-The following are proposed changes, not changes already made. Source anchors are provided for implementation; preserve citation keys, labels, evidence annotations, and wrappers.
+The following records the approved changes. C01–C18 are landed, with revised C16 and C17 copy. Source locations describe the reviewed revision; removed text is archived in the cutting room floor. Citation keys, labels, evidence annotations, and wrappers are preserved.
 
 ### C01. Frontmatter — commodity intelligence
 
@@ -160,7 +160,7 @@ Source: [part4/4.2-governance-mechanisms.tex:423](../latex/sources/part4/4.2-gov
 
 > The margin does not prescribe which implementation to choose, nor does it guarantee that a proposed change will remain acceptable.
 
-**Proposal:** Delete the sentence; retain the following sentence requiring the resulting implementation to be evaluated again.
+**Landed:** Delete the sentence; retain the following re-evaluation instruction, changing its subject from “It” to “Measured margin” so the antecedent remains explicit.
 
 The surrounding sentences explain exploration near and far from the bound. Re-evaluation is actionable; this repeated non-guarantee adds no condition.
 
@@ -220,7 +220,7 @@ Source: [part8/8.4-the-engineer.tex:218](../latex/sources/part8/8.4-the-engineer
 
 > This book is not an education study, so the argument that follows is a professional hypothesis rather than a curricular finding.
 
-**Proposal:** I offer the following educational proposals as professional hypotheses.
+**Landed replacement:** Based on my experience engineering with agents and teaching software engineering, I offer the following recommendations for engineering education.
 
 Preserve the epistemic status of the educational recommendations while removing an apology about what kind of book this is. The published teaching appendix contains actual course experience; this section offers broader proposals.
 
@@ -230,7 +230,7 @@ Source: [part8/8.4-the-engineer.tex:268](../latex/sources/part8/8.4-the-engineer
 
 > This does not make every software engineer a project manager. It makes decomposition, dependency management, sequencing, and integration part of the technical problem of converting abundant implementation capacity into coherent engineering progress.
 
-**Proposal:** Decomposition, dependency management, sequencing, and integration become part of the technical problem of converting abundant implementation capacity into coherent engineering progress.
+**Landed replacement:** These are technical responsibilities, not merely project-management responsibilities. Decomposition, dependency management, sequencing, and integration determine whether abundant implementation capacity yields coherent engineering progress.
 
 The paragraph advocates coordination competencies. Nothing has claimed a universal change of job title. Keep the concrete implication rather than defending against that inference.
 
@@ -271,7 +271,7 @@ Preserve particularly:
 - **Risk acceptance and evidence.** “A decision to accept an inadequately bounded risk does not make the risk bounded” distinguishes institutional authority from an engineering conclusion.
 - **The yard-bridge anecdote and professional traditions.** Their human voice and argument should survive consolidation.
 
-Two small changes above are compatible with a more argumentative chapter: state educational recommendations as professional hypotheses, and remove the unnecessary denial that every engineer becomes a project manager. Neither change removes a substantive objection.
+The author revised C16 to state the experiential basis of the educational recommendations and C17 to preserve the substantive distinction between technical and administrative coordination. Both are landed in that form.
 
 The rhetorical division is: **teach the methodology in Chapters 3–4; demonstrate it in Chapters 5–6; explain it in Chapter 7; debate its implications in Chapter 8.** Chapter 1 teaches disciplinary distinctions; Chapter 2 challenges assumptions and establishes the opportunity. These purposes guide judgment, not a rigid prohibition on argument elsewhere.
 
