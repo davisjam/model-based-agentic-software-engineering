@@ -899,38 +899,38 @@
     {
       "source": "book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex",
       "projection": "book/part3/3.1-context-is-the-first-modeling-problem.md",
-      "source_hash": "7e74bb60baf8b9afe38cc2b6ca96f7c195730e8c6f2b83553d656a54913bc492",
-      "projection_hash": "4719f9d2383d12b138a68a0ac9a8d344559cb2fafa68aa83f9f2b4e110d309b2"
+      "source_hash": "bdf61b7ec70a39efb8bbfb740242965d2d2bb0c76a4a4a05d601f3ebf756c88b",
+      "projection_hash": "3c8899a193c3b8d857c28e1f4aa38adfe3682c93c056c13af047edd72c5dc888"
     },
     {
       "source": "book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex",
       "projection": "book/part3/3.2-constructing-and-using-engineering-models.md",
-      "source_hash": "0ee43bba6a079729166133d852ef5cca042117f41931e578ff2ed85bcca23691",
-      "projection_hash": "5d94efb7d8583b5575906798f92454b527d8419d0fbb8e6195cac8258aec6822"
+      "source_hash": "d4245f22c770624f347ff8ba558569a201e87b6531f13eb351204ee0770fb04f",
+      "projection_hash": "afec6cb637119ba889b1379113388e61b8e5ced6dc16b050cf82a01ff6ffe494"
     },
     {
       "source": "book/latex/sources/part3/3.3-structural.tex",
       "projection": "book/part3/3.3-structural.md",
-      "source_hash": "fc1c82fcc506435f9d6b8a7cecc7f47ecc461fc240015de321bd99a2e7a9bfbf",
-      "projection_hash": "ed765faaf22d3f1aafb7fe6ccec397e07da2679d2f627ac813575ed77948554c"
+      "source_hash": "a7d65122733db66fb1046d05674f602ffa2566b54c7b5ffbc68538dd7352eeb6",
+      "projection_hash": "f3b82119dff5f1e5f8fd2bdd3c71529ac944164dc068cdc134a1a8e0b5c5fa39"
     },
     {
       "source": "book/latex/sources/part3/3.4-behavioral.tex",
       "projection": "book/part3/3.4-behavioral.md",
-      "source_hash": "4662f46e447c70ef7946b300bb5b56543758a092fbe7bf0519aab82fe6fc5723",
-      "projection_hash": "8d470c043e055d5691ebc47a42a4fac0aaa4041cf6569b28d7400f16aef3030c"
+      "source_hash": "7acd8a1fadfd126815edb1ca19077e83fd06e9cd54b2cf89d2611d0912f3c559",
+      "projection_hash": "7d4934f4b2f319633cf7f1a7b2d6a91db777ccde0db7203a043f73170518eed4"
     },
     {
       "source": "book/latex/sources/part3/3.5-decision.tex",
       "projection": "book/part3/3.5-decision.md",
-      "source_hash": "f9a9f7388dd7b8cf16348bda9fe445ed1f13a451ea906aef027037c20892961b",
-      "projection_hash": "264f0dbfc3d4f66ff688d7a3ff841bad2cf1442309b4e5bb8040bd65d830531d"
+      "source_hash": "6bd35ba79786575b444812ec05f2ad5d8e948d126b19ca66079fb1cefbe3fc1b",
+      "projection_hash": "d8e804a021d0e6aaa284ded2c3633c2becb4b0baf6bbc7ac3a1ae9e45d32f392"
     },
     {
       "source": "book/latex/sources/part3/3.6-system-knowledge.tex",
       "projection": "book/part3/3.6-system-knowledge.md",
-      "source_hash": "84d423abc99aeb6eb9ea995d32beb9c7b03a7f180ccf3adb7629fdeee1f88b0c",
-      "projection_hash": "96d263c3100844d6d0537bd3e2aa334cead5782da786fa261d8239f33f0e2c89"
+      "source_hash": "d483e464dfcdb6df1941e0cc4801750db7f98c32ca1e866a08b6ac28a1ae019b",
+      "projection_hash": "ba9dfb647ba7f0978307b712216f702ac7ee0485718d80da148606a07525df20"
     },
     {
       "source": "book/latex/sources/part3/3.7-modeling-summary.tex",
@@ -947,14 +947,14 @@
     {
       "source": "book/latex/sources/part4/4.1-from-engineering-models-to-enforcement.tex",
       "projection": "book/part4/4.1-from-engineering-models-to-enforcement.md",
-      "source_hash": "876a43a0cf1ae1999b12c1252b031ef7b97ae16e78ef0b1ef6cc6efe6e483f4f",
-      "projection_hash": "ebb444b3213fbf40213dd7044905c11ae0059a2917e75a8406f5a5f2bce151dc"
+      "source_hash": "d946a51697263d6c2a9d97ee0c3e662e2e7adf707ff3e1e0b2b24c57640a8167",
+      "projection_hash": "13a933f1c59fa428b104005b037963b9c834e287b32f91a0e6fda213a97a1c5c"
     },
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
       "projection": "book/part4/4.2-governance-mechanisms.md",
-      "source_hash": "353171a56fac2c2bc8992d7c84d93410c0e5966a4130c707fb1d928bbe95ef74",
-      "projection_hash": "ad1c7f355e874f487a37040e6e96c1dbd8c131e92b703c952c57061d01b6235e"
+      "source_hash": "5bfc2442fef86fcf8979da1110c058f60bf9acf939c45a3897c48d3dadddd932",
+      "projection_hash": "4915a9f9a0ff850e5f930241feefe80ba21b47217606b8ed9bb1ad35366dc553"
     },
     {
       "source": "book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex",
@@ -965,8 +965,8 @@
     {
       "source": "book/latex/sources/part4/4.4-governance-conversion.tex",
       "projection": "book/part4/4.4-governance-conversion.md",
-      "source_hash": "bb55fef30d75c909e027fc504317ca1c9ddb127a6e15500b0382bb67e15430da",
-      "projection_hash": "beccc86fe178dc497761a8253bd61207c35094be83a3c31b00407b4bfd719ce2"
+      "source_hash": "a1ddda53babe77f07faa6ce94e1b8f3cf3015af6b0ca7a3177f85be37cf4dbdf",
+      "projection_hash": "ee2bb5b9c4540a0dc179d8bfd33b5b4a97db476b682194b58e53bb4c58e30bdc"
     },
     {
       "source": "book/latex/sources/part4/4.5-when-guardrails-collide.tex",

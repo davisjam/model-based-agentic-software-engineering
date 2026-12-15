@@ -906,7 +906,7 @@
           "section_id": "states-transitions-and-behavioral-analysis",
           "level": 2,
           "heading_text": "States, Transitions, and Behavioral Analysis",
-          "topic_sentence": "As with structural models, we begin with a small example, then examine the properties and analyses it supports before turning to DocAble.",
+          "topic_sentence": "Recall the four-state job model in [ref:modeling-repertoire].",
           "id_source": "explicit",
           "block_index": 2,
           "points": []
@@ -1036,7 +1036,7 @@
           "section_id": "conditions-alternatives-and-decision-analysis",
           "level": 2,
           "heading_text": "Conditions, Alternatives, and Decision Analysis",
-          "topic_sentence": "We will again begin with a small example, examine the properties and analyses it supports, and then turn to DocAble.",
+          "topic_sentence": "Choosing among alternatives can involve rules, permissions, constraints, or optimization.",
           "id_source": "explicit",
           "block_index": 2,
           "points": []

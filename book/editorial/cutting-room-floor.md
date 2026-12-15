@@ -45709,3 +45709,91 @@ Source: `book/latex/sources/part1/1.8-summary.tex:7`, revision `f0fec586b`. Remo
 ```latex
 The machinery available to engineers influences how they organize their work, acquire knowledge, and preserve their decisions.
 ```
+
+## 2026-12-15 — Terseness and Chapter 3 instructional framing
+
+Source revision: `c2ef70451`. Replaced at the author’s request with the approved bounded copyedit. Preserve technical distinctions and the initial teaching-pattern announcement; replace repeated announcements with callbacks and questions. Originals below are pre-edit excerpts, with line numbers at replacement time.
+
+### M18 — `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex:37`
+
+```latex
+Agents working independently cannot reliably inherit those unrecorded decisions.
+```
+
+### M20 — `book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex:72`
+
+```latex
+For a simple implementation, we may be able to answer the question by inspecting the code.
+```
+
+### M21 — `book/latex/sources/part3/3.5-decision.tex:220`
+
+```latex
+The repaired model preserves the distinction that the earlier admission check lost. For the same uncapped unlimited group and 38-page request, it admits the upload and records the authorizing group and an \emph{admit\_unlimited} plan step, even though the finite credit balance remains zero. The display projection answers a different question: it returns a special numeric value for unlimited use, or a finite credit sum when all groups are finite. That display value cannot determine admission. The model can therefore be tested against cases involving finite credits, unlimited entitlement, and their combinations without treating a display value as the decision itself.
+```
+
+### M10/M21 — `book/latex/sources/part3/3.5-decision.tex:232`
+
+```latex
+A note in the first person: I changed
+```
+
+### M22 — `book/latex/sources/part3/3.6-system-knowledge.tex:68`
+
+```latex
+Shared identity makes the connection explicit; it does not guarantee that the information passed across it is adequate.
+```
+
+### M23 — `book/latex/sources/part4/4.1-from-engineering-models-to-enforcement.tex:84`
+
+```latex
+The engineer must determine which properties constitute acceptable evidence, not merely whether the checks execute successfully.
+```
+
+### M24 — `book/latex/sources/part4/4.2-governance-mechanisms.tex:273`
+
+```latex
+Whatever testing machinery we choose, we must distinguish the cases it exercises from the requirements it checks.
+```
+
+### M25 — `book/latex/sources/part4/4.2-governance-mechanisms.tex:393`
+
+```latex
+The latter approach does not require us to enumerate every possible bypass. It does, however, depend on the reliability of the evidence.
+```
+
+### M26 — `book/latex/sources/part4/4.4-governance-conversion.tex:146`
+
+```latex
+This is why accumulation cannot be the objective. A governed environment with more mechanisms is not necessarily richer than one with fewer. What matters is the future engineering value those mechanisms continue to produce.
+```
+
+### S01 — `book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex:229`
+
+```latex
+The following sections examine these choices for three familiar classes of engineering question. Structural models preserve the relationships needed to ask what is connected to what. Behavioral models preserve states and transitions so we can ask what may happen. Decision models preserve the criteria for choosing what should happen next. A single system can raise all three questions, and their answers can draw on the same entities.
+```
+
+### S03 — `book/latex/sources/part3/3.3-structural.tex:182`
+
+```latex
+The next section adds time: what states a thing occupies, and what sequences of changes the model admits.
+```
+
+### S04 — `book/latex/sources/part3/3.4-behavioral.tex:13`
+
+```latex
+As with structural models, we begin with a small example, then examine the properties and analyses it supports before turning to DocAble.
+```
+
+### S05 — `book/latex/sources/part3/3.4-behavioral.tex:258`
+
+```latex
+The ownership model specifies which changes of state are permitted. A decision model instead makes the criteria for choosing an action explicit. We turn to those criteria next.
+```
+
+### S06 — `book/latex/sources/part3/3.5-decision.tex:13`
+
+```latex
+We will again begin with a small example, examine the properties and analyses it supports, and then turn to DocAble. Here we will consider several kinds of representation, because choosing among alternatives can involve rules, permissions, constraints, or optimization. We begin with a decision table and introduce other forms as the questions require.
+```

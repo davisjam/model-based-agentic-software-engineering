@@ -10,7 +10,7 @@ A behavioral model can tell us that a failed job may be retried, escalated, or s
 
 \section{Conditions, Alternatives, and Decision Analysis}\label{heading:conditions-alternatives-and-decision-analysis}
 
-We will again begin with a small example, examine the properties and analyses it supports, and then turn to DocAble. Here we will consider several kinds of representation, because choosing among alternatives can involve rules, permissions, constraints, or optimization. We begin with a decision table and introduce other forms as the questions require.
+Choosing among alternatives can involve rules, permissions, constraints, or optimization. We begin with a decision table and introduce other forms as the questions require.
 
 \subsection{Constructing a Decision Model}\label{heading:constructing-a-decision-model}
 
@@ -217,7 +217,7 @@ The immediate fix made the client consult the unlimited-status flag it had been 
 % <!-- point: the-repair-was-model-to-model | The revised model yields a structured admission decision and a separate display projection; unlimited use produces an admitting decision and a display sentinel, even though the group has zero finite credits. -->
 
 % Evidence: E11 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E11.md | kind: dated-case-evidence
-The repaired model preserves the distinction that the earlier admission check lost. For the same uncapped unlimited group and 38-page request, it admits the upload and records the authorizing group and an \emph{admit\_unlimited} plan step, even though the finite credit balance remains zero. The display projection answers a different question: it returns a special numeric value for unlimited use, or a finite credit sum when all groups are finite. That display value cannot determine admission. The model can therefore be tested against cases involving finite credits, unlimited entitlement, and their combinations without treating a display value as the decision itself.
+The user still has zero credits. This time, the model knows why that does not matter. For the same uncapped unlimited group and 38-page request, it admits the upload and records the authorizing group and an \texttt{admit\_unlimited} plan step. The display projection answers a different question: it returns a special numeric value for unlimited use, or a finite credit sum when all groups are finite. That display value cannot determine admission. The model can therefore be tested against cases involving finite credits, unlimited entitlement, and their combinations without treating a display value as the decision itself.
 
 \begin{figure}[htbp]
 \centering
@@ -229,7 +229,7 @@ The repaired model preserves the distinction that the earlier admission check lo
 % <!-- point: an-explicit-model-would-have-made-the-obligation-visible | The author changed the domain in one place and did not carry the change into every representation of the same decision; when the domain contains a consequential distinction, every representation used to reason about that decision must be capable of expressing it. -->
 
 % Evidence: E11 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E11.md | kind: dated-case-evidence
-A note in the first person: I changed the domain in one place --- groups could now be unlimited --- and did not carry the change into every representation of the same decision. An explicit model would not have made the change automatically correct; it would have given me a common representation against which to evaluate the affected implementations. When the domain contains a consequential distinction, every representation used to reason about that decision must be capable of expressing it. \magevalue{chapter:alignment} gives the recurring pattern here --- a failure converted into explicit structure that later work inherits --- a name.
+I changed the domain in one place --- groups could now be unlimited --- and did not carry the change into every representation of the same decision. An explicit model would not have made the change automatically correct; it would have given me a common representation against which to evaluate the affected implementations. When the domain contains a consequential distinction, every representation used to reason about that decision must be capable of expressing it. \magevalue{chapter:alignment} gives the recurring pattern here --- a failure converted into explicit structure that later work inherits --- a name.
 
 The three decision models preserve different kinds of information: evidence about an image's role, permitted relationships between services, and the entitlements that authorize an upload. Each makes a decision inspectable by separating the information used to make it from the criteria governing the outcome. That separation also makes it possible to revise a classifier, service topology, or entitlement scheme without silently redefining the decision policy.
 

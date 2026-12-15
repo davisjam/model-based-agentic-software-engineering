@@ -50,6 +50,21 @@ Increase density as the reader learns the vocabulary. Use established names with
 them, while explaining new relationships and new reasoning. A later chapter can rely on an earlier
 definition; it still owes the reader the steps of its new argument.
 
+## Terseness and instructional framing
+
+Prefer plain, forceful expression of sophisticated technical ideas. Do not achieve terseness by
+removing the subject of an argument, a technical distinction, or framing that helps the reader
+understand what follows. Preserve useful references to engineering artifacts, named questions,
+and established concepts. Do not rewrite sound academic prose merely to make it more conversational.
+
+A brief, memorable conclusion can help the reader retain an elaborate argument once the surrounding
+exposition has established its meaning. Preserve humor and occasional emphatic punctuation where they
+arise naturally from the author's voice; do not manufacture aphorisms or impose a uniform rhetorical style.
+
+Preserve systematic instructional organization. Establish a recurring teaching pattern explicitly,
+then rely on it. Use subsequent transitions to recall earlier material, pose the next engineering
+question, or explain what the reader will learn that is new.
+
 ## Consolidation across a book
 
 Review the reader's accumulated knowledge as well as the local passage. First read a foundational
