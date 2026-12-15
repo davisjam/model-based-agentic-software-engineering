@@ -4,7 +4,7 @@
   "guidelines": "book/tikz/README.md#publisher-grayscale-drawing-guidelines",
   "candidate_count": 150,
   "refined_count": 122,
-  "check_count": 1824,
+  "check_count": 1823,
   "shared_style_sha256": "e2dcd64b2cd8fcd0d5a903d737387957215615b19af2bdbe67653a7ee9363b6a",
   "figures": [
     {
@@ -13929,11 +13929,6 @@
         },
         {
           "text": "Requirements",
-          "bold": true,
-          "italic": false
-        },
-        {
-          "text": "requirements",
           "bold": true,
           "italic": false
         },

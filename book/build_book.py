@@ -620,7 +620,7 @@ _PART_OPENER_QUESTIONS = {
     1: "What does it mean to engineer a product?",
     2: "How can we exploit cheap software implementation throughout engineering?",
     3: "What should we abstract from a system, and how should we represent it?",
-    4: "How can I enforce the obligations expressed in engineering models?",
+    4: "How can I enforce the requirements expressed in engineering models?",
     5: "How does MAGE work as systems change?",
     6: "How should we organize software production when agents do much of the implementation?",
     7: "How does MAGE turn agentic capacity into durable engineering progress?",

@@ -24,7 +24,9 @@ consolidation guidance. Older pending audits below remain pending unless explici
   revised the glossary and dependent definitions, and reviewed the main chapters, appendices,
   shared models, and figures. Retained ordinary professional/regulatory uses, source identifiers,
   and stable reference labels. Incorporated the author’s motivations at the Chapter 1 opening
-  and §1.2. Source packets are preserved in the ignored requirements-unification evidence folder.
+  and §1.2. Follow-up edits grouped §1.2 under discovery and characterization headings,
+  relocated the spreadsheet example, refined the table’s Nature and Evaluability rows, and
+  corrected the Alignment chapter’s opening question. Source packets are preserved in the ignored requirements-unification evidence folder.
 - [ ] Trace each Chapter 1 concept through later chapters. Classify recurrences as introducing, invoking,
   refining, applying, substantiating, synthesizing, or repeating. Identify useful callbacks without
   assuming perfect recall or removing reasoning needed at the later site.

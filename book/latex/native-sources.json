@@ -821,8 +821,8 @@
     {
       "source": "book/latex/sources/part1/1.2-requirements.tex",
       "projection": "book/part1/1.2-requirements.md",
-      "source_hash": "cf8bb9eddff8e17f6ab477b47601a3dfd2a290f415757a5c0b79f3aa0947fcc2",
-      "projection_hash": "9471ee6f102ba7564fbfc0707f92401905cd59615e6a1770a01cddafaa901d46"
+      "source_hash": "f9127cd7c86cd067f66949d46e190c7be27260d536ca2836409ce11104e3598c",
+      "projection_hash": "469b5aca455e13bcd92fb12f191ec5dca6cf051135da93a891ee3d9d74c120af"
     },
     {
       "source": "book/latex/sources/part1/1.3-specification.tex",
