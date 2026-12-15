@@ -714,7 +714,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-182",
+          "element": "4.2-governance-mechanisms::block-184",
           "role": "paragraph-point"
         }
       ]
@@ -1144,7 +1144,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-178",
+          "element": "4.2-governance-mechanisms::block-180",
           "role": "paragraph-point"
         }
       ]
@@ -2744,7 +2744,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-168",
+          "element": "4.2-governance-mechanisms::block-170",
           "role": "paragraph-point"
         }
       ]
@@ -3014,7 +3014,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-180",
+          "element": "4.2-governance-mechanisms::block-182",
           "role": "paragraph-point"
         }
       ]
@@ -3974,7 +3974,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-184",
+          "element": "4.2-governance-mechanisms::block-186",
           "role": "paragraph-point"
         }
       ]
@@ -4844,7 +4844,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-175",
+          "element": "4.2-governance-mechanisms::block-177",
           "role": "paragraph-point"
         }
       ]
@@ -5064,7 +5064,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-186",
+          "element": "4.2-governance-mechanisms::block-188",
           "role": "paragraph-point"
         }
       ]
@@ -5334,7 +5334,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-172",
+          "element": "4.2-governance-mechanisms::block-174",
           "role": "paragraph-point"
         }
       ]
@@ -8044,12 +8044,12 @@
         },
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-168",
+          "element": "4.2-governance-mechanisms::block-17",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-17",
+          "element": "4.2-governance-mechanisms::block-170",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8129,12 +8129,7 @@
         },
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-172",
-          "role": "paragraph-term[tier-2]"
-        },
-        {
-          "view": "outline",
-          "element": "4.2-governance-mechanisms::block-178",
+          "element": "4.2-governance-mechanisms::block-174",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8145,6 +8140,11 @@
         {
           "view": "outline",
           "element": "4.2-governance-mechanisms::block-182",
+          "role": "paragraph-term[tier-2]"
+        },
+        {
+          "view": "outline",
+          "element": "4.2-governance-mechanisms::block-184",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8169,7 +8169,7 @@
         },
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-171",
+          "element": "4.2-governance-mechanisms::block-173",
           "role": "section-term[tier-1]"
         },
         {
@@ -8759,7 +8759,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-186",
+          "element": "4.2-governance-mechanisms::block-188",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -9359,7 +9359,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-175",
+          "element": "4.2-governance-mechanisms::block-177",
           "role": "paragraph-term[tier-2]"
         }
       ]
@@ -9939,17 +9939,12 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-172",
+          "element": "4.2-governance-mechanisms::block-174",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-175",
-          "role": "paragraph-term[tier-2]"
-        },
-        {
-          "view": "outline",
-          "element": "4.2-governance-mechanisms::block-178",
+          "element": "4.2-governance-mechanisms::block-177",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -9974,12 +9969,17 @@
         },
         {
           "view": "outline",
+          "element": "4.2-governance-mechanisms::block-188",
+          "role": "paragraph-term[tier-2]"
+        },
+        {
+          "view": "outline",
           "element": "4.4-governance-conversion::block-54",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-171",
+          "element": "4.2-governance-mechanisms::block-173",
           "role": "section-term[tier-1]"
         }
       ]
@@ -10499,7 +10499,7 @@
         },
         {
           "view": "outline",
-          "element": "4.2-governance-mechanisms::block-184",
+          "element": "4.2-governance-mechanisms::block-186",
           "role": "paragraph-term[tier-2]"
         },
         {

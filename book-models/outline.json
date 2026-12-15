@@ -1801,7 +1801,7 @@
             {
               "slug": "matching-permitted-to-acceptable-is-an-idealization-restriction-must-be-justified",
               "text": "Making the permitted region coincide with the acceptable one is an idealization; a deliberate restriction is legitimate — the point is a justified decision, not an accidental consequence.",
-              "block_index": 168
+              "block_index": 170
             }
           ]
         },
@@ -1811,42 +1811,42 @@
           "heading_text": "Where Enforcement Stops",
           "topic_sentence": "Greater semantic commitment gives us more opportunities for mechanization, but we need not pursue all of them.",
           "id_source": "explicit",
-          "block_index": 170,
+          "block_index": 172,
           "points": [
             {
               "slug": "where-a-goal-lands-turns-on-three-questions-starting-with-explicit-in-usable-form",
               "text": "Where a goal lands turns on three questions; the first is whether the requirement is explicit in a form the environment can use.",
-              "block_index": 172
+              "block_index": 174
             },
             {
               "slug": "the-residual-is-an-obligation-nobody-made-explicit-enough-for-the-environment-to-use",
               "text": "The residual is a requirement nobody made explicit enough for the environment to use.",
-              "block_index": 175
+              "block_index": 177
             },
             {
               "slug": "an-explicit-obligation-may-still-resist-cheap-mechanical-evaluation",
               "text": "An explicit requirement may still resist cheap mechanical evaluation — an honest boundary, not failed Alignment.",
-              "block_index": 178
+              "block_index": 180
             },
             {
               "slug": "observed-only-is-explicit-and-evaluated-but-un-gated-because-a-gate-is-a-commitment",
               "text": "Evaluated only: explicit and evaluated, but the result does not control whether work may proceed.",
-              "block_index": 180
+              "block_index": 182
             },
             {
               "slug": "a-governed-obligation-carries-a-binding-consequence-appropriate-to-its-risk",
               "text": "A governed requirement is enforced in a form appropriate to the engineering decision.",
-              "block_index": 182
+              "block_index": 184
             },
             {
               "slug": "stronger-alignment-is-not-narrower-tolerance",
               "text": "Making a tolerance explicit does not mean tightening it; stronger Alignment means dependable enforcement of the requirement engineers chose, not a narrower acceptable set.",
-              "block_index": 184
+              "block_index": 186
             },
             {
               "slug": "three-different-reasons-non-enforcement-is-sometimes-the-engineered-result",
               "text": "A requirement can stop short of a gate for three different reasons; non-enforcement is sometimes the engineered result.",
-              "block_index": 186
+              "block_index": 188
             }
           ]
         }

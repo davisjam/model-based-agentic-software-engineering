@@ -45797,3 +45797,79 @@ The ownership model specifies which changes of state are permitted. A decision m
 ```latex
 We will again begin with a small example, examine the properties and analyses it supports, and then turn to DocAble. Here we will consider several kinds of representation, because choosing among alternatives can involve rules, permissions, constraints, or optimization. We begin with a decision table and introduce other forms as the questions require.
 ```
+
+
+## 2026-12-15 — Requirements scope and mathematical precision (R01–R06)
+
+Source revision: `20529a4a11d689cb858529ba12068855f34949f9`. Superseded by the approved requirements-scope copyedit: distinguish underlying requirements from scaffolding, scope acceptability, bind path positions, and describe machinery precisely. Figure 3.1 is retained; its boundary is clarified in prose. The frontmatter claim receives the same R05 wording correction.
+
+### `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex:110`
+
+```latex
+This additional guidance is \emph{scaffolding}: it helps the implementer satisfy the requirements without changing the requirements themselves. Scaffolding may be advisory or enforced; advisory guidance does not itself remove a degree of freedom.
+```
+
+### `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex:112`
+
+```latex
+\autoref{specified-region} distinguishes the engineering requirements from the scaffolding a particular agent requires.
+```
+
+### `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex:117`
+
+```latex
+More capable agents may require less scaffolding, without changing the requirements themselves.
+```
+
+### `book/latex/sources/frontmatter/0.4-the-books-language.tex:70`
+
+```latex
+Additional guidance or structure that helps a particular implementer satisfy an engineering requirement without changing the requirement itself. More capable implementers may require less scaffolding to satisfy the same requirement.
+```
+
+### `book/latex/sources/part4/4.2-governance-mechanisms.tex:440`
+
+```latex
+An implementation can satisfy every engineering requirement and still be rejected by the environment. Conversely, the environment may permit an implementation that violates a requirement. \autoref{realization-space} represented the realizations satisfying a collection of engineering requirements. We now compare that region with the realizations permitted by the engineering environment. Let \(\mathcal R\) be the possible realizations of the work and \(R_i \subseteq \mathcal R\) the set satisfying requirement \(i\). The acceptable realizations are \(\mathcal A = R_1 \cap \ldots \cap R_n\).
+```
+
+### `book/latex/sources/part4/4.2-governance-mechanisms.tex:455`
+
+```latex
+Requirements determine acceptability; enforcing controls determine permission.
+```
+
+### `book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex:186`
+
+```latex
+Let \(\operatorname{Paths}(M)\) be the paths in model \(M\) that start at Pending and follow its arrows, and let \(p_i\) denote the state at position \(i\) on a path \(p\), counting from zero. For every position on every path, the requirement is:
+\[
+\forall p \in \operatorname{Paths}(M),\quad
+p_i = \mathrm{Succeeded} \;\Longrightarrow\;
+\exists j < i:\ p_j = \mathrm{Running}.
+\]
+```
+
+### `book/latex/sources/part3/3.6-system-knowledge.tex:152`
+
+```latex
+Starting from the requirement, I can inspect the proposed means of satisfying it and the associated evidence.
+```
+
+### `book/latex/sources/part4/4.4-governance-conversion.tex:136`
+
+```latex
+Some investments also reduce the cost of establishing further requirements.
+```
+
+### `book/latex/sources/frontmatter/0.2-what-this-book-argues.tex:26`
+
+```latex
+Reusable engineering machinery can also reduce the cost of establishing further requirements.
+```
+
+### `book/latex/sources/part2/2.3-mage-by-example.tex:36`
+
+```latex
+states the complete requirements this grouping summarizes.
+```
