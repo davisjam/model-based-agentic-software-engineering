@@ -44221,3 +44221,14 @@ Reason: Approved transcript proposal 19 replaces the introductory explanation wi
 ```latex
 Engineering models range from whiteboard sketches to specifications written in a programming language. A team sketching a service boundary can agree in conversation that an arrow means one service is permitted to call another. That agreement may be precise enough for the people at the whiteboard. An agent reading the sketch later, or a tool checking a proposed dependency, needs some way to recover the same interpretation. How much meaning the engineer needs to record depends on who will use the model and what they need to do with it.
 ```
+
+
+## 2026-12-15 — Introduce and cultivate connection amplification
+
+Source: `book/latex/sources/part8/8.4-the-engineer.tex`, From Full-Stack to Full-System Engineering, revision `62f393c3649df55d62acca8b9587c15ddd7d1688`, line 199.
+Removal: commit containing this entry.
+Reason: Author-approved proposal 28 introduces the named phenomenon through a hypothetical example and explains conditions supporting it. Preserve the surrounding personal reflection and the following paragraph.
+
+```latex
+This is the implementation amplification described in \magevalue{chapter:one-problem-many-models}: I can form a hypothesis, model it, implement it, measure what happens, discover where my understanding was wrong, and repeat the cycle many times in the time a conventional implementation might once have taken. That compressed exploration also produces connection amplification. Consequences that conventional development might have separated by days or weeks arrive close enough together for their relationships to become visible.
+```

@@ -4536,7 +4536,7 @@
             {
               "slug": "trajectory-from-full-stack-to-full-system",
               "text": "The professional trajectory runs from full-stack toward full-system engineering, the scarcer competence.",
-              "block_index": 65
+              "block_index": 66
             }
           ]
         },
@@ -4546,12 +4546,12 @@
           "heading_text": "What Should We Teach?",
           "topic_sentence": "If the engineer's work shifts toward judging systems, representations, evidence, and consequential tradeoffs, what should software engineering education preserve, and what should it change?",
           "id_source": "derived",
-          "block_index": 67,
+          "block_index": 68,
           "points": [
             {
               "slug": "education-should-shift-toward-representations-and-evidence",
               "text": "A shift toward judging systems, representations, evidence, and tradeoffs raises questions about which educational competencies to preserve or change.",
-              "block_index": 68
+              "block_index": 69
             }
           ]
         },
@@ -4561,47 +4561,47 @@
           "heading_text": "Is there software engineering knowledge you cannot just figure out for yourself?",
           "topic_sentence": "The question for software engineering education is whether there is important software engineering knowledge that practitioners cannot reasonably be expected to figure out for themselves, or whether software engineering is distinct among the engineering disciplines in being predicated on adaptability more than specific expertise.",
           "id_source": "derived",
-          "block_index": 71,
+          "block_index": 72,
           "points": [
             {
               "slug": "does-se-have-durable-knowledge-or-only-adaptability",
               "text": "Perhaps software engineering is adaptability, not durable technical knowledge.",
-              "block_index": 72
+              "block_index": 73
             },
             {
               "slug": "mature-disciplines-accumulate-non-rediscoverable-knowledge",
               "text": "Mature engineering disciplines accumulate knowledge practitioners cannot rediscover alone.",
-              "block_index": 74
+              "block_index": 75
             },
             {
               "slug": "the-skeptical-case-is-stronger-in-software",
               "text": "Much software-engineering wisdom is learnable through experience alone.",
-              "block_index": 76
+              "block_index": 77
             },
             {
               "slug": "many-professionals-succeed-without-formal-se-education",
               "text": "Many successful professionals learned software outside formal education.",
-              "block_index": 78
+              "block_index": 79
             },
             {
               "slug": "alignment-principle-intuition-is-discoverable-through-practice",
               "text": "The Alignment Principle's basic intuition is discoverable through practice.",
-              "block_index": 80
+              "block_index": 81
             },
             {
               "slug": "concession-stops-at-the-foundations-of-computing",
               "text": "The concession does not extend to computing's accumulated foundations.",
-              "block_index": 82
+              "block_index": 83
             },
             {
               "slug": "expertise-is-understanding-abstractions-guarantees-and-limits",
               "text": "Expertise means understanding abstractions, their guarantees, and their limits.",
-              "block_index": 84
+              "block_index": 85
             },
             {
               "slug": "mage-rests-on-the-foundations-rather-than-replacing-them",
               "text": "MAGE rests on these foundations rather than replacing them.",
-              "block_index": 86
+              "block_index": 87
             }
           ]
         },
@@ -4611,22 +4611,22 @@
           "heading_text": "Shift the emphasis",
           "topic_sentence": "The curriculum therefore remains substantially recognizable.",
           "id_source": "derived",
-          "block_index": 88,
+          "block_index": 89,
           "points": [
             {
               "slug": "curriculum-remains-substantially-recognizable",
               "text": "Programming, software engineering, and computing foundations remain essential, including enough implementation fluency to recognize inadequate abstractions.",
-              "block_index": 89
+              "block_index": 90
             },
             {
               "slug": "shift-emphasis-to-abstractions-specification-validation",
               "text": "Shift educational emphasis toward abstractions, specification, validation, modeling, and formal methods.",
-              "block_index": 91
+              "block_index": 92
             },
             {
               "slug": "coordination-becomes-a-technical-concern-at-individual-scale",
               "text": "Coordination becomes a technical concern at individual scale under agentic implementation capacity.",
-              "block_index": 93
+              "block_index": 94
             }
           ]
         },
@@ -4636,27 +4636,27 @@
           "heading_text": "Change what students demonstrate",
           "topic_sentence": "Program objectives may need to change less than daily engineering work does.",
           "id_source": "derived",
-          "block_index": 99,
+          "block_index": 100,
           "points": [
             {
               "slug": "program-objectives-change-little-practice-changes",
               "text": "Purdue student outcomes illustrate enduring engineering capabilities; how students demonstrate those capabilities must change.",
-              "block_index": 100
+              "block_index": 101
             },
             {
               "slug": "assessment-distinguishes-performed-from-directed-work",
               "text": "Assessment must distinguish work students performed from work they directed and evaluated: a successful implementation can show the arrangement worked without showing the student understood it, and the two outcomes require different evidence.",
-              "block_index": 102
+              "block_index": 103
             },
             {
               "slug": "capstone-should-carry-the-engineering-case",
               "text": "A capstone should carry the engineering case, not only a working artifact.",
-              "block_index": 104
+              "block_index": 105
             },
             {
               "slug": "teach-durable-principles-beneath-the-agent-interface",
               "text": "Teach the durable principles beneath the fast-changing agent interface, not the interface itself.",
-              "block_index": 106
+              "block_index": 107
             }
           ]
         },
@@ -4666,17 +4666,17 @@
           "heading_text": "The Entry-Rung Problem",
           "topic_sentence": "How will newly trained engineers enter the profession and become useful members of an engineering organization?",
           "id_source": "derived",
-          "block_index": 108,
+          "block_index": 109,
           "points": [
             {
               "slug": "genai-erodes-the-implementation-apprenticeship",
               "text": "Delegating routine implementation may reduce entry-level opportunities to contribute while developing expertise.",
-              "block_index": 109
+              "block_index": 110
             },
             {
               "slug": "entry-rung-problem-acquiring-judgment-without-implementation-work",
               "text": "The entry-rung problem: how to acquire engineering judgment when routine implementation is abundant.",
-              "block_index": 111
+              "block_index": 112
             }
           ]
         }
