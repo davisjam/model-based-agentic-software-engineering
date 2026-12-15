@@ -44232,3 +44232,49 @@ Reason: Author-approved proposal 28 introduces the named phenomenon through a hy
 ```latex
 This is the implementation amplification described in \magevalue{chapter:one-problem-many-models}: I can form a hypothesis, model it, implement it, measure what happens, discover where my understanding was wrong, and repeat the cycle many times in the time a conventional implementation might once have taken. That compressed exploration also produces connection amplification. Consequences that conventional development might have separated by days or weeks arrive close enough together for their relationships to become visible.
 ```
+
+
+## 2026-12-15 — Chapter 1 isolated consolidation, C1.1–C1.3
+
+Author approved C1.2 as proposed and supplied the final wording for C1.1 and C1.3. Optional C1.4 and C1.5 are unchanged. Removal revision: commit containing this entry.
+
+### C1.1
+
+Source: `book/latex/sources/part1/1.1-engineering-a-product.tex`, revision `c5786dbd3dd7bc43ddd3c6a72fefdc7ff1c6c9f7`, original lines 65–65.
+Reason: C1.1: author-revised transition from smaller increments to experimentation; keep the comparison table.
+
+```latex
+Engineers differ in how readily they can evaluate a realized product and how much it costs to revise their decisions. Human feedback from a playable prototype can reveal what makes a game enjoyable. A successful execution of an operating system supplies much less evidence about the absence of rare concurrency failures. \autoref{engineering-evaluation-properties} compares what experimentation can reveal about several properties and the other techniques engineers use to investigate them.
+```
+
+### C1.3
+
+Source: `book/latex/sources/part1/1.6-traceability.tex`, revision `c5786dbd3dd7bc43ddd3c6a72fefdc7ff1c6c9f7`, original lines 30–30.
+Reason: C1.3: author-revised interpretation of the existing traceability graph; remove the unrelated latency example without changing the figure.
+
+```latex
+Requirements-facing relationships help establish why engineering decisions are adequate for the requirements. Realization-facing relationships help establish whether the implementation conforms to those decisions. A latency model, for example, may be inadequate because the implementation exceeds its budget or because the budget itself is unsuitable for the user's workflow.
+```
+
+### C1.2
+
+Source: `book/latex/sources/part1/1.3-specification.tex`, revision `c5786dbd3dd7bc43ddd3c6a72fefdc7ff1c6c9f7`, original lines 25–28.
+Reason: C1.2: approved removal of the brief database preview; retain its later worked treatment and merge the principle into the sorting example.
+
+```latex
+A specification should resolve the distinctions needed to discharge obligations while preserving useful choices~\citep{alspaugh1992a7e}. A software service might require a consistency property without selecting a database. Other requirements may make those choices consequential, but the engineer should establish that connection before prescribing the mechanism.
+
+% Relocated from old Modeling 2.1, preserving the worked example and figure.
+Suppose a list of up to 1,000 names must be returned in alphabetical order within 200 milliseconds. \autoref{realization-space} represents possible implementations and two selected obligations. Only implementations within the overlap satisfy both of these obligations. Other obligations, such as preserving every input element, would further restrict the acceptable region. The 200-millisecond tolerance bounds response time; the choice among sorting algorithms that meet all applicable requirements is a degree of freedom.
+```
+
+
+### C1.4 — Component and system evidence
+
+Source: `book/latex/sources/part1/1.5-verification-and-validation.tex`, revision `c5786dbd3dd7bc43ddd3c6a72fefdc7ff1c6c9f7`, original line 35.
+Removal revision: commit containing this entry.
+Reason: Author-approved removal of the parallel plumbing example and clarification of component (unit) testing versus system-level claims. Preserve the Winters citation and the following payment-testing discussion.
+
+```latex
+Evidence must address the scope at which the claimed property exists. A pressure test can establish something about a pipe, but water delivery at the top floor depends on the assembled plumbing and its operating conditions. A local software test may establish that a component recognizes duplicate identifiers; preventing duplicate charges also depends on retries, persistent state, and the payment provider. Local evidence contributes to the broader argument only through an account of how those parts interact~\citep{winters2020}.
+```

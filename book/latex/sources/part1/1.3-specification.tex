@@ -22,10 +22,8 @@ Stating a constraint and enforcing it are separate engineering activities.
 
 \subsection{Bounding Acceptable Realizations}
 
-A specification should resolve the distinctions needed to discharge obligations while preserving useful choices~\citep{alspaugh1992a7e}. A software service might require a consistency property without selecting a database. Other requirements may make those choices consequential, but the engineer should establish that connection before prescribing the mechanism.
-
 % Relocated from old Modeling 2.1, preserving the worked example and figure.
-Suppose a list of up to 1,000 names must be returned in alphabetical order within 200 milliseconds. \autoref{realization-space} represents possible implementations and two selected obligations. Only implementations within the overlap satisfy both of these obligations. Other obligations, such as preserving every input element, would further restrict the acceptable region. The 200-millisecond tolerance bounds response time; the choice among sorting algorithms that meet all applicable requirements is a degree of freedom.
+A specification should resolve the distinctions needed to discharge obligations while preserving useful choices~\citep{alspaugh1992a7e}. Suppose a list of up to 1,000 names must be returned in alphabetical order within 200 milliseconds. \autoref{realization-space} represents possible implementations and two selected obligations. Only implementations within the overlap satisfy both of these obligations. Other obligations, such as preserving every input element, would further restrict the acceptable region. The 200-millisecond tolerance bounds response time; the choice among sorting algorithms that meet all applicable requirements is a degree of freedom.
 
 \begin{figure}[htbp]
 \centering

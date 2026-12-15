@@ -13,8 +13,9 @@ consolidation guidance. Older pending audits below remain pending unless explici
   reconcile outdated descriptions of Modeling, Alignment, and control terminology in the guide.
 - [x] Review Chapter 1 in isolation for style, example economy, and the coherence of its foundations.
   Completed 15 December with one independent review: three recommended local consolidations and two
-  optional cuts; firsthand experience and worked reasoning retained. Proposals are under the ignored
-  `book/data/local-evidence/consolidation-review-2026-12-15/` directory. Manuscript changes await review.
+  optional cuts; firsthand experience and worked reasoning retained. C1.1–C1.4 were approved and applied
+  with the author’s revisions; C1.5 was rejected and its original passage retained. The review record is
+  under the ignored `book/data/local-evidence/consolidation-review-2026-12-15/` directory.
 - [ ] Trace each Chapter 1 concept through later chapters. Classify recurrences as introducing, invoking,
   refining, applying, substantiating, synthesizing, or repeating. Identify useful callbacks without
   assuming perfect recall or removing reasoning needed at the later site.

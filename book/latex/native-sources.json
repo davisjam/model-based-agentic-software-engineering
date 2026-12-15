@@ -815,8 +815,8 @@
     {
       "source": "book/latex/sources/part1/1.1-engineering-a-product.tex",
       "projection": "book/part1/1.1-engineering-a-product.md",
-      "source_hash": "b22315a17e120a6728b81fbc8010d382fea544fa0709107e28415c4029eb07dc",
-      "projection_hash": "f210863ac4095cda4647d5c132e4189d58eed0437e8e0a1f66a50a84e2f6055d"
+      "source_hash": "6a7a722c0ef563d58eb9a8c451df751b1c870e111b8f609d2d605819d76750b8",
+      "projection_hash": "962290f20ef208ddf7aaffbf8f25faa11aa8337272a4954ba3cad0553ef91d2e"
     },
     {
       "source": "book/latex/sources/part1/1.2-requirements.tex",
@@ -827,8 +827,8 @@
     {
       "source": "book/latex/sources/part1/1.3-specification.tex",
       "projection": "book/part1/1.3-specification.md",
-      "source_hash": "cd10c6f143792bd346cfb3e0801d2331d0e8243062df5e39d644ceae51530224",
-      "projection_hash": "4a7dddc2572d3ba2ee3a61a8c99d791fd0ae1edb308c0ee019c3c191aa710cde"
+      "source_hash": "cdf1cf65d62ade29f1e461a036a7571201b6271859152f90dedfde8b91a862b6",
+      "projection_hash": "e07b931e7222f55a5ffe47c75461ee8d021443b43f2c28e189afba05d03c1e3e"
     },
     {
       "source": "book/latex/sources/part1/1.4-architecture-design-and-realization.tex",
@@ -839,14 +839,14 @@
     {
       "source": "book/latex/sources/part1/1.5-verification-and-validation.tex",
       "projection": "book/part1/1.5-verification-and-validation.md",
-      "source_hash": "405d783b700faf0c034ed556ea46af55ef7307e7b5fc8f52bee07ef04e8d911b",
-      "projection_hash": "f7abea8492318acdd2b7e84cc42c50fcb17d314ab976b16ac5b665c6a102fd2b"
+      "source_hash": "b0e6c181e19c3f4f62baa3db7a9663a4153c0cfed8130be38b0db39c858d8468",
+      "projection_hash": "6c194923e913b61e30f3b8be88866117175e1f730e17347ca077dc4b2c925061"
     },
     {
       "source": "book/latex/sources/part1/1.6-traceability.tex",
       "projection": "book/part1/1.6-traceability.md",
-      "source_hash": "4c869404ee06932884c1e8d19e7e4ff559fd59cbed4650dce3d2cdeede9ea673",
-      "projection_hash": "79b5c27e3e1c03f90da6c181b7d8529c12977d08094cbb9dc5aea6c2656ffe7f"
+      "source_hash": "4a11bc5b3076a7d519d03ae5acac75ca20c7e916fe1cc4dcd9d1b0ec3bd48d22",
+      "projection_hash": "488cb4beaa0f8a32ed5b80af2b47fa5b33c7b0f916e6d9c26fee2f0119814e45"
     },
     {
       "source": "book/latex/sources/part1/1.7-summary.tex",
