@@ -44080,3 +44080,144 @@ Source: `book/latex/sources/part1/1.1-engineering-a-product.tex`, §1.1, revisio
 > The organization of these activities is itself an engineering choice.
 
 Replaced at the author’s request with “Choosing an engineering process therefore requires engineering judgment.” The following explanation remains intact.
+
+## 2026-12-12 — Requirements lecture proposal 4: priority and dependencies
+
+Source: `book/latex/sources/part3/3.6-system-knowledge.tex`, §3.6.1, revision `99de30a294bc7f2adf22ad4e50265f226c62beee`, line 60.
+Removal: working-tree edit, 2026-12-12.
+Reason: Author-approved replacement with a priority/dependency example. The isolated SysML verification-case reference introduces unexplained terminology; the chapter retains its SysML treatment and citation in §3.2.
+
+```latex
+The traceability relationships introduced in \magevalue{chapter:engineering} can themselves be represented in models. A latency requirement can identify the workload and response-time bound, while a test catalog identifies the measurement that evaluates them. SysML represents such relationships through verification cases~\citep{omg2025sysml}.
+```
+
+## 2026-12-12 — Requirements lecture proposal 3: tacit requirements
+
+Source: `book/latex/sources/part1/1.2-requirements.tex`, §1.2, revision `99de30a294bc7f2adf22ad4e50265f226c62beee` plus working-tree additions, line 50.
+Removal: working-tree edit, 2026-12-12.
+Reason: Author-approved revision introduces tacit requirements explicitly, removes the apparent tacit/undiscovered dichotomy, and retains the lesson about extracting requirements from prototypes.
+
+```latex
+Requirements can be tacit or undiscovered. An absent requirement record therefore does not establish that a choice is immaterial. Observing users, examining failures, and building prototypes can expose obligations the engineers did not know to ask about. A prototype can teach us the requirements. It is not the specification, and it is not necessarily the product. Engineers must extract what they learned and decide which obligations apply to subsequent work. During exploration, engineers may investigate distinctions whose consequentiality has not yet been established. The investigation may itself reveal a requirement.
+```
+
+## 2026-12-12 — Specification lecture proposal 5: environmental assumptions
+
+Source: `book/latex/sources/part1/1.3-specification.tex`, §1.3, revision `99de30a294bc7f2adf22ad4e50265f226c62beee`, line 7.
+Removal: working-tree edit, 2026-12-12.
+Reason: Author-approved replacement with a sleep-device example illustrating how specification allocates responsibilities between product and environment. The Meyer citation remains attached to that principle.
+
+```latex
+Consider a service receiving requests from another system. Its specification might assume that incoming requests are well formed, or require the service to detect malformed requests and respond appropriately. The latter assumes less of the environment and requires more of the product. Specification allocates these responsibilities~\citep{meyer1997oosc}.
+```
+
+## 2026-12-12 — Specification lecture proposal 6: behavioral-model motivation
+
+Source: `book/latex/sources/part3/3.4-behavioral.tex`, §§3.4.1 and its introduction, revision `99de30a294bc7f2adf22ad4e50265f226c62beee`.
+Removal: working-tree edit, 2026-12-12.
+Reason: Author-approved delayed-completion example replaces completion-before-starting and the unsupported promise of hand-traceable models. State names now match the figure; event roles are explicit. The transition structure is unchanged.
+
+Original line 9:
+
+```latex
+With such a model, we can ask whether a job can finish before it starts, or whether a job that starts will ever finish.
+```
+
+Original line 17:
+
+```latex
+A service processes jobs that may be waiting, running, completed, or failed. If a job reports completion before its work finishes, the service may deliver an incomplete result to the user as though it were finished.
+```
+
+Original line 19:
+
+```latex
+\textbf{Question.} Can a job report completion before anyone has started it? To find out, we need to know where a job begins, which event starts it, and from which states the service permits completion. We can set aside the database schema, scheduling algorithm, and retry machinery for now. If a job can finish too early, we ought to be able to see how in a model small enough to trace by hand.
+```
+
+Original line 23:
+
+```latex
+Four states and three events suffice. Let \(S=\{\mathrm{IDLE},\mathrm{RUNNING},\mathrm{DONE},\mathrm{FAILED}\}\) be the states, with each job starting in \(\mathrm{IDLE}\). The events are \(E=\{\mathrm{start},\mathrm{finish},\mathrm{fail}\}\). We still need to say which events are permitted in each state and where they take the job.
+```
+
+Original line 37:
+
+```latex
+\textbf{Analysis.} Try \(\mathrm{finish}\) from \(\mathrm{IDLE}\). There is no entry for that pair, so the model forbids the transition. Now try \(\mathrm{start}\) followed by \(\mathrm{finish}\). The first entry takes the job to \(\mathrm{RUNNING}\), from which the second takes it to \(\mathrm{DONE}\).
+```
+
+Original line 39:
+
+```latex
+The model settles when a job may finish while leaving the engineer free to choose how to implement it.
+```
+
+Original line 41:
+
+```latex
+extends the four-state example with retries, using Pending for IDLE and Succeeded for DONE.
+```
+
+Original line 58:
+
+```latex
+One path can establish reachability, and one bad path can disprove a \textbf{safety} requirement. Suppose the requirement is that a job must enter Running before it reaches Succeeded. Finding one execution that does so leaves all the other executions to consider. Instead, search for a path from Pending to Succeeded that avoids Running. Any such path would show exactly how premature completion could occur; in the figure, there is none.
+```
+
+## 2026-12-12 — Process lecture proposal 8: preserving a postmortem lesson
+
+Source: `book/latex/sources/part4/4.4-governance-conversion.tex`, §4.4 opening, revision `99de30a294bc7f2adf22ad4e50265f226c62beee`, original lines 14 and 27.
+Removal: working-tree edit, 2026-12-12.
+Reason: Author-approved worked example replaces an abstract repetition; the author supplied the oaths wording. The job example is updated to recall the revised Chapter 3 example. Citations remain with their claims.
+
+```latex
+A job must not finish before it starts.
+
+You may be familiar with software postmortems~\citep{dingsoyr2005postmortem}. Investigating a failure can reveal an incorrect assumption, a missing requirement, or a weakness in the system's design. Repairing the immediate defect is one response. Another is to change the engineering environment so that subsequent work is less likely to introduce the same class of defect.
+```
+
+## 2026-12-12 — Chapter 2 transition: implementation speed and informed control
+
+Source: `book/latex/sources/part2/2.1-the-printer.tex`, §2.1 opening, revision `99de30a294bc7f2adf22ad4e50265f226c62beee`, original line 15.
+Removal: working-tree edit, 2026-12-12.
+Reason: Author-approved proposal 11 develops the effects of implementation cost across engineering and the need to sustain informed control.
+
+```latex
+In \magevalue{chapter:engineering}, we saw how inexpensive realization allows engineers to investigate questions through experimentation.
+```
+
+
+## Chapter 7 compressed-experience callback — 14 December 2026
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`
+- Section: §7.2.4, When the Work Becomes More Demanding.
+- Source revision: `99de30a294bc7f2adf22ad4e50265f226c62beee`, working tree before this edit, line 264.
+- Reason: Author-approved proposal 15 teaches the phenomenon through the Design lecture example in Chapter 4; replace the repeated explanation with a named callback, retaining diagnosis, authority, and removal of obsolete controls.
+- Removal revision: commit containing this entry and the replacement.
+
+```latex
+Acceleration can also change how quickly inadequacy becomes visible. Failures that would arrive months apart may occur close enough together for an engineer to recognize their common structure. That creates an opportunity for governance conversion, not an automatic learning mechanism. Without diagnostic capacity, the organization may simply produce patches faster. Without authority to change the shared GEE, a correct diagnosis may remain local. Useful adaptation can also be subtractive when the pressure comes from obsolete constraints or duplicated controls.
+```
+
+
+## 2026-12-14 — Chapter 8 callback to decision quality and outcome
+
+Source: `book/latex/sources/part8/8.4-the-engineer.tex`, §8.4, inset *Engineering at the frontier of authority*, revision `99de30a294bc7f2adf22ad4e50265f226c62beee`, working-tree line 108 before this edit.
+Removal: working-tree edit, December 14, 2026.
+Reason: Author-approved callback to the newly added Chapter 1 distinction; retain the rest of the paragraph and all historical evidence.
+
+```latex
+These cases suggest a simple professional test. When consequential harm occurs, the engineering record should show what engineers knew, what they did not know, what they warned about, and who chose to proceed.
+```
+
+
+## 2026-12-14 — Conversational introduction to semantic commitment
+
+Source: `book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex`, Semantic Commitment, revision `99de30a294bc7f2adf22ad4e50265f226c62beee`, working-tree line 134 before this edit.
+Removal: working-tree edit, December 14, 2026.
+Reason: Approved transcript proposal 19 replaces the introductory explanation with a conversation illustrating the same distinction; the definition and subsequent examples remain.
+
+```latex
+Engineering models range from whiteboard sketches to specifications written in a programming language. A team sketching a service boundary can agree in conversation that an arrow means one service is permitted to call another. That agreement may be precise enough for the people at the whiteboard. An agent reading the sketch later, or a tool checking a proposed dependency, needs some way to recover the same interpretation. How much meaning the engineer needs to record depends on who will use the model and what they need to do with it.
+```

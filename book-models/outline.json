@@ -106,7 +106,7 @@
           "heading_text": "Engineering Activities",
           "topic_sentence": "What must engineers know and decide to exercise informed control over a product?",
           "id_source": "explicit",
-          "block_index": 8,
+          "block_index": 9,
           "points": []
         },
         {
@@ -115,7 +115,7 @@
           "heading_text": "Organizing Engineering Work",
           "topic_sentence": "How should engineers organize these activities?",
           "id_source": "derived",
-          "block_index": 14,
+          "block_index": 15,
           "points": []
         }
       ],
@@ -131,7 +131,7 @@
           "heading_text": "What Makes a Distinction Consequential?",
           "topic_sentence": "Whether a distinction matters depends on the requirements applicable to the engineering effort.",
           "id_source": "derived",
-          "block_index": 10,
+          "block_index": 12,
           "points": []
         }
       ],
@@ -211,17 +211,17 @@
           "heading_text": "Engineering the Environment",
           "topic_sentence": "As we saw in [ref:chapter:1.6-traceability], engineering organizations preserve knowledge and decisions to support subsequent engineering work.",
           "id_source": "derived",
-          "block_index": 6,
+          "block_index": 8,
           "points": [
             {
               "slug": "leverage-moves-into-the-environment",
               "text": "As implementation becomes abundant, engineering leverage moves toward the instructions, representations, constraints, evidence, and infrastructure that shape autonomous work.",
-              "block_index": 7
+              "block_index": 9
             },
             {
               "slug": "mage-is-about-that-environment",
               "text": "A governed engineering environment carries engineering decisions forward by making consequential knowledge available, enforcing selected obligations, and preserving evidence for control.",
-              "block_index": 8
+              "block_index": 10
             }
           ]
         },
@@ -231,27 +231,27 @@
           "heading_text": "When Agents Produce the Wrong Result",
           "topic_sentence": "“’Tis a poor craftsman who blames his tools.” A 3D-printed bracket may fail because the printer lacks the required accuracy, but also because its design or fabrication instructions were unsuitable.",
           "id_source": "explicit",
-          "block_index": 16,
+          "block_index": 18,
           "points": [
             {
               "slug": "suspect-the-engineered-setup-before-a-machine-limit",
               "text": "Before blaming productive machinery, examine the engineer’s work in representing the problem, choosing required properties, and arranging how the result will be checked.",
-              "block_index": 18
+              "block_index": 20
             },
             {
               "slug": "inferred-completion-is-not-explicit",
               "text": "Agent inference can fill gaps in the engineering supplied to it, hiding omissions; a completed artifact does not establish that the inferred choices satisfy the intended properties or acceptable tradeoffs.",
-              "block_index": 19
+              "block_index": 21
             },
             {
               "slug": "inspect-what-the-engineer-controlled-first",
               "text": "Inspect the instructions, problem representation, task boundary, tools, and required evidence before diagnosing a capability limit; failed output alone does not establish that limit.",
-              "block_index": 21
+              "block_index": 23
             },
             {
               "slug": "velocity-amplifies-sound-and-bad-engineering-alike",
               "text": "Abundant implementation raises the stakes: capable agents execute a bad direction at extraordinary speed, and velocity amplifies sound engineering and bad engineering alike.",
-              "block_index": 23
+              "block_index": 25
             }
           ]
         }
@@ -624,7 +624,7 @@
           "section_id": "semantic-commitment",
           "level": 3,
           "heading_text": "Semantic Commitment",
-          "topic_sentence": "Engineering models range from whiteboard sketches to specifications written in a programming language.",
+          "topic_sentence": "Imagine explaining an architectural sketch to a colleague.",
           "id_source": "derived",
           "block_index": 37,
           "points": [
@@ -696,7 +696,7 @@
             {
               "slug": "capability-comes-in-rungs",
               "text": "Increasing semantic commitment can make additional capabilities possible — not a required sequence or maturity model.",
-              "block_index": 63
+              "block_index": 64
             }
           ]
         },
@@ -706,17 +706,17 @@
           "heading_text": "From Analysis to Engineering Decisions",
           "topic_sentence": "[ref:question-to-consequence-progression] follows an engineering question from model selection through analysis to a decision.",
           "id_source": "derived",
-          "block_index": 66,
+          "block_index": 67,
           "points": [
             {
               "slug": "validate-the-model-for-its-question",
               "text": "Validation examines whether the model represents the distinctions, assumptions, and behaviors needed for the question.",
-              "block_index": 67
+              "block_index": 68
             },
             {
               "slug": "analysis-produces-evidence-for-an-engineering-decision",
               "text": "A model's semantics determine which analyses can produce evidence for a design decision. Implementation conformance requires separate evidence.",
-              "block_index": 68
+              "block_index": 69
             }
           ]
         }
@@ -821,7 +821,7 @@
             {
               "slug": "a-structural-model-can-drift-from-the-system-it-describes",
               "text": "A structural model can become stale as implementation changes — the code moves and the drawing does not — so the boundary it shows quietly stops matching the system; that gap is model drift, and later sections keep the correspondence by deriving, generating, or tracing.",
-              "block_index": 35
+              "block_index": 36
             }
           ]
         },
@@ -831,37 +831,37 @@
           "heading_text": "What computations depend on one another?",
           "topic_sentence": "The document-mutation model identifies where changes belong.",
           "id_source": "explicit",
-          "block_index": 38,
+          "block_index": 39,
           "points": [
             {
               "slug": "a-second-structural-question-reaches-inside-the-pipeline",
               "text": "A second structural question reaches inside remediation: which computations make up the pipeline, and how do they depend on one another; the first reduction treats each registered pass as a node.",
-              "block_index": 39
+              "block_index": 40
             },
             {
               "slug": "the-computation-model-distinguishes-data-flow-from-control-composition",
               "text": "DocAble's computation model represents registered computations as nodes and distinguishes a data-flow edge (information consumed to produce a result) from a control edge (information consulted only to decide whether to run).",
-              "block_index": 50
+              "block_index": 51
             },
             {
               "slug": "the-model-also-records-how-bounded-each-effect-is",
               "text": "The same model records each computation's mutation behavior — read-only, a typed patch for all or part of its edits, or a direct in-place edit — exposing distinctions the implementation contains but does not represent uniformly.",
-              "block_index": 55
+              "block_index": 56
             },
             {
               "slug": "the-static-graph-is-not-one-execution-of-it",
               "text": "The computation model is static per run, but other views attach observations to its stable computation identities — DocAble joins staged-run latency and cost to those identities without turning the structural graph into an execution log.",
-              "block_index": 57
+              "block_index": 58
             },
             {
               "slug": "the-identity-spine-supports-added-views-without-enlarging-the-schema",
               "text": "Additional engineering views attach by computation identity rather than enlarging the structural schema; declared properties state intent, measured properties report observation, so an unmeasured value is unknown, not zero.",
-              "block_index": 59
+              "block_index": 60
             },
             {
               "slug": "the-contrast-between-the-two-structural-models",
               "text": "The document-mutation model locates architectural bypasses; the computation model supports change-impact analysis through data and control dependencies.",
-              "block_index": 61
+              "block_index": 62
             }
           ]
         }
@@ -896,7 +896,7 @@
             },
             {
               "slug": "transition-semantics-can-construct-intended-behavior",
-              "text": "A partial transition function defines the effects of start, finish, and fail in a four-state job lifecycle. Undefined pairs admit no transition, and the same function can guide implementation, interpretation, or test generation.",
+              "text": "A partial transition function defines the effects of start, completion, and failure in a four-state job lifecycle. Undefined pairs admit no transition, and the same function can guide implementation, interpretation, or test generation.",
               "block_index": 9
             }
           ]
@@ -1057,7 +1057,7 @@
           "heading_text": "DocAble: Policies and Decisions",
           "topic_sentence": "DocAble uses decision models for several purposes: deciding whether an image needs a description, declaring which services may communicate, and determining whether a user may upload a document.",
           "id_source": "explicit",
-          "block_index": 24,
+          "block_index": 25,
           "points": []
         },
         {
@@ -1066,7 +1066,7 @@
           "heading_text": "When is an image decorative?",
           "topic_sentence": "Accessibility remediation must distinguish images that convey information from those that are merely decorative.",
           "id_source": "explicit",
-          "block_index": 26,
+          "block_index": 27,
           "points": []
         },
         {
@@ -1075,17 +1075,17 @@
           "heading_text": "Which services may communicate?",
           "topic_sentence": "DocAble distributes document remediation across several services.",
           "id_source": "explicit",
-          "block_index": 30,
+          "block_index": 31,
           "points": [
             {
               "slug": "the-service-flow-model-is-a-declared-source-of-truth-not-a-firewall",
               "text": "The typed graph declares permitted inter-service edges and is checked against the dependency map consumed by deployment; completeness checks concern the declaration, while runtime permission depends on installed controls.",
-              "block_index": 40
+              "block_index": 41
             },
             {
               "slug": "docable-does-not-reconcile-observed-traffic-so-correspondence-is-the-open-question",
               "text": "DocAble checks the typed graph against the deployment dependency map but does not reconcile observed traffic against it at runtime; whether the deployed services stay on the permitted edges, and what a departure should cost, is Alignment's question.",
-              "block_index": 44
+              "block_index": 45
             }
           ]
         },
@@ -1095,42 +1095,42 @@
           "heading_text": "Which entitlement authorizes an upload?",
           "topic_sentence": "The service-flow model determines which calls are permitted.",
           "id_source": "explicit",
-          "block_index": 46,
+          "block_index": 47,
           "points": [
             {
               "slug": "the-entitlement-model-was-born-from-a-production-failure",
               "text": "The service-flow policy was declared in advance; DocAble's upload-admission decision acquired its model in the opposite order, after a production failure exposed a representation that could no longer express the decision.",
-              "block_index": 47
+              "block_index": 48
             },
             {
               "slug": "upload-entitlement-flows-through-groups",
               "text": "A user receives upload entitlement through groups — finite-credit or unlimited — so the admission decision depends on two facts: how many credits remain and whether any entitlement is unlimited.",
-              "block_index": 49
+              "block_index": 50
             },
             {
               "slug": "the-scalar-was-adequate-until-the-domain-changed",
               "text": "The original credit comparison was understandable directly in code; unlimited entitlement made the policy harder to follow across implementation sites and motivated a separate decision model.",
-              "block_index": 52
+              "block_index": 53
             },
             {
               "slug": "the-old-reduction-observed-the-distinction-and-discarded-it",
               "text": "The finite-credit reduction excluded unlimited groups, while the client upload check ignored a separate unlimited-status signal and rejected the upload before the correct server gate was reached.",
-              "block_index": 55
+              "block_index": 56
             },
             {
               "slug": "the-production-failure-produced-the-model",
               "text": "After fixing the client to read the existing unlimited signal, the team made the more complex entitlement policy explicit in a decision model and checked it with property tests, shared policy cases, and a shape check.",
-              "block_index": 57
+              "block_index": 58
             },
             {
               "slug": "the-repair-was-model-to-model",
               "text": "The revised model yields a structured admission decision and a separate display projection; unlimited use produces an admitting decision and a display sentinel, even though the group has zero finite credits.",
-              "block_index": 67
+              "block_index": 68
             },
             {
               "slug": "an-explicit-model-would-have-made-the-obligation-visible",
               "text": "The author changed the domain in one place and did not carry the change into every representation of the same decision; when the domain contains a consequential distinction, every representation used to reason about that decision must be capable of expressing it.",
-              "block_index": 70
+              "block_index": 71
             }
           ]
         }
@@ -1913,17 +1913,17 @@
             {
               "slug": "real-boundaries-are-sometimes-approximate-a-roughly-right-hook-beats-the-perfect-one",
               "text": "Real boundaries are sometimes approximate: a hook that fires early enough to leave budget for the work beats the theoretically ideal hook.",
-              "block_index": 53
+              "block_index": 54
             },
             {
               "slug": "every-boundary-determines-where-feedback-can-return",
               "text": "Boundary placement affects what feedback can return and when; timely evidence lets an agent use the reasoning and context already at hand, while delayed feedback may require reconstruction.",
-              "block_index": 56
+              "block_index": 57
             },
             {
               "slug": "these-mechanisms-do-not-act-independently-deferred-to-3-5",
               "text": "These mechanisms do not act independently; the interplay is its own problem, deferred to §3.5.",
-              "block_index": 60
+              "block_index": 61
             }
           ]
         },
@@ -1933,7 +1933,7 @@
           "heading_text": "Enforcement Boundaries in Practice",
           "topic_sentence": "The appropriate boundary depends on the obligation and the evidence needed to evaluate it.",
           "id_source": "explicit",
-          "block_index": 62,
+          "block_index": 63,
           "points": []
         }
       ],
@@ -1974,22 +1974,22 @@
             {
               "slug": "the-mechanism-that-discovers-need-not-carry-the-enforcement",
               "text": "The mechanism that discovers an obligation need not be the one that ultimately enforces it; Chapter 5 follows that migration.",
-              "block_index": 22
+              "block_index": 24
             },
             {
               "slug": "the-conversion-lands-in-one-of-five-places",
               "text": "A failure can expose missing representation, obligation, evidence, evaluation, or enforcement.",
-              "block_index": 24
+              "block_index": 26
             },
             {
               "slug": "correct-judgment-without-enforcement",
               "text": "A correct validation result does not protect the system unless an appropriate mechanism acts on it.",
-              "block_index": 28
+              "block_index": 30
             },
             {
               "slug": "modeling-and-alignment-form-a-feedback-loop",
               "text": "A failure may require changes to models, sensors, evaluators, and enforcement mechanisms together; subsequent work uses the revised environment.",
-              "block_index": 31
+              "block_index": 33
             }
           ]
         },
@@ -1999,42 +1999,42 @@
           "heading_text": "Engineering Capital",
           "topic_sentence": null,
           "id_source": "explicit",
-          "block_index": 34,
+          "block_index": 36,
           "points": [
             {
               "slug": "governance-conversion-forms-engineering-capital-the-positive-stock",
               "text": "Governance conversion forms engineering capital — the concrete positive stock software engineering has lacked a name for.",
-              "block_index": 36
+              "block_index": 38
             },
             {
               "slug": "the-asset-is-something-you-can-point-at",
               "text": "Engineering capital consists of reusable models, checks, and other engineering machinery.",
-              "block_index": 41
+              "block_index": 43
             },
             {
               "slug": "capital-earns-a-return-lower-marginal-engineering-cost",
               "text": "Capital earns a return: lower marginal engineering cost. Conversion is capital formation.",
-              "block_index": 42
+              "block_index": 44
             },
             {
               "slug": "engineering-capital-can-transfer-between-projects",
               "text": "Engineering capital can transfer through reusable mechanisms or through the design judgment behind them; its value depends on work saved after adaptation and maintenance costs.",
-              "block_index": 45
+              "block_index": 47
             },
             {
               "slug": "inherited-capital-improves-starting-conditions-without-supplying-every-control",
               "text": "Inherited automation and principles improve a new project's starting conditions; they do not supply every representation or control the new system needs.",
-              "block_index": 46
+              "block_index": 48
             },
             {
               "slug": "capital-depreciates-so-accumulation-cannot-be-the-objective",
               "text": "Capital depreciates; maintenance, reconciliation, and retirement manage it, so accumulation cannot be the objective.",
-              "block_index": 48
+              "block_index": 50
             },
             {
               "slug": "the-point-is-not-the-rightmost-leaf-it-is-knowing-where-each-obligation-sits-and-why",
               "text": "Governance conversion creates a portfolio of controls that can themselves become inconsistent, redundant, or orphaned.",
-              "block_index": 50
+              "block_index": 52
             }
           ]
         }
@@ -2155,7 +2155,7 @@
           "section_id": "add-reconcile-and-retire-controls",
           "level": 2,
           "heading_text": "Maintaining the Control Portfolio",
-          "topic_sentence": "As we learn more about a system, we may introduce new controls.",
+          "topic_sentence": "At IBM, I worked with a regression-test script to which engineers kept appending tests.",
           "id_source": "explicit",
           "block_index": 50,
           "points": [
@@ -2167,12 +2167,12 @@
             {
               "slug": "the-meta-model-stays-connected-where-controls-are-modeled-explicitly",
               "text": "Entries in a control model identify the implementing mechanism, and correspondence checks expose missing or unrecognized targets instead of silently treating them as covered.",
-              "block_index": 54
+              "block_index": 55
             },
             {
               "slug": "stop-the-recursion-unless-experience-earns-more-model-the-estate-that-exists",
               "text": "Extend the control model when an engineering question justifies its construction and maintenance.",
-              "block_index": 56
+              "block_index": 57
             }
           ]
         }

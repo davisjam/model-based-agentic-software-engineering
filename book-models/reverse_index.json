@@ -844,7 +844,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.3-structural::block-39",
+          "element": "3.3-structural::block-40",
           "role": "paragraph-point"
         }
       ]
@@ -914,7 +914,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.3-structural::block-35",
+          "element": "3.3-structural::block-36",
           "role": "paragraph-point"
         }
       ]
@@ -1134,7 +1134,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.5-decision::block-70",
+          "element": "3.5-decision::block-71",
           "role": "paragraph-point"
         }
       ]
@@ -1184,7 +1184,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.2-constructing-and-using-engineering-models::block-68",
+          "element": "3.2-constructing-and-using-engineering-models::block-69",
           "role": "paragraph-point"
         }
       ]
@@ -1274,7 +1274,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.2-constructing-and-using-engineering-models::block-63",
+          "element": "3.2-constructing-and-using-engineering-models::block-64",
           "role": "paragraph-point"
         }
       ]
@@ -1324,7 +1324,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-48",
+          "element": "4.4-governance-conversion::block-50",
           "role": "paragraph-point"
         }
       ]
@@ -1334,7 +1334,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-42",
+          "element": "4.4-governance-conversion::block-44",
           "role": "paragraph-point"
         }
       ]
@@ -1414,7 +1414,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-71",
+          "element": "4.3-where-obligations-can-be-enforced::block-72",
           "role": "paragraph-point"
         }
       ]
@@ -1624,7 +1624,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-28",
+          "element": "4.4-governance-conversion::block-30",
           "role": "paragraph-point"
         }
       ]
@@ -1844,7 +1844,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.5-decision::block-44",
+          "element": "3.5-decision::block-45",
           "role": "paragraph-point"
         }
       ]
@@ -1974,7 +1974,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-45",
+          "element": "4.4-governance-conversion::block-47",
           "role": "paragraph-point"
         }
       ]
@@ -2094,7 +2094,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-56",
+          "element": "4.3-where-obligations-can-be-enforced::block-57",
           "role": "paragraph-point"
         }
       ]
@@ -2334,7 +2334,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-36",
+          "element": "4.4-governance-conversion::block-38",
           "role": "paragraph-point"
         }
       ]
@@ -2524,7 +2524,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-19",
+          "element": "2.2-the-engineering-object::block-21",
           "role": "paragraph-point"
         }
       ]
@@ -2534,7 +2534,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-46",
+          "element": "4.4-governance-conversion::block-48",
           "role": "paragraph-point"
         }
       ]
@@ -2544,7 +2544,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-21",
+          "element": "2.2-the-engineering-object::block-23",
           "role": "paragraph-point"
         }
       ]
@@ -2634,7 +2634,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-7",
+          "element": "2.2-the-engineering-object::block-9",
           "role": "paragraph-point"
         }
       ]
@@ -2704,7 +2704,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-8",
+          "element": "2.2-the-engineering-object::block-10",
           "role": "paragraph-point"
         }
       ]
@@ -2839,7 +2839,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-31",
+          "element": "4.4-governance-conversion::block-33",
           "role": "paragraph-point"
         }
       ]
@@ -3374,7 +3374,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-53",
+          "element": "4.3-where-obligations-can-be-enforced::block-54",
           "role": "paragraph-point"
         }
       ]
@@ -3974,7 +3974,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-56",
+          "element": "4.5-when-guardrails-collide::block-57",
           "role": "paragraph-point"
         }
       ]
@@ -4064,7 +4064,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-18",
+          "element": "2.2-the-engineering-object::block-20",
           "role": "paragraph-point"
         }
       ]
@@ -4154,7 +4154,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-41",
+          "element": "4.4-governance-conversion::block-43",
           "role": "paragraph-point"
         }
       ]
@@ -4234,7 +4234,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.3-structural::block-50",
+          "element": "3.3-structural::block-51",
           "role": "paragraph-point"
         }
       ]
@@ -4254,7 +4254,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.3-structural::block-61",
+          "element": "3.3-structural::block-62",
           "role": "paragraph-point"
         }
       ]
@@ -4274,7 +4274,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-24",
+          "element": "4.4-governance-conversion::block-26",
           "role": "paragraph-point"
         }
       ]
@@ -4374,7 +4374,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.5-decision::block-47",
+          "element": "3.5-decision::block-48",
           "role": "paragraph-point"
         }
       ]
@@ -4494,7 +4494,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.3-structural::block-59",
+          "element": "3.3-structural::block-60",
           "role": "paragraph-point"
         }
       ]
@@ -4574,7 +4574,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-22",
+          "element": "4.4-governance-conversion::block-24",
           "role": "paragraph-point"
         }
       ]
@@ -4584,7 +4584,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-54",
+          "element": "4.5-when-guardrails-collide::block-55",
           "role": "paragraph-point"
         }
       ]
@@ -4594,7 +4594,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.3-structural::block-55",
+          "element": "3.3-structural::block-56",
           "role": "paragraph-point"
         }
       ]
@@ -4634,7 +4634,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.5-decision::block-55",
+          "element": "3.5-decision::block-56",
           "role": "paragraph-point"
         }
       ]
@@ -4674,7 +4674,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-50",
+          "element": "4.4-governance-conversion::block-52",
           "role": "paragraph-point"
         }
       ]
@@ -4754,7 +4754,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.5-decision::block-57",
+          "element": "3.5-decision::block-58",
           "role": "paragraph-point"
         }
       ]
@@ -4834,7 +4834,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.5-decision::block-67",
+          "element": "3.5-decision::block-68",
           "role": "paragraph-point"
         }
       ]
@@ -4874,7 +4874,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.5-decision::block-52",
+          "element": "3.5-decision::block-53",
           "role": "paragraph-point"
         }
       ]
@@ -4904,7 +4904,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.5-decision::block-40",
+          "element": "3.5-decision::block-41",
           "role": "paragraph-point"
         }
       ]
@@ -4954,7 +4954,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.3-structural::block-57",
+          "element": "3.3-structural::block-58",
           "role": "paragraph-point"
         }
       ]
@@ -5044,7 +5044,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-60",
+          "element": "4.3-where-obligations-can-be-enforced::block-61",
           "role": "paragraph-point"
         }
       ]
@@ -5264,7 +5264,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.5-decision::block-49",
+          "element": "3.5-decision::block-50",
           "role": "paragraph-point"
         }
       ]
@@ -5284,7 +5284,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.2-constructing-and-using-engineering-models::block-67",
+          "element": "3.2-constructing-and-using-engineering-models::block-68",
           "role": "paragraph-point"
         }
       ]
@@ -5304,7 +5304,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-23",
+          "element": "2.2-the-engineering-object::block-25",
           "role": "paragraph-point"
         }
       ]
@@ -7834,12 +7834,12 @@
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-31",
+          "element": "4.4-governance-conversion::block-33",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-45",
+          "element": "4.4-governance-conversion::block-47",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -7884,7 +7884,7 @@
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-35",
+          "element": "4.4-governance-conversion::block-37",
           "role": "section-term[tier-1]"
         },
         {
@@ -7924,11 +7924,6 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-19",
-          "role": "paragraph-term[tier-2]"
-        },
-        {
-          "view": "outline",
           "element": "2.2-the-engineering-object::block-21",
           "role": "paragraph-term[tier-2]"
         },
@@ -7939,7 +7934,12 @@
         },
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-17",
+          "element": "2.2-the-engineering-object::block-25",
+          "role": "paragraph-term[tier-2]"
+        },
+        {
+          "view": "outline",
+          "element": "2.2-the-engineering-object::block-19",
           "role": "section-term[tier-1]"
         }
       ]
@@ -7949,7 +7949,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "3.2-constructing-and-using-engineering-models::block-63",
+          "element": "3.2-constructing-and-using-engineering-models::block-64",
           "role": "paragraph-term[tier-2]"
         }
       ]
@@ -7964,12 +7964,12 @@
         },
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-7",
+          "element": "2.2-the-engineering-object::block-10",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-8",
+          "element": "2.2-the-engineering-object::block-9",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8124,12 +8124,12 @@
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-24",
+          "element": "4.4-governance-conversion::block-26",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-41",
+          "element": "4.4-governance-conversion::block-43",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8389,7 +8389,7 @@
         },
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-53",
+          "element": "4.3-where-obligations-can-be-enforced::block-54",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8464,27 +8464,22 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-36",
+          "element": "4.4-governance-conversion::block-38",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-41",
+          "element": "4.4-governance-conversion::block-43",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-42",
+          "element": "4.4-governance-conversion::block-44",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-45",
-          "role": "paragraph-term[tier-2]"
-        },
-        {
-          "view": "outline",
-          "element": "4.4-governance-conversion::block-46",
+          "element": "4.4-governance-conversion::block-47",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8494,12 +8489,17 @@
         },
         {
           "view": "outline",
+          "element": "4.4-governance-conversion::block-50",
+          "role": "paragraph-term[tier-2]"
+        },
+        {
+          "view": "outline",
           "element": "4.5-when-guardrails-collide::block-5",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-35",
+          "element": "4.4-governance-conversion::block-37",
           "role": "section-term[tier-1]"
         },
         {
@@ -8589,12 +8589,12 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-56",
+          "element": "4.3-where-obligations-can-be-enforced::block-57",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-55",
+          "element": "4.3-where-obligations-can-be-enforced::block-56",
           "role": "section-term[tier-1]"
         }
       ]
@@ -8709,12 +8709,12 @@
         },
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-71",
+          "element": "4.3-where-obligations-can-be-enforced::block-72",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-28",
+          "element": "4.4-governance-conversion::block-30",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8749,42 +8749,42 @@
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-22",
-          "role": "paragraph-term[tier-2]"
-        },
-        {
-          "view": "outline",
           "element": "4.4-governance-conversion::block-24",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-28",
+          "element": "4.4-governance-conversion::block-26",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-31",
+          "element": "4.4-governance-conversion::block-30",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-36",
+          "element": "4.4-governance-conversion::block-33",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-42",
+          "element": "4.4-governance-conversion::block-38",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-46",
+          "element": "4.4-governance-conversion::block-44",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-50",
+          "element": "4.4-governance-conversion::block-48",
+          "role": "paragraph-term[tier-2]"
+        },
+        {
+          "view": "outline",
+          "element": "4.4-governance-conversion::block-52",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8839,7 +8839,7 @@
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-35",
+          "element": "4.4-governance-conversion::block-37",
           "role": "section-term[tier-1]"
         },
         {
@@ -8929,7 +8929,7 @@
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-56",
+          "element": "4.5-when-guardrails-collide::block-57",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -9099,12 +9099,12 @@
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-48",
+          "element": "4.4-governance-conversion::block-50",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-50",
+          "element": "4.4-governance-conversion::block-52",
           "role": "paragraph-term[tier-2]"
         }
       ]
@@ -9259,12 +9259,12 @@
         },
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-56",
+          "element": "4.3-where-obligations-can-be-enforced::block-57",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-60",
+          "element": "4.3-where-obligations-can-be-enforced::block-61",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -9279,7 +9279,7 @@
         },
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-55",
+          "element": "4.3-where-obligations-can-be-enforced::block-56",
           "role": "section-term[tier-1]"
         },
         {
@@ -9434,7 +9434,7 @@
         },
         {
           "view": "outline",
-          "element": "3.2-constructing-and-using-engineering-models::block-67",
+          "element": "3.2-constructing-and-using-engineering-models::block-68",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -9634,7 +9634,7 @@
         },
         {
           "view": "outline",
-          "element": "3.2-constructing-and-using-engineering-models::block-68",
+          "element": "3.2-constructing-and-using-engineering-models::block-69",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -9664,12 +9664,12 @@
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-31",
+          "element": "4.4-governance-conversion::block-33",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-45",
+          "element": "4.4-governance-conversion::block-47",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -9734,7 +9734,7 @@
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-35",
+          "element": "4.4-governance-conversion::block-37",
           "role": "section-term[tier-1]"
         },
         {
@@ -9769,7 +9769,7 @@
         },
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-7",
+          "element": "2.2-the-engineering-object::block-9",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -9949,7 +9949,7 @@
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-50",
+          "element": "4.4-governance-conversion::block-52",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10084,17 +10084,17 @@
         },
         {
           "view": "outline",
-          "element": "3.2-constructing-and-using-engineering-models::block-63",
-          "role": "paragraph-term[tier-2]"
-        },
-        {
-          "view": "outline",
-          "element": "3.2-constructing-and-using-engineering-models::block-67",
+          "element": "3.2-constructing-and-using-engineering-models::block-64",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
           "element": "3.2-constructing-and-using-engineering-models::block-68",
+          "role": "paragraph-term[tier-2]"
+        },
+        {
+          "view": "outline",
+          "element": "3.2-constructing-and-using-engineering-models::block-69",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10149,7 +10149,7 @@
         },
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-53",
+          "element": "4.3-where-obligations-can-be-enforced::block-54",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10234,7 +10234,7 @@
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-22",
+          "element": "4.4-governance-conversion::block-24",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10309,7 +10309,7 @@
         },
         {
           "view": "outline",
-          "element": "3.5-decision::block-40",
+          "element": "3.5-decision::block-41",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10359,7 +10359,7 @@
         },
         {
           "view": "outline",
-          "element": "3.2-constructing-and-using-engineering-models::block-63",
+          "element": "3.2-constructing-and-using-engineering-models::block-64",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10434,12 +10434,12 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-54",
+          "element": "4.5-when-guardrails-collide::block-55",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-56",
+          "element": "4.5-when-guardrails-collide::block-57",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10569,7 +10569,7 @@
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-54",
+          "element": "4.5-when-guardrails-collide::block-55",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10644,12 +10644,12 @@
         },
         {
           "view": "outline",
-          "element": "4.3-where-obligations-can-be-enforced::block-71",
+          "element": "4.3-where-obligations-can-be-enforced::block-72",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.4-governance-conversion::block-28",
+          "element": "4.4-governance-conversion::block-30",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10679,12 +10679,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-18",
-          "role": "paragraph-term[tier-2]"
-        },
-        {
-          "view": "outline",
-          "element": "2.2-the-engineering-object::block-19",
+          "element": "2.2-the-engineering-object::block-20",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10694,7 +10689,12 @@
         },
         {
           "view": "outline",
-          "element": "2.2-the-engineering-object::block-17",
+          "element": "2.2-the-engineering-object::block-23",
+          "role": "paragraph-term[tier-2]"
+        },
+        {
+          "view": "outline",
+          "element": "2.2-the-engineering-object::block-19",
           "role": "section-term[tier-1]"
         }
       ]

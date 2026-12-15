@@ -3,10 +3,10 @@
   "_counts": {
     "tracked_slugs": 30,
     "slugs_rendered": 24,
-    "total_sites": 666,
+    "total_sites": 667,
     "by_projection": {
       "book-pdf": 16,
-      "book-web": 331,
+      "book-web": 332,
       "website-catalogue": 219,
       "website-industry-cases": 44,
       "website-landing": 14,
@@ -41,7 +41,7 @@
           },
           {
             "file": "book/web/docs/2.2-the-engineering-object.md",
-            "occ": 6
+            "occ": 8
           },
           {
             "file": "book/web/docs/2.4-the-agentic-substrate.md",
@@ -57,7 +57,7 @@
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
-            "occ": 14
+            "occ": 17
           },
           {
             "file": "book/web/docs/3.3-structural.md",
@@ -85,7 +85,11 @@
           },
           {
             "file": "book/web/docs/4.3-where-obligations-can-be-enforced.md",
-            "occ": 10
+            "occ": 12
+          },
+          {
+            "file": "book/web/docs/4.4-governance-conversion.md",
+            "occ": 1
           },
           {
             "file": "book/web/docs/4.5-when-guardrails-collide.md",
@@ -251,7 +255,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 57
+            "occ": 58
           }
         ]
       },
@@ -551,7 +555,7 @@
           },
           {
             "file": "book-models/models-view.html",
-            "occ": 13
+            "occ": 14
           },
           {
             "file": "catalogue-figure.html",
@@ -957,11 +961,11 @@
           },
           {
             "file": "book/web/docs/2.1-the-printer.md",
-            "occ": 9
+            "occ": 13
           },
           {
             "file": "book/web/docs/2.2-the-engineering-object.md",
-            "occ": 29
+            "occ": 31
           },
           {
             "file": "book/web/docs/2.3-mage-by-example.md",
@@ -981,7 +985,7 @@
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
-            "occ": 58
+            "occ": 57
           },
           {
             "file": "book/web/docs/3.3-structural.md",
@@ -993,7 +997,7 @@
           },
           {
             "file": "book/web/docs/3.5-decision.md",
-            "occ": 6
+            "occ": 8
           },
           {
             "file": "book/web/docs/3.6-system-knowledge.md",
@@ -1017,11 +1021,11 @@
           },
           {
             "file": "book/web/docs/4.4-governance-conversion.md",
-            "occ": 34
+            "occ": 35
           },
           {
             "file": "book/web/docs/4.5-when-guardrails-collide.md",
-            "occ": 14
+            "occ": 15
           },
           {
             "file": "book/web/docs/4.6-alignment-summary.md",
@@ -1073,7 +1077,7 @@
           },
           {
             "file": "book/web/docs/7.2-what-the-theory-predicts.md",
-            "occ": 47
+            "occ": 50
           },
           {
             "file": "book/web/docs/7.3-scope-conditions.md",
@@ -1101,7 +1105,7 @@
           },
           {
             "file": "book/web/docs/8.4-the-engineer.md",
-            "occ": 115
+            "occ": 114
           },
           {
             "file": "book/web/docs/8.5-what-cannot-be-delegated.md",
@@ -1577,23 +1581,23 @@
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
-            "occ": 54
+            "occ": 56
           },
           {
             "file": "book/web/docs/3.3-structural.md",
-            "occ": 38
+            "occ": 43
           },
           {
             "file": "book/web/docs/3.4-behavioral.md",
-            "occ": 46
+            "occ": 45
           },
           {
             "file": "book/web/docs/3.5-decision.md",
-            "occ": 25
+            "occ": 26
           },
           {
             "file": "book/web/docs/3.6-system-knowledge.md",
-            "occ": 35
+            "occ": 36
           },
           {
             "file": "book/web/docs/3.7-modeling-summary.md",
@@ -1613,7 +1617,7 @@
           },
           {
             "file": "book/web/docs/4.4-governance-conversion.md",
-            "occ": 8
+            "occ": 9
           },
           {
             "file": "book/web/docs/4.5-when-guardrails-collide.md",
@@ -2179,7 +2183,7 @@
           },
           {
             "file": "book-models/models-view.html",
-            "occ": 31
+            "occ": 30
           },
           {
             "file": "catalogue-figure.html",
