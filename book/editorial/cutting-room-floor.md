@@ -45873,3 +45873,38 @@ Reusable engineering machinery can also reduce the cost of establishing further 
 ```latex
 states the complete requirements this grouping summarizes.
 ```
+
+
+## 2026-12-15 — Chapter 2 reuse versus re-explanation (R01–R05)
+
+Source revision: `e498912c645f58d44f448877895ce57e93bbaa07`. Approved local callbacks to Chapter 1 replace re-explanation. Revised R01 retains the practical responsibilities of engineering at agentic velocity. Preserve the IBM anecdote, programming-language analysis, unsuccessful-delegation diagnosis, probabilistic model, correlated errors, and context-capacity/reasoning-horizon distinction. Review Chapter 2 against Chapter 1, then Chapters 3–7 against their joint foundation.
+
+### `book/latex/sources/part2/2.1-the-printer.tex:17`
+
+```latex
+\magevalue{chapter:engineering} defined engineering in terms of informed control and responsibility for outcomes. Those responsibilities remain as the work accelerates.
+```
+
+### `book/latex/sources/part2/2.2-the-engineering-object.tex:22`
+
+```latex
+Our definition of engineering still applies: we must exercise informed control over consequential systems and accept responsibility for their outcomes. \autoref{chapter:8.4-the-engineer} examines how engineers fulfill these responsibilities when agents perform much of the work.
+```
+
+### `book/latex/sources/part2/2.2-the-engineering-object.tex:32`
+
+```latex
+As we saw in \cref{chapter:1.6-traceability}, engineering organizations preserve knowledge and decisions to support subsequent engineering work. When agents perform that work, we must consider how they acquire this knowledge, how they use it, and how the environment ensures that consequential requirements are respected. An engineering environment includes the representations, tools, processes, permissions, evidence, and mechanisms surrounding the agents’ work. The environment can carry the requirements, specifications, architectural decisions, and evidence through which engineers exercise control over the product.
+```
+
+### `book/latex/sources/part2/2.4-the-agentic-substrate.tex:73`
+
+```latex
+Human engineers are fallible reasoners too: they misunderstand requirements, overlook interactions, make incorrect assumptions, and introduce defects. Software engineering has long responded with specifications, types, tests, reviews, and other means of checking work independently of its author. Artificial reasoners introduce a new source of implementation capacity, not a new need for engineering assurance.
+```
+
+### `book/latex/sources/part2/2.5-the-new-engineering-problem.tex:51`
+
+```latex
+The engineer must still decide which properties deserve explicit representation, which requirements require independent enforcement, and which implementation choices can remain open. These decisions depend on the system's purpose and the consequences of getting them wrong. A model that records every implementation detail may be expensive to maintain and unnecessarily restrict the agent. A check over an inadequate representation may reliably establish the wrong property. Conversely, leaving a consequential requirement implicit forces each new agent or engineering episode to reconstruct it. MAGE asks engineers to make these choices deliberately: preserve the distinctions and requirements that justify durable structure, provide evidence suited to their consequences, and leave genuinely acceptable alternatives open to the implementer.
+```

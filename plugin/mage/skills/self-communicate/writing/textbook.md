@@ -84,6 +84,11 @@ not establish redundancy. A classical foundation can support a later account of 
 a construction method, an engineering episode, a theoretical relationship, or a professional implication.
 State enough of the foundation to make that new contribution intelligible; do not require perfect recall.
 
+Retain passages that translate an established principle into practical responsibilities under new
+circumstances. This is productive reuse even when the principle is familiar. Replace a repeated
+definition with a brief callback where appropriate, while preserving the application that explains
+what the reader must now understand, decide, or do.
+
 **Protect the teaching and voice.** Preserve firsthand engineering experience, humor, worked analyses,
 necessary technical distinctions, actual accomplishments, and the book's methodological ambition.
 Give a hypothetical a specific job: an inference the reader could not otherwise make easily. Review

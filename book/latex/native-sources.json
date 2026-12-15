@@ -863,14 +863,14 @@
     {
       "source": "book/latex/sources/part2/2.1-the-printer.tex",
       "projection": "book/part2/2.1-the-printer.md",
-      "source_hash": "8baf5b2f7cf8e2346929ce7a90b0d54e0a381e20b9b448671fe767ef163f83fb",
-      "projection_hash": "4b11f3eda8bcd48a729ec76485f52b6af1f0bd33cdffe23fdee24274677c44b1"
+      "source_hash": "8127bc49797762624f5da43781061ebe596f528366c1b64a5b0177b007fcb1fd",
+      "projection_hash": "8caa58f3f88fbf554dc0852a35523efd8c81932f2b31bc75253003f5f5aead83"
     },
     {
       "source": "book/latex/sources/part2/2.2-the-engineering-object.tex",
       "projection": "book/part2/2.2-the-engineering-object.md",
-      "source_hash": "b2f4a67eeab16b68287e9a74165500e2291b8b6d7d4f5d6b284226d7ba02112a",
-      "projection_hash": "d12396f8d74f88ff3f92adc1234aad955007670a8dd7413190f3f7fb3bda40dc"
+      "source_hash": "18ab8411f41f138072a01a21c1325af01005e6d2ae56d5a758ae5f5902e22386",
+      "projection_hash": "774a0a52296fad433e7f5241636ce8bd059014280429d649a2f24da11726cc36"
     },
     {
       "source": "book/latex/sources/part2/2.3-mage-by-example.tex",
@@ -881,14 +881,14 @@
     {
       "source": "book/latex/sources/part2/2.4-the-agentic-substrate.tex",
       "projection": "book/part2/2.4-the-agentic-substrate.md",
-      "source_hash": "14841b3e2c3c88f5fc78305ab363aea3edda0c8b98ad8e230b1dad5702730c67",
-      "projection_hash": "cd4e0b89f86206ba6b9b33773d57c18f11fc2b09eefe544a2dfd660458943010"
+      "source_hash": "3d401b10de834f54a167f66b8dd1c768af2f713a58fb69a1094ffd7234b0d2bd",
+      "projection_hash": "7b30489bbc29bc8993229c6b79b97270e603e9ae38bbd8ba9b8e8e84b3950aaf"
     },
     {
       "source": "book/latex/sources/part2/2.5-the-new-engineering-problem.tex",
       "projection": "book/part2/2.5-the-new-engineering-problem.md",
-      "source_hash": "4a61da424c6c28935ae78fe1ada402733a57616b1a9d7f570e4089bf2f75f59a",
-      "projection_hash": "5140b6e9d21c5bcb0ada8270c79837137173cb0cabe50aacba13584a5f2cd640"
+      "source_hash": "1dcdded61a792326fe38b8474f8ee46615119c2c2ccd7604b01cca298a664134",
+      "projection_hash": "6f2ec84c7437a751ea96f51f3baae51ac6deea0d909cbf1a047b14f0723733c1"
     },
     {
       "source": "book/latex/sources/part3/00-part-intro.tex",
