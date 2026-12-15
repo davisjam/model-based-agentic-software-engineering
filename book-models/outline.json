@@ -455,7 +455,7 @@
             },
             {
               "slug": "explicit-models-record-accepted-intent",
-              "text": "An authoritative model states which properties a change must preserve; a descriptive model can record a current choice without making it a requirement.",
+              "text": "Description and prescription concern what a model expresses; authority establishes which modeled properties the implementation must satisfy.",
               "block_index": 19
             }
           ]
@@ -466,12 +466,12 @@
           "heading_text": "Purposeful Reduction and Engineering Freedom",
           "topic_sentence": null,
           "id_source": "explicit",
-          "block_index": 22,
+          "block_index": 26,
           "points": [
             {
               "slug": "a-model-is-a-reduction-not-an-approximation",
               "text": "A model is a purposeful reduction; its value is what it leaves out. The engineering question decides what to keep.",
-              "block_index": 24
+              "block_index": 28
             }
           ]
         },
@@ -481,12 +481,12 @@
           "heading_text": "Choosing the Level of Detail",
           "topic_sentence": "Choosing a model also means choosing its granularity: how much detail should it contain?",
           "id_source": "derived",
-          "block_index": 29,
+          "block_index": 33,
           "points": [
             {
               "slug": "a-reduction-must-preserve-the-distinctions-its-question-requires",
               "text": "Omitting a service boundary can hide a prohibited call, while including every internal dependency can obscure the boundary being examined.",
-              "block_index": 31
+              "block_index": 35
             }
           ]
         },
@@ -496,17 +496,17 @@
           "heading_text": "Obligations and Degrees of Freedom",
           "topic_sentence": "The tolerances and degrees of freedom introduced in Chapter 1 guide the choice of representation.",
           "id_source": "derived",
-          "block_index": 33,
+          "block_index": 37,
           "points": [
             {
               "slug": "reduction-preserves-degrees-of-freedom",
               "text": "Obligations rarely fix one implementation; a tolerance bounds permitted variation, a degree of freedom is a choice left open.",
-              "block_index": 34
+              "block_index": 38
             },
             {
               "slug": "freedom-defers-commitment",
               "text": "Preserving a degree of freedom defers a decision to a reasoner better positioned to make it: information may arrive later, and the implementing agent can acquire evidence before deciding.",
-              "block_index": 36
+              "block_index": 40
             }
           ]
         },
@@ -516,22 +516,22 @@
           "heading_text": "Scaffolding the Implementer",
           "topic_sentence": "An engineering model may establish the obligations without providing enough guidance for a particular implementer to satisfy them.",
           "id_source": "derived",
-          "block_index": 38,
+          "block_index": 42,
           "points": [
             {
               "slug": "capability-moves-the-specification-boundary-not-the-obligation",
               "text": "The engineering problem sets the obligations regardless of the implementer; a more capable human or agent may need less scaffolding but still needs the relevant information in the model or from other evidence.",
-              "block_index": 39
+              "block_index": 43
             },
             {
               "slug": "tacit-obligation-vs-genuinely-free",
               "text": "A tacit obligation can look free; the \"not that\" test reveals a boundary that was never written down.",
-              "block_index": 43
+              "block_index": 47
             },
             {
               "slug": "there-is-no-model-of-the-system",
               "text": "A model earns its place by the question it settles, not by how much of the system it represents.",
-              "block_index": 45
+              "block_index": 49
             }
           ]
         },
@@ -541,7 +541,7 @@
           "heading_text": "Models Are Not a Silver Bullet",
           "topic_sentence": "Modeling is not a silver bullet, to borrow Brooks’s phrase [cite: brooks1987].",
           "id_source": "derived",
-          "block_index": 52,
+          "block_index": 56,
           "points": []
         }
       ],
@@ -1414,7 +1414,7 @@
           "section_id": "independent-engineering-obligations",
           "level": 3,
           "heading_text": "Independent Engineering Obligations",
-          "topic_sentence": "Chapter 3 distinguished descriptive models from models that are authoritative for a property.",
+          "topic_sentence": "Chapter 3 distinguished what a model expresses from the authority it carries.",
           "id_source": "explicit",
           "block_index": 33,
           "points": []

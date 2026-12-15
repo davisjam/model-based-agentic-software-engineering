@@ -59,6 +59,10 @@ Alignment changes what the engineering environment will permit or accept.
 
 A model may expose an obligation without enforcing it. A gate may enforce a rule without supplying a useful model.
 
+## Model intent, authority, and conformance
+
+Keep these distinctions separate. A **descriptive model** records what exists or has been observed; a **prescriptive model** expresses what is desired. Engineers separately decide which models are **authoritative** for a property: which establish obligations the implementation must satisfy. Authority does not imply that the implementation already conforms. Ratcheteering deliberately uses this possibility. Direct authorship and derivation are separate choices again; neither establishes authority by itself. Do not present descriptive, authoritative, and derived as competing kinds of model.
+
 ## Degrees of freedom
 
 An unconstrained choice may be:
