@@ -821,14 +821,14 @@
     {
       "source": "book/latex/sources/part1/1.2-requirements.tex",
       "projection": "book/part1/1.2-requirements.md",
-      "source_hash": "2e2da13411a9a413e31ab6c76000e6e3f029189e6fb6613861ea54c0981f3277",
-      "projection_hash": "f9a22c04f20afc1bfcff93fedb89dee11757ccf52f0dc3f12bbc420d72a53850"
+      "source_hash": "3b9c683f45290ba8666c5a8bb6e37b6025807db279d193ffafc763295f4da07e",
+      "projection_hash": "1070ca792ad15bc461f40a340a05750c4a8be3c3be0413281c8b3fb0589b5a3e"
     },
     {
       "source": "book/latex/sources/part1/1.3-specification.tex",
       "projection": "book/part1/1.3-specification.md",
-      "source_hash": "3837b24e0b6dc4f77aaf4e6a39ce342a7a32663ff0397f5e0021a55f69974b8e",
-      "projection_hash": "6c7314d4b20c6d4d3ee81b88b5d82c34d71d0a3dace0d6b530db5951e164f802"
+      "source_hash": "d2e22a4a64953e066a1b900764eeb504344deed9b24afe45581f0377bd4433a8",
+      "projection_hash": "9750309760aa5e5dd821e89e4739c4eeb361ada60152aea4751b2ba4dcdcac70"
     },
     {
       "source": "book/latex/sources/part1/1.4-architecture-design-and-realization.tex",
@@ -863,8 +863,8 @@
     {
       "source": "book/latex/sources/part2/2.1-the-printer.tex",
       "projection": "book/part2/2.1-the-printer.md",
-      "source_hash": "f75bb6a1000d0cd4af3bfe7da3b1abe92c7b79b759d1b1ed35ee66acb1edbea9",
-      "projection_hash": "bf3d7200c60ed0eb5e5e8c37e1fe7aca798f6d6e2457b6c394b4e6add485cda1"
+      "source_hash": "8baf5b2f7cf8e2346929ce7a90b0d54e0a381e20b9b448671fe767ef163f83fb",
+      "projection_hash": "4b11f3eda8bcd48a729ec76485f52b6af1f0bd33cdffe23fdee24274677c44b1"
     },
     {
       "source": "book/latex/sources/part2/2.2-the-engineering-object.tex",
@@ -905,14 +905,14 @@
     {
       "source": "book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex",
       "projection": "book/part3/3.2-constructing-and-using-engineering-models.md",
-      "source_hash": "844131e4cfa7f12ce1c09198bf9a7a58478dbf6ec5f165927a8122356af626d4",
-      "projection_hash": "2f3a5f6b23c82ed67bd097cbfc221d7d88ab5d780d10085e70453f5526f54cc3"
+      "source_hash": "0ee43bba6a079729166133d852ef5cca042117f41931e578ff2ed85bcca23691",
+      "projection_hash": "5d94efb7d8583b5575906798f92454b527d8419d0fbb8e6195cac8258aec6822"
     },
     {
       "source": "book/latex/sources/part3/3.3-structural.tex",
       "projection": "book/part3/3.3-structural.md",
-      "source_hash": "055799bc8f73364f748b8e05c712a4149c393c1bd818b2d13c8e76eaa5937d7a",
-      "projection_hash": "d2a925b9e66f04944e44ba21de1a0c324ef32e3aea89ec8491a608174cc0a915"
+      "source_hash": "fc1c82fcc506435f9d6b8a7cecc7f47ecc461fc240015de321bd99a2e7a9bfbf",
+      "projection_hash": "ed765faaf22d3f1aafb7fe6ccec397e07da2679d2f627ac813575ed77948554c"
     },
     {
       "source": "book/latex/sources/part3/3.4-behavioral.tex",
@@ -923,8 +923,8 @@
     {
       "source": "book/latex/sources/part3/3.5-decision.tex",
       "projection": "book/part3/3.5-decision.md",
-      "source_hash": "e508c2651506df74c975b0a5a84f0350c62819b463722875e520aac86d8100ac",
-      "projection_hash": "c513db2fda0d40c8ff8572cc6a057e5668f7325140d8ae63a13c9ffebd1513f0"
+      "source_hash": "3f7478f55e2c0da896cb10affb47d01a5d37ea8911b305fbcbb9008c94f0911c",
+      "projection_hash": "305579103a5fdc60ad433913e10269f6c095d5f735b84ca46d342ee66ce3873d"
     },
     {
       "source": "book/latex/sources/part3/3.6-system-knowledge.tex",
@@ -953,14 +953,14 @@
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
       "projection": "book/part4/4.2-governance-mechanisms.md",
-      "source_hash": "6b7ca7f938e746e71fcd91321022960a9b6becd895f32e30765e84c2c77dc52c",
-      "projection_hash": "c2c4a60b8f364d04f784d74c211a82f903e70775ac21ae19688dc4c324a89ea2"
+      "source_hash": "353171a56fac2c2bc8992d7c84d93410c0e5966a4130c707fb1d928bbe95ef74",
+      "projection_hash": "ad1c7f355e874f487a37040e6e96c1dbd8c131e92b703c952c57061d01b6235e"
     },
     {
       "source": "book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex",
       "projection": "book/part4/4.3-where-obligations-can-be-enforced.md",
-      "source_hash": "8b7364164414db99d3c183c8241a65a54e6c978f6a673af20af2749d3b2f4563",
-      "projection_hash": "0ab5f770f89b0c7914dae4c2ccdb8b3b1878cd4da737384796c25197f40f3c60"
+      "source_hash": "cd1fd70d30e199019b373373d3996e64978d9106f5a04b87ea3429549b911a61",
+      "projection_hash": "5159397a59d968c89b19595641f5f3e99637b2efef2c2c7706f63e2f5957735b"
     },
     {
       "source": "book/latex/sources/part4/4.4-governance-conversion.tex",
@@ -1067,8 +1067,8 @@
     {
       "source": "book/latex/sources/part7/7.2-what-the-theory-predicts.tex",
       "projection": "book/part7/7.2-what-the-theory-predicts.md",
-      "source_hash": "56b3bc2322d6970001adf6c374665f872028e62d2d0ed52749bc458960465745",
-      "projection_hash": "50e64c88441807950bcf6f950166024493e9c766ee7e761a96c47096483af372"
+      "source_hash": "e02ff0813bb083ae22c2d8e66d0e011184909e0ccc2cc72fb13ce6a550424c22",
+      "projection_hash": "35bedbaf4ee69a4bf0d75b1fda32b45407de3db4ec590d1f8c9f0266ed25b038"
     },
     {
       "source": "book/latex/sources/part7/7.3-scope-conditions.tex",
@@ -1103,14 +1103,14 @@
     {
       "source": "book/latex/sources/part8/8.2-software-rejoins-engineering.tex",
       "projection": "book/part8/8.2-software-rejoins-engineering.md",
-      "source_hash": "c80a0de843cff868b3eda0b27f44331c937b0471ad7ad858f603fb81190d005a",
-      "projection_hash": "89535fdb089d294fa6d32c88596ea06d1a9dc162b6c62ba0463a37123c64cbce"
+      "source_hash": "e777c6909252860898e2ba818917e1183c4d650886d219b8a7eb8e91ef32a8d0",
+      "projection_hash": "cc4cfe6165405cb619f55145d78c747a8db445bbe4d98e1965ca0b9b9728c792"
     },
     {
       "source": "book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex",
       "projection": "book/part8/8.3-agentic-engineering-beyond-software.md",
-      "source_hash": "2124501552b2aadedb48e0f3f443f019778248d1a64a5e1a743c7a544c517784",
-      "projection_hash": "dfbadc8e600b1b7d0070c8f702e43376cd89870d7c47037144b8fdc693acea28"
+      "source_hash": "b1979971fbaf69cd092c4b2f59b8b6ecffa91643f356b1b6292c5f9462cee115",
+      "projection_hash": "173ccf4a0671a1d85b97ebfb25e809a1c644d91198fe857b55335a4b677e4059"
     },
     {
       "source": "book/latex/sources/part8/8.4-the-engineer.tex",
@@ -1170,8 +1170,8 @@
       "source": "book/latex/sources/part1/1.7-software-as-an-engineering-medium.tex",
       "projection": "book/part1/1.7-software-as-an-engineering-medium.md",
       "publication_status": "published",
-      "source_hash": "38609300b5c6563628bfeabd6c710be313ab7745f941ecf031ac77a813ae527b",
-      "projection_hash": "6774e3b6e23b0ea78138088dbb58344f13eee36e09ec2a49033a696f6cb9da00"
+      "source_hash": "764dac684315743df89c334b701f51c1456c66afbba38cea4f782ec3490714fb",
+      "projection_hash": "b6fbf7969b6be8028e8eb6116fbe6d1702e6535908a209a47ecb226edde00d15"
     }
   ],
   "engine_hash": "036a9418568f9c37a9475b0310ece1411f23ed2f65432be0c910ff3dd627b091",

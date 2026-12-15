@@ -103,7 +103,7 @@ We can use the same model to answer different questions. The same state machine 
 
 \begin{bookbox}{inset}{Debugging Models Before Code}
 \label{inset-debugging-models-before-code}
-One engineering question may require several models. Recall the sleep monitor from \magevalue{chapter:engineering}, where we considered what to report when observations are missing. Now suppose we are designing its measurement machinery. Two sensors collect measurements, which the device stores and transmits over a radio. Can this design lose measurements? \autoref{sensor-buffer-radio} answers this question by combining three models:
+One engineering question may require several models. Recall the sleep monitor from \magevalue{chapter:engineering}, where we considered what to report when observations are missing. Now suppose we require the device to retain every measurement it acquires under specified operating conditions. Two sensors collect measurements, which the device stores and transmits over a radio. Can our proposed design satisfy this requirement? \autoref{sensor-buffer-radio} answers this question by combining three models:
 
 \begin{itemize}
 \tightlist
@@ -181,17 +181,17 @@ SysML v2 with KerML 1.0 & Types, relationships, expressions, and constraints sup
 
 \begin{bookbox}{inset}{What Does a State-Machine Arrow Mean?}
 \label{inset-state-machine-arrow}
-Find the panel labeled “Finite-state” in \autoref{modeling-repertoire}. It shows four job states: IDLE, RUNNING, DONE, and FAILED. Suppose a job starts in IDLE, each arrow denotes a permitted transition, and DONE and FAILED are terminal. We can now ask whether a job can reach DONE without first entering RUNNING.
+Find the panel labeled “Finite-state” in \autoref{modeling-repertoire}. It shows four job states: Pending, Running, Succeeded, and Failed. Suppose a job starts in Pending, each arrow denotes a permitted transition, and Succeeded and Failed are terminal. We can now ask whether a job can reach Succeeded without first entering Running.
 
-Let \(\operatorname{Paths}(M)\) be the paths in model \(M\) that start at IDLE and follow its arrows, and let \(p_i\) denote the state at position \(i\) on a path \(p\), counting from zero. For every position on every path, the requirement is:
+Let \(\operatorname{Paths}(M)\) be the paths in model \(M\) that start at Pending and follow its arrows, and let \(p_i\) denote the state at position \(i\) on a path \(p\), counting from zero. For every position on every path, the requirement is:
 \[
 \forall p \in \operatorname{Paths}(M),\quad
-p_i = \mathrm{DONE} \;\Longrightarrow\;
-\exists j < i:\ p_j = \mathrm{RUNNING}.
+p_i = \mathrm{Succeeded} \;\Longrightarrow\;
+\exists j < i:\ p_j = \mathrm{Running}.
 \]
-A search can check the property by tracking whether RUNNING has been visited. In the diagram, the only arrow into DONE comes from RUNNING. A job can still end in FAILED.
+A search can check the property by tracking whether Running has been visited. In the diagram, the only arrow into Succeeded comes from Running. A job can still end in Failed.
 
-Now compose the job model with a worker that reports completion. Under synchronous semantics, the worker reports completion and the job enters DONE in one joint transition. Under asynchronous semantics, the worker sends a message and the job processes it later. Ownership might change in between. The job's arrows suffice to check the local path property. To check whether a former owner's completion can be accepted, we must also specify how the two machines communicate.
+Now compose the job model with a worker that reports completion. Under synchronous semantics, the worker reports completion and the job enters Succeeded in one joint transition. Under asynchronous semantics, the worker sends a message and the job processes it later. Ownership might change in between. The job's arrows suffice to check the local path property. To check whether a former owner's completion can be accepted, we must also specify how the two machines communicate.
 \end{bookbox}
 
 \subsection{Representing and Interacting with Models}\label{heading:representing-and-interacting-with-models}

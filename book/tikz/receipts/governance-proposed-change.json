@@ -11,14 +11,14 @@
     "candidate": "proposed reporting change",
     "constraint": "module boundary exposes billing API client and excludes private database connector in checked imports",
     "sensor": "instrumented tests record caller, attempted destination, and outcome, including direct database attempts through generic networking",
-    "model": "reporting uses billing API; direct billing database access forbidden",
+    "model": "all Reporting access to billing data traverses BillingAPI",
     "gate": "checks build results and recorded interactions against architectural rule, returns change for repair on required failure or missing evidence",
     "outcomes": [
       "accepted change",
       "returned for repair"
     ]
   },
-  "topology": "A proposed reporting change supplies a constraint check and instrumented tests, and is evaluated at a gate. The module boundary exposes the billing API and hides the private database connector; generic networking remains possible. Instrumented tests record caller, destination, and outcome. The gate evaluates build results and recorded interactions against an architectural model requiring the billing API and no direct billing database access. Passing required checks admits the change; a required failure or missing evidence returns it for repair.",
+  "topology": "A proposed reporting change supplies a constraint check and instrumented tests, and is evaluated at a gate. The module boundary exposes the billing API and hides the private database connector; generic networking remains possible. Instrumented tests record caller, destination, and outcome. The gate evaluates build results and recorded interactions against an architectural model requiring all Reporting access to billing data to traverse BillingAPI. Passing required checks admits the change; a required failure or missing evidence returns it for repair.",
   "forbidden_inferences": [
     "Constraint, sensor, and gate are not exclusive products or mandatory sequential stages.",
     "The sensor does not prevent the database connection.",
@@ -137,11 +137,11 @@
   "accepted_date": "2026-11-08",
   "source": "book/assets/governance-proposed-change.svg",
   "chapter": "3.3-constraints-sensors-validators-gates",
-  "claim": "A proposed reporting change supplies a constraint check and instrumented tests, and is evaluated at a gate. The module boundary exposes the billing API and hides the private database connector; generic networking remains possible. Instrumented tests record caller, destination, and outcome. The gate evaluates build results and recorded interactions against an architectural model requiring the billing API and no direct billing database access. Passing required checks admits the change; a required failure or missing evidence returns it for repair.",
+  "claim": "A proposed reporting change supplies a constraint check and instrumented tests, and is evaluated at a gate. The module boundary exposes the billing API and hides the private database connector; generic networking remains possible. Instrumented tests record caller, destination, and outcome. The gate evaluates build results and recorded interactions against an architectural model requiring all Reporting access to billing data to traverse BillingAPI. Passing required checks admits the change; a required failure or missing evidence returns it for repair.",
   "source_sha256": "c09b08cd00f20e94851de68ac00a4a7ae59b48dcc66aaff319c15f3df669ed00",
   "candidate_sha256": "06171b29e73085e587481e13eabb3ef3f0350495d138a5a296ca1c22a56686a5",
   "integration_review_date": "2026-11-08",
-  "alt": "A proposed reporting change supplies a constraint check and instrumented tests, and is evaluated at a gate. The module boundary exposes the billing API and hides the private database connector; generic networking remains possible. Instrumented tests record caller, destination, and outcome. The gate evaluates build results and recorded interactions against an architectural model requiring the billing API and no direct billing database access. Passing required checks admits the change; a required failure or missing evidence returns it for repair.",
+  "alt": "A proposed reporting change supplies a constraint check and instrumented tests, and is evaluated at a gate. The module boundary exposes the billing API and hides the private database connector; generic networking remains possible. Instrumented tests record caller, destination, and outcome. The gate evaluates build results and recorded interactions against an architectural model requiring all Reporting access to billing data to traverse BillingAPI. Passing required checks admits the change; a required failure or missing evidence returns it for repair.",
   "bw_encoding": "Pale 6-percent-gray panels identify the three governance functions; other nodes remain white. Solid arrows carry the candidate and outcomes; dashed arrows carry decision inputs. Labels repeat every distinction without relying on color.",
   "required_terms": [
     "Proposed reporting change",
@@ -156,8 +156,8 @@
     "Instrumented tests record",
     "caller, destination, and outcome.",
     "Architectural model",
-    "Reporting uses billing API.",
-    "No direct billing DB access.",
+    "All Reporting access to billing",
+    "data traverses BillingAPI.",
     "Gate",
     "May this proceed?",
     "Evaluate build results and recorded",
@@ -285,12 +285,12 @@
         "italic": false
       },
       {
-        "text": "Reporting uses billing API.",
+        "text": "All Reporting access to billing",
         "bold": false,
         "italic": false
       },
       {
-        "text": "No direct billing DB access.",
+        "text": "data traverses BillingAPI.",
         "bold": false,
         "italic": false
       },

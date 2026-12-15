@@ -215,3 +215,13 @@ Read the passage with its neighbors. Can the reader follow the reasoning, see wh
 does, and judge when the choice is worth its cost? Compare what each retained, added, or removed
 sentence contributes. Then run [`audit.md`](audit.md); its length and repetition heuristics are
 prompts for judgment, not instructions to compress a developed explanation into a reference entry.
+
+### Historical traditions and engineering mechanisms
+
+Distinguish engineering mechanisms when their differences affect engineering decisions. Distinguish methodological traditions when their differences affect the argument. Otherwise, group related traditions and acknowledge their intellectual contributions through citations. Demonstrate command of the historical literature without requiring the reader to acquire that command as a prerequisite for understanding the methodology.
+
+### Maintaining recurring examples
+
+Introduce an illustrative system once. Later appearances should recall it, extend it, or examine a new property. Develop the example through engineering decisions: establish a requirement, introduce a representation, discover a failure, obtain evidence, or construct a control. Keep established requirements stable; when a mechanism protects only part of a requirement, distinguish that scope from the full requirement.
+
+Distinguish simplified illustrations from production evidence, using the former to prepare readers for the latter. Preserve brief comparisons, anecdotes, and counterexamples: mentioning an object does not impose the same cognitive cost as introducing a worked system. Stop reusing an example when the application becomes contrived. Short reminders at substantial chapter boundaries help readers who may encounter the book over several weeks.

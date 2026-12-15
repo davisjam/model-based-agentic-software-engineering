@@ -45512,3 +45512,192 @@ Some engineering requirements are known before implementation begins. We can rep
 
 Establishing these mechanisms in advance can be worthwhile when a violation would be costly or when the requirement will need to be evaluated repeatedly. \magevalue{chapter:one-problem-many-models} examines how engineers choose which protections to establish before undertaking a transformation.
 ```
+
+## A2 — acceptance refinements (15 December 2026)
+
+### A2.1
+
+Source: `book/latex/sources/part1/1.7-software-as-an-engineering-medium.tex`, revision `463835660d796d247601446a28c944285760f7fe`, line 27. Replaced 15 December 2026 with the approved A2 acceptance copy; preserve historical substance while consolidating exposition.
+
+```latex
+The cost of revision depends on the relationships affected: changing a few lines may require migrating existing data or coordinating with other systems and their users.
+```
+
+### A2.4a
+
+Source: `book/latex/sources/part1/1.7-software-as-an-engineering-medium.tex`, revision `463835660d796d247601446a28c944285760f7fe`, line 31. Replaced 15 December 2026 with the approved A2 acceptance copy; preserve historical substance while consolidating exposition.
+
+```latex
+Software's additional representations must earn their place alongside this readily available, executable one. An architectural view may expose dependencies obscured by implementation detail; a behavioral specification may permit analysis of executions that tests would not exercise. Formal specifications support precise reasoning about behavior; computer-aided software engineering (CASE) tools support development activities; model-driven engineering emphasizes models and transformations between representations~\citep{sommerville2016,orlikowski1993case,schmidt2006model}. Constructing a useful model is only part of the investment: engineers must also maintain its intended relationship to the evolving implementation~\citep{schmidt2006model,kelly2008domain,kautz2018mbse}.
+```
+
+### A2.2
+
+Source: `book/latex/sources/part2/2.1-the-printer.tex`, revision `463835660d796d247601446a28c944285760f7fe`, line 15. Replaced 15 December 2026 with the approved A2 acceptance copy; preserve historical substance while consolidating exposition.
+
+```latex
+The time required to do engineering work affects which work a team considers worth undertaking. A design that takes months to implement may never be tried; a repair that takes weeks may be deferred. Faster implementation changes these decisions. It can accelerate the discovery of requirements, the comparison of designs, the investigation of failures, and the delivery of improvements. Its significance extends throughout engineering, even when writing code occupies only a small part of the workweek.
+```
+
+### A2.3
+
+Source: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`, revision `463835660d796d247601446a28c944285760f7fe`, line 15. Replaced 15 December 2026 with the approved A2 acceptance copy; preserve historical substance while consolidating exposition.
+
+```latex
+\cref{chapter:1.7-software-as-an-engineering-medium} examined the properties of software that helped shape this balance. We can now reconsider the economic objections to additional modeling, the machinery available to support it, and the ways engineers can combine models with incremental development.
+
+\section{Engineering Through Representations}\label{heading:engineering-through-representations}
+
+% <!-- index-def: universal-language -->
+
+Which engineering representations are worth constructing, and when? As \autoref{engineering-evaluation-properties} illustrated, the value of analysis and experimentation depends on the property under investigation and the costs of realization and revision. Software's inexpensive execution and revision often create a different balance from physical fabrication.
+
+
+
+% <!-- point: software-makes-the-same-move-through-its-own-traditions | Requirements engineering, architecture, type systems and intermediate representations, formal methods, and model-driven approaches are software's own manifestations of one engineering move: represent the property at a level where it can be reasoned about. -->
+
+Software engineers have developed representations suited to their medium: requirements, architectural descriptions, types, intermediate representations, and formal specifications. Model-driven and model-based approaches make selected representations primary engineering artifacts. These traditions differ substantially, but each makes particular engineering questions easier to answer.
+
+Salado treats engineering as disciplined decision-making under uncertainty and competing objectives~\citep{salado2026}. A model earns its place when it helps an engineer make such a decision.
+
+
+```
+
+### A2.4b
+
+Source: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`, revision `463835660d796d247601446a28c944285760f7fe`, line 20. Replaced 15 December 2026 with the approved A2 acceptance copy; preserve historical substance while consolidating exposition.
+
+```latex
+Software engineers have heard proposals for more extensive modeling before. Formal specification provides precise statements for reasoning about behavior; computer-aided software engineering (CASE) supplies tools for development activities; model-driven engineering gives models and their transformations a central role in producing software. These traditions have different aims and varied histories of use. An engineer who has worked with them may reasonably ask why their economics should be different now.
+```
+
+### A2.6
+
+Source: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`, revision `463835660d796d247601446a28c944285760f7fe`, line 60. Replaced 15 December 2026 with the approved A2 acceptance copy; preserve historical substance while consolidating exposition.
+
+```latex
+when should they construct the models themselves?
+```
+
+### A2.5
+
+Source: `book/latex/sources/part8/8.2-software-rejoins-engineering.tex`, revision `463835660`, paragraph beginning “Studies of CASE”. Replaced 15 December 2026 with a concrete, source-checked adoption finding supporting the economic argument.
+
+```latex
+Studies of CASE and model-driven engineering also show why adoption cannot be explained by tool capability alone. Organizational practices, the work being undertaken, and the way tools are introduced affect their usefulness~\citep{orlikowski1993case,whittle2014practice}. Lower implementation costs give us reason to reconsider earlier choices; they do not erase this experience.
+```
+
+## Examples acceptance corrections — 15 December 2026
+
+Source revision: `463835660`. Replaced passages below preserve mandatory BillingAPI traversal and avoid reintroducing the architecture. Illustrative lifecycle labels are harmonized separately; production states are unchanged.
+
+Source: `book/latex/sources/part4/4.2-governance-mechanisms.tex`.
+
+```latex
+Return to the billing architecture: \texttt{Reporting} may obtain data through \texttt{BillingAPI}, but must not connect directly to \texttt{BillingDB}.
+Keeping that boundary lets the billing service control access to its data and change its schema without exposing it to every client.
+The architectural model states the permitted relationship.
+How can the engineered environment preserve it while agents change the reporting code?
+```
+
+Source: `book/latex/sources/part4/4.2-governance-mechanisms.tex`.
+
+```latex
+The agent remains free to assemble the report but cannot use the private connector. Generic networking remains a possible route around this restriction.
+```
+
+Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`.
+
+```latex
+Reporting must obtain billing data through BillingAPI rather than access BillingDB directly.
+```
+
+## Examples acceptance: additional replaced prose (15 December 2026)
+
+Source approval: `/Users/davisjam/.codex/attachments/7c12476f-b145-4fa8-bd8a-1ce689c2b17c/Pasted text.txt`.
+
+Original complete paragraphs and table material for root to fold into the cutting-room floor. No figures, production states, or protected independent examples are removed.
+
+## E01 — `book/latex/sources/part3/3.3-structural.tex:17`
+
+```latex
+Let us extend the payment-service example with a reporting feature. Reporting obtains billing records through BillingAPI, which uses BillingCache to read from BillingDB. We want every dependency path from Reporting to BillingDB to pass through BillingAPI. The API provides a common place to apply access-control and consistency rules; a bypass could circumvent those rules.
+```
+
+## E13 — `book/latex/sources/part3/3.3-structural.tex:49`
+
+```latex
+DocAble is a service that repairs accessibility problems in documents, such as missing alternative text, unmarked table headers, or incorrect reading order. The same operation may need a different implementation for a Word document and a PDF. Its structural models let engineers separate two questions: where format-specific changes belong, and how the repair computations depend on one another.
+```
+
+## E05 — `book/latex/sources/part1/1.2-requirements.tex:29`
+
+```latex
+Engineering decisions also establish requirements. Consider a service that processes documents while preserving their content. Deciding that only designated components may alter a document establishes requirements on other components' access to it. Allocating the service's memory budget among workers establishes requirements on those workers. Such \emph{derived requirements} help satisfy the requirements that justify them. Engineers can also require preservation checks before accepting a change to the processing code. That is a requirement on the engineering process, whose machinery therefore has requirements of its own.
+```
+
+## E08 — `book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex:106`
+
+```latex
+One engineering question may require several models. Recall the sleep monitor from \magevalue{chapter:engineering}, where we considered what to report when observations are missing. Now suppose we are designing its measurement machinery. Two sensors collect measurements, which the device stores and transmits over a radio. Can this design lose measurements? \autoref{sensor-buffer-radio} answers this question by combining three models:
+```
+
+## E09 — `book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex:54`
+
+```latex
+Consider the sleep-monitoring device we have been engineering. Its measurement quality, battery life, storage capacity, and communication behavior depend on decisions spanning several engineering disciplines. Changing the sampling frequency may improve one property while degrading another. We can use agents to investigate these relationships through connected engineering models, explore alternative designs, and realize portions of those designs. The engineer must still establish that the models adequately represent the physical system and obtain evidence about the properties of the realized device. Software evidence motivates investigation of these arrangements; it does not establish their effectiveness. Conventional engineering shows the transfer most clearly when the outcome is an artifact. The harder test is whether the same control structure survives when the outcome is a decision or action instead.
+```
+
+## E10 — `book/latex/sources/part1/1.3-specification.tex:26`
+
+```latex
+A specification should resolve the distinctions needed to satisfy requirements while preserving useful choices~\citep{alspaugh1992a7e}. Suppose a list of up to 1,000 names must be returned in alphabetical order within 200 milliseconds. \autoref{realization-space} represents possible implementations and two selected requirements. Only implementations within the overlap satisfy both of these requirements. Other requirements, such as preserving every input element, would further restrict the acceptable region. The 200-millisecond tolerance bounds response time; the choice among sorting algorithms that meet all applicable requirements is a degree of freedom.
+```
+
+## E11 — `book/latex/sources/part3/3.5-decision.tex:19`
+
+```latex
+\textbf{Question.} Should the service admit the request, and if so, should it charge five credits? To answer, we need to know which entitlement applies. For a prepaid customer we also need the balance. For an unlimited subscriber we need to know whether the work is covered. \autoref{simple-admission-policy} assumes the request falls under exactly one entitlement.
+```
+
+## E11 — `book/latex/sources/part3/3.5-decision.tex:26`
+
+```latex
+\caption[Decision modeling---admission by entitlement]{\emph{Decision modeling---admission by entitlement.} Each request falls under one entitlement. Unlimited entitlement admits covered work without drawing down finite credit; a finite balance must cover the requested work.}\label{simple-admission-policy}\tabularnewline
+```
+
+## E11 — `book/latex/sources/part3/3.5-decision.tex:39`
+
+```latex
+Unlimited & Any amount covered by the subscription & Admit without drawing down finite credit \\
+```
+
+## E11 — `book/latex/sources/part3/3.5-decision.tex:40`
+
+```latex
+Finite balance & Enough credit for the request & Admit and charge the required credit \\
+```
+
+## E11 — `book/latex/sources/part3/3.5-decision.tex:41`
+
+```latex
+Finite balance & Insufficient credit for the request & Reject for insufficient credit \\
+```
+
+## E11 — `book/latex/sources/part3/3.5-decision.tex:45`
+
+```latex
+\textbf{Semantics.} Each row specifies conditions and the corresponding admission and charging decision. Read across the row whose conditions hold. A prepaid customer with five credits can proceed and spends the five; with four credits, the same request is rejected. For an unlimited subscription covering the work, the service admits the request without drawing on a balance.
+```
+
+## E14 — `book/latex/sources/part3/3.5-decision.tex:98`
+
+```latex
+The remaining two DocAble examples concern permission. The system accepts documents for accessibility remediation, sends work among internal services, and returns corrected artifacts. Two decisions arise at different boundaries: which service may call another, and whether a user\textquotesingle s entitlement permits a requested upload. Both can be modeled as permission, but they need different representations.
+```
+
+## E12 — `book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex:139`
+
+```latex
+Why might we deliberately put the same check in two places? Recall the service that admits work according to a customer's entitlement. For a prepaid customer requesting work costing five credits, the browser can immediately warn that a displayed balance of four is insufficient. But the customer can change the browser's code or send a request directly to the service, and the displayed balance may be stale. The service must therefore evaluate the applicable entitlement and current balance before admitting the request. Covered work under an unlimited subscription does not require a finite balance. The browser check provides convenient feedback; the service check protects the requirement. Removing the first makes the interface less helpful. Removing the second lets requests bypass the restriction. We can use the same distinction when governing an agent's work: make checks available while the agent is working, and require them at the boundary where its work is accepted. Early feedback helps the producer correct mistakes; acceptance must still depend on the required evidence.
+```

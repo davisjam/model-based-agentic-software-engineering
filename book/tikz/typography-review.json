@@ -11847,7 +11847,7 @@
           "italic": true
         },
         {
-          "text": "One requirement: no direct database access",
+          "text": "Billing access must traverse BillingAPI",
           "bold": false,
           "italic": false
         },
@@ -11954,7 +11954,7 @@
           "source_style": "Native proof reviewed 2026-12-06"
         },
         {
-          "candidate_text": "One requirement: no direct database access",
+          "candidate_text": "Billing access must traverse BillingAPI",
           "candidate_style": "regular",
           "semantic_role": "Heading or explanatory label in revised engineering-foundations diagram",
           "source_style": "Native proof reviewed 2026-12-06"
@@ -12548,12 +12548,12 @@
           "italic": false
         },
         {
-          "text": "Reporting uses billing API.",
+          "text": "All Reporting access to billing",
           "bold": false,
           "italic": false
         },
         {
-          "text": "No direct billing DB access.",
+          "text": "data traverses BillingAPI.",
           "bold": false,
           "italic": false
         },

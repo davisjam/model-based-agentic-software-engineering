@@ -66,7 +66,7 @@
 <nav class="crumb" aria-label="Breadcrumb"><a href="../index.html">← Catalogue landing</a> · <a href="../book/index.html">The book</a></nav>
 <h1>The book models — a reading view</h1>
 <p class="subtitle">The book's outline and learning-outcome models, rendered as an alternative way to read the spine. Every heading, topic sentence, and outcome below is projected straight from <code>book-models/outline.json</code> and <code>outcomes.json</code> — regenerated on every commit, so it never goes stale.</p>
-<p class="counts"><b>44</b> chapters · <b>220</b> sections · <b>51</b> learning outcomes (? declared · ? derived · ? gap-recommended)</p>
+<p class="counts"><b>44</b> chapters · <b>219</b> sections · <b>51</b> learning outcomes (? declared · ? derived · ? gap-recommended)</p>
 <section class="book-outcomes">
 <h2>The program — what you'll be able to do after the whole book</h2>
 <div class="outcomes"><div class="oc-h">After the program — the reader can</div><ul class="oc-list"><li class="oc"><span class="bloom bloom-understand">understand</span><span class="oc-text">After the book, the reader can situate any governance move on the two thesis axes — constraint-vs-sensor and soft-vs-hard — and reach for the one the failure calls for. <span class="prov">declared</span></span></li><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After the book, the reader can design a governed engineering environment in which a fleet of coding agents produces correct work at bounded risk — choosing the right mechanism, the right model, and the right transformation for each failure class. <span class="prov">declared</span></span></li><li class="oc"><span class="bloom bloom-create">create</span><span class="oc-text">After the book, the reader can model a system as structured, drift-checked views an agent reasons through, rather than leaving the structure in a human&#x27;s head. <span class="prov">declared</span></span></li></ul></div>
@@ -281,7 +281,7 @@
 </div>
 <div class="section s3" id="sec-3-3-structural--constructing-a-structural-model">
 <div class="sec-h"><a href="../book/3.3-structural.html">Constructing a Structural Model</a></div>
-<p class="topic">Let us extend the payment-service example with a reporting feature.</p>
+<p class="topic">Let us examine the architecture of our payment service in more detail.</p>
 </div>
 <div class="section s3" id="sec-3-3-structural--structural-properties-and-analyses">
 <div class="sec-h"><a href="../book/3.3-structural.html">Properties and Analyses</a></div>
@@ -289,7 +289,7 @@
 </div>
 <div class="section s2" id="sec-3-3-structural--docable-architecture-and-computation-dependencies">
 <div class="sec-h"><a href="../book/3.3-structural.html">DocAble: Architecture and Computation Dependencies</a></div>
-<p class="topic">DocAble is a service that repairs accessibility problems in documents, such as missing alternative text, unmarked table headers, or incorrect reading order.</p>
+<p class="topic">DocAble must perform similar accessibility repairs across substantially different document formats.</p>
 </div>
 <div class="section s3" id="sec-3-3-structural--where-may-a-document-change">
 <div class="sec-h"><a href="../book/3.3-structural.html">Where may a document change?</a></div>
@@ -432,7 +432,7 @@
 <h3 id="ch-4-2-governance-mechanisms"><span class="tier-kick">Lesson</span><a href="../book/4.2-governance-mechanisms.html" class="ch-link">4.2-governance-mechanisms</a> <span class="ch-slug">4.2-governance-mechanisms</span></h3>
 <div class="section s2" id="sec-4-2-governance-mechanisms--constraints-sensors-and-gates">
 <div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Constraints, Sensors, and Gates</a></div>
-<p class="topic">Return to the billing architecture: `Reporting` may obtain data through `BillingAPI`, but must not connect directly to `BillingDB`.</p>
+<p class="topic">How can we preserve the `BillingAPI` boundary while agents change the reporting code?</p>
 </div>
 <div class="section s2" id="sec-4-2-governance-mechanisms--constructing-and-evaluating-governance-mechanisms">
 <div class="sec-h"><a href="../book/4.2-governance-mechanisms.html">Constructing and Validating Mechanisms</a></div>
@@ -1010,10 +1010,6 @@
 </div>
 <div class="chapter">
 <h3 id="ch-8-2-software-rejoins-engineering"><span class="tier-kick">Lesson</span><a href="../book/8.2-software-rejoins-engineering.html" class="ch-link">8.2-software-rejoins-engineering</a> <span class="ch-slug">8.2-software-rejoins-engineering</span></h3>
-<div class="section s2" id="sec-8-2-software-rejoins-engineering--engineering-through-representations">
-<div class="sec-h"><a href="../book/8.2-software-rejoins-engineering.html">Engineering Through Representations</a></div>
-<p class="topic">Which engineering representations are worth constructing, and when?</p>
-</div>
 <div class="section s2" id="sec-8-2-software-rejoins-engineering--reconsidering-model-based-software-engineering">
 <div class="sec-h"><a href="../book/8.2-software-rejoins-engineering.html">Reconsidering Model-Based Software Engineering</a></div>
 <p class="topic">Software engineers have heard proposals for more extensive modeling before.</p>
@@ -1028,7 +1024,7 @@
 </div>
 <div class="section s2" id="sec-8-2-software-rejoins-engineering--model-first-engineering-as-one-point-in-the-methodological-spectrum">
 <div class="sec-h"><a href="../book/8.2-software-rejoins-engineering.html">Model-First Engineering as One Point in the Methodological Spectrum</a></div>
-<p class="topic">If engineers can economically introduce modeling machinery for individual engineering problems, when should they construct the models themselves?</p>
+<p class="topic">If engineers can economically introduce modeling machinery for individual engineering problems, when should they construct the models?</p>
 </div>
 </div>
 <div class="chapter">

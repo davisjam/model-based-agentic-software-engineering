@@ -101,7 +101,7 @@
         "italic": true
       },
       {
-        "text": "One obligation: no direct database access",
+        "text": "Billing access must traverse BillingAPI",
         "bold": false,
         "italic": false
       },
@@ -193,7 +193,7 @@
         "semantic_role": "entity, relation, obligation or explanatory text"
       },
       {
-        "candidate_text": "One obligation: no direct database access",
+        "candidate_text": "Billing access must traverse BillingAPI",
         "candidate_style": "regular",
         "semantic_role": "entity, relation, obligation or explanatory text"
       },

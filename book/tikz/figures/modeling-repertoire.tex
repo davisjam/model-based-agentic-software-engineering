@@ -93,10 +93,10 @@
 \node[txt,anchor=base] at (71,27) {What may happen next?};
 \begin{scope}[shift={(0,8)}]
 
-\node[box,minimum width=52bp,minimum height=20bp] at (32,40) {IDLE};
-\node[box,minimum width=58bp,minimum height=20bp] at (107,40) {RUNNING};
-\node[box,minimum width=52bp,minimum height=20bp] at (107,92) {DONE};
-\node[box,minimum width=52bp,minimum height=20bp] at (32,92) {FAILED};
+\node[box,minimum width=52bp,minimum height=20bp] at (32,40) {Pending};
+\node[box,minimum width=58bp,minimum height=20bp] at (107,40) {Running};
+\node[box,minimum width=64bp,minimum height=20bp] at (107,92) {Succeeded};
+\node[box,minimum width=52bp,minimum height=20bp] at (32,92) {Failed};
 \draw[edge] (58,40) -- (78,40);
 \draw[edge] (107,50) -- (107,82);
 \draw[edge] (107,50) -- (107,66) -- (32,66) -- (32,82);
