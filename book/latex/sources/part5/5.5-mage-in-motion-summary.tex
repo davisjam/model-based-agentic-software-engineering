@@ -6,7 +6,7 @@
 
 \chapter{Summary}
 
-Chapters \magevalue{chapter:modeling|num} and \magevalue{chapter:alignment|num} developed Modeling and Alignment separately. This chapter examined how they interact as a system and its engineering environment evolve.
+Chapters \magevalue{chapter:modeling|num} and \magevalue{chapter:alignment|num} developed Modeling and Alignment separately. The DocAble episodes put both into practice. Resource models helped me compare designs and direct agents to investigate discrepancies between predictions and measurements. Controls protected selected performance obligations as agents continued changing the implementation. Recovering models from existing code exposed decisions that I could reconsider and progressively enforce. Together, these episodes showed how the representations and mechanisms developed in the preceding chapters support delegated engineering as a system evolves.
 
 \begin{enumerate}
 \item \textbf{Model, Realize, and Evaluate in the order the problem demands.} We can model before implementation, recover models from existing implementations, or develop models in response to measurements and failures.
@@ -16,6 +16,6 @@ Chapters \magevalue{chapter:modeling|num} and \magevalue{chapter:alignment|num} 
 \item \textbf{Engineer the engineering environment.} The machinery through which agents perform work has properties and obligations of its own. We can apply Modeling and Alignment to that machinery.
 \end{enumerate}
 
-Throughout these episodes, I had to decide how much engineering each problem warranted. Chunking was an adequate solution until I encountered documents it could not process. Some models were useful for comparing designs without becoming obligations for subsequent work. Some predictions warranted further experiments, while others were sufficient to guide a decision. Part of learning to engineer with agents is learning when to invest in models and controls, and when to get on with building the system.
+Throughout these episodes, I had to decide how much engineering each problem warranted. Chunking was an adequate solution until I encountered documents it could not process. Some models were useful for comparing designs without becoming obligations for subsequent work. Some predictions warranted further experiments, while others were sufficient to guide a decision. These investments were part of building the system: they helped me decide what to change and gave agents a basis for carrying out further work. The question was how much modeling and enforcement would support the work I wanted to delegate.
 
 As I applied these ideas to DocAble, I found myself engineering two systems: the document-accessibility service and the environment in which agents developed and maintained it. The latter increasingly determined how quickly I could change the former, how much judgment those changes required of me, and what evidence I could obtain about their results. \magevalue{chapter:software-factories} examines this second system as a software factory.

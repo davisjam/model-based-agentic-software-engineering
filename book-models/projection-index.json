@@ -61,11 +61,11 @@
           },
           {
             "file": "book/web/docs/3.3-structural.md",
-            "occ": 1
+            "occ": 3
           },
           {
             "file": "book/web/docs/3.4-behavioral.md",
-            "occ": 1
+            "occ": 3
           },
           {
             "file": "book/web/docs/3.6-system-knowledge.md",
@@ -81,7 +81,7 @@
           },
           {
             "file": "book/web/docs/4.2-governance-mechanisms.md",
-            "occ": 23
+            "occ": 25
           },
           {
             "file": "book/web/docs/4.3-where-obligations-can-be-enforced.md",
@@ -1005,7 +1005,7 @@
           },
           {
             "file": "book/web/docs/3.7-modeling-summary.md",
-            "occ": 9
+            "occ": 10
           },
           {
             "file": "book/web/docs/4.1-from-engineering-models-to-enforcement.md",
@@ -1589,7 +1589,7 @@
           },
           {
             "file": "book/web/docs/3.4-behavioral.md",
-            "occ": 45
+            "occ": 46
           },
           {
             "file": "book/web/docs/3.5-decision.md",
@@ -1609,7 +1609,7 @@
           },
           {
             "file": "book/web/docs/4.2-governance-mechanisms.md",
-            "occ": 94
+            "occ": 96
           },
           {
             "file": "book/web/docs/4.3-where-obligations-can-be-enforced.md",

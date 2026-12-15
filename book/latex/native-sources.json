@@ -791,8 +791,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.3-authors-note.tex",
       "projection": "book/frontmatter/0.3-authors-note.md",
-      "source_hash": "a0a2c05349d07c8298c4ba73dba74817795d0d13a8bf9e67e0131aabea554974",
-      "projection_hash": "5b8f9e1cd796d4ca2d3290036c0a4a6670fed72db71acf8eebaa391d3a392fb5"
+      "source_hash": "ed6ad99e1cea5bac85d78c0dd26e1f4421af46086f3c73309591331e0ff5c491",
+      "projection_hash": "19a46167ff969b856c1e8da386de6edd0ecbb9a316389e5bdfec830b811961b8"
     },
     {
       "source": "book/latex/sources/frontmatter/0.4-the-books-language.tex",
@@ -821,8 +821,8 @@
     {
       "source": "book/latex/sources/part1/1.2-requirements.tex",
       "projection": "book/part1/1.2-requirements.md",
-      "source_hash": "1e3cb97131f20f9eb2c1bdb8fb04a4f98072965e36ea0317ce8173b3655e24b1",
-      "projection_hash": "107688995be9a815be3ba279fbc37ea304ef67f659b1acf8aadbd4cfeddc3a15"
+      "source_hash": "05dac392fea57425c326eb07c10e747e107735633c18427c55f87dd51a826616",
+      "projection_hash": "b07f674a2964fe97990a7718721d299c03d983a507ce483f5d8d30736597ce65"
     },
     {
       "source": "book/latex/sources/part1/1.3-specification.tex",
@@ -911,14 +911,14 @@
     {
       "source": "book/latex/sources/part3/3.3-structural.tex",
       "projection": "book/part3/3.3-structural.md",
-      "source_hash": "c1c7d4354b2f727698c279c80f03687ae3425e962cb8fa84c7957740a649d24c",
-      "projection_hash": "372acfee201c4d7c70d58451cb795948803e9a6e5aec46594291fe28b5c7c6f7"
+      "source_hash": "5c360bcac7a67bfeece9336968dcf46ca68a029d7f53993204eb65830ea59671",
+      "projection_hash": "52841c771b28b91ffd75d7c5ca41123baf8f3e6080dd3c15769139270abf98c3"
     },
     {
       "source": "book/latex/sources/part3/3.4-behavioral.tex",
       "projection": "book/part3/3.4-behavioral.md",
-      "source_hash": "23baea012b226d2657ecc3276b5220832a9a03bc9767e75789130992c62a19ff",
-      "projection_hash": "83ffd2932878b3b867ce43bed91a7559241aee6f887dc45c8fe0469852224156"
+      "source_hash": "1ee9096bf269fe5d888969641040f0fb1be824d6b988b133d652525947a236f2",
+      "projection_hash": "226977be5728e1aba7ab40069fa60b3fda973086ce9b1f4bde6b414f6a08a570"
     },
     {
       "source": "book/latex/sources/part3/3.5-decision.tex",
@@ -935,8 +935,8 @@
     {
       "source": "book/latex/sources/part3/3.7-modeling-summary.tex",
       "projection": "book/part3/3.7-modeling-summary.md",
-      "source_hash": "6c005150b8f0e9feb0f3b8c77cf3457a448601f0d643f1c8f74366368ef5f8dc",
-      "projection_hash": "61eb4bc8b84743f4412ba17b3450148aa8760e2c9a34728c1a1172ab7d0ffce5"
+      "source_hash": "a86f18042a9219fe2ed205a4204ccd030dc78105615e1279a0994ff931ef259b",
+      "projection_hash": "cbfc684171b53037191dc71555b42eae267bdf19e7de526220c5e8fa251ea467"
     },
     {
       "source": "book/latex/sources/part4/00-part-intro.tex",
@@ -953,8 +953,8 @@
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
       "projection": "book/part4/4.2-governance-mechanisms.md",
-      "source_hash": "cc68a940a3512a725b1cd7386209d7f671bc8fb326f3df8d22424138388a2784",
-      "projection_hash": "d10cfed90dd57fbe4dee5e53e02569893ae063658483e29f9dc6aac3e92efee3"
+      "source_hash": "75984b4a8f9a7bc495ff14b555be2809edca32863e2b48f26ed1fbdeca90b0de",
+      "projection_hash": "157aca2d73cadf5e955e466a8bfbdb5d2c724b4d04a12eb447c536fce0e49375"
     },
     {
       "source": "book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex",
@@ -977,8 +977,8 @@
     {
       "source": "book/latex/sources/part4/4.6-alignment-summary.tex",
       "projection": "book/part4/4.6-alignment-summary.md",
-      "source_hash": "6e2947fa61cdd2d610d4b2d5ba58643940ed5a488207b443ebc393a3efd90639",
-      "projection_hash": "93149ceda9d73f4e1acaaf0f35f71d1ecf147e4cb7fea4b5c8e7040433589262"
+      "source_hash": "a471e481330e1d7225ffa7a7a50a4b6dfd39a6eda44b19fdfda3813b0d4577cb",
+      "projection_hash": "bd862f9c99e38fd28936ded15c131f7c3e6c2ec1efd2c8dc3298b3667829eb45"
     },
     {
       "source": "book/latex/sources/part5/00-part-intro.tex",
@@ -1013,8 +1013,8 @@
     {
       "source": "book/latex/sources/part5/5.5-mage-in-motion-summary.tex",
       "projection": "book/part5/5.5-mage-in-motion-summary.md",
-      "source_hash": "6fab1d90dbde78c466e842bd3b33ef4635ffb5bdc24e486bb111848ffc959b96",
-      "projection_hash": "a33de9aec8146865e68a2213dce76b6dce94ef61266b1d1569ff81b64131e4e7"
+      "source_hash": "0872787767ff8073bdb1a2ae98b5e51c2d7b35daf476dee14cec2c3dedda4aeb",
+      "projection_hash": "67b1446126c19f8af709ca6d032daa68cddd75e6c281a5401cd1c8fb3f7ae50c"
     },
     {
       "source": "book/latex/sources/part6/00-part-intro.tex",

@@ -282,13 +282,15 @@ Cite, scope, hedge, or cut claims whose evidence is too weak.
 
 ---
 
-# 8. Governance has a cost
+# 8. Evaluate governance costs against the work it enables
 
 Do not advocate maximal governance.
 
 Every model, lint, gate, generator, process, or rule has costs: implementation, maintenance, runtime, false positives, reduced flexibility, cognitive load, or coordination.
 
-Governance is justified when the consequence or recurrence of a failure makes durable structure worthwhile.
+Evaluate these costs against the economics of agentic engineering. Agents can reduce the cost of constructing and maintaining models and controls. Those models and controls can also increase the amount of implementation, experimentation, investigation, and repair engineers can responsibly delegate without proportionately increasing their own evaluation effort. Preventing a costly or recurring failure is one justification for investment; enabling substantially more engineering is another.
+
+The book revisits prior judgments about the economics of model-based engineering; do not carry conventional investment thresholds forward unchanged. In Chapters 3 and 4, make this consequence explicit at several well-chosen substantive treatments, rather than appending a reminder to every technique or tradeoff. Explain what an agent can now investigate, change, or evaluate, and which repeated human intervention the machinery can replace. Do not settle for saying that the technique improves understanding or that agents make it cheaper. Avoid repeating the general thesis in every paragraph, and retain limits that matter to the adequacy of the evidence or the authority being delegated.
 
 A one-off local choice may stay local.
 
