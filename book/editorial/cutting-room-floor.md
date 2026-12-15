@@ -45701,3 +45701,11 @@ The remaining two DocAble examples concern permission. The system accepts docume
 ```latex
 Why might we deliberately put the same check in two places? Recall the service that admits work according to a customer's entitlement. For a prepaid customer requesting work costing five credits, the browser can immediately warn that a displayed balance of four is insufficient. But the customer can change the browser's code or send a request directly to the service, and the displayed balance may be stale. The service must therefore evaluate the applicable entitlement and current balance before admitting the request. Covered work under an unlimited subscription does not require a finite balance. The browser check provides convenient feedback; the service check protects the requirement. Removing the first makes the interface less helpful. Removing the second lets requests bypass the restriction. We can use the same distinction when governing an agent's work: make checks available while the agent is working, and require them at the boundary where its work is accepted. Early feedback helps the producer correct mistakes; acceptance must still depend on the required evidence.
 ```
+
+## 2026-12-15 — Finishing review: Chapter 1 transition
+
+Source: `book/latex/sources/part1/1.8-summary.tex:7`, revision `f0fec586b`. Removed at the author’s request because §1.7 already establishes the proposition; retain the sharper transition to Chapter 2.
+
+```latex
+The machinery available to engineers influences how they organize their work, acquire knowledge, and preserve their decisions.
+```

@@ -57,7 +57,7 @@ What does permission mean in our billing architecture? Consider an invocation-po
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{book/latex/assets/observed-vs-declared-4186370076.pdf}
-\caption{\emph{Observation compared with declared permission.} The observed Reporting-to-BillingCache call violates the declared policy.}
+\caption{\emph{Observation compared with declared permission.} Comparing observed calls with declared permissions exposes a violation: Reporting invokes BillingCache without authorization.}
 \label{observed-vs-declared}
 \end{figure}
 

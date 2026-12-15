@@ -851,8 +851,8 @@
     {
       "source": "book/latex/sources/part1/1.8-summary.tex",
       "projection": "book/part1/1.8-summary.md",
-      "source_hash": "554185e47c6cdc6d4ecd80c503c3adf4f8c6ef9dede1fe079a66c0610d2c009b",
-      "projection_hash": "590bd978d5d235bcf4d196c40f852a154290fd8c80d43549c46ee40a20c36669"
+      "source_hash": "4f3e6c87b157e6f2c4967e93f00f31a4c5845acf839bf5de3bdee668b96b6d10",
+      "projection_hash": "06410a3d880cbbf1f9f70e011cd2b59a19c8c08282d865138345a9af7fe68267"
     },
     {
       "source": "book/latex/sources/part2/00-part-intro.tex",
@@ -923,8 +923,8 @@
     {
       "source": "book/latex/sources/part3/3.5-decision.tex",
       "projection": "book/part3/3.5-decision.md",
-      "source_hash": "3f7478f55e2c0da896cb10affb47d01a5d37ea8911b305fbcbb9008c94f0911c",
-      "projection_hash": "305579103a5fdc60ad433913e10269f6c095d5f735b84ca46d342ee66ce3873d"
+      "source_hash": "f9a9f7388dd7b8cf16348bda9fe445ed1f13a451ea906aef027037c20892961b",
+      "projection_hash": "264f0dbfc3d4f66ff688d7a3ff841bad2cf1442309b4e5bb8040bd65d830531d"
     },
     {
       "source": "book/latex/sources/part3/3.6-system-knowledge.tex",
