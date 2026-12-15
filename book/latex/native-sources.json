@@ -827,8 +827,8 @@
     {
       "source": "book/latex/sources/part1/1.3-specification.tex",
       "projection": "book/part1/1.3-specification.md",
-      "source_hash": "3118cb71ee30da0a014d0ea896929546539c8229b43a5b493ee0dbd0010caa08",
-      "projection_hash": "5fe05db46cc550191c65a282fcd21048a0507ca26c2fd47750955fa89bb5280b"
+      "source_hash": "146b35c08028f92ae3535640958b17ff58bfe1e3f615a8055a9e916ea9d83614",
+      "projection_hash": "eb53b067ae79c9082fe05031aa9e9b0f3a4d796eadd2e1c1cbf11034a203161f"
     },
     {
       "source": "book/latex/sources/part1/1.4-architecture-design-and-realization.tex",
