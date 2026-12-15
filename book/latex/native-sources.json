@@ -272,8 +272,8 @@
     {
       "source": "book/latex/sources/appendix-handbook/engineering-moves.tex",
       "projection": "book/appendix-handbook/engineering-moves.md",
-      "source_hash": "53cb039c9afa61a901fc32be9762bc147a66e7f3b7579586eba75f5f49d04b75",
-      "projection_hash": "90e831e5713fc45053ca6f06a5277793294d7c007bf5de1a15285c6e8e66d0f1"
+      "source_hash": "fdc95e7ddf9c0bdbce29180237644a7a5ae55c8ef0fa1c2c33f44609f8798977",
+      "projection_hash": "3bb01fd0f862eaf88da163e9e4d7561ec4c867fd841c11c76e756b09fb013a20"
     },
     {
       "source": "book/latex/sources/appendix-handbook/governance-conversion.tex",
@@ -559,8 +559,8 @@
     {
       "source": "book/latex/sources/appendix-practicing-mage/measuring-mage.tex",
       "projection": "book/appendix-practicing-mage/measuring-mage.md",
-      "source_hash": "68fb7913bfaff83253364f9b2c1ed5bf68bfe66c77682bef1625d9636a2e4ee3",
-      "projection_hash": "4dc3acfb2364ce016e675f564010c7a3696786eceb32a46232081eb5b3529de3"
+      "source_hash": "9dfbc5086790fc96eb6b269ccb769e07ac7a10cc171fcb3393c741d9fea1c14a",
+      "projection_hash": "8975e660a162fa5f55f9462ae38f81426f08c6a6cef6fd0d454d447ff588491e"
     },
     {
       "source": "book/latex/sources/appendix-practicing-mage/operating-a-gee.tex",
@@ -797,8 +797,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.4-the-books-language.tex",
       "projection": "book/frontmatter/0.4-the-books-language.md",
-      "source_hash": "d46c25131f45ac0c63b51189b796a4b6bd716da9dad30e4752d3b63086b7b589",
-      "projection_hash": "c564d9b68ca1617b353b674fb7f3bb393ec69192fcb0a08a938131e3ce94678c"
+      "source_hash": "a84ffa72a3e0882328ff45d0cc0baf0a9c1a2ebee74cb7633482cd4d907beee4",
+      "projection_hash": "65f335502975195a73a39ba92dd429e7a1b9c8e171a0701f433e85b37dfd61a9"
     },
     {
       "source": "book/latex/sources/frontmatter/0.5-preface.tex",
@@ -887,8 +887,8 @@
     {
       "source": "book/latex/sources/part2/2.5-the-new-engineering-problem.tex",
       "projection": "book/part2/2.5-the-new-engineering-problem.md",
-      "source_hash": "a03b03dc7188b0e9bee213e2fb8d694212e0e2c235a7b6052b30af253c96c51a",
-      "projection_hash": "4072198e0ae3fb9c26a7e7fc660879024eef08dda86bc341bbf7c023e82c2477"
+      "source_hash": "6315e3c55946660d09da7809fa594c6bbdb9f1e57de67e723789e1826f28602c",
+      "projection_hash": "213c154dac88d9ed38ab0e191cacd871942992eb7e242b4ed212e301b6559b65"
     },
     {
       "source": "book/latex/sources/part3/00-part-intro.tex",
@@ -899,8 +899,8 @@
     {
       "source": "book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex",
       "projection": "book/part3/3.1-context-is-the-first-modeling-problem.md",
-      "source_hash": "edd67895079ea71cc59335579a4df0cf7cc5d91a1a4661d28b643cf083525873",
-      "projection_hash": "5cb3f469f0e36f2874a3a78c4b60b75416c112362606bfcdb4f0be2237f47d16"
+      "source_hash": "77dda68dd25328fc3ac5a90099d867c1cc3a08a4414155cc8309a3c11408be35",
+      "projection_hash": "c3585577f4a87820266f631c702aada4d218ac08944c06343c34731cd217bd62"
     },
     {
       "source": "book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex",
@@ -935,8 +935,8 @@
     {
       "source": "book/latex/sources/part3/3.7-modeling-summary.tex",
       "projection": "book/part3/3.7-modeling-summary.md",
-      "source_hash": "093986f62c0547805552ed7346cc3989fc0c8fa5eed35ba1b6dd45e56fb31575",
-      "projection_hash": "d1a964a16be8adbcf1d055995319e2981538ab2a95cd386857a14ce38dc7a742"
+      "source_hash": "6c005150b8f0e9feb0f3b8c77cf3457a448601f0d643f1c8f74366368ef5f8dc",
+      "projection_hash": "61eb4bc8b84743f4412ba17b3450148aa8760e2c9a34728c1a1172ab7d0ffce5"
     },
     {
       "source": "book/latex/sources/part4/00-part-intro.tex",
@@ -947,8 +947,8 @@
     {
       "source": "book/latex/sources/part4/4.1-from-engineering-models-to-enforcement.tex",
       "projection": "book/part4/4.1-from-engineering-models-to-enforcement.md",
-      "source_hash": "28f1208fd3dcfad686faf4a2310f16301a3c59a8303e10dfcaa7881a8f771696",
-      "projection_hash": "b7f6075a25fb001a18f15de4c70ccc3c8cb880ffb50afee141942b7e2bacead8"
+      "source_hash": "c8d37b9cff411d24447997182dfca0f0e7fce6b11c5ac717dae3470f0d91aec7",
+      "projection_hash": "4bbfed3a0cb3bca785a19f0e9a39e24a56d09d2712270c4865a21d7a7532c7f4"
     },
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
@@ -989,8 +989,8 @@
     {
       "source": "book/latex/sources/part5/5.1-the-dynamics-of-mage.tex",
       "projection": "book/part5/5.1-the-dynamics-of-mage.md",
-      "source_hash": "5747f2e8470f43ae9689af60e9ea1d47626889c97e73fa4e4c1e4c1f8d49a29f",
-      "projection_hash": "5f8b4c3cc6c4921a3ae52dccc1bd7ab33bec616ef1638b22391fefd7bee0c7b3"
+      "source_hash": "32ac8b98a347979e3af1a25950c37cb1dad6115d7e308fb0faead2bba72c676d",
+      "projection_hash": "fce155499bc952a39c3b5064dd6511556f2120e6a8419af12fcf758c7d366b27"
     },
     {
       "source": "book/latex/sources/part5/5.2-one-problem-many-models.tex",

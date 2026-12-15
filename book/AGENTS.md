@@ -35,7 +35,7 @@ MAGE responds through three moves:
 
 **Modeling** makes consequential engineering knowledge explicit in representations that humans and agents can reason through.
 
-**Alignment** backs important obligations with concrete mechanisms that constrain, check, or reject work.
+**Alignment** establishes and preserves satisfaction of selected engineering obligations through models and governance mechanisms. Active alignment establishes conformance; passive alignment protects it. Constraints, evidence, and admission mechanisms make these obligations enforceable.
 
 **Governance conversion** turns recurring failures and judgment into durable engineering structure that future work inherits.
 
@@ -61,7 +61,7 @@ A model may expose an obligation without enforcing it. A gate may enforce a rule
 
 ## Model intent, authority, and conformance
 
-Keep these distinctions separate. A **descriptive model** records what exists or has been observed; a **prescriptive model** expresses what is desired. Engineers separately decide which models are **authoritative** for a property: which establish obligations the implementation must satisfy. Authority does not imply that the implementation already conforms. Ratcheteering deliberately uses this possibility. Direct authorship and derivation are separate choices again; neither establishes authority by itself. Do not present descriptive, authoritative, and derived as competing kinds of model.
+Present these as attributes, not mutually exclusive model types. A model may record what exists or has been observed (**descriptive**), express what is desired (**prescriptive**), or combine both. Engineers separately designate sources of truth for particular facts or engineering decisions (**authoritative**). Authority does not imply that the implementation conforms to an authoritative prescription, and conformance does not imply enforcement. Ratcheteering deliberately introduces obligations the implementation does not yet satisfy. Direct authorship and derivation are separate choices again; neither establishes authority by itself. Teach intent and authority in Chapter 3, then develop conformance and enforcement in Chapter 4. Conformance is a relationship; Alignment is the engineering activity of establishing and preserving satisfaction of obligations. Avoid using “aligned” as an imprecise synonym for conformant. Preserve the canonical Alignment Principle: its emphasis on enforceability specifies how governance protects obligations.
 
 ## Degrees of freedom
 

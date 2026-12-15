@@ -455,7 +455,7 @@
             },
             {
               "slug": "explicit-models-record-accepted-intent",
-              "text": "Description and prescription concern what a model expresses; authority establishes which modeled properties the implementation must satisfy.",
+              "text": "Description and prescription concern what a model expresses; authority identifies the designated source for particular facts or engineering decisions. Conformance and enforcement are separate questions.",
               "block_index": 19
             }
           ]
@@ -1400,7 +1400,7 @@
             },
             {
               "slug": "the-distinction-is-description-versus-independent-obligation",
-              "text": "The distinction is not derived versus authored; it is description versus independent obligation.",
+              "text": "An independently established obligation can govern a model derived from implementation; derivation alone neither establishes nor removes that authority.",
               "block_index": 30
             },
             {
