@@ -55,11 +55,14 @@ Use [`textbook.md`](textbook.md) for paragraph-level teaching, explanatory lengt
 
 - **A thesis or two, woven throughout.** A book earns its length by developing a claim the reader could not
   have gotten from a blog post. Name the thesis — one, at most two — and return to it across chapters, so
-  each chapter is visibly an instance of the same argument, not a fresh essay. *(This book names two: the*
-  ***Modeling Thesis*** *— bind intent to implementation with a typed model, which optimizes the agent's
-  context window — and the* ***Alignment Thesis*** *— an environment-enforced control keeps implementation
-  aligned with intent. Every chapter is one of the two worked out.)* A thesis that appears in the preface
-  and never again is a subtitle, not a thesis.
+  each chapter advances the same argument rather than becoming a fresh essay. In MAGE, use the
+  manuscript's current definitions and principles: Modeling represents engineering knowledge for
+  reasoning and mechanization; Alignment establishes and preserves satisfaction of selected obligations.
+  The engineering foundations, changed economics, methodology, cases, theory, and professional
+  implications contribute different steps to that argument. Do not reduce Modeling to context-window
+  optimization or Alignment to passive enforcement. The manuscript is authoritative over historical
+  formulations quoted in this style guide. A thesis should develop across the book, not merely recur as
+  a slogan.
 - **A narrative arc: setup → development → implications.** The parts move: establish the problem and the
   vocabulary, develop the machinery, then draw the implications and tie up. A reader should feel the book
   going somewhere, not sample a pile of independent notes. The order of parts *is* the argument.

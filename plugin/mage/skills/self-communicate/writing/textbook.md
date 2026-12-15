@@ -50,6 +50,52 @@ Increase density as the reader learns the vocabulary. Use established names with
 them, while explaining new relationships and new reasoning. A later chapter can rely on an earlier
 definition; it still owes the reader the steps of its new argument.
 
+## Consolidation across a book
+
+Review the reader's accumulated knowledge as well as the local passage. First read a foundational
+chapter in isolation: does it establish the concepts clearly, with enough reasoning and appropriate
+examples? Then trace those concepts into later chapters. Distinguish seven kinds of recurrence:
+
+- **Introduce:** establish an idea the reader has not encountered.
+- **Invoke:** use an established concept without teaching it again.
+- **Refine:** add a distinction or qualification.
+- **Apply:** use the concept to address an engineering problem.
+- **Substantiate:** supply evidence or experience.
+- **Synthesize:** connect established ideas.
+- **Repeat:** reproduce reasoning the reader already possesses without further explanatory work.
+
+The last is the principal consolidation candidate. Shared vocabulary or subject matter alone does
+not establish redundancy. A classical foundation can support a later account of changed economics,
+a construction method, an engineering episode, a theoretical relationship, or a professional implication.
+State enough of the foundation to make that new contribution intelligible; do not require perfect recall.
+
+**Protect the teaching and voice.** Preserve firsthand engineering experience, humor, worked analyses,
+necessary technical distinctions, actual accomplishments, and the book's methodological ambition.
+Give a hypothetical a specific job: an inference the reader could not otherwise make easily. Review
+clusters of examples for context-switching cost. No numerical example quota or proportional chapter
+reduction applies. Do not replace an account of work actually performed with hypothetical capability,
+or turn an author's reflection into an unsupported training regimen.
+
+**Consolidate qualifications by function.** Keep a qualification that makes the local claim true,
+introduces a new failure mode, changes the engineering decision, or governs interpretation of evidence.
+Compress repeated cautions already established. A qualification included only to sound less confident
+is a deletion candidate. Preserve the conditions of simplified models and the limits of comparative
+measurements; technical honesty does not require an inventory of everything the author has not done.
+
+**Audit the combined explanatory apparatus.** Read openings, Key Ideas, figures, captions, worked
+analyses, Lessons, and summaries together. Each should contribute orientation, reasoning, interpretation,
+transfer, or synthesis. Remove duplicate conclusions and announcements; retain transitions that carry
+the argument. Main text develops concepts, decisions, and essential evidence. Insets offer optional
+background or depth; footnotes carry minor asides or secondary qualifications. Preserve the standalone
+utility of reference appendices even where they recall material from the main text.
+
+**Make the editorial effect reviewable.** For each proposed consolidation, identify the canonical
+concept or supporting passage, what explanatory contribution is preserved or removed, and the net
+word change. Resolve overlapping proposals before applying them. Archive removed substantive prose
+under the repository's cutting-room-floor convention. Word and page changes describe the result;
+they are not targets. After consolidation, read continuously for reasoning, transitions, terminology,
+and whether a new reader can still learn the subject.
+
 ## Calibrated editorial examples
 
 These examples come from the MAGE introduction review of 3 November 2026. Item IDs record editorial

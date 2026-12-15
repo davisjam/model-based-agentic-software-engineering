@@ -48,9 +48,9 @@ claim without importing a paper's compressed style into an explanation that need
   everyday language merely to make the prose sound plainer: "engineering object," "unit of analysis," and
   "defect escape" carry distinctions that "what we engineer," "what we look at," and "bugs that get through"
   do not. Plain prose removes needless difficulty; it does not remove useful abstraction.
-- **Concrete anchor before abstract claim.** A specific number, a named event, a worked example arrives
-  *before* the generalization it supports — 72 minutes, 20 lines of code, the CrowdStrike outage, the
-  Ship of Theseus. The abstraction is earned by the instance, never floated on its own.
+- **Concrete anchors where they enable understanding.** A named event, measurement, or worked example
+  can prepare a difficult generalization. Begin directly with the claim when the reader already has
+  what is needed to understand it. Do not invent a scenario merely to satisfy an example-first pattern.
 - **Direct address and rhetorical questions guide the reader's reasoning.** "Repeat after me." "What to
   do, what to do?" "Does it really matter which transcription service you use?" He asks the question the
   reader is forming and answers it, rather than lecturing past it.
@@ -161,11 +161,13 @@ that don't.
 - **Use “consequential” to make a distinction.** It distinguishes engineering-relevant information,
   constraints, or choices from incidental details. Do not use it merely as an intensifier for a
   property, invariant, requirement, or question.
-- **Economy of examples.** Prefer the smallest example that demonstrates the point. Across a chapter, vary
-  the examples so the reader sees the abstraction recurring across different engineering domains rather than
-  repeatedly through one implementation. This is the word-economy rule one level up: as the sentence rule
-  strips the word that carries no idea, economy of examples strips the redundant instance and rotates in a
-  fresh domain in its place. It is Tufte's data-ink principle for pedagogy.
+- **Economy of examples.** Examples earn their place by enabling an inference, demonstrating a mechanism,
+  supplying evidence, or developing engineering judgment. Do not introduce a hypothetical scenario merely
+  to illustrate a proposition the intended reader can already understand. Prefer firsthand experience
+  where it serves the same explanatory purpose. Judge example density across the book, not only within
+  individual sections. A change of domain costs the reader attention; introduce it when the comparison
+  teaches transfer or a new distinction. Retaining a sustained example may be better than rotating to a
+  fresh one.
 
 - **Make long sentences easy to follow — in prose and captions alike.** Split a sentence when its
   nested qualifications or accumulating assertions obscure the relationship among ideas. Retain a
@@ -212,19 +214,19 @@ An intentional echo is not recap. Repetition that provides structure, rhythm, or
 an object and a later sentence that closes the walkthrough on it — is legitimate. Kill only *explanatory*
 repetition that re-argues a point already made.
 
-## Section rhythm — the default template for Parts 2–4
+## Section rhythm — follow the reader's developing question
 
-Sections in the argument Parts follow one rhythm: **Theory → Design space → Tradeoffs → Worked Examples →
-Takeaways → Transition.** This is house law, not advice. It is the book's pedagogy, and the default template
-a section reaches for unless it has a named reason to depart. State the theory, open the space of designs it
-admits, name the tradeoffs among them, ground them in worked examples, compress to takeaways, then hand off
-to the next section.
+Theory, design alternatives, tradeoffs, worked examples, and synthesis are available teaching moves,
+not a mandatory sequence. Use the moves the argument needs. A heading or figure may already establish
+what an introductory paragraph would announce; a worked analysis may already establish what a separate
+"Takeaway" would repeat. Retain transitions that explain why the next question follows.
 
-### Worked Examples
+### Worked examples
 
-Present 2–4 concise examples from different domains whenever possible. Rotate sources across the book. End
-with a "Common Pattern" or "Takeaway" that names the abstraction illustrated by the examples rather than
-summarizing the implementations.
+There is no numerical example target. Protect worked examples that teach readers to perform an analysis,
+and firsthand accounts that expose engineering judgment. Retain a small hypothetical when it makes a
+hard distinction intelligible. Compress or remove one that only restates an understandable claim. Add a
+conclusion when it extracts a useful generalization, not merely to complete a section template.
 
 ## Progressive density — let the book's language do more work over time
 
@@ -248,10 +250,13 @@ explanation to become shorter.
   test or connect an idea, and cut repeated claims that add nothing. Across Parts, use canonical names
   and recall only what the new reasoning needs. At the conclusion, synthesize the argument without
   repeating its full development.
-- **Do not repeat an example merely because it is familiar.** Once a concept has been established using
-  DocAble, later invocations should preferentially rotate to another example unless the unique details of
-  DocAble are essential. Return to an earlier example when its continuity helps teach a new distinction;
-  use other examples when they help readers see how the idea transfers.
+- **Use continuity deliberately.** Return to an earlier example when its established context lets the
+  reader examine a new distinction with less effort. Use another domain when transfer itself is part of
+  the lesson. Neither repeating DocAble nor rotating away from it is an objective in its own right.
+- **Callbacks must support imperfect memory.** Name the established idea and briefly recall the part the
+  new reasoning needs, then give a cross-reference where useful. A distant section number or anecdote
+  label alone is not an explanation. Do not replace a necessary local inference with "as discussed earlier."
+  Readers consulting a later section independently need enough context to follow its argument.
 - **Progressive density applies to the mainline, not to optional primers.** The rule compresses the book's
   *own* vocabulary: the mainline should increasingly invoke an established MAGE concept without
   re-explaining it. It does not forbid a later inset from teaching an *external* concept from first
@@ -538,9 +543,10 @@ clear win, leave the prose alone. The goal is the author's voice, not a uniform 
    - *Before:* "The Gang of Four argued…"   *After:* "In *Design Patterns*, the Gang of Four argued…"
    - Second reference to the author: "Dr. Davis"; credentials as "James C. Davis, PhD".
 
-5. **Use the catalogue's control vocabulary precisely.** A *model* is a view; a *constraint* prevents; a
-   *sensor* detects; a *control* is either. Reach for these, not loose synonyms.
-   - *Before:* "Every model, every gate, every scheduler…"   *After:* "Every model, every constraint, every sensor…"
+5. **Use the manuscript's established vocabulary precisely.** A *model* is a purposeful representation;
+   a *constraint* restricts actions or states; a *sensor* supplies evidence; a *gate* evaluates evidence
+   and controls admission. These mechanisms have different roles. Preserve the manuscript's distinctions
+   among authority, conformance, and enforcement rather than treating the terms as interchangeable.
 
 6. **Enumerations of three or more parallel items become a list** (already a house rule — apply it): a
    run of `**Bold lead:** …` clauses in a sentence becomes a numbered or bulleted list with bold lead-ins.
@@ -599,7 +605,9 @@ Two more transformations from the author's own edits, same conservative posture 
     technical vocabulary, and disciplinary abstractions that identify the right object, relation, or level
     of analysis — then simplify the language around them so the reader learns one new idea at a time.
     - *Before:* "Alignment operationalizes consequential obligations through authoritative admission mechanisms."
-      *After:* "Alignment gives obligations authority. A gate can then block work that violates them."
+      *After:* "Alignment makes selected obligations enforceable. A gate can then block work that violates them."
+      This illustrates an enforcement mechanism; it is not a replacement for the manuscript's broader
+      definition of Alignment, which includes establishing and preserving conformance.
     - **The audit move:** for each abstract term, ask two questions. (1) Does this noun name a concept,
       object, relation, or distinction that the argument needs? If yes, keep it — even if an everyday
       paraphrase exists. (2) Is this abstraction merely carrying the sentence from one real concept to

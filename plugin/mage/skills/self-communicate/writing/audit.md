@@ -414,6 +414,13 @@ or section, with an exact source anchor, original, replacement, reason, and prio
 reviewed scope, chapter-level concentration, and a final terminology, evidence, and scope check.
 Mark effective passages **keep** separately. A review artifact is not permission to apply its edits.
 
+For a consolidation review, also record the **canonical concept or supporting passage**, the
+**explanatory contribution preserved or removed**, and the **net word change** for each proposal.
+Classify recurrences using the seven functions in [`textbook.md`](textbook.md#consolidation-across-a-book).
+Read foundational chapters in isolation before treating their existence as permission to compress
+later chapters. Check callbacks against the needs of a reader who does not remember the earlier
+wording. No reduction quota applies.
+
 Emit a report in this shape. Model it on a good editorial review: specific, actionable, quote the before
 and give the after.
 

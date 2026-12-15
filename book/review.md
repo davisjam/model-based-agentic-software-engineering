@@ -2,6 +2,32 @@
 
 Created 3 November 2026 from the author's Chapter 1 review. These are follow-up audits; the book-wide passes have not yet been performed. The inset entry-and-return policy is recorded in [AGENTS.md](AGENTS.md#11-use-insets-as-an-optional-second-track).
 
+## Consolidation review — begun 15 December 2026
+
+The transcript enrichment and progressive-determination field-note proposals are complete. The next
+review asks what the book now equips readers to understand without teaching it again. The writing
+resources under `self-communicate/writing/` and the generated `mage-writing-style.md` carry the updated
+consolidation guidance. Older pending audits below remain pending unless explicitly completed here.
+
+- [x] Replace numerical example quotas and rigid section templates with contribution-based guidance;
+  reconcile outdated descriptions of Modeling, Alignment, and control terminology in the guide.
+- [x] Review Chapter 1 in isolation for style, example economy, and the coherence of its foundations.
+  Completed 15 December with one independent review: three recommended local consolidations and two
+  optional cuts; firsthand experience and worked reasoning retained. Proposals are under the ignored
+  `book/data/local-evidence/consolidation-review-2026-12-15/` directory. Manuscript changes await review.
+- [ ] Trace each Chapter 1 concept through later chapters. Classify recurrences as introducing, invoking,
+  refining, applying, substantiating, synthesizing, or repeating. Identify useful callbacks without
+  assuming perfect recall or removing reasoning needed at the later site.
+- [ ] Review remaining conceptual redundancy, qualifications, authorial voice, expository scaffolding,
+  and allocation of detail. Reconcile overlapping proposals before applying them.
+- [ ] Verify conceptual and terminological consistency, then read the revised book continuously from
+  the perspectives of a student, experienced engineer, researcher, and prospective practitioner.
+
+No word or page reduction quota applies. Review reports include exact anchors, originals, replacements,
+reasons, priorities, explicit retention decisions, the supporting concept or passage, the explanatory
+contribution preserved or removed, and net word changes. Archive removed substantive prose before
+applying approved cuts.
+
 ## Material on the cutting-room floor
 
 - [ ] Review the material preserved in [editorial/cutting-room-floor.md](editorial/cutting-room-floor.md), including deferred explanations and related-work references.
