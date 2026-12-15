@@ -45908,3 +45908,20 @@ Human engineers are fallible reasoners too: they misunderstand requirements, ove
 ```latex
 The engineer must still decide which properties deserve explicit representation, which requirements require independent enforcement, and which implementation choices can remain open. These decisions depend on the system's purpose and the consequences of getting them wrong. A model that records every implementation detail may be expensive to maintain and unnecessarily restrict the agent. A check over an inadequate representation may reliably establish the wrong property. Conversely, leaving a consequential requirement implicit forces each new agent or engineering episode to reconstruct it. MAGE asks engineers to make these choices deliberately: preserve the distinctions and requirements that justify durable structure, provide evidence suited to their consequences, and leave genuinely acceptable alternatives open to the implementer.
 ```
+
+
+## 2026-12-15 — Chapter 3 callbacks and conversational design knowledge
+
+Source revision: `c7141bd5b87da2658942333142c0427291658a64`. Replaced with user-provided copy recalling Chapter 1 and explaining how human conversation supplements recorded models; preserved citations and the whiteboard punchline.
+
+### `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex:37`
+
+```latex
+Engineers have long relied on models, even when those models were only partly explicit. Requirements, specifications, interface contracts, schemas, state machines, and architectural descriptions connect engineering questions to implementation decisions~\citep{vanlamsweerde2009re,isoiec42010}. A little whiteboarding may suffice when the same programmers carry the remaining design knowledge in their heads. But the next agent was not at the meeting and can’t see the whiteboard!
+```
+
+### `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex:69`
+
+```latex
+Traceability records that relationship so a later engineer can reconsider the model when the requirement changes.
+```

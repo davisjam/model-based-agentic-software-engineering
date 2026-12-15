@@ -34,7 +34,7 @@ What we tell an agent matters, but so does how we tell it. Natural language is i
 
 % <!-- point: modeling-is-a-classical-engineering-move-not-a-mage-invention | Modeling is not new: engineering has long used representations that suppress irrelevant detail so a property can be reasoned about directly. | terms: modeling-principle -->
 
-Engineers have long relied on models, even when those models were only partly explicit. Requirements, specifications, interface contracts, schemas, state machines, and architectural descriptions connect engineering questions to implementation decisions~\citep{vanlamsweerde2009re,isoiec42010}. A little whiteboarding may suffice when the same programmers carry the remaining design knowledge in their heads. But the next agent was not at the meeting and can’t see the whiteboard!
+As we saw in \magevalue{chapter:engineering}, engineers have long relied on models, even when those models were only partly explicit. Requirements, specifications, interface contracts, schemas, state machines, and architectural descriptions connect engineering questions to implementation decisions~\citep{vanlamsweerde2009re,isoiec42010}. Engineers working together can supplement these representations through conversation. They might sketch an architecture on a whiteboard, discuss the responsibilities of its components, and agree on rules governing their interactions without recording every decision. A little whiteboarding may suffice when the same programmers carry the remaining design knowledge in their heads. But the next agent was not at the meeting and can’t see the whiteboard!
 
 \section{Attributes of an Engineering Model}\label{heading:choosing-what-to-model}
 
@@ -66,7 +66,7 @@ Consider a worker pool currently limited to eight workers. Is eight a resource r
 
 Whether the implementation conforms to an authoritative prescription, and whether the engineering environment enforces it, are separate questions. \magevalue{chapter:alignment} examines these questions. In \cref{5.3-brownfield-engineering:heading:audit-drain-promote-move}, we develop \emph{ratcheteering}: deliberately introducing an authoritative model that disagrees with the existing implementation, then bringing the implementation into conformance.
 
-A model's engineering question identifies what we want to learn or decide. Its justification explains why that question matters, often by reference to an originating requirement. A worker-pool model may help us estimate queue growth because the service must complete requests within an agreed time. Traceability records that relationship so a later engineer can reconsider the model when the requirement changes. Exploratory models need not already trace to a settled requirement: we may construct them precisely to investigate what the product ought to do.
+A model's engineering question identifies what we want to learn or decide. Its justification explains why that question matters, often by reference to an originating requirement. A worker-pool model may help us estimate queue growth because the service must complete requests within an agreed time. The traceability relationships introduced in \cref{chapter:1.6-traceability} let a later engineer recover this justification and reconsider the model when the requirement changes. Exploratory models need not already trace to a settled requirement: we may construct them precisely to investigate what the product ought to do.
 
 \section{Purposeful Reduction and Engineering Freedom}\label{heading:a-model-is-a-purposeful-reduction}
 
