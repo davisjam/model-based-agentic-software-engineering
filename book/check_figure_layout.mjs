@@ -14,7 +14,7 @@ const slugs = process.argv.includes('--all')
       .filter(name => name.endsWith(extension) && (built ? name !== '404.html' : /^(\d\.|part-|appendix-|colophon|about-the-author)/.test(name)))
       .filter(name => !built || !/http-equiv=["']refresh["']/i.test(readFileSync(new URL(name, directory), 'utf8')))
       .map(name => name.slice(0, -extension.length))
-  : ['2.2-constructing-and-using-engineering-models', '2.3-structural'];
+  : ['3.2-constructing-and-using-engineering-models', '3.3-structural'];
 assert(slugs.length > 0, 'No book pages selected: refusing an empty layout check.');
 
 const base = process.argv[2];
@@ -70,10 +70,13 @@ try {
         // locally without changing the earlier architecture diagram's 10px labels.
         const architecture = document.querySelector('svg[aria-labelledby*="canonical-structural"]');
         if (architecture) {
-          const label = [...architecture.querySelectorAll('text')].find(t => t.textContent === 'DATABASE');
-          if (getComputedStyle(label).fontSize !== '10px') problems.push('sibling SVG changed label size');
+          const label = [...architecture.querySelectorAll('text')].find(t => t.textContent === 'BillingDB');
           const box = [...architecture.querySelectorAll('rect')].at(-1);
-          if (rect(label).left < rect(box).left || rect(label).right > rect(box).right) problems.push('DATABASE label clipped');
+          if (!label || !box) problems.push('billing architecture label or box missing');
+          else {
+            if (getComputedStyle(label).fontSize !== '10px') problems.push('sibling SVG changed label size');
+            if (rect(label).left < rect(box).left || rect(label).right > rect(box).right) problems.push('BillingDB label clipped');
+          }
           const composition = document.querySelector('svg[aria-labelledby*="from-nodes-to-composition"]');
           if (!composition || getComputedStyle(composition.querySelector('.edge')).stroke !== 'rgb(34, 34, 34)') problems.push('local SVG style lost');
         }
