@@ -809,14 +809,14 @@
     {
       "source": "book/latex/sources/part1/00-part-intro.tex",
       "projection": "book/part1/00-part-intro.md",
-      "source_hash": "69938899836a1fee375aa01767f15908cdfa14d9a0a884a939ffc1b27131006d",
-      "projection_hash": "23d13fd1f8b699688e3ff40c90adbc301b7507ffe40f9d78c855c24a70f16501"
+      "source_hash": "4a03144d8960353501114d872c2388b8efc672a6f991174d06a43edd4894d4de",
+      "projection_hash": "21faffbdf3b74ec4016c4766a7149ae4ccd84deadc3edc246a23a8758a662d31"
     },
     {
       "source": "book/latex/sources/part1/1.1-engineering-a-product.tex",
       "projection": "book/part1/1.1-engineering-a-product.md",
-      "source_hash": "6a7a722c0ef563d58eb9a8c451df751b1c870e111b8f609d2d605819d76750b8",
-      "projection_hash": "962290f20ef208ddf7aaffbf8f25faa11aa8337272a4954ba3cad0553ef91d2e"
+      "source_hash": "229b401cf54dbcca73e91b65f86c859408724ebf34f90224f24c17fac24ba977",
+      "projection_hash": "a6a4672f03d71ec388072bc0d958d2588425abedd1a14c69518c3ccd8d8218f5"
     },
     {
       "source": "book/latex/sources/part1/1.2-requirements.tex",
@@ -827,20 +827,20 @@
     {
       "source": "book/latex/sources/part1/1.3-specification.tex",
       "projection": "book/part1/1.3-specification.md",
-      "source_hash": "cdf1cf65d62ade29f1e461a036a7571201b6271859152f90dedfde8b91a862b6",
-      "projection_hash": "e07b931e7222f55a5ffe47c75461ee8d021443b43f2c28e189afba05d03c1e3e"
+      "source_hash": "d7421ea695625ad4289cf797071b0f71bd7cb68c90772e94a58a56b0770755de",
+      "projection_hash": "895922017f71a3ee918638461543d14fe61cc64e9ef35f5304217c4cb6d295ea"
     },
     {
       "source": "book/latex/sources/part1/1.4-architecture-design-and-realization.tex",
       "projection": "book/part1/1.4-architecture-design-and-realization.md",
-      "source_hash": "7f02dc0b98ab7743843e76a3631eab5154bb7dcecd904aef5f29db1a16bd6866",
-      "projection_hash": "d64ce308ac640a97004afa54bd28a5727a9160ba101f6c85aaaac4eea786e820"
+      "source_hash": "4da484190bb36828d0b4708600e575db053a71cfc59c56c7956b14570c7e8522",
+      "projection_hash": "4c4343f117f395af77848508cda29738daf8365205bf83853205fadc65965679"
     },
     {
       "source": "book/latex/sources/part1/1.5-verification-and-validation.tex",
       "projection": "book/part1/1.5-verification-and-validation.md",
-      "source_hash": "b0e6c181e19c3f4f62baa3db7a9663a4153c0cfed8130be38b0db39c858d8468",
-      "projection_hash": "6c194923e913b61e30f3b8be88866117175e1f730e17347ca077dc4b2c925061"
+      "source_hash": "006991038409b2feb9c7642417164df375484b645baababf5cdcba106349e665",
+      "projection_hash": "b7017703aa8f9523c19985fd70101d030f7614c43bf7cf57c6874837b69ca003"
     },
     {
       "source": "book/latex/sources/part1/1.6-traceability.tex",

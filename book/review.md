@@ -16,6 +16,9 @@ consolidation guidance. Older pending audits below remain pending unless explici
   optional cuts; firsthand experience and worked reasoning retained. C1.1–C1.4 were approved and applied
   with the author’s revisions; C1.5 was rejected and its original passage retained. The review record is
   under the ignored `book/data/local-evidence/consolidation-review-2026-12-15/` directory.
+- [x] Consolidate Chapter 1’s repeated activities-versus-phases explanations. C2.1–C2.5
+  approved and applied 15 December; retain the nested-space conditions, lifelong accumulation,
+  worked examples, Figure 1.4’s interpretation, and the summary.
 - [ ] Trace each Chapter 1 concept through later chapters. Classify recurrences as introducing, invoking,
   refining, applying, substantiating, synthesizing, or repeating. Identify useful callbacks without
   assuming perfect recall or removing reasoning needed at the later site.

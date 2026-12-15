@@ -3,7 +3,7 @@
 % <!-- print-keep-with-next: 12 -->
 \chapter{Architecture, Design, and Realization}\label{chapter:1.4-architecture-design-and-realization}
 
-Engineering progressively determines the organization and mechanisms of a product before and during their realization. A specification may separately constrain timing, information flow, reliability, and expected change. The product must satisfy these obligations together. Architecture organizes the product so that its obligations can be satisfied together; design determines how its parts fulfill their responsibilities~\citep{bass-saip,fairbanks2010}.
+Engineering progressively determines the organization and mechanisms of a product. A specification may separately constrain timing, information flow, reliability, and expected change. The product must satisfy these obligations together. Architecture organizes the product so that its obligations can be satisfied together; design determines how its parts fulfill their responsibilities~\citep{bass-saip,fairbanks2010}.
 
 % <!-- box-family: definition -->
 % mage-box-prefix: Definition —
@@ -29,4 +29,4 @@ Detailed work can show that the inherited organization is inadequate. The plumbi
 
 Local decisions also have aggregate consequences. Suppose five sequential components must collectively respond within 500 milliseconds. Each might appear reasonably fast at 110 milliseconds, yet together they exceed the system's response-time budget. Nor does local correctness establish that responsibilities are covered: if two components each assume that the other checks authorization, their composition may leave that obligation unsatisfied. Design must account for the properties arising from interaction as well as those of individual parts~\citep{kazman2000atam}.
 
-Realization embodies the decisions, but producing the artifact can reveal new design questions. A programmer choosing a representation that determines whether a memory obligation can hold is making a design decision~\citep{reeves1992whatissoftwaredesign}. A fabricator discovering an unbuildable joint has produced evidence about the design. One person or machine can both make decisions and realize them. The distinction concerns the work being performed, rather than a job title or a stage on a schedule.
+Realization embodies the decisions, but producing the artifact can reveal new design questions. A programmer choosing a representation that determines whether a memory obligation can hold is making a design decision~\citep{reeves1992whatissoftwaredesign}. A fabricator discovering an unbuildable joint has produced evidence about the design. One person or machine can both make decisions and realize them. The distinction concerns the work being performed, rather than a job title.

@@ -44278,3 +44278,80 @@ Reason: Author-approved removal of the parallel plumbing example and clarificati
 ```latex
 Evidence must address the scope at which the claimed property exists. A pressure test can establish something about a pipe, but water delivery at the top floor depends on the assembled plumbing and its operating conditions. A local software test may establish that a component recognizes duplicate identifiers; preventing duplicate charges also depends on retries, persistent state, and the payment provider. Local evidence contributes to the broader argument only through an account of how those parts interact~\citep{winters2020}.
 ```
+
+
+## 2026-12-15 — Chapter 1 recurring activities, C2.1–C2.5
+
+Author approved all five proposals and recommended retentions. Establish the activities/phase distinction in §1.1 and remove repeated chronology reassurance elsewhere. Preserve the progressive-determination conditions, lifelong-accumulation paragraph, all worked examples, Figure 1.4 and its caption, and the summary. Removal revision: commit containing this entry. The process inset is retitled “Plan-Driven and Incremental Processes.”
+
+### A. Chapter opening
+
+Source: `book/latex/sources/part1/00-part-intro.tex`, revision `f4a11a02f9f89025934830717af8ea76048acb42`.
+Reason: The next paragraph still explains how engineers acquire knowledge, make commitments, and reconsider decisions. No transition is lost.
+
+```latex
+Engineers must do three things. They must determine what a product should accomplish and how it can accomplish it. They must direct its realization and establish whether it is suitable for use. And they must preserve what they learn and decide so that subsequent engineering work can build upon it. The people who engineer a bridge need not be the people who construct it. Drawings, specifications, calculations, and other engineering models allow their decisions to guide that work and remain available when the bridge needs repair or alteration. These responsibilities recur throughout engineering; they are not phases to be completed in sequence.
+```
+
+### B. §1.1, immediately before Figure 1.1
+
+Source: `book/latex/sources/part1/1.1-engineering-a-product.tex`, revision `f4a11a02f9f89025934830717af8ea76048acb42`.
+Reason: This puts the explicit distinction in the main text, rather than relying on an optional inset. The section then proceeds to how engineers organize these recurring activities.
+
+```latex
+These activities continue throughout the product's life, including operation, maintenance, and eventual retirement~\citep{iso15288-2023}.
+```
+
+### C. Figure 1.1 caption, after “Engineering a product.”
+
+Source: `book/latex/sources/part1/1.1-engineering-a-product.tex`, revision `f4a11a02f9f89025934830717af8ea76048acb42`.
+Reason: Retain the figure itself, including “Knowledge informs subsequent work; discoveries can reopen decisions.” That positive account of the return path need not also appear in the caption.
+
+```latex
+The vertical sequence identifies logical dependencies among activities, while evaluation supplies evidence throughout the work. Findings, decisions and rationale, and evidence accumulate as engineering knowledge that informs subsequent work. Discoveries can reopen any decision; the sequence does not prescribe a development chronology.
+```
+
+### Second paragraph
+
+Source: `book/latex/sources/part1/1.1-engineering-a-product.tex`, revision `f4a11a02f9f89025934830717af8ea76048acb42`.
+Reason: Explicitness and chronology are different attributes, so this distinction earns its place. The two removed sentences repeat the main text’s explanation of learning through analysis or prototypes and choosing a process according to learning and revision costs. The following paragraph still begins “What would make a smaller increment useful?” and develops that decision.
+
+```latex
+The chronology of engineering decisions is distinct from their explicitness. An iterative process may employ formal specifications and analyses; a plan-driven process may rely extensively on informal engineering judgment. Engineers may establish requirements through analysis before realization or discover them by evaluating prototypes. The appropriate process depends on what engineers can learn, when they can learn it, and the cost and consequences of revising their decisions.
+```
+
+### §1.3, paragraph following Figure 1.3
+
+Source: `book/latex/sources/part1/1.3-specification.tex`, revision `f4a11a02f9f89025934830717af8ea76048acb42`.
+Reason: Retain the formal analysis, informal judgment, experimentation, and Toyota material. Those sentences explain means of reaching commitments; they do not merely repeat that the process can be iterative.
+
+```latex
+Progressive determination concerns the decisions made about a product, regardless of when or how engineers make them. Engineers may narrow the acceptable realization space through formal analysis, informal judgment, or feedback from successive realizations. A decision discovered through experimentation can subsequently be expressed as an explicit obligation. Keeping alternatives open while learning about them is also an established engineering practice: Ward and colleagues describe how Toyota considers sets of design alternatives and gradually narrows them as knowledge accumulates~\citep{ward1995toyota}.
+```
+
+### A. Opening paragraph
+
+Source: `book/latex/sources/part1/1.4-architecture-design-and-realization.tex`, revision `f4a11a02f9f89025934830717af8ea76048acb42`.
+Reason: The paragraph’s work is to explain how architecture brings obligations together. It need not also qualify when engineers undertake that work.
+
+```latex
+Engineering progressively determines the organization and mechanisms of a product before and during their realization. A specification may separately constrain timing, information flow, reliability, and expected change. The product must satisfy these obligations together. Architecture organizes the product so that its obligations can be satisfied together; design determines how its parts fulfill their responsibilities~\citep{bass-saip,fairbanks2010}.
+```
+
+### B. Closing paragraph
+
+Source: `book/latex/sources/part1/1.4-architecture-design-and-realization.tex`, revision `f4a11a02f9f89025934830717af8ea76048acb42`.
+Reason: The programmer and fabricator show realization exposing or resolving design questions. Keep that substantive interaction and the distinction between an activity and a job title; remove the repeated scheduling contrast.
+
+```latex
+Realization embodies the decisions, but producing the artifact can reveal new design questions. A programmer choosing a representation that determines whether a memory obligation can hold is making a design decision~\citep{reeves1992whatissoftwaredesign}. A fabricator discovering an unbuildable joint has produced evidence about the design. One person or machine can both make decisions and realize them. The distinction concerns the work being performed, rather than a job title or a stage on a schedule.
+```
+
+### §1.5, paragraph before Table 1.2
+
+Source: `book/latex/sources/part1/1.5-verification-and-validation.tex`, revision `f4a11a02f9f89025934830717af8ea76048acb42`.
+Reason: The intermediate-artifact examples and the range of evidence sources already show that evaluation occurs throughout engineering. The new distinction here is verification versus validation, determined by the question being asked.
+
+```latex
+Verification and validation can examine intermediate artifacts as well as completed products. Engineers can verify that a design preserves an interface obligation, or validate a proposed requirement by investigating whether it addresses the user's need. The distinction concerns the question asked, rather than the technique used or the date on which evidence is collected. A prototype, review, analysis, or operational observation can contribute to either objective~\citep{nasa2016systems}. \autoref{engineering-vv} contrasts the two questions across three kinds of product.
+```
