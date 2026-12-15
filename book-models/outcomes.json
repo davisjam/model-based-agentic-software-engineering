@@ -30,10 +30,10 @@
     "outcomes_with_elaborative_units": 8,
     "elaborative_links": 11,
     "units_serving_as_elaborative": 10,
-    "sections_total": 219,
+    "sections_total": 220,
     "sections_primary_of_an_outcome": 9,
     "modules": 9,
-    "lessons": 41
+    "lessons": 42
   },
   "taxonomy": {
     "know": [
@@ -134,6 +134,11 @@
           },
           {
             "lesson": "1.5-verification-and-validation",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "1.7-software-as-an-engineering-medium",
             "own_outcomes": [],
             "section_outcomes": []
           }

@@ -9,6 +9,7 @@
     "agentic-harness",
     "engineered-environment",
     "engineering",
+    "software",
     "software-engineering",
     "structured",
     "churn",
@@ -349,6 +350,19 @@
       "section": "Chapter 1 — §1.4 Agentic Machinery and Its Properties",
       "status": "landed",
       "note": "Canonical definition introduced with the author-approved harness/environment distinction on 2 November 2026."
+    },
+    "lexicon_link": "the-books-language"
+  },
+  "software": {
+    "term": "Software",
+    "box": "Software comprises programs and associated data that direct the operation of computational machinery.",
+    "aspects": [],
+    "site_home": "N/A",
+    "derived_from": "book/latex/sources/part1/1.7-software-as-an-engineering-medium.tex",
+    "book_home": "1.7-software-as-an-engineering-medium#idx-def-software",
+    "book_home_owed": {
+      "section": "Chapter 1 — Software as an Engineering Medium",
+      "status": "landed"
     },
     "lexicon_link": "the-books-language"
   }

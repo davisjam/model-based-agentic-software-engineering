@@ -14,7 +14,7 @@ We will again begin with a small example, examine the properties and analyses it
 
 \subsection{Constructing a Decision Model}\label{heading:constructing-a-decision-model}
 
-A service sells prepaid credits and also offers unlimited subscriptions. A customer requests work costing five credits. An incorrect admission decision could reject work the customer has paid to receive, or admit work without the required entitlement.
+Suppose our document-processing service sells prepaid credits and also offers unlimited subscriptions. A customer requests work costing five credits. An incorrect admission decision could reject work the customer has paid to receive, or admit work without the required entitlement.
 
 \textbf{Question.} Should the service admit the request, and if so, should it charge five credits? To answer, we need to know which entitlement applies. For a prepaid customer we also need the balance. For an unlimited subscriber we need to know whether the work is covered. \autoref{simple-admission-policy} assumes the request falls under exactly one entitlement.
 
@@ -52,12 +52,12 @@ A decision tree arranges the same choice as a sequence of tests: first determine
 
 % <!-- point: same-arrow-different-mood-is-the-sharpest-case-of-topology-not-fixing-meaning | An observed-call edge and a permitted-call edge can look identical while answering different questions; in the illustrated models, a missing edge means no recorded call or no permitted call respectively. -->
 
-A permission graph is useful when the decision concerns a relationship. In \autoref{observed-vs-declared}, a web interface may call a report service, and the report service may call a renderer. To decide whether Web may call Renderer directly, look for that particular edge in the declared policy. The two-hop route through the report service grants no such permission. The observed graph records a direct Web-to-Renderer call. Comparing the two identifies a violation. If the observation had missed the call, its absence from the trace would tell us only what was recorded.
+What does permission mean in our billing architecture? Consider an invocation-policy view of Reporting, BillingAPI, and BillingCache. Reporting may invoke BillingAPI, and BillingAPI may invoke BillingCache. Neither permission authorizes Reporting to invoke BillingCache directly. \autoref{observed-vs-declared} compares these declared permissions with observed calls. The direct Reporting-to-BillingCache call violates the policy. If the observation had missed that call, its absence from the trace would tell us only what was recorded.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\linewidth]{book/latex/assets/observed-vs-declared-4186370076.pdf}
-\caption{\emph{Observation compared with declared permission.} The observed web-to-render call violates the declared policy.}
+\caption{\emph{Observation compared with declared permission.} The observed Reporting-to-BillingCache call violates the declared policy.}
 \label{observed-vs-declared}
 \end{figure}
 

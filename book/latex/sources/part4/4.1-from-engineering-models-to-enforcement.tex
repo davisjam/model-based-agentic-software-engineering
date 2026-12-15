@@ -69,7 +69,7 @@ This use differs from the usual meaning of alignment in artificial intelligence,
 
 \magevalue{chapter:modeling} distinguished what a model expresses from the authority it carries. A model may describe what exists or express what is desired; the engineer separately decides which modeled properties the implementation must satisfy. That decision establishes requirements against which we can evaluate the implementation. Verification and validation supply grounds for engineering decisions. Alignment can make obtaining and evaluating that evidence a condition of autonomous work.
 
-Suppose an endpoint is required to authenticate its callers. A model derived from the implementation might faithfully record that the endpoint accepts unauthenticated requests. The model and implementation agree, but the security requirement is violated. To identify the violation, we need a requirement that does not change merely because the implementation changes.
+Recall the requirement that Reporting obtain billing data through BillingAPI. A dependency graph derived from the implementation might faithfully record a direct Reporting-to-BillingDB dependency. The descriptive model and implementation agree, but the architectural requirement is violated. To identify the violation, we need a requirement that does not change merely because the implementation changes.
 
 This does not mean that governing models must be constructed independently of the implementation. We can recover a model from existing code and subsequently decide which of its properties should govern future work. Conversely, a hand-authored model may merely reproduce an implementation's mistakes. What matters is whether the implementation can be wrong according to the requirement.
 

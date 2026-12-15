@@ -213,6 +213,7 @@ display name. A tag whose slug is absent here fails the build. Display names are
 - concept: conditioning-the-search | Conditioning the search
 - concept: search-space | The search space
 - concept: engineering | Engineering
+- concept: software | Software
 - concept: software-engineering | Software engineering
 - concept: agent | Agent
 - concept: model | Model

@@ -15,7 +15,7 @@ As with structural models, we begin with a small example, then examine the prope
 \subsection{Constructing a Behavioral Model}\label{heading:constructing-a-behavioral-model}
 
 % Evidence: lecture-specification-06 | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Davis - 9_10 - Specification.txt | lines: 1196–1274 | kind: hypothetical adaptation
-A service processes jobs that may be waiting, running, completed, or failed. In this design, once the service marks a job as failed, it must not later report success for that same execution. A delayed completion notification could violate this rule if its handler simply overwrites the recorded status.
+Our document-processing service handles jobs that may be waiting, running, completed, or failed. In this design, once the service marks a job as failed, it must not later report success for that same execution. A delayed completion notification could violate this rule if its handler simply overwrites the recorded status.
 
 \textbf{Question.} Can a late completion notification change a failed job to completed? Knowing only whether the service is on or off does not answer that question. We need to represent the states of an individual job and specify which events may change them. We can then examine what happens when completion is reported after failure.
 

@@ -1,0 +1,33 @@
+% <!-- part-title: Engineering -->
+% <!-- chapter-title: Software as an Engineering Medium -->
+\chapter{Software as an Engineering Medium}\label{chapter:1.7-software-as-an-engineering-medium}
+
+The medium through which engineers realize a product influences how they can work. A building takes shape through materials that must be transported and assembled; realizing a revised design may require demolition. Software engineers can revise a program and produce another realization without replacing its computational machinery. Brooks described the programmer as building with ``pure thought-stuff''~\citep{brooks1995}. The phrase captures the freedom to reshape the program; its execution still depends on physical machinery with finite resources.
+
+% <!-- index-def: software -->
+% <!-- box-family: definition -->
+% mage-box-prefix: Definition —
+\begin{bookbox}{Definition}{Software}
+\label{definition-software}
+\textbf{Software} comprises programs and associated data that direct the operation of computational machinery.
+\end{bookbox}
+
+Source code expresses a program in a form used to develop and maintain it. Executable software is a representation that an execution environment can run; execution is the activity of carrying out the program. Some source code is translated into another executable representation before execution; other source code is executed through an interpreter, and many systems combine these arrangements.
+
+Once a program exists, reproducing it is usually inexpensive. Compilers, interpreters, and supporting tools automate much of the work between source code and execution. Producing another executable or starting another instance can therefore have a modest marginal cost compared with producing the source in the first place. Running a large computation or provisioning a production service may still be expensive. The distinctive economy is that another realization need not repeat the engineering labor that produced the program.
+
+Other engineering disciplines must distinguish more sharply between developing a representation of a product and realizing the product itself. Building engineers investigate alternative designs through drawings, simulations, and prototypes because constructing alternative buildings is expensive. In software engineering, the source code supplied to the realizing machinery is itself the product of an iterative design process.
+
+% <!-- point: code-carried-representation-and-realization-at-once | Source code expresses a detailed design and directs computational realization, supporting engineering reasoning as well as execution. -->
+Source code also serves several engineering purposes at once. Engineers use it to express decisions, inspect the relationships among parts, and investigate what the system will do. Reeves went so far as to call source code the final software design~\citep{reeves1992whatissoftwaredesign}. Design and implementation are closely related: the representation through which we develop a detailed design is also one through which computational machinery realizes it. Compilers and interpreters give that representation an operational meaning, while debuggers, static analyses, and tests help engineers investigate its properties.
+
+% Evidence: lecture-process-medium | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Davis - 9_1 - Process.txt | lines: 1286–1326, 1327–1448 | kind: adapted teaching prose; paragraph approved by author, with symbolic reference
+Recall the considerations for selecting an engineering process in \cref{chapter:1.1-engineering-a-product}. The malleability of software and the low cost of its realization permit experimentation at unusually large scales. Software engineers can often investigate alternative designs through successive realizations of the entire product. Many software products can also be decomposed into independently useful capabilities. You cannot get much customer feedback on half a chemical factory. Half a software product, however, may already be worth selling.
+
+These are related advantages, but they answer different engineering questions. An experiment with the entire product may help us choose a design without delivering a new capability to a customer. An independently useful increment may let us deliver value and obtain feedback while other capabilities remain unfinished. The cost of revision depends on the relationships affected: changing a few lines may require migrating existing data or coordinating with other systems and their users.
+
+Software's additional representations must earn their place alongside this readily available, executable one. An architectural view may expose dependencies obscured by implementation detail; a behavioral specification may permit analysis of executions that tests would not exercise. Formal specifications support precise reasoning about behavior; computer-aided software engineering (CASE) tools support development activities; model-driven engineering emphasizes models and transformations between representations~\citep{sommerville2016,orlikowski1993case,schmidt2006model}. Constructing a useful model is only part of the investment: engineers must also maintain its intended relationship to the evolving implementation~\citep{schmidt2006model,kelly2008domain,kautz2018mbse}.
+
+The resulting choice concerns the cost and value of the available ways to learn. Sometimes inspecting or executing the implementation supplies the needed evidence directly. Sometimes a smaller representation makes an important question tractable. A model consulted rarely and maintained manually may cost more than the work it saves; a model that supports repeated analysis or guides realization may repay its construction many times over. The balance depends on the system, the property under investigation, and the machinery available to the engineers.
+
+Software engineering developed its characteristic practices under these conditions: inexpensive reproduction and largely automated realization from source, substantial human effort in developing and understanding the program, and additional costs for representations maintained alongside it. These conditions help explain both software's strong tradition of learning through successive realizations and its varied investments in explicit models.

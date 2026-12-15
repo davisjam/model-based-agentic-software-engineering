@@ -44922,3 +44922,402 @@ Reason: Repair Chapter 1 callback while retaining the entire personal yard-bridg
 ```latex
 by distinguishing the engineering of a bridge from its construction.
 ```
+
+## Example consolidation: Chapters 2–5 (December 15, 2026)
+
+### book/latex/sources/part2/2.2-the-engineering-object.tex — line 13
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Ground escalating prescription in payment requirements without implying request identity or transaction boundaries are always inconsequential.
+
+```tex
+Delegating implementation is useful only if we can avoid doing much of the implementation work ourselves. Imagine asking an agent to build a feature. The first attempt fails, so we specify the data structures. The next attempt performs poorly, so we prescribe the indexes and queries. Then come the transaction boundaries, the function signatures, and eventually the variable names. Should we just write the code ourselves? How much direction, and of what kind, does an agent need to produce an acceptable result? We want to specify the decisions that matter without having to make all the decisions that implementation requires.
+```
+
+### book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex — line 28
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+Project instructions record repository-specific conventions, architectural decisions, and requirements that should persist across tasks. Agent skills package procedures and resources for recurring work. Both preserve knowledge, but not everything they preserve constitutes an engineering model. Consider a project instruction such as ``all database access must go through the service layer.'' It expresses an architectural constraint, albeit imprecisely: the permitted dependencies remain open to interpretation, and violations cannot necessarily be detected mechanically. Now consider a skill specifying how an agent should commit changes and publish them to a remote repository. Its sequence of steps, preconditions, and failure-handling rules may encode a behavioral model of the publishing process, even if expressed entirely in natural language. In both cases, the representation preserves engineering decisions across tasks, but its informal semantics limit the precision with which those decisions can be analyzed or enforced.
+```
+
+### book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex — line 49
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+Models can only be understood in context. Two important aspects of that context are \textbf{scope} and \textbf{assumptions}. Scope identifies what part of the system or its behavior the model represents; assumptions state conditions taken to hold when reasoning with it. Consider a worker-pool model used to investigate whether a queue will grow. Its scope covers how jobs enter the queue, are assigned to workers, and complete, while omitting the work performed inside each job. Its assumptions might specify evenly spaced arrivals and a particular distribution of service times. A conclusion derived under those assumptions need not hold when requests arrive in bursts, even if the daily totals agree. Stating the scope and assumptions makes clear what the model can establish and where further evidence is needed.
+```
+
+### book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex — line 94
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+A model can retain too much or omit too much. Suppose an architectural model represents a web application and its database but omits the service layer between them. The omission conceals a consequential boundary: the model cannot distinguish permitted database access from a direct call that violates the intended architecture. At the other extreme, a model intended to show service boundaries might include every class, method, and internal dependency. That excessive detail hampers analysis and complicates comprehension. The appropriate level of detail depends on the engineering question.
+```
+
+### book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex — line 23
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+However a model originates, its value depends on what engineers can do with it. Consider the three uses beneath the model in \autoref{multiple-routes-to-engineering-models}. An engineer can reason through a proposed service boundary by asking which clients would need to change if the database schema changed. The engineer can direct an agent adding a client to use the interface named in the model. A reviewer can then compare the client's actual dependencies with the permitted ones. Detecting an unexpected dependency gives the reviewer evidence; rejecting a change that violates the boundary requires an additional enforcement mechanism.
+```
+
+### book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex — line 41
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+Suppose you are designing a distributed job-processing system. Ask an agent what engineering questions you should consider. It might identify questions about job ownership, concurrent execution, retries, resource consumption, and recovery from worker failure. Ask it to propose models through which you could investigate these questions. You can then examine those models together, identify missing distinctions, supply information about your particular system, and decide which properties should become engineering requirements.
+```
+
+### book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex — line 106
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Connect missing observations to a hypothetical lossy sensor-buffer design, retaining the three-model setup and all numerical/event-ordering assumptions.
+
+```tex
+One engineering question may require several models. Suppose we are designing a battery-powered device with two sensors that collect measurements and transmit them over a radio. Can any measurements be lost? \autoref{sensor-buffer-radio} answers this question by combining three models:
+```
+
+### book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex — line 207
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+With such an interface, we can investigate alternatives through a conversation. Consider the sensor-and-buffer example above. Ask an agent, “What if we transmit twice as often? Change the model and show me whether any measurements can still be lost.” We can inspect the changed model and the resulting trace, then ask the agent to try a larger buffer instead. The agent performs the edits and invokes the analysis; we can compare the alternatives and decide which tradeoffs deserve further investigation. This lets us direct the investigation without performing every operation in the modeling tool ourselves.
+```
+
+### book/latex/sources/part3/3.3-structural.tex — line 17
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse the four-component billing architecture, preserving complete permitted DIRECT dependencies, excluded forbidden edge, mandatory traversal, and the hypothetical Reporting-to-BillingCache bypass; align caption and point summaries.
+
+```tex
+Consider a web application with an API, a cache, and a database. We want the web component to access the database only through the API, while allowing the cache to read from the database. The API provides a common place to apply access-control and consistency rules; a bypass could circumvent those rules.
+
+% <!-- point: a-structural-model-selects-both-entities-and-relations-and-the-edge-label-carries-the-meaning | The architectural question selects components and their permitted direct dependencies. -->
+
+\textbf{Question.} Can Web reach Database without passing through API? To answer, we represent the components and their dependencies in \autoref{canonical-structural}. We can leave out the cache's eviction policy and the database schema. Neither changes which components Web can reach in this model.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/canonical-structural-e9fe021e86.pdf}
+\caption{\emph{Structural modeling---layered architecture.} This model states an intended architecture, rather than recording an execution. Every solid arrow denotes a direct dependency; the crossed arrow marks a forbidden bypass. Checking paths makes the architectural requirement precise: every path from Web to Database must pass through API.}
+\label{canonical-structural}
+\end{figure}
+
+\textbf{Semantics.} In \autoref{canonical-structural}, each solid arrow denotes a permitted direct dependency between two components. For this analysis, we assume the graph includes all permitted dependencies among the four components; it does not establish which dependencies the implementation actually uses. A path is a sequence of components connected by those arrows. The crossed arrow marks a forbidden direct dependency and is excluded when tracing paths. Web therefore has an indirect route to Database through API and Cache.
+
+% <!-- point: once-structure-is-explicit-the-properties-are-graph-properties-and-the-analyses-graph-operations | Removing API and searching for a remaining Web-to-Database path tests whether the declared architecture permits a bypass. -->
+
+\textbf{Analysis.} Our architectural requirement is stronger than prohibiting a direct Web-to-Database dependency: every path from Web to Database must pass through API. Remove API and the arrows touching it from a copy of the graph. Start at Web and follow the remaining arrows. In this example Web has no outgoing arrow, so Database is unreachable. Now imagine adding a permitted dependency from Web to Cache. Removing API would leave the path Web~\(\to\)~Cache~\(\to\)~Database, showing exactly how the revised architecture would permit a bypass.
+
+\subsection{Properties and Analyses}\label{heading:structural-properties-and-analyses}
+
+Structural models support several kinds of questions about how a system is organized. Depending on the relationships represented, we can investigate which components can reach one another, whether dependencies form cycles, how components are grouped, and whether relationships satisfy cardinality constraints.
+
+\textbf{Reachability} asks whether a path connects one entity to another. \textbf{Separation} can require that no path connect two entities, or that they become disconnected when a designated boundary is removed. In \autoref{canonical-structural}, Web is allowed to reach Database, but every route must pass through API. These properties help engineers identify who can reach a protected resource and whether a proposed architecture permits a bypass. \textbf{Acyclicity} requires a dependency graph to contain no directed cycles. In a finite, acyclic build graph, the tasks can be ordered so that every prerequisite finishes before its dependent begins. If two compilation tasks each require the other's output, neither can go first. The dependencies must change before such an order is possible. \textbf{Containment} describes how entities are grouped, for example which modules belong to a service. \textbf{Cardinality} constrains how many relationships an entity may have, as when every service must have exactly one designated owner.
+
+The corresponding analyses are graph operations. Follow dependency arrows forward to establish reachability or backward to identify which components a change might affect. Remove a boundary node and search for a remaining path to test mandatory traversal. A cycle check determines whether a prerequisite order exists, and counting the ownership links of each service identifies any with missing or multiple owners. Each analysis depends on the meaning of the relationships: the dependency graph in \autoref{canonical-structural} can answer the bypass question, but checking ownership requires ownership links.
+
+For structural modeling, the procedure is to identify the entities and relationships relevant to the engineering question, define what those relationships mean, and analyze the resulting graph. We now turn to two structural models from DocAble: one describes where document mutation is permitted, and the other describes dependencies among remediation computations.
+
+
+```
+
+### book/latex/sources/part3/3.4-behavioral.tex — line 18
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+A service processes jobs that may be waiting, running, completed, or failed. In this design, once the service marks a job as failed, it must not later report success for that same execution. A delayed completion notification could violate this rule if its handler simply overwrites the recorded status.
+```
+
+### book/latex/sources/part3/3.5-decision.tex — line 17
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Introduce the entitlement policy as an explicit hypothetical extension, separate from the later authentic DocAble incident.
+
+```tex
+A service sells prepaid credits and also offers unlimited subscriptions. A customer requests work costing five credits. An incorrect admission decision could reject work the customer has paid to receive, or admit work without the required entitlement.
+```
+
+### book/latex/sources/part3/3.5-decision.tex — line 55
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Use the exact Reporting-to-BillingCache bypass; direct invocation permission is not transitive and observed absence is not policy denial.
+
+```tex
+A permission graph is useful when the decision concerns a relationship. In \autoref{observed-vs-declared}, a web interface may call a report service, and the report service may call a renderer. To decide whether Web may call Renderer directly, look for that particular edge in the declared policy. The two-hop route through the report service grants no such permission. The observed graph records a direct Web-to-Renderer call. Comparing the two identifies a violation. If the observation had missed the call, its absence from the trace would tell us only what was recorded.
+```
+
+### book/latex/sources/part3/3.5-decision.tex — line 60
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+\caption{\emph{Observation compared with declared permission.} The observed web-to-render call violates the declared policy.}
+```
+
+### book/latex/sources/part3/3.6-system-knowledge.tex — line 58
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+Other connections derive a fact that neither representation records alone. Suppose the policy allows a report service to invoke a renderer. The policy names the two services, while the deployment model records the runtime identity under which the report service runs. Joining the permitted call to that identity determines which principal needs permission to invoke the renderer. Neither model contains that complete answer by itself: the policy does not name the environment\textquotesingle s principal, and the deployment record does not decide which calls should be permitted.
+```
+
+### book/latex/sources/part3/3.6-system-knowledge.tex — line 105
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+\item \textbf{Derive from implementation.} A dependency graph extracted from call sites describes the connections found in the code. A drift check can repeat the extraction and compare the result with a maintained view. Agreement covers the relationships the extraction observes.
+```
+
+### book/latex/sources/part3/3.6-system-knowledge.tex — line 106
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+\item \textbf{Generate from models.} An authoritative schema can generate the types used by interface clients. A freshness check compares the checked-in types with the current generator output. The schema determines those types while leaving the client’s algorithms open.
+```
+
+### book/latex/sources/part3/3.6-system-knowledge.tex — line 107
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+\item \textbf{Trace and check correspondence.} A behavioral model might specify permitted transitions while leaving their implementation to an agent. Traceability links each modeled transition to the functions that implement it. A check can establish that a referenced function still exists; whether it implements the transition correctly requires further evidence.
+```
+
+### book/latex/sources/part4/00-part-intro.tex — line 20
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+\magevalue{chapter:modeling} showed how engineering models make consequential knowledge and intent explicit. But an agent can produce an implementation that violates a correctly stated model. Suppose an agent is asked to add a reporting feature using billing data. The architectural model requires \texttt{Reporting} to access \texttt{BillingDB} through \texttt{BillingAPI}, where access-control and consistency rules can be applied. The agent instead connects directly to the database. The report may display the expected values while bypassing those rules. Repeating the requirement in the prompt may help, but it leaves the requirement dependent on another interpretation of the instruction.
+```
+
+### book/latex/sources/part4/4.1-from-engineering-models-to-enforcement.tex — line 72
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+Suppose an endpoint is required to authenticate its callers. A model derived from the implementation might faithfully record that the endpoint accepts unauthenticated requests. The model and implementation agree, but the security requirement is violated. To identify the violation, we need a requirement that does not change merely because the implementation changes.
+```
+
+### book/latex/sources/part4/4.2-governance-mechanisms.tex — line 182
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+We can also use engineering models to construct parts of an implementation in a way that preserves selected requirements. Classical model-driven engineering offers a familiar example: a generator translates a model into code, configuration, or other artifacts. If an architectural model determines which services may communicate, generated interfaces or access-control rules can embody those relationships directly. For the properties preserved by the transformation, Alignment is achieved by construction rather than by checking an independently produced implementation afterward~\citep{schmidt2006model,sendall2003model,czarnecki2006feature}.
+```
+
+### book/latex/sources/part4/4.2-governance-mechanisms.tex — line 309
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+A validator, sensor, or gate is itself software whose behavior may be incorrect. If a gate is intended to reject a forbidden dependency, we can deliberately introduce that dependency and verify that the actual gate refuses the change. If a validation result must distinguish success from incomplete execution, we can inject a checker failure and verify that the consumer does not accept it as success. These experiments test not only whether the check can produce a verdict, but whether the verdict has the required consequence.
+```
+
+### book/latex/sources/part4/4.2-governance-mechanisms.tex — line 414
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse sorting but restrict the conclusion to measured timing observations; no claim of universal workload conformance.
+
+```tex
+\autoref{cost-enforcement-gradient} illustrates this relationship using a response-time requirement of 200 milliseconds. Two implementations complete the same operation in 120 ms and 195 ms, respectively. Both satisfy the requirement, but the first has 80 ms of measured margin while the second has only 5 ms. The model establishes the acceptable region; Alignment supplies the measurements needed to locate each implementation within it. A binary conformance check would accept both and discard this additional information.
+```
+
+### book/latex/sources/part4/4.2-governance-mechanisms.tex — line 419
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+\caption{\emph{Margin and engineering freedom.} A quantitative model establishes a response-time tolerance of 200 ms. Alignment measures two implementations against that bound: A has 80 ms of margin, while B has 5 ms. Both conform, but their remaining headroom differs. The measurements can guide an agent’s exploration of implementation alternatives and inform the engineer’s subsequent design and governance decisions. Measured margin is evidence about available freedom, not a guarantee.}
+```
+
+### book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex — line 91
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+Consider an agent changing a system's call graph. The architectural model must agree with the implementation when the task is complete, but several intermediate commits may legitimately leave them inconsistent. Requiring correspondence after every commit would reject valid intermediate work. At task completion, the accumulated code changes and model updates can be checked together. The requirement belongs to the completed task, not to each commit.
+```
+
+### book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex — line 95
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+Other requirements concern the behavior of the assembled system. A deployment can pass source, build, and API checks yet serve a blank page. Those checks establish useful properties, but not that the application displays the expected content. A browser smoke test can load the page and check its rendered output. The test belongs at the earliest boundary where the integrated application can be exercised, such as a preview or staging deployment. A successful HTTP response alone does not establish that the page rendered correctly.
+```
+
+### book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex — line 139
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse entitlement admission while retaining unlimited coverage and current server balance; client feedback cannot authorize work.
+
+```tex
+Why might we deliberately put the same check in two places? Consider a web form that accepts reservations for between one and ten people. A check in the browser can immediately tell a customer that a party of twelve is too large. But the customer can change the browser's code or send a request directly to the service. The service must therefore check the party size before accepting the reservation. The browser check provides convenient feedback; the service check protects the requirement. Removing the first makes the interface less helpful. Removing the second lets requests bypass the restriction. We can use the same distinction when governing an agent's work: make checks available while the agent is working, and require them at the boundary where its work is accepted. Early feedback helps the producer correct mistakes; acceptance must still depend on the required evidence.
+```
+
+### book/latex/sources/part4/4.4-governance-conversion.tex — line 28
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Continue the hypothetical permission join without implying deployment alone determines allowed calls; retain the author’s oaths line and citation.
+
+```tex
+You may be familiar with software postmortems~\citep{dingsoyr2005postmortem}. Suppose a team finds that a release failed because deployment permissions were overlooked. Everyone agrees to check them earlier next time. Hands are shaken, oaths are sworn. But will the team be faithful? The team might revise its release procedure, add a required review, or derive the permissions from its deployment model and check them automatically. The investigation has identified something worth preserving. The engineering work is to make that lesson available when the next release needs it.
+```
+
+### book/latex/sources/part4/4.4-governance-conversion.tex — line 68
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse duplicate-charge failure; provider guarantees/request identity replace worker ownership. Hypothetical, not a DocAble incident.
+
+```tex
+Suppose a service times out while waiting for a worker, retries the request, and performs the same operation twice. We can trace the duplicate operation to the retry, and then perhaps disable it. But what did I expect the timeout to mean? Perhaps I assumed that the worker had stopped, when it meant only that the service had stopped waiting. Increasing the timeout might make the failure less frequent without correcting that assumption. A failure can reopen the design space. Instead of asking only how to repair the retry, I can ask under what conditions the service may safely retry at all. Answering that question may require a clearer model of ownership, a way to recognize repeated requests, or a different recovery procedure.
+```
+
+### book/latex/sources/part4/4.4-governance-conversion.tex — line 97
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+Suppose a deployment pipeline checks that every required configuration value is present. The validator detects a missing value, but the pipeline records only a warning and continues deploying. The evidence and evaluation are adequate for that requirement; acceptance does not depend on the verdict. Adding another check for the same missing value would repeat the judgment without repairing the gap.
+```
+
+### book/latex/sources/part4/4.4-governance-conversion.tex — line 99
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+The durable change is to make the deployment decision depend on that result, if the configuration really is required. In another case, the safer repair may remove an unsafe operation entirely and require review when it would have been used. Governance conversion should change the part of the environment that permitted the failure. It can add a mechanism, strengthen its consequence, or retire a capability whose risk no longer has a useful justification.
+```
+
+### book/latex/sources/part5/5.1-the-dynamics-of-mage.tex — line 23
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+In \magevalue{chapter:alignment}, we examined how models and governance mechanisms can protect engineering requirements during implementation. Suppose a system already satisfies an architectural model. We can use checks to prevent subsequent changes from violating its requirements. This use of models and governance mechanisms to preserve conformance is \emph{passive alignment}.
+```
+
+### book/latex/sources/part5/5.1-the-dynamics-of-mage.tex — line 27
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Explicit older starting point avoids silently contradicting the boundary already established in Chapters 3–4.
+
+```tex
+But suppose we have decided to change the architecture itself. We can revise the architectural model to describe the structure we want, even though the implementation does not yet have that structure. We can then direct agents to modify the implementation, using the model and its checks to identify the remaining work. Using them to establish conformance is \emph{active alignment}.
+```
+
+### book/latex/sources/part5/5.1-the-dynamics-of-mage.tex — line 53
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse payment and monitor requirements without pretending the lossy Chapter3 design is already repaired or inventing a settled energy budget.
+
+```tex
+The order is system-dependent. For a conventional information system, behavioral correctness and state management may belong in the initial kernel: later structural changes must preserve what the system does. For an embedded system, resource properties such as latency, memory, or energy may need to enter first. An implementation may contain unusual structure precisely because it satisfies a timing constraint. Asking an agent first to make an implicit state machine explicit could invite a reasonable-looking refactoring that removes those optimizations. If the implementation already satisfies the timing requirements and mechanisms enforce them, the agent remains free to restructure the implementation---but only within the performance envelope that must survive.
+```
+
+### book/latex/sources/part5/5.3-brownfield-engineering.tex — line 79
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+Suppose a recovered architecture diagram appears to route every database access through a repository layer, but code inspection finds a direct database call. The disagreement alone does not tell you which artifact to change. There are four possibilities to investigate:
+```
+
+### book/latex/sources/part5/5.3-brownfield-engineering.tex — line 86
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+  \textbf{Does the model omit relevant detail?} The diagram may group several components into one service, so its arrows do not establish which internal calls pass through the repository layer. Inspect those calls before inferring a violation.
+```
+
+### book/latex/sources/part5/5.3-brownfield-engineering.tex — line 88
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72`. Replaced December 15, 2026. Reuse an established illustrative system while preserving the reasoning.
+
+```tex
+  \textbf{Is the implementation wrong?} If the repository boundary is an intended requirement and applies to this call, the direct call violates it. Correct the implementation.
+```
+
+
+## Software-medium migration — book/latex/sources/part1/1.1-engineering-a-product.tex:62
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72` (working manuscript), December 15, 2026.
+
+Reason: Make three process considerations explicit and explain iteration overhead before §1.7 applies them; preserve experimentation table and all cited inset text.
+
+```latex
+% Evidence: lecture-process-07 | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Davis - 9_1 - Process.txt | lines: 1327–1448 | kind: adapted teaching prose
+What would make a smaller increment useful? It might provide a capability people can use, or let us investigate a question before undertaking more work. We need to consider what we already know, what we could learn from that increment, and how much it would cost to revise the work in response. Dividing a project into shorter intervals does not by itself create useful feedback. The work completed in each interval must give us something worth using or evaluating.
+
+Smaller increments are particularly useful when engineers can learn through experimentation and revise their decisions at modest cost. What engineers can learn through experimentation depends on the properties under investigation. \autoref{engineering-evaluation-properties} compares what experimentation can reveal about several properties and the other techniques engineers use to investigate them.
+
+
+```
+
+
+## Software-medium migration — book/latex/sources/part1/1.7-summary.tex:7
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72` (working manuscript), December 15, 2026.
+
+Reason: Bridge new §1.7 to Chapter2. Existing summary chapter label/file renumbering handled separately.
+
+```latex
+The machinery used to perform this work can change its cost, speed, and organization. Inexpensive realization may make an experiment preferable to further prediction; inexpensive analysis may make a previously occasional check practical after every change. The engineering responsibilities remain. The next chapter considers what changes when some of the machinery can itself interpret intent, make decisions, and perform extended engineering work.
+```
+
+
+## Software-medium migration — book/latex/sources/part8/8.2-software-rejoins-engineering.tex:15
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72` (working manuscript), December 15, 2026.
+
+Reason: Repair §8.2 opening after historical economics move to Chapter1; retain existing chronology/explicitness opening paragraph.
+
+```latex
+Software engineering developed its characteristic practices under a particular balance of realization, representation, evaluation, and revision costs. The following sections examine why explicit models often faced a different economic test in software, and how commodity intelligence changes that test.
+```
+
+
+## Software-medium migration — book/latex/sources/part8/8.4-the-engineer.tex:175
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72` (working manuscript), December 15, 2026.
+
+Reason: Restore distinctive authorial voice once at established professional-work discussion, after the mechanism that makes the aspiration possible.
+
+```latex
+As implementation becomes cheaper, organizations have a choice. They can ask their engineers to \textbf{shift left}, toward requirements, specification, design, and the consequential decisions that shape a system. Or they can ask them to \textbf{shift right}, toward endless reviews of agent-generated work. The former offers an opportunity to exercise engineering judgment over larger systems; the latter risks turning engineers into full-time inspectors of machine output. I suspect that sustained professional satisfaction will depend on which direction organizations choose. MAGE offers a way to make the first path practical: improve the engineering environment so that recurring mistakes no longer require repeated human intervention.
+```
+
+
+## Software-medium migration — book/latex/sources/part8/8.2-software-rejoins-engineering.tex:31
+
+Source revision: `d5395099ff51ef33c15ee58962d96059e821bb72` (working manuscript), December 15, 2026.
+
+Reason: Move foundational medium economics to Chapter 1; develop professional argument with historical evidence and agentic consumers.
+
+```latex
+\section{Why Software Often Modeled Differently}\label{heading:why-software-often-modeled-differently}
+
+\textbf{Software realization was extraordinarily cheap; detailed design and implementation labor were not.} Once source code existed, another compilation, execution, or copy of the program could usually be produced at negligible marginal cost. Producing, understanding, debugging, and changing that source consumed skilled engineering labor. The source was already a precise, executable representation through which engineers reasoned about the system.
+
+% <!-- point: code-carried-representation-and-realization-at-once | Software design and implementation have historically been tightly coupled: the artifact handed to the compiler is itself the product of an iterative design process, so code served as realization, executable specification, and the primary surface for further reasoning. -->
+
+That blurred a distinction the older disciplines could make more cleanly. A structural engineer reasons through a design before concrete is poured; a semiconductor designer simulates a circuit before fabrication. In software, the artifact handed to the cheap realizing mechanism, the compiler, is itself the product of an iterative design process. Reeves made the strongest version of this argument by calling source code the final software design~\citep{reeves1992whatissoftwaredesign}. MAGE does not require that full claim. It requires only the narrower one: \textbf{software design and implementation have historically been tightly coupled, and code has served simultaneously as realization, executable specification, and a primary surface for further reasoning.}
+
+Code\textquotesingle s malleability then works against the engineer as a system evolves. Architecture, intent, constraints, and operational knowledge can stay implicit in an artifact whose structure keeps changing, and the system stays executable long after the knowledge needed to govern it has become hard to recover. The disciplines named in the previous section exist partly to hold that knowledge where continual change cannot quietly erase it.
+
+Those secondary models faced an unusual economic test. The implementation was already precise, executable, and immediately available, while an architectural, behavioral, or process model imposed an additional correspondence burden. A model could be useful when authored and misleading after the implementation moved beyond the relation it claimed. Many projects therefore kept such representations thin unless their communication, reasoning, or assurance value repaid that standing synchronization cost.
+
+% <!-- point: commodity-intelligence-moves-the-price-ratio | Commodity intelligence lowers the labor of realizing software and parts of the labor of deriving, updating, reconciling, and checking additional representations, so implementation and live modeling become cheaper together and model-mediated software engineering reaches surfaces the synchronization tax once excluded. -->
+
+Commodity intelligence changes both sides of that ledger. It lowers the skilled labor required to realize and revise software, and parts of the labor required to derive, update, reconcile, and check additional representations. \textbf{Implementation and live modeling can become cheaper together}, making model-mediated software engineering economical where the cost of maintaining additional representations once exceeded their value. The construction and carrying costs examined in \magevalue{sec:scope-conditions} still determine where that investment pays.
+
+% <!-- point: the-separation-is-not-absolute | Deployed software determines realized behavior; models can express intent, constrain implementation, or supply executable abstractions without displacing implementation as an engineering artifact. -->
+
+The deployed implementation determines what the software actually does. Models may describe intended behavior, constrain implementation, or supply executable abstractions. Some properties are therefore most naturally reasoned about through implementation itself. What changes is that code need no longer bear the whole burden of being the realization, the repository of system knowledge, and the surface over which engineering reasoning occurs.
+
+
+```

@@ -1593,11 +1593,11 @@
     {
       "source": "book/assets/canonical-structural.svg",
       "candidate": "book/tikz/figures/canonical-structural.tex",
-      "source_sha256": "a52e0d36980c33367773b680ca6b2437ca284d98691eaf9fd38ffbd9255b3c9b",
+      "source_sha256": "3c7bd14f44c5c1a3c8b74f11b720125d83cd41171a6e5ec34ffafd6c9f5f4605",
       "baseline_candidate_sha256": "7a2855bd5b761a984787ddf9a5d44431210ec1e2e76e89248fbab7670811d125",
-      "candidate_sha256": "42cac49724e0aba5045ca9aec55b1dc24add604573b8fdc620e35abd06afef0e",
+      "candidate_sha256": "53d59858348de9b6cbdbe26bc218d680f47e617ca245553cfd26a101370fea6e",
       "decision": "refined",
-      "reason": "Author teaching-order revision: question, semantics, and analysis now live in the prose; the figure retains the dependency graph, edge meaning, and crossed bypass.",
+      "reason": "Recurring billing example; component identities changed, dependency and permission semantics preserved. Native rendered proof inspected for fit, routing, hierarchy and legibility.",
       "reviewed_visually": true,
       "baseline_dimensions_bp": [
         322.12701416015625,
@@ -1608,10 +1608,10 @@
           {
             "name": "linear read-through components",
             "labels": [
-              "WEB",
-              "API",
-              "CACHE",
-              "DATABASE"
+              "Reporting",
+              "BillingAPI",
+              "BillingCache",
+              "BillingDB"
             ],
             "align": [
               "top",
@@ -1819,16 +1819,65 @@
               ]
             }
           }
+        },
+        {
+          "date": "2026-12-15",
+          "reason": "User-approved recurring-example consolidation; updated labels preserve layout and semantic typography requirements.",
+          "previous": {
+            "source": "book/assets/canonical-structural.svg",
+            "candidate": "book/tikz/figures/canonical-structural.tex",
+            "source_sha256": "a52e0d36980c33367773b680ca6b2437ca284d98691eaf9fd38ffbd9255b3c9b",
+            "baseline_candidate_sha256": "7a2855bd5b761a984787ddf9a5d44431210ec1e2e76e89248fbab7670811d125",
+            "candidate_sha256": "42cac49724e0aba5045ca9aec55b1dc24add604573b8fdc620e35abd06afef0e",
+            "decision": "refined",
+            "reason": "Author teaching-order revision: question, semantics, and analysis now live in the prose; the figure retains the dependency graph, edge meaning, and crossed bypass.",
+            "reviewed_visually": true,
+            "baseline_dimensions_bp": [
+              322.12701416015625,
+              188.9429931640625
+            ],
+            "contracts": {
+              "peer_groups": [
+                {
+                  "name": "linear read-through components",
+                  "labels": [
+                    "WEB",
+                    "API",
+                    "CACHE",
+                    "DATABASE"
+                  ],
+                  "align": [
+                    "top",
+                    "bottom",
+                    "center_y"
+                  ],
+                  "equal_width": true,
+                  "equal_height": true,
+                  "tolerance_pt": 1
+                }
+              ]
+            },
+            "page_layout": {
+              "decision": "refined",
+              "reason": "The Question asks whether Web can bypass API. The Analysis tests Database reachability after removing API, as in the worked example in §2.3.1.",
+              "after_sha256": "b204e0b403bb2accff2bb8bc752a3636bcb81a1386a0a2385a48d6a229cf7a17",
+              "reviewed_visually": true,
+              "after_dimensions_bp": [
+                289.522,
+                225.691
+              ]
+            },
+            "validation": {
+              "date": "2026-11-19",
+              "result": "Pass: compact native proof and Chapter 2 assembled page inspected; context and question precede figure, semantics and analysis follow; graph labels and bypass legible.",
+              "evidence": [
+                "/tmp/structural-compact-proof.png",
+                "/tmp/teaching-structural.png"
+              ]
+            }
+          }
         }
-      ],
-      "validation": {
-        "date": "2026-11-19",
-        "result": "Pass: compact native proof and Chapter 2 assembled page inspected; context and question precede figure, semantics and analysis follow; graph labels and bypass legible.",
-        "evidence": [
-          "/tmp/structural-compact-proof.png",
-          "/tmp/teaching-structural.png"
-        ]
-      }
+      ]
     },
     {
       "source": "book/assets/document-mutation-model.svg",
@@ -3119,11 +3168,11 @@
     {
       "source": "book/assets/observed-vs-declared.svg",
       "candidate": "book/tikz/figures/observed-vs-declared.tex",
-      "source_sha256": "99f45d62f8b7a19496eb889e65bfec44ae38ba8116c67cc47c0ff4c1671f295e",
+      "source_sha256": "1e8919fa9e71bd5742e15ca35e6e7d538c95439ff0c5c390a2f13992c2635c74",
       "baseline_candidate_sha256": "7565500b5c2d7bbf7a3ed90c13e5c814b334fc930a0940b07344e1255af155b4",
-      "candidate_sha256": "4ae9df46aa1431f362f2980ba5c13119d6876025793a1393b34e15bb926a7442",
+      "candidate_sha256": "bdaf5f44c41c8c8f889b3de10a6f39eb0054733c9d478d243a59333fcb2c954e",
       "decision": "refined",
-      "reason": "Match author Figure 2.13 reference: white nodes, two equal panels, light central divider, dashed crossed observed web-to-render call, declared web-to-report-to-render permissions. Ordinary figure with full caption.",
+      "reason": "Recurring billing example; component identities changed, dependency and permission semantics preserved. Native rendered proof inspected for fit, routing, hierarchy and legibility.",
       "reviewed_visually": true,
       "baseline_dimensions_bp": [
         399.72601318359375,
@@ -3238,20 +3287,49 @@
               "mechanism": "existing tagged-book aligned-column technique; wrapfig paragraph hooks incompatible"
             }
           }
+        },
+        {
+          "date": "2026-12-15",
+          "reason": "User-approved recurring-example consolidation; updated labels preserve layout and semantic typography requirements.",
+          "previous": {
+            "source": "book/assets/observed-vs-declared.svg",
+            "candidate": "book/tikz/figures/observed-vs-declared.tex",
+            "source_sha256": "99f45d62f8b7a19496eb889e65bfec44ae38ba8116c67cc47c0ff4c1671f295e",
+            "baseline_candidate_sha256": "7565500b5c2d7bbf7a3ed90c13e5c814b334fc930a0940b07344e1255af155b4",
+            "candidate_sha256": "4ae9df46aa1431f362f2980ba5c13119d6876025793a1393b34e15bb926a7442",
+            "decision": "refined",
+            "reason": "Match author Figure 2.13 reference: white nodes, two equal panels, light central divider, dashed crossed observed web-to-render call, declared web-to-report-to-render permissions. Ordinary figure with full caption.",
+            "reviewed_visually": true,
+            "baseline_dimensions_bp": [
+              399.72601318359375,
+              183.1510009765625
+            ],
+            "contracts": {},
+            "page_layout": {
+              "decision": "refined",
+              "reason": "Author two-panel reference, white nodes, light divider, dashed crossed observed call; ordinary full-width figure. Verified in Chapter 2 page 27 (printed page 25).",
+              "after_sha256": "4ae9df46aa1431f362f2980ba5c13119d6876025793a1393b34e15bb926a7442",
+              "reviewed_visually": true,
+              "after_dimensions_bp": [
+                449.972,
+                161.976
+              ]
+            },
+            "validation": {
+              "status": "passed",
+              "proof": "latex/build/tikz/candidates.pdf",
+              "page": 25,
+              "width_bp": 449.972,
+              "height_bp": 161.976,
+              "geometry_findings": 0,
+              "typography_findings": 0,
+              "chapter_proof": "book/mage-book-02-Chapter2.pdf",
+              "chapter_pdf_page": 27,
+              "unapproved_compile_diagnostics": 0
+            }
+          }
         }
-      ],
-      "validation": {
-        "status": "passed",
-        "proof": "latex/build/tikz/candidates.pdf",
-        "page": 25,
-        "width_bp": 449.972,
-        "height_bp": 161.976,
-        "geometry_findings": 0,
-        "typography_findings": 0,
-        "chapter_proof": "book/mage-book-02-Chapter2.pdf",
-        "chapter_pdf_page": 27,
-        "unapproved_compile_diagnostics": 0
-      }
+      ]
     },
     {
       "source": "book/assets/entitlement-domain.svg",

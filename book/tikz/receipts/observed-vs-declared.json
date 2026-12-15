@@ -1,9 +1,9 @@
 {
   "source": "book/assets/observed-vs-declared.svg",
   "chapter": "2.5-decision",
-  "claim": "*Observation compared with declared permission.* The observed web-to-renderer call violates the declared policy.",
+  "claim": "Observed direct invocations can be compared with declared direct-call permissions. The hypothetical Reporting-to-BillingCache call violates the declared policy; Reporting-to-BillingAPI and BillingAPI-to-BillingCache permissions do not compose into permission for that direct call.",
   "topology": {
-    "description": "Observed: web -> report service and a direct web -> render call marked as violating the illustrated policy. There is no observed report-service-to-render edge; lack of observation does not establish that a call never occurs. Declared: web -> report service -> render only. This is an illustrative example, not a measured DocAble violation. Each transition arrow has a single terminal head.",
+    "description": "Observed calls include Reporting to BillingAPI and a direct Reporting to BillingCache call marked as forbidden. Declared permissions allow Reporting to invoke BillingAPI and BillingAPI to invoke BillingCache, but do not permit Reporting to invoke BillingCache directly. No BillingAPI-to-BillingCache call appears in the observation; this absence does not establish that such calls never occur. The example is hypothetical.",
     "native_draw_commands": [
       "\\path[use as bounding box] (0,0) rectangle (444,156);",
       "\\draw[draw=black!45,line width=0.65bp] (224,26) -- (224,174);",
@@ -23,15 +23,15 @@
   "required_terms": [
     "Observed calls",
     "Declared permissions",
-    "web",
-    "report",
-    "service",
-    "render"
+    "Reporting",
+    "Billing",
+    "API",
+    "BillingCache"
   ],
   "bw_encoding": "Uniform pale-gray house boxes and black solid edges. The unmatched observed edge is marked by a separate cross. No dashed edge in the policy graph could be mistaken for permission. Panel labels distinguish observation from permission.",
   "redesign": "Match author Figure 2.13 reference: white nodes, two equal panels, light central divider, dashed crossed observed web-to-render call, declared web-to-report-to-render permissions. Ordinary figure with full caption.",
   "questions": [],
-  "alt": "Observed: web -> report service and a direct web -> render call marked as violating the illustrated policy. There is no observed report-service-to-render edge; lack of observation does not establish that a call never occurs. Declared: web -> report service -> render only. This is an illustrative example, not a measured DocAble violation. Each transition arrow has a single terminal head.",
+  "alt": "Observed calls include Reporting to BillingAPI and a direct Reporting to BillingCache call marked as forbidden. Declared permissions allow Reporting to invoke BillingAPI and BillingAPI to invoke BillingCache, but do not permit Reporting to invoke BillingCache directly. No BillingAPI-to-BillingCache call appears in the observation; this absence does not establish that such calls never occur. The example is hypothetical.",
   "review": {
     "reference": "Author Figure 2.13 reference, 2026-11-18",
     "outcome": "Verified in native PDF proof and rebuilt Chapter 2 PDF: two-panel author reference, white nodes, light divider, render labels, dashed crossed observed shortcut, and retained permitted edges. Geometry and typography audits pass; Chapter 2 has zero unapproved compile diagnostics."
@@ -477,6 +477,40 @@
             }
           }
         }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "reason": "User-authorized consolidation into recurring billing example. Current semantic contract updated; all prior proof and style reviews are preserved as historical records. New rendered validation is pending root build/review.",
+      "previous": {
+        "claim": "*Observation compared with declared permission.* The observed web-to-renderer call violates the declared policy.",
+        "topology": {
+          "description": "Observed: web -> report service and a direct web -> render call marked as violating the illustrated policy. There is no observed report-service-to-render edge; lack of observation does not establish that a call never occurs. Declared: web -> report service -> render only. This is an illustrative example, not a measured DocAble violation. Each transition arrow has a single terminal head.",
+          "native_draw_commands": [
+            "\\path[use as bounding box] (0,0) rectangle (444,156);",
+            "\\draw[draw=black!45,line width=0.65bp] (224,26) -- (224,174);",
+            "\\draw[fill=black!0,draw=black!90,line width=.65pt,rounded corners=6bp] (4,58) rectangle (80,96);",
+            "\\draw[fill=black!0,draw=black!90,line width=.65pt,rounded corners=6bp] (112,55) rectangle (200,99);",
+            "\\draw[fill=black!0,draw=black!90,line width=.65pt,rounded corners=6bp] (112,130) rectangle (200,168);",
+            "\\draw[line width=0.9bp,-{Stealth[length=5.5bp,width=4.5bp]}] (80,77) -- (111,77);",
+            "\\draw[fill=black!0,draw=black!90,line width=.65pt,rounded corners=6bp] (240,58) rectangle (316,96);",
+            "\\draw[fill=black!0,draw=black!90,line width=.65pt,rounded corners=6bp] (348,55) rectangle (436,99);",
+            "\\draw[fill=black!0,draw=black!90,line width=.65pt,rounded corners=6bp] (348,130) rectangle (436,168);",
+            "\\draw[line width=0.9bp,-{Stealth[length=5.5bp,width=4.5bp]}] (316,77) -- (347,77);",
+            "\\draw[line width=0.9bp,-{Stealth[length=5.5bp,width=4.5bp]}] (392,99) -- (392,129);",
+            "\\draw[line width=0.9bp,-{Stealth[length=5.5bp,width=4.5bp]},dash pattern=on 5bp off 3bp] (42,96) -- (42,149) -- (111,149);",
+            "\\draw[line width=1.1bp] (70,131) -- (79,140) (70,140) -- (79,131);"
+          ]
+        },
+        "required_terms": [
+          "Observed calls",
+          "Declared permissions",
+          "web",
+          "report",
+          "service",
+          "render"
+        ],
+        "alt": "Observed: web -> report service and a direct web -> render call marked as violating the illustrated policy. There is no observed report-service-to-render edge; lack of observation does not establish that a call never occurs. Declared: web -> report service -> render only. This is an illustrative example, not a measured DocAble violation. Each transition arrow has a single terminal head."
       }
     }
   ]

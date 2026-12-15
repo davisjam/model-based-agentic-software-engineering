@@ -1,58 +1,58 @@
 {
   "source": "book/assets/canonical-structural.svg",
   "chapter": "2.3-structural",
-  "claim": "Structural models state entities and defined relations. In this intended architecture, all Web-to-Database dependency paths must pass through API.",
+  "claim": "Structural models state entities and defined relations. In this intended billing architecture, every Reporting-to-BillingDB dependency path passes through BillingAPI.",
   "topology": {
-    "description": "Intended direct-dependency chain, not measured execution; crossed dashed direct bypass forbidden.",
+    "description": "Intended direct-dependency chain Reporting to BillingAPI to BillingCache to BillingDB. Crossed dashed Reporting-to-BillingDB bypass is forbidden and excluded from traversal. No measured execution is represented.",
     "relations": [
       [
-        "web",
-        "api",
+        "Reporting",
+        "BillingAPI",
         "direct dependency"
       ],
       [
-        "api",
-        "cache",
+        "BillingAPI",
+        "BillingCache",
         "direct dependency"
       ],
       [
-        "cache",
-        "db",
+        "BillingCache",
+        "BillingDB",
         "direct dependency"
       ],
       [
-        "web",
-        "db",
+        "Reporting",
+        "BillingDB",
         "forbidden bypass",
         "dashed crossed"
       ]
     ],
     "native_draw_commands": [
-      "\\draw[-Stealth,line width=.55pt] (104,47) -- (129,47);",
-      "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (5,64) rectangle (66,91);",
-      "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (79,64) rectangle (140,91);",
-      "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (153,64) rectangle (214,91);",
-      "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (227,64) rectangle (288,91);",
-      "\\draw[-Stealth,line width=.55pt] (66,77.5) -- (79,77.5);",
-      "\\draw[-Stealth,line width=.55pt] (140,77.5) -- (153,77.5);",
-      "\\draw[-Stealth,line width=.55pt] (214,77.5) -- (227,77.5);",
-      "\\draw[-Stealth,line width=.55pt,dashed] (35.5,91) -- (35.5,113) -- (257.5,113) -- (257.5,91);"
+      "\\draw[-Stealth,line width=.55pt] (175,47) -- (200,47);",
+      "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (5,64) rectangle (100,91);",
+      "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (115,64) rectangle (210,91);",
+      "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (225,64) rectangle (320,91);",
+      "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (335,64) rectangle (430,91);",
+      "\\draw[-Stealth,line width=.55pt] (100,77.5) -- (115,77.5);",
+      "\\draw[-Stealth,line width=.55pt] (210,77.5) -- (225,77.5);",
+      "\\draw[-Stealth,line width=.55pt] (320,77.5) -- (335,77.5);",
+      "\\draw[-Stealth,line width=.55pt,dashed] (52.5,91) -- (52.5,113) -- (382.5,113) -- (382.5,91);"
     ]
   },
   "required_terms": [
     "Structural model",
-    "WEB",
-    "API",
-    "CACHE",
-    "DATABASE",
-    "Example: A read-through cache",
+    "Reporting",
+    "BillingAPI",
+    "BillingCache",
+    "BillingDB",
+    "Example: Billing through a read-through cache",
     "forbidden bypass",
     "Depends on"
   ],
   "bw_encoding": "White component boxes, solid direct-dependency arrows, and a separately routed crossed dashed prohibited bypass.",
   "redesign": "Author teaching-order revision: question, semantics, and analysis now live in the prose; the figure retains the dependency graph, edge meaning, and crossed bypass.",
   "questions": [],
-  "alt": "Structural model of a layered read-through-cache architecture. Solid arrows denote direct dependencies from Web to API to Cache to Database. A crossed dashed Web-to-Database arrow marks a forbidden bypass. This is intended architecture, not an execution trace.",
+  "alt": "Intended direct dependencies run from Reporting to BillingAPI to BillingCache to BillingDB. Every permitted path from Reporting to BillingDB passes through BillingAPI. The crossed dashed direct Reporting-to-BillingDB dependency is forbidden and excluded from path analysis. This is not an execution trace.",
   "review": {
     "reference": "Author teaching-order revision, 2026-11-19",
     "outcome": "Pass: native proof and assembled Chapter 2 page visually inspected; labels, dependency chain, and crossed bypass preserved; geometry and typography audits have no findings."
@@ -1552,6 +1552,61 @@
             "\\draw[-Stealth,line width=.55pt,dashed] (35.5,91) -- (35.5,113) -- (257.5,113) -- (257.5,91);"
           ]
         }
+      }
+    },
+    {
+      "date": "2026-12-15",
+      "reason": "User-authorized consolidation into recurring billing example. Current semantic contract updated; all prior proof and style reviews are preserved as historical records. New rendered validation is pending root build/review.",
+      "previous": {
+        "claim": "Structural models state entities and defined relations. In this intended architecture, all Web-to-Database dependency paths must pass through API.",
+        "topology": {
+          "description": "Intended direct-dependency chain, not measured execution; crossed dashed direct bypass forbidden.",
+          "relations": [
+            [
+              "web",
+              "api",
+              "direct dependency"
+            ],
+            [
+              "api",
+              "cache",
+              "direct dependency"
+            ],
+            [
+              "cache",
+              "db",
+              "direct dependency"
+            ],
+            [
+              "web",
+              "db",
+              "forbidden bypass",
+              "dashed crossed"
+            ]
+          ],
+          "native_draw_commands": [
+            "\\draw[-Stealth,line width=.55pt] (104,47) -- (129,47);",
+            "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (5,64) rectangle (66,91);",
+            "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (79,64) rectangle (140,91);",
+            "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (153,64) rectangle (214,91);",
+            "\\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (227,64) rectangle (288,91);",
+            "\\draw[-Stealth,line width=.55pt] (66,77.5) -- (79,77.5);",
+            "\\draw[-Stealth,line width=.55pt] (140,77.5) -- (153,77.5);",
+            "\\draw[-Stealth,line width=.55pt] (214,77.5) -- (227,77.5);",
+            "\\draw[-Stealth,line width=.55pt,dashed] (35.5,91) -- (35.5,113) -- (257.5,113) -- (257.5,91);"
+          ]
+        },
+        "required_terms": [
+          "Structural model",
+          "WEB",
+          "API",
+          "CACHE",
+          "DATABASE",
+          "Example: A read-through cache",
+          "forbidden bypass",
+          "Depends on"
+        ],
+        "alt": "Structural model of a layered read-through-cache architecture. Solid arrows denote direct dependencies from Web to API to Cache to Database. A crossed dashed Web-to-Database arrow marks a forbidden bypass. This is intended architecture, not an execution trace."
       }
     }
   ]

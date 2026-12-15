@@ -264,7 +264,7 @@
     "interlude-analysis-before-build": {
       "width_bp": 450,
       "placement": "centered",
-      "before_following_prose": true
+      "float_placement": "!htb"
     },
     "models-to-engineering-machinery": {
       "width_bp": 450,

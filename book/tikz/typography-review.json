@@ -5166,82 +5166,82 @@
       "source": "book/assets/canonical-structural.svg",
       "candidate": "book/tikz/figures/canonical-structural.tex",
       "decision": "refined",
-      "source_sha256": "a52e0d36980c33367773b680ca6b2437ca284d98691eaf9fd38ffbd9255b3c9b",
-      "candidate_sha256": "42cac49724e0aba5045ca9aec55b1dc24add604573b8fdc620e35abd06afef0e",
+      "source_sha256": "3c7bd14f44c5c1a3c8b74f11b720125d83cd41171a6e5ec34ffafd6c9f5f4605",
+      "candidate_sha256": "53d59858348de9b6cbdbe26bc218d680f47e617ca245553cfd26a101370fea6e",
       "evidence": [
         {
-          "semantic_role": "Model title, entity or field label",
           "candidate_text": "Structural model",
           "candidate_style": "bold",
-          "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Model title, entity or field label",
-          "candidate_text": "WEB",
+          "candidate_text": "Reporting",
           "candidate_style": "bold",
-          "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Model title, entity or field label",
-          "candidate_text": "API",
+          "candidate_text": "BillingAPI",
           "candidate_style": "bold",
-          "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Model title, entity or field label",
-          "candidate_text": "CACHE",
+          "candidate_text": "BillingCache",
           "candidate_style": "bold",
-          "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Model title, entity or field label",
-          "candidate_text": "DATABASE",
+          "candidate_text": "BillingDB",
           "candidate_style": "bold",
-          "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Subtitle, relation or explanation",
-          "candidate_text": "Example: A read-through cache",
+          "candidate_text": "Example: Billing through a read-through cache",
           "candidate_style": "italic",
-          "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Subtitle, relation or explanation",
           "candidate_text": "forbidden bypass",
           "candidate_style": "italic",
-          "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Subtitle, relation or explanation",
           "candidate_text": "Depends on",
           "candidate_style": "regular",
-          "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         }
       ],
-      "reason": "Author teaching-order revision: question, semantics, and analysis now live in the prose; the figure retains the dependency graph, edge meaning, and crossed bypass.",
+      "reason": "Recurring billing example; component identities changed, dependency and permission semantics preserved. Native rendered proof inspected for fit, routing, hierarchy and legibility.",
       "checks": [
         {
           "text": "Structural model",
           "bold": true
         },
         {
-          "text": "WEB",
+          "text": "Reporting",
           "bold": true
         },
         {
-          "text": "API",
+          "text": "BillingAPI",
           "bold": true
         },
         {
-          "text": "CACHE",
+          "text": "BillingCache",
           "bold": true
         },
         {
-          "text": "DATABASE",
+          "text": "BillingDB",
           "bold": true
         },
         {
-          "text": "Example: A read-through cache",
+          "text": "Example: Billing through a read-through cache",
           "italic": true,
           "bold": false
         },
@@ -5905,8 +5905,114 @@
               }
             ]
           }
+        },
+        {
+          "date": "2026-12-15",
+          "reason": "User-approved recurring-example consolidation; updated labels preserve layout and semantic typography requirements.",
+          "previous": {
+            "source": "book/assets/canonical-structural.svg",
+            "candidate": "book/tikz/figures/canonical-structural.tex",
+            "decision": "refined",
+            "source_sha256": "a52e0d36980c33367773b680ca6b2437ca284d98691eaf9fd38ffbd9255b3c9b",
+            "candidate_sha256": "42cac49724e0aba5045ca9aec55b1dc24add604573b8fdc620e35abd06afef0e",
+            "evidence": [
+              {
+                "semantic_role": "Model title, entity or field label",
+                "candidate_text": "Structural model",
+                "candidate_style": "bold",
+                "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+              },
+              {
+                "semantic_role": "Model title, entity or field label",
+                "candidate_text": "WEB",
+                "candidate_style": "bold",
+                "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+              },
+              {
+                "semantic_role": "Model title, entity or field label",
+                "candidate_text": "API",
+                "candidate_style": "bold",
+                "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+              },
+              {
+                "semantic_role": "Model title, entity or field label",
+                "candidate_text": "CACHE",
+                "candidate_style": "bold",
+                "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+              },
+              {
+                "semantic_role": "Model title, entity or field label",
+                "candidate_text": "DATABASE",
+                "candidate_style": "bold",
+                "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+              },
+              {
+                "semantic_role": "Subtitle, relation or explanation",
+                "candidate_text": "Example: A read-through cache",
+                "candidate_style": "italic",
+                "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+              },
+              {
+                "semantic_role": "Subtitle, relation or explanation",
+                "candidate_text": "forbidden bypass",
+                "candidate_style": "italic",
+                "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+              },
+              {
+                "semantic_role": "Subtitle, relation or explanation",
+                "candidate_text": "Depends on",
+                "candidate_style": "regular",
+                "authorization": "Author-requested Figure 2.7 revision, 2026-11-11"
+              }
+            ],
+            "reason": "Author teaching-order revision: question, semantics, and analysis now live in the prose; the figure retains the dependency graph, edge meaning, and crossed bypass.",
+            "checks": [
+              {
+                "text": "Structural model",
+                "bold": true
+              },
+              {
+                "text": "WEB",
+                "bold": true
+              },
+              {
+                "text": "API",
+                "bold": true
+              },
+              {
+                "text": "CACHE",
+                "bold": true
+              },
+              {
+                "text": "DATABASE",
+                "bold": true
+              },
+              {
+                "text": "Example: A read-through cache",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "text": "forbidden bypass",
+                "italic": true,
+                "bold": false
+              },
+              {
+                "text": "Depends on",
+                "bold": false
+              }
+            ],
+            "color_source_revision": {
+              "date": "2026-11-09",
+              "previous_source_sha256": "7c4d452ebcb499b89799832adc0375a951a25866415d9f51292cbfa7112d9090",
+              "source_sha256": "5cf3f50b8acbde73825a30e699718f83422a9796abc39870c64ba1a68f0596c9",
+              "reason": "Selective book-wide print composition and legibility pass; original color artwork revised, native monochrome candidate retained.",
+              "native_candidate_changed": false
+            }
+          }
         }
-      ]
+      ],
+      "reviewed_visually": true
     },
     {
       "source": "book/assets/document-mutation-model.svg",
@@ -10010,47 +10116,47 @@
       "source": "book/assets/observed-vs-declared.svg",
       "candidate": "book/tikz/figures/observed-vs-declared.tex",
       "decision": "refined",
-      "source_sha256": "99f45d62f8b7a19496eb889e65bfec44ae38ba8116c67cc47c0ff4c1671f295e",
-      "candidate_sha256": "4ae9df46aa1431f362f2980ba5c13119d6876025793a1393b34e15bb926a7442",
+      "source_sha256": "1e8919fa9e71bd5742e15ca35e6e7d538c95439ff0c5c390a2f13992c2635c74",
+      "candidate_sha256": "bdaf5f44c41c8c8f889b3de10a6f39eb0054733c9d478d243a59333fcb2c954e",
       "evidence": [
         {
-          "semantic_role": "Panel heading",
           "candidate_text": "Observed calls",
           "candidate_style": "bold",
-          "authorization": "Author Figure 2.13 reference, 2026-11-18"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Panel heading",
           "candidate_text": "Declared permissions",
           "candidate_style": "bold",
-          "authorization": "Author Figure 2.13 reference, 2026-11-18"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Node label",
-          "candidate_text": "web",
+          "candidate_text": "Reporting",
           "candidate_style": "regular",
-          "authorization": "Author Figure 2.13 reference, 2026-11-18"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Node label",
-          "candidate_text": "report",
+          "candidate_text": "Billing",
           "candidate_style": "regular",
-          "authorization": "Author Figure 2.13 reference, 2026-11-18"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Node label",
-          "candidate_text": "service",
+          "candidate_text": "API",
           "candidate_style": "regular",
-          "authorization": "Author Figure 2.13 reference, 2026-11-18"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         },
         {
-          "semantic_role": "Node label",
-          "candidate_text": "render",
+          "candidate_text": "BillingCache",
           "candidate_style": "regular",
-          "authorization": "Author Figure 2.13 reference, 2026-11-18"
+          "semantic_role": "Figure title, component, or relation label",
+          "authorization": "User-approved example consolidation, December 15, 2026"
         }
       ],
-      "reason": "Match author Figure 2.13 reference: white nodes, two equal panels, light central divider, dashed crossed observed web-to-render call, declared web-to-report-to-render permissions. Ordinary figure with full caption.",
+      "reason": "Recurring billing example; component identities changed, dependency and permission semantics preserved. Native rendered proof inspected for fit, routing, hierarchy and legibility.",
       "checks": [
         {
           "text": "Observed calls",
@@ -10063,22 +10169,22 @@
           "italic": false
         },
         {
-          "text": "web",
+          "text": "Reporting",
           "bold": false,
           "italic": false
         },
         {
-          "text": "report",
+          "text": "Billing",
           "bold": false,
           "italic": false
         },
         {
-          "text": "service",
+          "text": "API",
           "bold": false,
           "italic": false
         },
         {
-          "text": "render",
+          "text": "BillingCache",
           "bold": false,
           "italic": false
         }
@@ -10238,8 +10344,91 @@
               }
             ]
           }
+        },
+        {
+          "date": "2026-12-15",
+          "reason": "User-approved recurring-example consolidation; updated labels preserve layout and semantic typography requirements.",
+          "previous": {
+            "source": "book/assets/observed-vs-declared.svg",
+            "candidate": "book/tikz/figures/observed-vs-declared.tex",
+            "decision": "refined",
+            "source_sha256": "99f45d62f8b7a19496eb889e65bfec44ae38ba8116c67cc47c0ff4c1671f295e",
+            "candidate_sha256": "4ae9df46aa1431f362f2980ba5c13119d6876025793a1393b34e15bb926a7442",
+            "evidence": [
+              {
+                "semantic_role": "Panel heading",
+                "candidate_text": "Observed calls",
+                "candidate_style": "bold",
+                "authorization": "Author Figure 2.13 reference, 2026-11-18"
+              },
+              {
+                "semantic_role": "Panel heading",
+                "candidate_text": "Declared permissions",
+                "candidate_style": "bold",
+                "authorization": "Author Figure 2.13 reference, 2026-11-18"
+              },
+              {
+                "semantic_role": "Node label",
+                "candidate_text": "web",
+                "candidate_style": "regular",
+                "authorization": "Author Figure 2.13 reference, 2026-11-18"
+              },
+              {
+                "semantic_role": "Node label",
+                "candidate_text": "report",
+                "candidate_style": "regular",
+                "authorization": "Author Figure 2.13 reference, 2026-11-18"
+              },
+              {
+                "semantic_role": "Node label",
+                "candidate_text": "service",
+                "candidate_style": "regular",
+                "authorization": "Author Figure 2.13 reference, 2026-11-18"
+              },
+              {
+                "semantic_role": "Node label",
+                "candidate_text": "render",
+                "candidate_style": "regular",
+                "authorization": "Author Figure 2.13 reference, 2026-11-18"
+              }
+            ],
+            "reason": "Match author Figure 2.13 reference: white nodes, two equal panels, light central divider, dashed crossed observed web-to-render call, declared web-to-report-to-render permissions. Ordinary figure with full caption.",
+            "checks": [
+              {
+                "text": "Observed calls",
+                "bold": true,
+                "italic": false
+              },
+              {
+                "text": "Declared permissions",
+                "bold": true,
+                "italic": false
+              },
+              {
+                "text": "web",
+                "bold": false,
+                "italic": false
+              },
+              {
+                "text": "report",
+                "bold": false,
+                "italic": false
+              },
+              {
+                "text": "service",
+                "bold": false,
+                "italic": false
+              },
+              {
+                "text": "render",
+                "bold": false,
+                "italic": false
+              }
+            ]
+          }
         }
-      ]
+      ],
+      "reviewed_visually": true
     },
     {
       "source": "book/assets/entitlement-domain.svg",

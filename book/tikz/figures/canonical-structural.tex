@@ -1,21 +1,21 @@
-% Geometry reflow; authored type sizes retained.
+% Billing architecture; same four-node read-through dependency model.
 \begin{tikzpicture}[x=1bp,y=-1bp,>=Stealth]
-\node[anchor=base,align=center,inner sep=0pt,font={\bfseries \fontsize{14}{17}\selectfont }] at (146.25,14.0) {Structural model};
-\node[anchor=base,align=center,inner sep=0pt,font={\itshape \fontsize{11}{14}\selectfont }] at (146.25,29.0) {Example: A read-through cache};
-\draw[-Stealth,line width=.55pt] (104,47) -- (129,47);
-\node[anchor=west,inner sep=0pt,font=\fontsize{11}{14}\selectfont] at (137,47) {Depends on};
-\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (5,64) rectangle (66,91);
-\node[anchor=base,align=center,inner sep=0pt,font={\bfseries \fontsize{12}{15}\selectfont }] at (35.5,82.0) {WEB};
-\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (79,64) rectangle (140,91);
-\node[anchor=base,align=center,inner sep=0pt,font={\bfseries \fontsize{12}{15}\selectfont }] at (109.5,82.0) {API};
-\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (153,64) rectangle (214,91);
-\node[anchor=base,align=center,inner sep=0pt,font={\bfseries \fontsize{12}{15}\selectfont }] at (183.5,82.0) {CACHE};
-\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (227,64) rectangle (288,91);
-\node[anchor=base,align=center,inner sep=0pt,font={\bfseries \fontsize{12}{15}\selectfont }] at (257.5,82.0) {DATABASE};
-\draw[-Stealth,line width=.55pt] (66,77.5) -- (79,77.5);
-\draw[-Stealth,line width=.55pt] (140,77.5) -- (153,77.5);
-\draw[-Stealth,line width=.55pt] (214,77.5) -- (227,77.5);
-\draw[-Stealth,line width=.55pt,dashed] (35.5,91) -- (35.5,113) -- (257.5,113) -- (257.5,91);
-\node[fill=white,inner sep=1pt,font=\fontsize{14}{16}\selectfont] at (146,113) {$\times$};
-\node[anchor=base,align=center,inner sep=0pt,font={\itshape \fontsize{11}{14}\selectfont }] at (146.25,130.0) {forbidden bypass};
+\node[anchor=base,align=center,inner sep=0pt,font={\bfseries \fontsize{14}{17}\selectfont }] at (217.5,14) {Structural model};
+\node[anchor=base,align=center,inner sep=0pt,font={\itshape \fontsize{11}{14}\selectfont }] at (217.5,29) {Example: Billing through a read-through cache};
+\draw[-Stealth,line width=.55pt] (175,47) -- (200,47);
+\node[anchor=west,inner sep=0pt,font=\fontsize{11}{14}\selectfont] at (208,47) {Depends on};
+\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (5,64) rectangle (100,91);
+\node[anchor=base,align=center,inner sep=0pt,font={\bfseries \fontsize{12}{15}\selectfont }] at (52.5,82) {Reporting};
+\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (115,64) rectangle (210,91);
+\node[anchor=base,align=center,inner sep=0pt,font={\bfseries \fontsize{12}{15}\selectfont }] at (162.5,82) {BillingAPI};
+\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (225,64) rectangle (320,91);
+\node[anchor=base,align=center,inner sep=0pt,font={\bfseries \fontsize{12}{15}\selectfont }] at (272.5,82) {BillingCache};
+\draw[draw,fill=white,line width=.55pt,rounded corners=3pt] (335,64) rectangle (430,91);
+\node[anchor=base,align=center,inner sep=0pt,font={\bfseries \fontsize{12}{15}\selectfont }] at (382.5,82) {BillingDB};
+\draw[-Stealth,line width=.55pt] (100,77.5) -- (115,77.5);
+\draw[-Stealth,line width=.55pt] (210,77.5) -- (225,77.5);
+\draw[-Stealth,line width=.55pt] (320,77.5) -- (335,77.5);
+\draw[-Stealth,line width=.55pt,dashed] (52.5,91) -- (52.5,113) -- (382.5,113) -- (382.5,91);
+\node[fill=white,inner sep=1pt,font=\fontsize{14}{16}\selectfont] at (217.5,113) {$\times$};
+\node[anchor=base,align=center,inner sep=0pt,font={\itshape \fontsize{11}{14}\selectfont }] at (217.5,130) {forbidden bypass};
 \end{tikzpicture}
