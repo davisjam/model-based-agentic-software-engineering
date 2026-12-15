@@ -1,6 +1,6 @@
 # Review C — follow-up decisions and exact copy
 
-15 December 2026. **C01–C18 and the two approved mixed recasts are landed. The three copy proposals below are not yet applied.** The author’s latest objections supersede earlier recommendations. No absent C20–C43 proposal has been reconstructed from its number.
+15 December 2026. **C01–C18, the two approved mixed recasts, and the author’s final C38/C39/C41 revisions are landed.** The author’s latest objections supersede earlier recommendations. No absent C20–C43 proposal has been reconstructed from its number.
 
 The writing guide now protects technical qualification, teaching, rhetorical organization, professional argument, and memorable authorial voice. The supplemental occurrence map will assess cumulative rhetorical patterns without a numerical cut target.
 
@@ -27,9 +27,9 @@ Source: [part3/3.2-constructing-and-using-engineering-models.tex](../latex/sourc
 
 > We obtain these capabilities without pretending that the prose in every slot is a formal specification.
 
-**Proposed**
+**Landed after final author review**
 
-*We can thus mechanize selected analyses while retaining natural language for the substantive requirements.*
+*We can thus mechanize selected analyses while retaining natural language to express the required behavior.*
 
 Replace only the last sentence of the registry paragraph. The existing explanation of trigger, response, domain knowledge, and mechanically checked references remains. The following paragraph develops the consequences for Alignment.
 
@@ -41,11 +41,11 @@ Source: [part4/4.1-from-engineering-models-to-enforcement.tex](../latex/sources/
 
 > These mechanisms can detect changes that break known model--implementation relationships without requiring an engineer to rediscover those relationships manually. Their assurance remains limited by the relationships represented and the evidence obtained. Where that evidence is adequate, we can require the checks to pass before accepting a change.
 
-**Proposed**
+**Landed after final author review**
 
-*These mechanisms can detect changes that break known model–implementation relationships without requiring an engineer to rediscover those relationships manually. For our billing architecture, a source-level dependency check may miss a direct connection from Reporting to BillingDB established through generic networking. Where the evidence is adequate, we can require the checks to pass before accepting a change.*
+*These mechanisms can detect changes that break known model–implementation relationships without requiring an engineer to rediscover those relationships manually. A source-level dependency check, for example, may miss a connection from Reporting to BillingDB established through generic networking. We must therefore consider both what the model represents and what the checking machinery can observe. Where the evidence is adequate, we can require the checks to pass before accepting a change.*
 
-Use one concrete sentence here. §4.2.1 already explains the generic-networking route and the complementary instrumented tests in detail; repeating that treatment here would add little. The immediately preceding paragraph introduces static analysis and runtime evidence, so the example has a clear frame.
+Retain both limits: what the model represents and what the checker can observe. The example illustrates the latter; §4.2.1 develops the bypass and complementary mechanisms.
 
 ## C41 — Establishing known requirements
 
@@ -57,10 +57,14 @@ Source: [part4/4.4-governance-conversion.tex](../latex/sources/part4/4.4-governa
 
 > Establishing these mechanisms in advance can be worthwhile when a violation would be costly or when the requirement will need to be evaluated repeatedly. \magevalue{chapter:one-problem-many-models} examines how engineers choose which protections to establish before undertaking a transformation.
 
-**Proposed**
+**Landed after final author review**
 
-*When we understand a requirement before undertaking implementation, we can establish the machinery to protect it in advance. We can represent a required output format with a schema, a forbidden dependency with an architectural model and checker, or a permitted lifecycle with a state-transition model. Permissions and narrow interfaces can restrict operations whose consequences we already understand.*
+*As we progressively determine a product (Section 1.3), we can establish machinery to preserve the requirements we have settled. Schemas can constrain output formats, architectural checkers can protect component boundaries, and state-transition models can govern lifecycles.*
 
-*Such investments are particularly worthwhile when a violation would be costly or when the requirement will need to be evaluated repeatedly. Chapter 5 examines how engineers choose which protections to establish before undertaking a transformation.*
+*Establishing these mechanisms before implementation is particularly worthwhile when a violation would be costly or when the requirement will need to be evaluated repeatedly. Chapter 5 examines how engineers choose which protections to establish before undertaking a transformation.*
 
-Retain a topic sentence, but shift its purpose from when requirements become known to what we can do once we understand them. Preserve the symbolic Chapter 5 reference during implementation.
+Apply Chapter 1’s progressive determination to governance machinery. The source retains symbolic references to §1.3 and Chapter 5.
+
+## Closure
+
+Review C is closed subject to acceptance of a fresh PDF. The supplemental occurrence map is a reference for conceptual reuse; it does not authorize further rhetorical subtraction.

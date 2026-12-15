@@ -1,0 +1,1172 @@
+[
+  {
+    "theme": "1. Activities and chronology",
+    "file": "part1/1.1-engineering-a-product.tex",
+    "line": 33,
+    "anchor": "These are recurring engineering activities",
+    "text": "These are recurring engineering activities, not phases that must be completed in sequence. They continue throughout the product's life, including operation, maintenance, and eventual retirement~\\citep{iso15288-2023}.",
+    "role": "Teach",
+    "judgment": "Principal teaching site: prevents the vertical activity diagram from prescribing stages."
+  },
+  {
+    "theme": "1. Activities and chronology",
+    "file": "part1/1.1-engineering-a-product.tex",
+    "line": 59,
+    "anchor": "The chronology of engineering decisions",
+    "text": "The chronology of engineering decisions is distinct from their explicitness. An iterative process may employ formal specifications and analyses; a plan-driven process may rely extensively on informal engineering judgment.",
+    "role": "Refine",
+    "judgment": "Separates decision chronology from explicit representation; distinct from the diagram warning."
+  },
+  {
+    "theme": "1. Activities and chronology",
+    "file": "part1/1.5-verification-and-validation.tex",
+    "line": 45,
+    "anchor": "the V maps claims to evidence",
+    "text": "\\caption{\\emph{Engineering decisions and evidence.} Adapted from the author's \\emph{Software Engineering Handbook}~\\citep{davis2026sehandbook}. Decisions become more specific toward realization; evidence addresses properties at corresponding scopes. Architecture and design can recur at any number of levels; the V maps claims to evidence, not a prescribed chronology or an exclusive division between verification and validation.}",
+    "role": "Apply",
+    "judgment": "The V-shaped figure invites a new chronological reading; standalone caption earns its qualification."
+  },
+  {
+    "theme": "1. Activities and chronology",
+    "file": "part3/3.2-constructing-and-using-engineering-models.tex",
+    "line": 19,
+    "anchor": "We can model a system before we build it",
+    "text": "We can model a system before we build it, after we build it, or while we build it. We can establish requirements and model their implications before any code exists. An existing system and the people who maintain it can supply observed dependencies and the reasons for preserving some of them. An agent building a prototype may discover a state distinction that nobody thought to specify. The engineer can start from any of the sources in \\autoref{multiple-routes-to-engineering-models} and judge what each establishes about the system, including which properties later implementations must preserve.",
+    "role": "Apply",
+    "judgment": "Applies process flexibility specifically to sources of models; develops three origins."
+  },
+  {
+    "theme": "1. Activities and chronology",
+    "file": "part3/3.2-constructing-and-using-engineering-models.tex",
+    "line": 146,
+    "anchor": "Increasing semantic commitment need not change",
+    "text": "Increasing semantic commitment need not change when the engineering decision is made; it changes how much of that decision later reasoners and tools must reconstruct. The choice also has consequences for Alignment. A representation with sufficiently defined semantics may allow us to derive implementation artifacts and checks mechanically, rather than ask an engineer or agent to interpret its meaning each time. \\autoref{4.2-governance-mechanisms:heading:semantic-commitment-and-mechanization} examines this opportunity.",
+    "role": "Deferred S01",
+    "judgment": "Chronology reminder interrupts a new argument about meaning and mechanization; affirmative topic carries substantive content."
+  },
+  {
+    "theme": "1. Activities and chronology",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 126,
+    "anchor": "These categories describe functions rather than execution stages",
+    "text": "These categories describe functions rather than execution stages. A source scanner can act as a sensor, runtime permissions as constraints, and one tool may combine observation, evaluation, and refusal. Together, the module restriction and instrumented tests provide \\emph{defense in depth}~\\citep{ross2022trustworthysystems}: a connection that evades the former may be detected by the latter and rejected at merge. The gate does not independently detect violations; it enforces the test verdict. Engineers must still consider which paths escape both protections.",
+    "role": "Refine",
+    "judgment": "Functions can coexist in one mechanism; prevents category/stage confusion, a new local distinction."
+  },
+  {
+    "theme": "1. Activities and chronology",
+    "file": "part4/4.6-alignment-summary.tex",
+    "line": 39,
+    "anchor": "We have examined Modeling and Alignment separately",
+    "text": "We have examined Modeling and Alignment separately, but engineering does not proceed in two isolated phases. Implementations reveal missing models, analyses suggest new designs, and failures expose requirements that warrant enforcement. \\magevalue{chapter:one-problem-many-models} follows these interactions through several engineering episodes.",
+    "role": "Synthesize",
+    "judgment": "Protected C33: interprets the book organization and introduces three concrete interactions."
+  },
+  {
+    "theme": "1. Activities and chronology",
+    "file": "part5/5.1-the-dynamics-of-mage.tex",
+    "line": 87,
+    "anchor": "MAGE permits these approaches but does not prescribe",
+    "text": "MAGE permits these approaches but does not prescribe when models must be constructed. In developing DocAble, I often implemented a feature before discovering which aspects of its design warranted explicit representation. I then recovered or constructed models and used them to guide further implementation. Other engineering problems, particularly those involving substantial risk, warranted modeling and analysis before implementation. In MAGE, what matters is what a model helps us understand or accomplish, rather than when we construct it.",
+    "role": "Debate",
+    "judgment": "Specific comparison with spec-driven development, followed by authentic DocAble practice; preserve."
+  },
+  {
+    "theme": "1. Activities and chronology",
+    "file": "part8/8.2-software-rejoins-engineering.tex",
+    "line": 13,
+    "anchor": "distinguished the chronology of engineering decisions",
+    "text": "\\magevalue{chapter:engineering} distinguished the chronology of engineering decisions from their explicitness. Commodity intelligence gives us reason to reconsider both. Cheaper realization allows us to defer some decisions until we have learned from experimentation. Cheaper modeling allows us to preserve those decisions more explicitly once we have made them. We may therefore find ourselves developing products more incrementally while maintaining more extensive engineering models than we did before.",
+    "role": "Debate",
+    "judgment": "Chapter opening poses changed economics of both dimensions; productive return."
+  },
+  {
+    "theme": "1. Activities and chronology",
+    "file": "part8/8.2-software-rejoins-engineering.tex",
+    "line": 61,
+    "anchor": "Chronology and explicitness remain separate choices",
+    "text": "There is consequently no need to choose between learning through working software and maintaining useful engineering models. Chronology and explicitness remain separate choices. We can defer a decision until experimentation supplies the evidence, then preserve that decision in a model and check its consequences during later work. More incremental development and more extensive modeling can support each other. The practical question is how much modeling machinery a particular project can afford, and what useful work it enables.",
+    "role": "Synthesize",
+    "judgment": "Concludes substantive economic argument and explains how experiments and models cooperate."
+  },
+  {
+    "theme": "1. Activities and chronology",
+    "file": "appendix-teaching-mage/organizing-a-course.tex",
+    "line": 25,
+    "anchor": "This is a sequence of instruction",
+    "text": "This is a sequence of instruction, not a prescribed sequence of engineering activities. Students begin investigating their projects before they know the whole methodology, and revisit requirements and design as implementations and evaluations reveal more. An instructor working with experienced engineers can abbreviate the foundations and begin the discussion of delegation with \\magevalue{chapter:problem}, followed by selected material from Chapters \\magevalue{chapter:modeling|num}--\\magevalue{chapter:one-problem-many-models|num}. Even then, it is worth establishing a shared understanding of requirements, their representations, and evidence.",
+    "role": "Apply",
+    "judgment": "A syllabus is actually ordered; independent consultation creates a real local need."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part1/1.3-specification.tex",
+    "line": 50,
+    "anchor": "An unconstrained choice can have three",
+    "text": "An unconstrained choice can have three importantly different meanings. It may be \\textbf{unknown}: engineers do not yet understand its consequences well enough to decide. It may be \\textbf{tacit}: a consequential boundary exists but has not been made explicit. Or it may genuinely be \\textbf{free}: the permitted alternatives are acceptable. Only the third is a deliberate degree of freedom.",
+    "role": "Teach",
+    "judgment": "Unknown/tacit/free distinction is prior foundation; interpret with its surrounding definition rather than count an arbitrary omission as freedom."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part2/2.2-the-engineering-object.tex",
+    "line": 13,
+    "anchor": "Should we just write the code ourselves?",
+    "text": "Delegating implementation is useful only if we can avoid doing much of the implementation work ourselves. Imagine asking an agent to implement a payment service that must not charge a customer twice for the same purchase. The first attempt fails, so we specify how it should identify repeated requests. The next attempt performs poorly, so we prescribe the indexes and queries. Then come the transaction boundaries, the function signatures, and eventually the variable names. Some of these decisions may be consequential; others may be choices we could safely delegate. Should we just write the code ourselves? How much direction, and of what kind, does an agent need to produce an acceptable result? We want to specify the decisions that matter without having to make all the decisions that implementation requires.",
+    "role": "Prepare",
+    "judgment": "Practical delegation dilemma gives students a reason to need selective specification."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part2/2.3-mage-by-example.tex",
+    "line": 78,
+    "anchor": "Internal structure is omitted because it is not yet relevant",
+    "text": "\\caption{\\emph{DocAble from the user\\textquotesingle s view.} An inaccessible document goes in; a remediated document and evidence of consequential changes come back. Internal structure is omitted because it is not yet relevant.}",
+    "role": "Prepare",
+    "judgment": "Protected C35: early figure demonstrates purposeful reduction before its formal vocabulary."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part3/3.1-context-is-the-first-modeling-problem.tex",
+    "line": 83,
+    "anchor": "A \\textbf{model} is a purposeful reduction",
+    "text": "A \\textbf{model} is a purposeful reduction of a system. It preserves the information needed to answer an engineering question and suppresses details that question does not require.",
+    "role": "Teach",
+    "judgment": "Principal definition; preserve selected information and suppression of irrelevant detail."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part3/3.1-context-is-the-first-modeling-problem.tex",
+    "line": 94,
+    "anchor": "A model can retain too much or omit too much",
+    "text": "A model can retain too much or omit too much. Suppose we add reporting to our payment service. An architectural model might represent the reporting component (Reporting) and billing database (BillingDB) but omit the billing interface (BillingAPI) between them. The omission conceals a consequential boundary: the model cannot distinguish permitted database access from a direct call that violates the intended architecture. At the other extreme, a model intended to show service boundaries might include every class, method, and internal dependency. That excessive detail hampers analysis and complicates comprehension. The appropriate level of detail depends on the engineering question.",
+    "role": "Apply",
+    "judgment": "Billing boundary demonstrates harmful omission versus excessive detail."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part3/3.1-context-is-the-first-modeling-problem.tex",
+    "line": 100,
+    "anchor": "A useful model need not select one implementation",
+    "text": "The tolerances and degrees of freedom introduced in \\magevalue{chapter:engineering} guide the choice of representation. A response-time model must preserve the workload and timing bound needed to evaluate a service, while leaving algorithmic choices open unless the question depends on them. \\autoref{realization-space} showed how several requirements jointly bound the acceptable implementation space. A useful model need not select one implementation from that space.",
+    "role": "Refine",
+    "judgment": "Response-time requirement exposes concrete algorithmic freedom."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part3/3.1-context-is-the-first-modeling-problem.tex",
+    "line": 110,
+    "anchor": "This additional guidance is",
+    "text": "An engineering model may establish the requirements without providing enough guidance for a particular implementer to satisfy them. A less capable agent, much like a junior engineer, may need examples, a decomposition, or intermediate constraints to interpret the model and realize an acceptable implementation. This additional guidance is \\emph{scaffolding}: it helps the implementer satisfy the requirements without changing the requirements themselves. Scaffolding may be advisory or enforced; advisory guidance does not itself remove a degree of freedom.",
+    "role": "Refine",
+    "judgment": "Scaffolding depends on implementer capability; requirements and genuine freedom remain distinct."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part3/3.2-constructing-and-using-engineering-models.tex",
+    "line": 141,
+    "anchor": "A small typed graph, on the other hand",
+    "text": "\\textbf{Semantic commitment} is how much of a representation's meaning it defines explicitly and how much its interpreter must supply. A diagram file can preserve every arrow while leaving its meaning ambiguous. A small typed graph, on the other hand, can define exactly which calls are permitted while leaving every service's algorithm open. Defining relations, units, and constraints can make stronger analyses possible, but the definitions take work to write, learn, and maintain. \\autoref{semantic-commitment-spectrum} compares what several representations define and what each leaves unspecified.",
+    "role": "Refine",
+    "judgment": "Semantic precision does not imply completeness; typed graph keeps algorithms open."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part3/3.3-structural.tex",
+    "line": 87,
+    "anchor": "The necessary model is small",
+    "text": "The necessary model is small. \\autoref{document-mutation-model} draws it: remediation logic operates \\emph{through} a structured-document model, which has a separate \\emph{implementation} for each format---DOCX, PPTX, XLSX, PDF, and others. It says nothing about queues, retries, deployment, user sessions, or the mechanics of individual repairs. Those facts are real but irrelevant to the question; the reduction preserves only the architectural boundary that matters.",
+    "role": "Apply",
+    "judgment": "Mutation boundary deliberately omits unrelated systems; teaching through real domain."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part3/3.3-structural.tex",
+    "line": 180,
+    "anchor": "Neither analysis requires a complete model",
+    "text": "The two structural models answer different questions about the same software. To investigate a possible bypass of the document abstraction, examine the architectural boundary and the paths that could circumvent it. To investigate a change to a remediation pass, follow its declared data and control dependencies and inspect its mutation behavior. These models also make the investigation easier to delegate. You can ask an agent to change a pass while preserving the mutation boundary and to investigate the effects on its declared consumers. The agent can obtain those requirements and dependencies from the models without requiring you to reconstruct the relevant pipeline for each assignment. Neither analysis requires a complete model of DocAble. \\autoref{chapter:appendix-a-remediation-computation-graph} assembles the computation declarations, their consumers, and the checks needed to maintain them.",
+    "role": "Synthesize",
+    "judgment": "Conclusion compares two developed models and explains delegation; keep teaching summary."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part3/3.4-behavioral.tex",
+    "line": 220,
+    "anchor": "Notice what this model omits",
+    "text": "Notice what this model omits: the processing topology. Ownership, generation, lifetime, and reclamation matter to the question of who controls a job; how the job\\textquotesingle s work is partitioned does not. We can therefore ask an agent to investigate a different partitioning strategy while preserving the same ownership rules. The model gives the agent those rules without prescribing how to distribute the work, and gives us a common basis for examining its proposed designs. The inset shows how a relationship built into the model can become an invariant when an implementation stores its parts separately.",
+    "role": "Apply",
+    "judgment": "Ownership invariant permits topology experimentation; new constructive consequence."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part3/3.6-system-knowledge.tex",
+    "line": 50,
+    "anchor": "Why not combine all these representations",
+    "text": "Why not combine all these representations into one comprehensive description? Taken to its extreme, that description would read like the implementation itself, with all the detail that modeling was intended to suppress. Separate models preserve the distinctions needed for different questions; their connections let engineers reason across those distinctions without carrying every detail into every analysis.",
+    "role": "Question",
+    "judgment": "Protected C31: reasonable architectural choice, memorable answer."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part3/3.6-system-knowledge.tex",
+    "line": 121,
+    "anchor": "The third arrangement is particularly useful",
+    "text": "The third arrangement is particularly useful when agents implement systems whose models specify only selected properties. The models preserve engineering decisions while leaving other implementation choices open. The three arrangements can coexist within one system, and their coverage can change as engineers learn which properties need explicit representation. These correspondence patterns apply between models at different abstraction levels as well as between models and implementation; a refinement relationship identifies which higher-level properties a more detailed representation must preserve.",
+    "role": "Refine",
+    "judgment": "Selected properties explain why traceability is needed when neither side fully determines the other."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part3/3.6-system-knowledge.tex",
+    "line": 129,
+    "anchor": "These examples show how combining facts",
+    "text": "DocAble uses connections among engineering models to answer questions about its remediation pipeline and deployed services. Its computation identities connect dependency information to execution and measurement, while service relationships and deployment identities determine which invocation permissions are needed. These examples show how combining facts and relating representations can support engineering decisions without requiring one comprehensive model of the system.",
+    "role": "Orient",
+    "judgment": "Protected C32: prepares real connected-model cases."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 211,
+    "anchor": "We need not generate an entire implementation",
+    "text": "We need not generate an entire implementation or checking mechanism. A model may determine the inputs and expected results of a test while an engineer or agent writes the code that exercises the implementation. An architectural model may determine which connections are permitted while separately developed instrumentation supplies evidence about actual connections. We can also write machinery that consumes a model directly, rather than generating a separate artifact from it.",
+    "role": "Apply",
+    "judgment": "Partial generation is a constructive option; preserve topic and following examples."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 234,
+    "anchor": "We can also generate only part of an artifact",
+    "text": "We can also generate only part of an artifact. Some of DocAble's behavioral models express requirements using temporal logic. DocAble derives the corresponding property definitions in TLA+ mechanically, while the specification of the states and transitions is constructed separately. The model contains enough information to determine the property, but not enough to determine the complete specification.",
+    "role": "Substantiate",
+    "judgment": "Actual TLA+ property generation, separate state/transition specification; essential factual scope."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 274,
+    "anchor": "You don't need to know everything",
+    "text": "You don't need to know everything in order to begin. Suppose you are testing an image decoder. You may not know which pixels it should produce for every possible input, but you can require it to handle arbitrary input without crashing or accessing memory outside permitted bounds. For a deterministic decoder operating under fixed settings, you can require that decoding the same image twice produces the same pixels. Where the format's metadata specifies the expected output dimensions, you can also require that the dimensions of a successfully decoded image agree with it. We can generate new byte sequences or alter existing image files, repeatedly running the decoder on the resulting inputs (fuzz testing). We can evaluate the results against these properties (property-based testing) and use runtime instrumentation to detect invalid memory accesses~\\citep{llvm-libfuzzer}. If each execution is inexpensive, we can examine many inputs without asking a person to judge each result. When a check finds a violation, we can investigate its cause and retain the input to check that the failure does not recur after a repair (a regression test). With this machinery in place, we can delegate substantial investigation and repair of the decoder to agents. They can exercise the implementation, investigate violations, and evaluate proposed repairs against the established properties. We have made this work delegable without first constructing a model of everything the decoder should do.",
+    "role": "Lesson",
+    "judgment": "Decoder example turns incompleteness into useful delegable testing; preserve memorable opening and conclusion."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 435,
+    "anchor": "Alignment should preserve the implementation freedom",
+    "text": "Alignment should preserve the implementation freedom that Modeling deliberately leaves open. A control can exclude an unacceptable realization, but it can also rule out alternatives that satisfy the stated requirements. Operational simplicity or the cost of assurance can justify some restrictions. As implementation becomes cheaper, more of the alternatives that a control excludes may be worth exploring.",
+    "role": "Refine",
+    "judgment": "Introduces cost of excluding acceptable alternatives, developed by set model."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part7/7.1-toward-a-theory-of-mage.tex",
+    "line": 111,
+    "anchor": "Recall the distinction between an omitted requirement",
+    "text": "Recall the distinction between an omitted requirement and a degree of freedom (\\cref{3.1-context-is-the-first-modeling-problem:heading:obligations-and-degrees-of-freedom}). Had the engineer been indifferent to whether the original content was preserved, leaving that choice open would not have made the encoding inadequate. Here, however, preservation is an engineering requirement. In the third row, the agent satisfies that requirement despite its omission from the encoding. In the fourth row, it does not. Both fulfill the encoded requirements, but only one produces an acceptable result. Our decomposition measures faithful production through adequate encoding, not every way an agent might produce correct software.",
+    "role": "Refine",
+    "judgment": "Formal probability/cost analysis must distinguish omitted requirements from intended freedom."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "part8/8.2-software-rejoins-engineering.tex",
+    "line": 53,
+    "anchor": "Model-driven engineering already accommodates",
+    "text": "Model-driven engineering already accommodates models of selected concerns, partial generation, and combinations of modeling techniques~\\citep{whittle2014practice}. Some approaches obtain their advantages through transformations designed for particular modeling languages and target platforms~\\citep{schmidt2006model,kelly2008domain}. An agent adds another way to use a model: it can interpret the represented decisions and propose an implementation without requiring engineers to construct a custom transformation for every such task. The engineering environment must still establish whether that proposal satisfies the requirements. A deterministic transformation may remain preferable where its scope and guarantees fit the work.",
+    "role": "Debate",
+    "judgment": "Acknowledges prior partial generation; prevents historically false novelty claim."
+  },
+  {
+    "theme": "2. Selected distinctions and implementation freedom",
+    "file": "appendix-handbook/model-driven-deployment.tex",
+    "line": 69,
+    "anchor": "The model leaves service algorithms",
+    "text": "The model leaves service algorithms and internal organization open while fixing the communication and authorization relationships needed for deployment. A component name identifies a logical service; a runtime principal identifies an actor at the authorization boundary. If several services share one principal, the derived permission is shared too. Neither a detailed architecture nor a correct join can provide isolation absent from the runtime identity arrangement.",
+    "role": "Apply",
+    "judgment": "Reference blueprint specifies exactly which freedoms remain while deployment relationships are fixed."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part3/3.2-constructing-and-using-engineering-models.tex",
+    "line": 19,
+    "anchor": "We can model a system before we build it",
+    "text": "We can model a system before we build it, after we build it, or while we build it. We can establish requirements and model their implications before any code exists. An existing system and the people who maintain it can supply observed dependencies and the reasons for preserving some of them. An agent building a prototype may discover a state distinction that nobody thought to specify. The engineer can start from any of the sources in \\autoref{multiple-routes-to-engineering-models} and judge what each establishes about the system, including which properties later implementations must preserve.",
+    "role": "Teach",
+    "judgment": "Principal teaching site and concrete sources of models."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part3/3.2-constructing-and-using-engineering-models.tex",
+    "line": 28,
+    "anchor": "A model recovered from an implementation describes",
+    "text": "\\caption{\\emph{Multiple routes to engineering models.} A model may be constructed from requirements and intent, recovered from existing systems and experience, or discovered through agent exploration. However it arrives, the model carries engineering knowledge and may express selected requirements. It can support three uses: engineers reason and design through it, agents are directed by it, and results are evaluated and checked against it. A model recovered from an implementation describes what exists; engineers judge whether its design is desirable and which discovered properties should become requirements. Further engineering discoveries may motivate new or revised models.}",
+    "role": "Caption",
+    "judgment": "Standalone origins/uses diagram; keep actual descriptive-versus-authoritative distinction, approved C05 removes only extra chronology defense."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part3/3.2-constructing-and-using-engineering-models.tex",
+    "line": 35,
+    "anchor": "Models also change as engineers learn",
+    "text": "Models also change as engineers learn more about a system. Measurements may reveal that a performance model omits an important source of latency; a prototype may expose a state or interaction that the original requirements did not anticipate. Engineers and agents can use this evidence to revise the model, adding distinctions needed for new questions or removing details that no longer serve its purpose. Modeling continues throughout development as new evidence changes what engineers need to understand and preserve.",
+    "role": "Refine",
+    "judgment": "Measurements/prototypes change model distinctions, not just initial construction date."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part3/3.6-system-knowledge.tex",
+    "line": 105,
+    "anchor": "\\item \\textbf{Derive from implementation.}",
+    "text": "\\item \\textbf{Derive from implementation.} A billing dependency graph extracted from call sites describes the connections found in the code. A drift check can repeat the extraction and compare the result with a maintained view. Agreement covers the relationships the extraction observes.",
+    "role": "Mechanism",
+    "judgment": "Shows extraction and drift checking, a method rather than another permission to model late."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part4/4.1-from-engineering-models-to-enforcement.tex",
+    "line": 74,
+    "anchor": "This does not mean that governing models",
+    "text": "This does not mean that governing models must be constructed independently of the implementation. We can recover a model from existing code and subsequently decide which of its properties should govern future work. Conversely, a hand-authored model may merely reproduce an implementation's mistakes. What matters is whether the implementation can be wrong according to the requirement.",
+    "role": "Refine",
+    "judgment": "A genuinely plausible mistaken inference from independent requirement; recoverability does not decide authority."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part5/5.1-the-dynamics-of-mage.tex",
+    "line": 68,
+    "anchor": "In an existing system, we can recover models",
+    "text": "In an existing system, we can recover models from the implementation. We might derive a dependency graph from source code, examine execution traces to recover a behavioral model, or inspect several implementations of a policy to identify the decisions they make. We can then decide which properties describe the system as it happens to exist and which properties we wish to preserve.",
+    "role": "Apply",
+    "judgment": "Begins practical account of source code, traces and alternative policies."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part5/5.1-the-dynamics-of-mage.tex",
+    "line": 70,
+    "anchor": "An exploratory implementation can also help us discover",
+    "text": "An exploratory implementation can also help us discover requirements and design distinctions. We might ask an agent to implement a proposed feature, examine the result, and identify requirements we had not anticipated. We can then represent those requirements and revise the implementation. As \\magevalue{chapter:engineering} emphasized, the prototype supplies evidence for a decision; its behavior becomes authoritative only when we decide what should be preserved.",
+    "role": "Refine",
+    "judgment": "Prototype as discovery; authority is subsequently chosen."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part5/5.1-the-dynamics-of-mage.tex",
+    "line": 87,
+    "anchor": "MAGE permits these approaches but does not prescribe",
+    "text": "MAGE permits these approaches but does not prescribe when models must be constructed. In developing DocAble, I often implemented a feature before discovering which aspects of its design warranted explicit representation. I then recovered or constructed models and used them to guide further implementation. Other engineering problems, particularly those involving substantial risk, warranted modeling and analysis before implementation. In MAGE, what matters is what a model helps us understand or accomplish, rather than when we construct it.",
+    "role": "Debate",
+    "judgment": "Actual practice answers specification-first alternative."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part5/5.3-brownfield-engineering.tex",
+    "line": 57,
+    "anchor": "Recovering a model need not immediately lead",
+    "text": "Recovering a model need not immediately lead to changes in the implementation. Sometimes we first need a representation that lets us compare existing designs.",
+    "role": "Orient",
+    "judgment": "Prepares descriptive comparison rather than forced redesign."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part5/5.3-brownfield-engineering.tex",
+    "line": 65,
+    "anchor": "We can model existing designs to understand their differences",
+    "text": "\\engineeringlesson{We can model existing designs to understand their differences without committing to eliminate those differences. Modeling need not lead to active alignment.}",
+    "role": "Lesson",
+    "judgment": "Protected lesson: descriptive recovery need not imply active alignment."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part8/8.2-software-rejoins-engineering.tex",
+    "line": 73,
+    "anchor": "If engineers can economically introduce modeling machinery",
+    "text": "If engineers can economically introduce modeling machinery for individual engineering problems, when should they construct the models themselves? At one end of the spectrum, \\emph{model-first} engineering develops representations of the intended system before realization, using them to guide design, analysis, and implementation. At the other, \\emph{model-last} engineering begins with a working implementation and develops models afterward, to understand its behavior, recover its architecture, or establish properties that have become consequential. These are two possible arrangements of the engineering work, not mutually exclusive commitments.",
+    "role": "Debate",
+    "judgment": "Develops model-first/model-last spectrum after historical and cost argument."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part8/8.2-software-rejoins-engineering.tex",
+    "line": 82,
+    "anchor": "These implementation-centered starting points can support",
+    "text": "Several other factories in \\magevalue{chapter:software-factories} start from existing software. Cloudflare, Shopify, and GitLab introduce agents into established software-development environments organized around source repositories, tests, and operational controls~\\citep{reimann2026codex, moreno2026river, gitlab2026customize}. The software already exists, and agents must work through or recover the engineering knowledge embedded in it. These implementation-centered starting points can support model-last work, although the accounts do not establish that models followed implementation or describe a uniform methodology for constructing and maintaining them.",
+    "role": "Evidence",
+    "judgment": "Factory accounts do not document a uniform model-last chronology; preserve inference boundary."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "part8/8.2-software-rejoins-engineering.tex",
+    "line": 86,
+    "anchor": "DocAble's episodes in",
+    "text": "DocAble's episodes in \\magevalue{chapter:one-problem-many-models} show why a project need not occupy a fixed point on this spectrum. I constructed some models to guide proposed changes and others to investigate problems exposed by implementation. Test-driven development offers a familiar combination: expected behavior is specified before implementation, while tests and implementation evolve together; Agile methods likewise make learning through successive results part of the process~\\citep{beck2003tdd,agile-principles2001}. As the costs of modeling and realization change, engineers can reconsider which decisions to investigate through each, while preserving the requirements already established.",
+    "role": "Substantiate",
+    "judgment": "Authentic mixed timing plus TDD/Agile comparison."
+  },
+  {
+    "theme": "3. Models after realization",
+    "file": "appendix-practicing-mage/brownfield-migration.tex",
+    "line": 3,
+    "anchor": "An existing system already contains",
+    "text": "An existing system already contains engineering knowledge and controls in its tests, configuration, documentation, permissions, and operating procedures. Brownfield adoption begins by identifying which of these a selected kind of work depends upon, then determining what must be recovered, reconciled, or enforced. The objective is not comprehensive modeling or universal enforcement, but dependable support for the work being delegated. To establish an initial alignment kernel (\\autoref{5.1-the-dynamics-of-mage:heading:establish-a-kernel-before-expanding}), identify the properties that must survive the engineering changes you intend to undertake. Determine which existing mechanisms adequately protect those properties and where additional Modeling and Alignment are needed before proceeding. Prioritize knowledge that engineers repeatedly reconstruct, properties that are difficult to evaluate, and relationships split across representations that cannot yet answer the required question together.",
+    "role": "Apply",
+    "judgment": "Independent migration reference starts with recoverable knowledge, not new tooling for its own sake."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part1/1.5-verification-and-validation.tex",
+    "line": 5,
+    "anchor": "Return to the building's plumbing",
+    "text": "Return to the building's plumbing. It may deliver the specified water flow and still provide inadequate service for the intended occupants. Conversely, specifying a suitable flow does not establish that the installed plumbing can deliver it. These are the classical questions of \\emph{verification and validation} (V\\&V): have we built the product right, and have we built the right product~\\citep{nasa2016systems}?",
+    "role": "Teach",
+    "judgment": "Principal V&V teaching: specified flow versus intended occupancy."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part1/1.5-verification-and-validation.tex",
+    "line": 29,
+    "anchor": "Conformance and fitness for use answer different questions",
+    "text": "\\caption[Conformance and fitness for use]{Conformance and fitness for use answer different questions. The examples assume that the relevant checks correctly establish what they claim.}",
+    "role": "Caption",
+    "judgment": "Standalone comparison; assumes relevant checks correct so validation failure remains distinguishable."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part3/3.1-context-is-the-first-modeling-problem.tex",
+    "line": 151,
+    "anchor": "conformance to a representation does not establish fitness",
+    "text": "As \\magevalue{chapter:engineering} established, conformance to a representation does not establish fitness for use. Engineers must judge whether their models preserve the consequential distinctions and whether their assumptions remain appropriate. A model earns its place by the question it settles, not by how much of the system it represents.",
+    "role": "Apply",
+    "judgment": "Transfers V&V to engineering models themselves; useful conclusion to adequacy discussion."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part3/3.5-decision.tex",
+    "line": 82,
+    "anchor": "Neither comparison settles whether the policy",
+    "text": "Checking \\textbf{conformance} asks whether a particular decision or observed action agrees with the declared policy. For the service graph, compare the observed edges with the permitted set. For the entitlement table, use the inputs to select a row and compare its verdict with the service's actual response. Neither comparison settles whether the policy expresses the right judgment. A consistent policy could permit the very call the architect meant to exclude, just as an optimizer could minimize cost while omitting a requirement users care about. Engineers must examine the choice of inputs and criteria as well as the decisions made from them.",
+    "role": "Apply",
+    "judgment": "Wrong policy/optimization objective is concrete counterexample; preserve."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part4/4.1-from-engineering-models-to-enforcement.tex",
+    "line": 34,
+    "anchor": "But agreement between a model and an implementation",
+    "text": "\\cref{3.6-system-knowledge:heading:maintaining-correspondence} examined several ways to maintain correspondence between a model and its implementation. But agreement between a model and an implementation does not necessarily establish that the implementation is correct. Nor does correctness necessarily authorize its use. \\autoref{three-relations} distinguishes three engineering questions.",
+    "role": "Teach",
+    "judgment": "Correspondence, conformance, acceptance are newly distinguished; the negative preview organizes the list."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part4/4.1-from-engineering-models-to-enforcement.tex",
+    "line": 42,
+    "anchor": "Validation asks whether the modeled requirements",
+    "text": "These questions concern different relationships in the engineering argument developed in \\magevalue{chapter:engineering}. Validation asks whether the modeled requirements adequately address the originating requirements and intended use. A system can conform to its models and satisfy its admission controls while remaining unsuitable for its purpose.",
+    "role": "Refine",
+    "judgment": "Relates new three-way distinction to originating requirements and use."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part4/4.1-from-engineering-models-to-enforcement.tex",
+    "line": 47,
+    "anchor": "Evidence for one relation does not establish the others",
+    "text": "\\caption{\\emph{Model agreement, requirement satisfaction, and admission.} Correspondence concerns model\u2013implementation agreement; conformance concerns satisfaction of an independent requirement represented in the model. Acceptance permits work to proceed on applicable controls and evidence, which may extend beyond the model. Evidence for one relation does not establish the others; conformance does not establish that the modeled requirements adequately address the originating requirements and intended use.}",
+    "role": "Caption",
+    "judgment": "Three-relations figure can be read alone; preserve relation-specific qualification."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part4/4.1-from-engineering-models-to-enforcement.tex",
+    "line": 72,
+    "anchor": "Recall the requirement that Reporting obtain billing data",
+    "text": "Recall the requirement that Reporting obtain billing data through BillingAPI. A dependency graph derived from the implementation might faithfully record a direct Reporting-to-BillingDB dependency. The descriptive model and implementation agree, but the architectural requirement is violated. To identify the violation, we need a requirement that does not change merely because the implementation changes.",
+    "role": "Apply",
+    "judgment": "Descriptive graph can agree with a violating implementation; demonstrates rather than repeats."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part4/4.1-from-engineering-models-to-enforcement.tex",
+    "line": 92,
+    "anchor": "Formal verification does not remove this problem",
+    "text": "Formal verification does not remove this problem. A proof assistant such as Lean can check that a formally stated proposition follows from its assumptions~\\citep{lean-reference}. A model checker such as TLC can examine whether a model satisfies stated properties~\\citep{lamport2002}. Neither establishes that the property we chose captures the engineering requirement. An agent can help formalize a requirement and develop a proof or check, but the engineer must still decide whether the formal property expresses what the system must do.",
+    "role": "Deferred S03",
+    "judgment": "Preserve formal-property adequacy and engineer role, organize paragraph around verification work rather than three successive insufficiency statements."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 298,
+    "anchor": "Reproducing existing behavior does not establish",
+    "text": "DocAble uses the failure model to guide fault-injection tests. The tests inject modeled failures at dependency boundaries while exercising the real service implementation, then inspect the result returned to the caller and the response of downstream consumers. They also exercise healthy operation, so a test cannot pass merely because every request fails. Where a failure affects admission, the test checks whether the required consequence follows. Reproducing existing behavior does not establish that the behavior is acceptable.",
+    "role": "Deferred S04",
+    "judgment": "Generic ending after fault model already establishes required responses and tests their consequence; remove only final sentence."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 451,
+    "anchor": "Acceptability here is relative to the specified requirements",
+    "text": "Acceptability here is relative to the specified requirements. Validation must also examine whether those requirements and the resulting system address the intended use. Underconstraint leaves unacceptable realizations permitted; it threatens correctness. Overconstraint excludes acceptable realizations; it sacrifices useful engineering freedom. \\autoref{acceptability-versus-permission} classifies realizations by acceptability and permission.",
+    "role": "Condition",
+    "judgment": "Defines A in the set model; without it mathematical acceptability becomes overall fitness."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part5/5.3-brownfield-engineering.tex",
+    "line": 69,
+    "anchor": "Recall the distinction between correspondence and conformance",
+    "text": "Recall the distinction between correspondence and conformance introduced in \\autoref{4.1-from-engineering-models-to-enforcement:heading:agreement-is-not-correctness}. When a recovered model disagrees with the implementation, we have identified a discrepancy, but we have not necessarily identified a violation. Before changing either artifact, we must determine what the system ought to do and whether the model represents that requirement adequately.",
+    "role": "Apply",
+    "judgment": "Brownfield promotion needs an explicit normative choice; keep callback."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part6/6.3-evaluating-docable.tex",
+    "line": 95,
+    "anchor": "These results therefore provide only part of the evidence",
+    "text": "These results therefore provide only part of the evidence needed to validate DocAble for its intended use. A transcript comparison does not establish that a student can navigate and understand the resulting document with their assistive technology, and comparison with a human reference does not make that reference an oracle. Fitness for that use requires evidence from the relevant readers, tasks, and operating conditions.",
+    "role": "Evidence",
+    "judgment": "Validation of accessibility requires reader/task/environment evidence, not only transcript comparison; approved C14 removes redundant final claim only."
+  },
+  {
+    "theme": "4. Conformance and fitness for use",
+    "file": "part8/8.3-agentic-engineering-beyond-software.tex",
+    "line": 61,
+    "anchor": "Double-entry bookkeeping",
+    "text": "Accounting supplies relatively structured representations and controls. Double-entry bookkeeping makes one requirement explicit: the debits and credits recorded for a transaction must balance. Arithmetic can expose a violation, but balanced entries can still omit a transaction or classify it incorrectly. Ledgers, charts of accounts, reconciliations, and audit trails support correspondence with economic activity; approval limits, segregation of duties, and closing controls govern selected actions. An agent can work through these representations while checks operate independently of its reasoning. Materiality, ambiguous classification, and the reasonableness of an estimate still require evidence and professional judgment beyond whether the books balance.",
+    "role": "Transfer",
+    "judgment": "A balanced ledger can encode wrong transactions; concrete application beyond software."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part1/1.5-verification-and-validation.tex",
+    "line": 35,
+    "anchor": "What evidence would establish that our payment service",
+    "text": "What evidence would establish that our payment service prevents duplicate charges? Evidence must address the scope at which the claimed property exists. A component (unit) test may establish that a component recognizes duplicate identifiers; preventing duplicate charges also depends on retries, persistent state, and the payment provider. Evidence about individual components contributes to a system-level claim only through an account of how those components interact~\\citep{winters2020}.",
+    "role": "Teach",
+    "judgment": "Principal scope teaching: duplicate-charge prevention crosses component boundaries."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part1/1.5-verification-and-validation.tex",
+    "line": 49,
+    "anchor": "The strength of evidence depends on its relationship",
+    "text": "The strength of evidence depends on its relationship to the claim. Coverage asks which relevant cases were examined. Detection power asks whether the evaluation could expose the failure of interest. Representativeness asks whether workloads, users, and operating conditions resemble those for which confidence is needed~\\citep{littlewood1993dependability}. Independence asks whether several pieces of evidence share the same potentially mistaken assumption. Ten thousand tests derived from one mistaken interpretation can repeat that mistake ten thousand times~\\citep{barr2015oracle}. Knight and Leveson found that independently developed software versions failed together more often than an assumption of independent failures predicted~\\citep{knight1986independence}.",
+    "role": "Teach",
+    "judgment": "Coverage, detection, representativeness, independence have distinct functions."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part1/1.5-verification-and-validation.tex",
+    "line": 52,
+    "anchor": "Suppose our payment service must complete at least",
+    "text": "Suppose our payment service must complete at least 99 percent of requests within 500 milliseconds under specified operating conditions. A performance report gives its 99th-percentile response time as 420 milliseconds. Have we established that the service meets the requirement? We have chosen a metric, the 99th-percentile response time, and obtained a measurement, 420 milliseconds. The metric identifies what we measure and how we summarize the observations. The measurement supplies a value from a particular investigation.\\footnote{For a foundational collection on software metrics and their evaluation, see Perlis, Sayward, and Shaw~\\citep{perlis1981metrics}.} Choosing an appropriate metric does not establish that we have measured it adequately.",
+    "role": "Apply",
+    "judgment": "Metric and measurement distinction precedes questions about workload and environment."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part1/1.5-verification-and-validation.tex",
+    "line": 64,
+    "anchor": "What evidence supports the document-processing service",
+    "text": "What evidence supports the document-processing service's claim to preserve document content? Comparing the text before and after processing provides some evidence, but is it sufficient? Text extraction might miss content in images, equations, or annotations. An assurance argument would identify these limitations, explain which additional checks address them, and state what remains unverified. Passing every available test does not establish a claim broader than those tests support.",
+    "role": "Apply",
+    "judgment": "Text extraction misses classes of content; assurance requires an argument addressing those omissions."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part2/2.4-the-agentic-substrate.tex",
+    "line": 135,
+    "anchor": "The independence assumption is deliberately simple",
+    "text": "The independence assumption is deliberately simple; real implementation failures may be correlated, and a product's features are not necessarily equally difficult. The calculation is not a prediction of agent performance. It illustrates why the reliability of the whole system cannot be inferred from success on individual tasks. Human review, automated checks, iterative repair, and more capable foundation models can improve the final result, but their costs and limitations belong in the evaluation of the complete engineering process.",
+    "role": "Condition",
+    "judgment": "Probability example is illustrative, not an agent-performance prediction; preserve assumptions and repair costs."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part3/3.1-context-is-the-first-modeling-problem.tex",
+    "line": 49,
+    "anchor": "Models can only be understood in context",
+    "text": "Models can only be understood in context. Two important aspects of that context are \\textbf{scope} and \\textbf{assumptions}. Scope identifies what part of the system or its behavior the model represents; assumptions state conditions taken to hold when reasoning with it. Consider a model of the worker pool in our document-processing service, used to investigate whether its queue will grow. Its scope covers how jobs enter the queue, are assigned to workers, and complete, while omitting the work performed inside each job. Its assumptions might specify evenly spaced arrivals and a particular distribution of service times. A conclusion derived under those assumptions need not hold when requests arrive in bursts, even if the daily totals agree. Stating the scope and assumptions makes clear what the model can establish and where further evidence is needed.",
+    "role": "Teach",
+    "judgment": "Worker queue distinguishes scope from arrival/service assumptions; essential."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part3/3.3-structural.tex",
+    "line": 176,
+    "anchor": "An unmeasured latency is therefore unknown",
+    "text": "The same identities can support additional engineering views without enlarging the structural schema each time. Separate providers can record complexity, bounded execution, latency, test coverage, or checker trust against the same computation identity. Declared properties state engineering intent. Measured properties report observations and may have incomplete coverage. An unmeasured latency is therefore unknown, not zero. Joining these views lets engineers ask questions about combinations of properties while keeping each representation focused on its own question.",
+    "role": "Evidence",
+    "judgment": "Missing data cannot become zero; actual joined-view semantics."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part3/3.4-behavioral.tex",
+    "line": 213,
+    "anchor": "The illustrated execution is only one possible ordering",
+    "text": "The illustrated execution is only one possible ordering of events. To investigate the invariant, explore the interleavings of lease expiry, reassignment, and delayed release. At each reachable configuration, check whether a release from an earlier generation can clear or supersede the current claim. A counterexample would identify an event sequence that violates ownership; checking the reachable configurations establishes the property within the model's declared scope.",
+    "role": "Refine",
+    "judgment": "Moves from trace example to interleaving exploration; local evidence domain matters."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part3/3.5-decision.tex",
+    "line": 55,
+    "anchor": "If the observation had missed that call",
+    "text": "What does permission mean in our billing architecture? Consider an invocation-policy view of Reporting, BillingAPI, and BillingCache. Reporting may invoke BillingAPI, and BillingAPI may invoke BillingCache. Neither permission authorizes Reporting to invoke BillingCache directly. \\autoref{observed-vs-declared} compares these declared permissions with observed calls. The direct Reporting-to-BillingCache call violates the policy. If the observation had missed that call, its absence from the trace would tell us only what was recorded.",
+    "role": "Apply",
+    "judgment": "Trace absence is not permission or absence of call; concrete billing example."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part3/3.5-decision.tex",
+    "line": 152,
+    "anchor": "DocAble does not currently reconcile runtime traffic",
+    "text": "The declared graph can also serve as the policy against which observed service calls are checked. DocAble does not currently reconcile runtime traffic against that declaration. Whether to add such a check, and what consequences a violation should have, are Alignment decisions taken up in \\magevalue{chapter:alignment}.",
+    "role": "Evidence",
+    "judgment": "Separates declared/deployment checking from unimplemented runtime reconciliation."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part4/4.1-from-engineering-models-to-enforcement.tex",
+    "line": 86,
+    "anchor": "Independent development raises a different concern",
+    "text": "Independent development raises a different concern: independently produced realizations can contain correlated errors. Knight and Leveson found that independently developed software versions failed together more often than an assumption of independent failures predicted~\\citep{knight1986independence}. Assigning implementation and evaluation to separate agents therefore does not, by itself, establish the independence of their errors. This is distinct from the inadequate oracle: one problem calls for examining the independence of the evidence-producing machinery, while the other calls for revisiting what that machinery is asked to establish.",
+    "role": "Refine",
+    "judgment": "Error independence differs from independent authorship and oracle adequacy; preserve."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part4/4.1-from-engineering-models-to-enforcement.tex",
+    "line": 111,
+    "anchor": "These mechanisms can detect changes that break known",
+    "text": "These mechanisms can detect changes that break known model--implementation relationships without requiring an engineer to rediscover those relationships manually. Their assurance remains limited by the relationships represented and the evidence obtained. Where that evidence is adequate, we can require the checks to pass before accepting a change.",
+    "role": "Approved C39",
+    "judgment": "Latest approved copy retains both represented relationships and observable evidence, illustrated by the networking bypass; preserve both dimensions."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 118,
+    "anchor": "Passing establishes only that the candidate",
+    "text": "\\textbf{Controlling acceptance.} A gate evaluates a condition and permits or refuses passage, drawing on evidence it checks directly or receives from another checker. Policy-based access-control architectures distinguish the decision about whether access is permitted from the enforcement of that decision~\\citep{rfc2753,oasis2017xacml}. The same distinction applies here: finding a violation does not stop it. The merge gate requires passing build checks and test interactions consistent with the architectural model. A direct database connection fails the interaction check even when the code passes the module restriction. A failed or missing required check blocks the merge. Passing establishes only that the candidate satisfied these admission conditions; the tests cover only the executions they exercised.",
+    "role": "Condition",
+    "judgment": "Limits admission evidence to tested executions; needed beside gate description."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 276,
+    "anchor": "Whatever testing machinery we choose",
+    "text": "Whatever testing machinery we choose, we must distinguish the cases it exercises from the requirements it checks. Model coverage, code coverage, and the properties checked each answer different questions. Exercising every modeled transition may miss a problematic ordering; executing every relevant line may still leave the required property unasserted. Passing tests directly establishes only that the checked properties held in the executions examined. Broader claims require further justification~\\citep{winters2020}.",
+    "role": "Refine",
+    "judgment": "Model coverage, code coverage, checked properties differ; specific examples justify necessary limits."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 287,
+    "anchor": "A sequential driver will not expose every race",
+    "text": "A sequential driver will not expose every race inside those calls: concurrent schedules and database atomicity need their own tests or analysis~\\citep{prenninger2005abstractions}. Testing selected implementation executions also differs from analyzing all behavior admitted by a bounded model. We return to that distinction when choosing mechanisms for the recovery protocol.",
+    "role": "Condition",
+    "judgment": "Ownership example uses sequential driver; concurrent schedules/atomicity require other evidence."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 317,
+    "anchor": "Agentic implementation changes the economics of this work",
+    "text": "Agentic implementation changes the economics of this work. Agents can help construct mutants, fault-injection harnesses, and regression tests, making systematic challenges to the checking machinery less expensive. The engineer still decides which faults matter and whether the experiments adequately represent them. A mutation score is not a reliability guarantee: it depends on the mutations selected, and some mutants preserve the program's behavior. Fault injection likewise covers only the failure conditions and responses exercised. Both techniques provide something more useful than a larger test count: evidence that selected violations can actually be detected.",
+    "role": "Deferred S05",
+    "judgment": "Retain mutation selection, equivalent mutants, fault conditions and engineer choice; integrate into positive evaluation account."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 371,
+    "anchor": "Running TLC itself remains a separate activity",
+    "text": "A further requirement concerns eventual completion. The system's state and recovery models already carried the requirement that every submitted job eventually reach a terminal state. A small TLA+ specification with a TLC configuration was then developed for that requirement~\\citep{lamport2002}. The environment checks that the stated temporal property agrees with the engineering model. Running TLC itself remains a separate activity rather than a required check on every change. I had established the required behavior before choosing how to evaluate it. \\autoref{chapter:appendix-a-job-ownership-and-recovery} specifies the distinct runtime protections, analysis assumptions, and correspondence checks.",
+    "role": "Evidence",
+    "judgment": "Actual temporal-property artifact is not automatically executed at every change."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 386,
+    "anchor": "This arrangement does not generate the verification artifact",
+    "text": "This arrangement does not generate the verification artifact, run it, or establish that it is adequate. An engineer or agent must still construct the test or formal specification and establish that it evaluates the intended requirement. The machinery mechanizes part of the decision about what evidence to obtain, together with a check that the corresponding artifact has been provided.",
+    "role": "Evidence",
+    "judgment": "Checks file/reference existence; must not imply generated, run or adequate verification."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 427,
+    "anchor": "The measured margin also depends on the workload",
+    "text": "This reasoning applies where the model defines a meaningful quantitative boundary and the environment can measure the relevant behavior. Latency, memory consumption, cost, and capacity are familiar examples. The measured margin also depends on the workload and conditions under which it was obtained; headroom observed in one setting is not a guarantee under another. Many software requirements are discrete instead. A dependency is permitted or forbidden, and a state transition is legal or illegal. Such properties may admit measures of risk, but they do not necessarily have a useful distance to failure. For them, conformance may be the appropriate evaluation.",
+    "role": "Condition",
+    "judgment": "Numerical headroom is workload-specific; preserve despite approved generic not-guarantee removals nearby."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part4/4.3-where-obligations-can-be-enforced.tex",
+    "line": 183,
+    "anchor": "Before implementation begins, the agent must make an initial commit",
+    "text": "Before implementation begins, the agent must make an initial commit demonstrating that the required discovery occurred. A separate Git pre-commit gate rejects that commit if the dispatch has no recorded second-extraction event. Its condition is deliberately narrower than ``the agent followed the rules.'' It does not compare the extraction's file set with the committed files, or establish that the selected constraints were complete, correct, read, or followed. The gate requires a discovery event; correspondence checks and implementation gates must evaluate the requirements that discovery exposes.",
+    "role": "Evidence",
+    "judgment": "Discovery receipt check cannot establish all extracted requirements read/followed; actual capability boundary."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part5/5.2-one-problem-many-models.tex",
+    "line": 231,
+    "anchor": "That was not the process's total resident memory",
+    "text": "The memory model also made predictions that I could test independently of the implementation's apparent success. Some of those predictions turned out to be wrong. I had attributed roughly 2.4 GiB of memory to a PDF library's retained document graph. A probe that walked an image-heavy PDF and forced garbage collection found about 1 MiB of live managed graph. That was not the process's total resident memory: the library used memory mapping, and resident mapped pages and other allocations required separate accounting. The result showed that I had attributed the large memory requirement to the wrong holder.",
+    "role": "Evidence",
+    "judgment": "Managed graph memory and resident mapped pages differ; preserve empirical denominator."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part5/5.2-one-problem-many-models.tex",
+    "line": 236,
+    "anchor": "I also recorded how each measurement was obtained",
+    "text": "I also recorded how each measurement was obtained. Recall the distinction between metric and measurement that we discussed in \\autoref{chapter:1.5-verification-and-validation}. Choosing an appropriate metric does not establish that a particular measurement supports the intended claim. A measured quantity might describe a particular document, workload, configuration, or revision of the software. Comparing measurements obtained under different conditions could otherwise lead me to revise a model that was correct for its original assumptions. A figure taken on a development host was marked as such and did not become the value used in the model until the deployment environment reproduced it. A process-level measurement may omit memory included in the container's total.",
+    "role": "Callback",
+    "judgment": "Applies metric/measurement to authentic workload and configuration; productive."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part6/6.2-inside-docables-software-factory.tex",
+    "line": 303,
+    "anchor": "A registered blocking lint checks sentence structure",
+    "text": "A registered blocking lint checks sentence structure, story and checkpoint membership, and the resolution of model references. An active requirement needs a standard reference or a model satisfier, together with a verifier or enforcer reference. The current exception list is empty. This is a structural admission condition: the lint does not execute the declared evidence, and verifier and enforcer names are checked only for nonemptiness. Model references resolve at the family or module level rather than establishing that a particular invariant satisfies the requirement. A complete row therefore remains a claim to investigate.",
+    "role": "Evidence",
+    "judgment": "Artifact existence/nonempty declarations are narrower than executing evidence."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part6/6.3-evaluating-docable.tex",
+    "line": 91,
+    "anchor": "Agreement between scoring passes measures repeatability",
+    "text": "The semantic evaluation assessed improvements detectable through text transcripts. Of \\magevalue{seip_eval_rubric_rows} criterion-level judgments, \\magevalue{seip_eval_inconclusive} were inconclusive for DocAble and contributed no points to its scores. Two scoring passes agreed on \\magevalue{seip_eval_repeat_agreement} of \\magevalue{seip_eval_completed} document classifications.\\magefootnote{semantic-evaluation-repeatability}{Agreement between scoring passes measures repeatability rather than agreement with accessibility experts.} A broader assessment of remediation quality would also examine visual fidelity, content preservation, and the experience of readers using assistive technology.",
+    "role": "Evidence",
+    "judgment": "Self-repeatability is not expert agreement; retain independent limitation."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part7/7.2-what-the-theory-predicts.tex",
+    "line": 138,
+    "anchor": "Independence here concerns the mechanism",
+    "text": "Most assurance is less decisive. Tests can miss failures, validators can reject useful work, and statistical checks can be uncertain. A lower escape rate may simply reflect rejecting more candidates. Comparisons therefore need independent assessment of correct delivery and false rejection as well as escaped failure, with the cost of sustaining delivery included. Independence here concerns the mechanism's ability to act without relying on the producer to obey; it does not mean that every source of error is statistically independent.",
+    "role": "Condition",
+    "judgment": "Enforcement independence is not statistical independence; necessary theoretical definition."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "part8/8.4-the-engineer.tex",
+    "line": 171,
+    "anchor": "These are reports of experience, not measurements of output",
+    "text": "Early evidence describes a related change in engineers\\textquotesingle{} experience. In questionnaires administered six months apart, Vella and Blincoe found that most respondents reported spending less time writing code, with the relative balance of work shifting toward verification. Their qualitative accounts describe \\emph{supervisory engineering work}: directing, evaluating, and correcting AI output. Perceived productivity remained positive. Ratings of flow and cognitive-load benefits declined in the matched cohort, but those declines were not statistically significant~\\citep{vella2026impact}. These are reports of experience, not measurements of output. MAGE\\textquotesingle s proposal is to give that supervision better reasoning surfaces through explicit models and evidence.",
+    "role": "Evidence",
+    "judgment": "Retain self-report interpretation and matched-cohort statistical qualification."
+  },
+  {
+    "theme": "5. Evidence within conditions",
+    "file": "appendix-handbook/governed-delegation.tex",
+    "line": 92,
+    "anchor": "DocAble's aggregator catches extraction exceptions",
+    "text": "DocAble's aggregator catches extraction exceptions and allows the failed adapter to contribute no records; its tests exercise this degraded-empty behavior. An empty selection therefore does not establish that no requirement applies. Callers need to distinguish no match, budget exclusion, and extraction failure, with source references available for further retrieval.",
+    "role": "Evidence",
+    "judgment": "Degraded-empty extraction must not be treated as evidence no requirement applies."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part1/1.1-engineering-a-product.tex",
+    "line": 23,
+    "anchor": "Engineers remain answerable for the consequential",
+    "text": "Engineers remain answerable for the consequential decisions made under their authority. Engineering authority concerns who is entitled to make these decisions and answer for their consequences. An engineer may delegate the investigation or realization of a decision without delegating the authority to accept its result~\\citep{engineeringcouncil2026ethics}.",
+    "role": "Teach",
+    "judgment": "Principal authority/delegation distinction."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part2/2.1-the-printer.tex",
+    "line": 17,
+    "anchor": "If we can control and sustain that pace",
+    "text": "If we can control and sustain that pace, commodity intelligence could transform engineering. \\magevalue{chapter:engineering} defined engineering in terms of informed control and responsibility for outcomes. Those responsibilities remain as the work accelerates. We must be able to understand the changes, evaluate their consequences, and preserve what subsequent work must respect. Otherwise, we would be producing changes faster while losing the knowledge and control needed to take responsibility for them.",
+    "role": "Position",
+    "judgment": "Applies responsibility to accelerated work; Ch2 establishes professional credibility."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part2/2.2-the-engineering-object.tex",
+    "line": 22,
+    "anchor": "This is delegation of engineering judgment",
+    "text": "This is delegation of engineering judgment, extending even to the choice of work. An engineer deciding how to use an agent faces a similar choice. Can this agent carry out a task I have selected, or can I also rely on it to identify useful work? In either case, we need to establish what it may change and how we will judge the result. Our definition of engineering still applies: we must exercise informed control over consequential systems and accept responsibility for their outcomes. \\autoref{chapter:8.4-the-engineer} examines how engineers fulfill these responsibilities when agents perform much of the work.",
+    "role": "Callback",
+    "judgment": "Protected C22: IBM work-selection delegation extends Chapter1 framework."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part2/2.4-the-agentic-substrate.tex",
+    "line": 38,
+    "anchor": "The engineer supplies the purpose and circumstances",
+    "text": "This general knowledge is useful for more than implementation. Many engineering problems recur across systems of the same class. An agent familiar with authentication systems can help identify security requirements; one familiar with distributed systems can help identify questions about ownership, concurrency, and recovery. We can draw on that knowledge when deciding what to build, not merely when building it. The engineer supplies the purpose and circumstances of the particular system and judges which of the agent's proposals are appropriate.",
+    "role": "Apply",
+    "judgment": "Identifies information agent lacks and engineer evaluation role during requirements exploration."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part3/3.2-constructing-and-using-engineering-models.tex",
+    "line": 43,
+    "anchor": "The engineer need not be the sole author",
+    "text": "The engineer and agent may also design the product and its supporting engineering machinery together. While considering a recovery policy, we can ask what evidence would distinguish a successful recovery from a lost job, what state the implementation should expose, and which model would make the relevant interleavings tractable. The resulting design may become easier to implement and easier to evaluate. The engineer need not be the sole author of these models or mechanisms; the responsibility is to judge their adequacy and decide which requirements they should express.",
+    "role": "Synthesize",
+    "judgment": "Protected C23: collaborative product/evaluator design culminates in adequacy judgment."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part3/3.6-system-knowledge.tex",
+    "line": 72,
+    "anchor": "The engineer remains responsible for deciding which properties",
+    "text": "The relationship between abstraction levels recalls the classical technique of \\textbf{stepwise refinement}~\\citep{wirth1971program}: progressively transforming an abstract description into a more detailed realization while preserving its required properties. In agentic engineering, an agent can perform much of this refinement, choosing algorithms, data structures, and internal organization within the freedom left by the higher-level model. The engineer remains responsible for deciding which properties must survive that translation. Explicit relationships between abstraction levels make those requirements available for analysis and checking rather than relying on the agent to infer them correctly.",
+    "role": "Apply",
+    "judgment": "Refinement changes abstraction level; preserved properties are a concrete responsibility."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part4/4.1-from-engineering-models-to-enforcement.tex",
+    "line": 92,
+    "anchor": "Formal verification does not remove this problem",
+    "text": "Formal verification does not remove this problem. A proof assistant such as Lean can check that a formally stated proposition follows from its assumptions~\\citep{lean-reference}. A model checker such as TLC can examine whether a model satisfies stated properties~\\citep{lamport2002}. Neither establishes that the property we chose captures the engineering requirement. An agent can help formalize a requirement and develop a proof or check, but the engineer must still decide whether the formal property expresses what the system must do.",
+    "role": "Deferred S03",
+    "judgment": "Concrete formal-property adequacy responsibility survives affirmative paragraph."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 257,
+    "anchor": "The engineer remains responsible for the choice of properties",
+    "text": "The engineer remains responsible for the choice of properties, the assumptions under which they are established, and the relationship between the formal representation and the system being built. Analysis of a model does not by itself establish that its implementation satisfies the same properties.",
+    "role": "Apply",
+    "judgment": "Formal-methods inset specifies properties, assumptions and implementation relationship; preserve."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 317,
+    "anchor": "The engineer still decides which faults matter",
+    "text": "Agentic implementation changes the economics of this work. Agents can help construct mutants, fault-injection harnesses, and regression tests, making systematic challenges to the checking machinery less expensive. The engineer still decides which faults matter and whether the experiments adequately represent them. A mutation score is not a reliability guarantee: it depends on the mutations selected, and some mutants preserve the program's behavior. Fault injection likewise covers only the failure conditions and responses exercised. Both techniques provide something more useful than a larger test count: evidence that selected violations can actually be detected.",
+    "role": "Deferred S05",
+    "judgment": "Concrete mutation/failure selection remains, generic guarantee phrasing recast."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part8/8.4-the-engineer.tex",
+    "line": 32,
+    "anchor": "This responsibility extends to what you tell other engineers",
+    "text": "This responsibility extends to what you tell other engineers. Suppose you ask an agent to investigate a failure and it produces a convincing explanation involving a colleague's service. Before forwarding that explanation and asking your colleague to change the service, examine which observations support it and how they distinguish it from other plausible causes. If it remains a hypothesis, present it as one---and explain that it comes from the agent's investigation. Your colleague can then decide whether the evidence warrants a change or further investigation. You can delegate much of the investigation, but you remain responsible for the claims you ask colleagues to rely on.\\magefootnote{meat-proxy}{In 2026, acting as an intermediary between other humans and your AI agent without examining its answers is called, derisively, being a \\emph{meat proxy}. What will the kids come up with next?} Trust within an engineering team depends partly on this discipline: engineers must be able to use one another's findings without repeating every investigation, while knowing which conclusions remain uncertain.",
+    "role": "Transfer",
+    "judgment": "New professional communication duty: challenge agent account before implicating a colleague."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part8/8.4-the-engineer.tex",
+    "line": 85,
+    "anchor": "Other engineering professions make answerability",
+    "text": "Other engineering professions make answerability institutionally explicit through professional licensure. In U.S. professional-engineering practice, the concept of responsible charge attaches authority to the engineer exercising direct control and supervision over consequential engineering work; licensed engineers are also subject to enforceable ethical and legal duties directed toward public health, safety, and welfare.\\magefootnote{nspe}{On responsible charge --- direct control and supervision by the engineer exercising professional judgment --- see National Society of Professional Engineers (NSPE) Position Statement No. 10-1778 (rev. May 2024);~\\citep{nspe-responsible-charge} on the statutory duties and practice exemptions that bound where licensed authority is required, NSPE Position Statement No. 09-0173 (rev. November 2023)~\\citep{nspe-licensure-exemptions}.}",
+    "role": "Debate",
+    "judgment": "Institutional responsible charge establishes authority, not generic human reminder."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part8/8.4-the-engineer.tex",
+    "line": 115,
+    "anchor": "A decision to accept an inadequately bounded risk",
+    "text": "Sometimes the available evidence will not establish the desired bound. Engineers are not always the final decision-makers. Executives, military commanders, regulators, political leaders, and societies may have legitimate reasons to proceed despite engineering uncertainty: the consequences of inaction may themselves be severe, and competitive or geopolitical pressures may make accepting substantial risk rational. Engineering\\textquotesingle s responsibility is to preserve the distinction. A decision to accept an inadequately bounded risk does not make the risk bounded. The record should make clear what engineering could establish, what it could not, and who possessed the authority to proceed anyway.",
+    "role": "Debate",
+    "judgment": "Risk authorization cannot change evidentiary conclusion; preserve memorable distinction."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "part8/8.5-what-cannot-be-delegated.tex",
+    "line": 10,
+    "anchor": "Responsibility for the resulting engineering arrangement",
+    "text": "Making implementation cheaper does not make engineering easy; it changes where the difficulty lies. Work can be delegated, and authority to make particular decisions can be granted to people or mechanisms. Responsibility for the resulting engineering arrangement remains with those who authorize and govern it.",
+    "role": "Synthesize",
+    "judgment": "Chapter conclusion returns to professional thesis after substantive debate."
+  },
+  {
+    "theme": "6. Responsibility despite delegation",
+    "file": "conclusion/9.1-the-part-that-stays-yours.tex",
+    "line": 88,
+    "anchor": "That responsibility need not mean personally making every decision",
+    "text": "That responsibility need not mean personally making every decision. Indeed, MAGE is an argument for moving suitable decisions and decision-making processes into engineered structures so that they can operate more reliably, consistently, and economically. The engineer\\textquotesingle s responsibility extends to the design and governance of those structures, including the judgment to revise them when their assumptions no longer hold.",
+    "role": "Synthesize",
+    "judgment": "Book conclusion states delegated decision-making positively; closure warrants recurrence."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part1/1.7-software-as-an-engineering-medium.tex",
+    "line": 29,
+    "anchor": "Software's additional representations must earn their place",
+    "text": "Software's additional representations must earn their place alongside this readily available, executable one. An architectural view may expose dependencies obscured by implementation detail; a behavioral specification may permit analysis of executions that tests would not exercise. Formal specifications support precise reasoning about behavior; computer-aided software engineering (CASE) tools support development activities; model-driven engineering emphasizes models and transformations between representations~\\citep{sommerville2016,orlikowski1993case,schmidt2006model}. Constructing a useful model is only part of the investment: engineers must also maintain its intended relationship to the evolving implementation~\\citep{schmidt2006model,kelly2008domain,kautz2018mbse}.",
+    "role": "Foundation",
+    "judgment": "New medium section explains historical representation/maintenance economics."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part2/2.2-the-engineering-object.tex",
+    "line": 50,
+    "anchor": "Such an environment serves two different purposes",
+    "text": "Such an environment serves two different purposes: establishing consequential properties and reducing the cost of repeated engineering work. For assurance, models and checks can provide a manageable basis for evaluating a system even when an agent needs little help understanding its implementation. For efficiency, reusable representations can reduce the work agents spend recovering system knowledge. The two benefits may arise at different scales. Their value must justify the cost of building and maintaining the supporting structure.",
+    "role": "Prepare",
+    "judgment": "Assurance and reconstruction savings establish two benefits before later investment decisions."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part3/3.1-context-is-the-first-modeling-problem.tex",
+    "line": 127,
+    "anchor": "The work a model saves must justify",
+    "text": "A useful model must therefore be judged both by what it preserves and by what it leaves open. To test adequacy, start with the question and ask whether the model distinguishes cases that require different answers. To test parsimony, start with the model and ask whether any distinction could be removed without impairing that purpose. Both judgments may change as engineers learn more about the system. The work a model saves must justify the effort of constructing and maintaining it.",
+    "role": "Teach",
+    "judgment": "Principal adequacy/parsimony/economic judgment; preserve closing recommendation."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part3/3.2-constructing-and-using-engineering-models.tex",
+    "line": 204,
+    "anchor": "Models can be maintained in ordinary project files",
+    "text": "Models can be maintained in ordinary project files, databases, or specialized modeling environments. The choice resembles deciding whether to store application data in flat files, use SQLite, or operate a database server. Specialized modeling tools may provide graphical editing, consistency checks, simulation, and traceability across models. Interfaces using the Model Context Protocol (MCP) can expose these modeling capabilities as tools an agent can invoke. The appropriate choice depends on the analyses required, the team's familiarity with the tools, and the cost of learning, integrating, and maintaining them.",
+    "role": "Apply",
+    "judgment": "Tooling choice depends on analyses, familiarity and cost; concrete options."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part3/3.5-decision.tex",
+    "line": 176,
+    "anchor": "A separate decision model would have added little",
+    "text": "The original client upload rule was easy to understand from the code: if the user's credits covered the upload cost, allow the upload; otherwise, reject it. Box (1) in \\autoref{entitlement-model-evolution} shows this balance-based check. A separate decision model would have added little to understanding that simple rule.",
+    "role": "Substantiate",
+    "judgment": "Authentic finite-credit simplicity explains why later domain expansion warranted a model."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 238,
+    "anchor": "Greater semantic commitment gives us more opportunities for mechanization.",
+    "text": "Greater semantic commitment gives us more opportunities for mechanization. With less commitment, we rely more on engineers and agents to interpret the representation. A short description reviewed by a knowledgeable engineer may be entirely adequate for a requirement that changes frequently or rarely needs evaluation. For hundreds of architectural requirements evaluated against thousands of changes, a common representation and checking mechanism may be a better investment.",
+    "role": "Apply",
+    "judgment": "Rare/changing requirement versus hundreds repeatedly checked: actual investment comparison."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 240,
+    "anchor": "The cost of establishing such machinery can be amortized",
+    "text": "The cost of establishing such machinery can be amortized in two ways. We can reuse it to evaluate the same requirements across many changes, and we can reuse it to evaluate additional requirements expressed in the same modeling vocabulary. The latter becomes particularly valuable as the system grows.",
+    "role": "Refine",
+    "judgment": "Reuse across changes and across requirements are two distinct economic effects."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 244,
+    "anchor": "Commodity intelligence changes both the cost of establishing",
+    "text": "Commodity intelligence changes both the cost of establishing this machinery and the work it enables. Agents can help formalize requirements, construct generators, and develop reusable analysis and checking machinery. Once the architectural checker is available, for example, an agent can propose changes, examine rejected dependencies, and revise its work without asking the engineer to inspect every import. The engineer still decides which dependencies to permit. Lower construction costs and more opportunities to use the machinery give us reason to reconsider modeling investments that previously seemed uneconomical. \\magevalue{chapter:theory} examines these economics in more detail.",
+    "role": "Refine",
+    "judgment": "More affordable machinery enables more delegated work, not merely cost cutting."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 269,
+    "anchor": "A separate model is worth constructing",
+    "text": "A separate model is worth constructing when it makes tests easier to select, results easier to evaluate, or recurring requirements easier to maintain. Recall that we are building this machinery so that agents can perform substantial engineering work on our behalf. With a suitable behavioral model and test driver, an agent can investigate alternative implementations, exercise many sequences of operations, and correct failures without asking us to judge each result. Agents can also help construct and maintain the testing machinery itself. We may therefore find it worthwhile to develop models for behavior that we previously tested through a handful of manually constructed cases.",
+    "role": "Apply",
+    "judgment": "Testing model selected for test generation/oracle/maintenance value, not completeness."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 337,
+    "anchor": "Why observe a behavior when we could prevent it?",
+    "text": "Why observe a behavior when we could prevent it? Because we may not yet know whether it should be forbidden. A constraint embodies a decision about which alternatives are unacceptable. If that decision is premature, the constraint can exclude useful implementations along with bad ones. Observation lets us gather evidence before deciding what to prohibit. Once a requirement is understood, however, relying on observation alone may leave a known failure free to recur. The engineering judgment is deciding which choices are settled and which still warrant investigation.",
+    "role": "Question",
+    "judgment": "Reasonable choice: unresolved requirements can make prevention premature."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 483,
+    "anchor": "Making \\(\\mathcal P\\) coincide with",
+    "text": "Making \\(\\mathcal P\\) coincide with \\(\\mathcal A\\) is an idealization, not always a practical or even desirable goal. An engineer may deliberately exclude acceptable alternatives --- for operational simplicity, for consistency, or for assurance. Comparing the two regions helps engineers identify that restriction and decide whether its benefit justifies the lost freedom.",
+    "role": "Condition",
+    "judgment": "Deliberate overconstraint may buy simplicity or assurance; essential to set-model interpretation."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part4/4.2-governance-mechanisms.tex",
+    "line": 491,
+    "anchor": "Greater semantic commitment gives us more opportunities for mechanization, but",
+    "text": "Greater semantic commitment gives us more opportunities for mechanization, but we need not pursue all of them. A requirement may remain unrepresented, require expert judgment, be evaluated without enforcement, or be governed. Human review informed by adequate evidence may be more appropriate than mechanical enforcement of a poorly specified rule. \\autoref{honest-gaps} shows these four possible stopping points.",
+    "role": "Deferred S06",
+    "judgment": "Specific topic about choosing evaluation/enforcement replaces repeated opportunity-is-optional defense."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part4/4.3-where-obligations-can-be-enforced.tex",
+    "line": 113,
+    "anchor": "Earlier enforcement can prevent a forbidden action",
+    "text": "Earlier enforcement can prevent a forbidden action or reduce the cost of repairing a defect. But checking too early can reject legitimate intermediate work or produce a verdict unsupported by the available evidence. The appropriate boundary depends on both the requirement and the consequences of acting too late.",
+    "role": "Refine",
+    "judgment": "Boundary placement trades early failure against false rejection of intermediate work."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part4/4.4-governance-conversion.tex",
+    "line": 133,
+    "anchor": "A model can save engineers from reconstructing",
+    "text": "A model can save engineers from reconstructing knowledge about the system. A constraint can prevent a recurring failure. A sensor can expose information that would otherwise require investigation. A gate can enforce a requirement without requiring someone to evaluate it again by hand. Requirements records, design rationales, and assurance arguments can preserve judgments too. Their traces help later engineers find what a changed requirement affects, including controls that no longer serve a current purpose. These investments earn their return when later work benefits from them.",
+    "role": "Refine",
+    "judgment": "Assets depreciate/carry costs; extends construction tradeoff over time."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part4/4.5-when-guardrails-collide.tex",
+    "line": 148,
+    "anchor": "We need not model every relationship among the mechanisms",
+    "text": "We need not model every relationship among the mechanisms. As with the product models of \\magevalue{chapter:modeling}, the representations should answer engineering questions that justify their construction and maintenance. If controls repeatedly interfere through competition for execution resources, for example, a model of those resource dependencies may be worth developing.",
+    "role": "Transfer",
+    "judgment": "Protected C43: applies Modeling Principle to engineering environment and resource contention."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part5/5.2-one-problem-many-models.tex",
+    "line": 41,
+    "anchor": "A satisfactory design need not be replaced",
+    "text": "\\engineeringlesson{A satisfactory design need not be replaced merely because a better one exists. Engineering time is limited, and other problems may deserve it more.}",
+    "role": "Judgment",
+    "judgment": "Authentic choice to keep adequate chunking; protects limited engineering time."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part7/7.1-toward-a-theory-of-mage.tex",
+    "line": 186,
+    "anchor": "Should we keep the knowledge explicit",
+    "text": "Should we keep the knowledge explicit or pay to figure out the same thing again? Carrying cost is part of that comparison. The factories in \\magevalue{chapter:software-factories} preserve engineering knowledge in models, instructions, policies, skills, tests, and context systems. All require some effort to remain useful as the software changes. A structured model earns its construction and upkeep when it enables valuable work or reduces later reconstruction, realization, failure, or assurance costs enough over its useful life. For a simple or infrequent task, a natural-language description may already do the job at very little cost.",
+    "role": "Analyze",
+    "judgment": "Formal cost account compares durable models with repeated inference."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part7/7.3-scope-conditions.tex",
+    "line": 24,
+    "anchor": "The relevant cost is marginal",
+    "text": "The relevant cost is marginal to the existing engineering environment. An organization with an established model-based engineering environment may be able to express and evaluate a new requirement using existing languages and tools. Another organization may first need to construct a representation and its consumers. A requirement that would not justify a bespoke checker may justify enforcement through machinery already available. Conversely, extending the modeling vocabulary can incur substantial costs even when evaluation appears simple. The same engineering requirement can therefore justify different investments in different organizations.",
+    "role": "Refine",
+    "judgment": "Existing tools change marginal cost; avoid wholesale investment comparison."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part7/7.3-scope-conditions.tex",
+    "line": 49,
+    "anchor": "Commodity intelligence can change this investment decision",
+    "text": "Commodity intelligence can change this investment decision in two ways. Agents can lower the cost of constructing and maintaining models, validators, and other engineering machinery, making an investment worthwhile at lower recurrence or consequence. Better representations, instrumentation, and evaluation can also make selected parts of a judgment mechanically checkable. These are different gains: cheaper machinery can justify more investment without changing what can be established, while a better representation can expose a property that existing machinery can evaluate. The determinization frontier in \\magevalue{sec:what-the-theory-predicts} describes the latter possibility.",
+    "role": "Analyze",
+    "judgment": "Changed construction and enabled-work benefits; substantive scope conditions."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "part8/8.2-software-rejoins-engineering.tex",
+    "line": 33,
+    "anchor": "An engineer who has worked with them may reasonably ask",
+    "text": "Software engineers have heard proposals for more extensive modeling before. Formal specification provides precise statements for reasoning about behavior; computer-aided software engineering (CASE) supplies tools for development activities; model-driven engineering gives models and their transformations a central role in producing software. These traditions have different aims and varied histories of use. An engineer who has worked with them may reasonably ask why their economics should be different now.",
+    "role": "Debate",
+    "judgment": "Real historical objection addressed with new costs, demand and consumers."
+  },
+  {
+    "theme": "7. Economics of additional modeling and enforcement",
+    "file": "appendix-practicing-mage/getting-started.tex",
+    "line": 7,
+    "anchor": "Before constructing new machinery",
+    "text": "Before constructing new machinery, examine what engineers repeatedly reconstruct, which decisions recur, and what must remain true as the implementation changes. Existing schemas, permissions, tests, and review procedures may already enforce some requirements adequately. Additional models and controls are justified when they reduce repeated work, expose missing relationships, or protect properties that existing mechanisms do not reliably preserve. Leave implementation choices open where they do not affect those requirements.",
+    "role": "Apply",
+    "judgment": "Independent reference begins with existing useful assets and actual recurrence."
+  },
+  {
+    "theme": "8. MAGE and Waterfall",
+    "file": "part1/1.1-engineering-a-product.tex",
+    "line": 57,
+    "anchor": "``Waterfall'' and ``Agile''",
+    "text": "A strongly plan-driven process partitions work primarily by engineering activity. An incremental process partitions work more strongly by product increment. In the first, substantial requirements work may precede substantial design. In the second, a smaller capability passes through requirements, design, realization, and evaluation before the next capability follows. ``Waterfall'' and ``Agile'' name familiar approaches~\\citep{royce1970,agile-manifesto2001}; projects can combine plan-driven and incremental practices~\\citep{sommerville2016,beck1999xp,boehm2003balancing}.",
+    "role": "Teach",
+    "judgment": "Defines familiar process families; allows combination rather than stereotype."
+  },
+  {
+    "theme": "8. MAGE and Waterfall",
+    "file": "part1/1.1-engineering-a-product.tex",
+    "line": 59,
+    "anchor": "The chronology of engineering decisions",
+    "text": "The chronology of engineering decisions is distinct from their explicitness. An iterative process may employ formal specifications and analyses; a plan-driven process may rely extensively on informal engineering judgment.",
+    "role": "Teach",
+    "judgment": "Foundational independence of chronology/explicitness."
+  },
+  {
+    "theme": "8. MAGE and Waterfall",
+    "file": "part5/5.1-the-dynamics-of-mage.tex",
+    "line": 84,
+    "anchor": "Spec-driven development organizes agentic implementation",
+    "text": "Spec-driven development organizes agentic implementation around explicit specifications, often progressing from requirements to design and then to implementation tasks~\\citep{agarwal2026sddpractice,githubspeckit2026sdd,openspec2026concepts,ballinger2025conductor}. This arrangement resembles test-driven development (TDD), in which we establish expected behavior through tests before implementing it~\\citep{fowler2023tdd}. Both approaches give the implementer a representation of what the resulting software should accomplish.",
+    "role": "Compare",
+    "judgment": "Specific contemporary alternative plus TDD, followed by genuine mixed chronology in DocAble."
+  },
+  {
+    "theme": "8. MAGE and Waterfall",
+    "file": "part5/5.1-the-dynamics-of-mage.tex",
+    "line": 87,
+    "anchor": "MAGE permits these approaches but does not prescribe",
+    "text": "MAGE permits these approaches but does not prescribe when models must be constructed. In developing DocAble, I often implemented a feature before discovering which aspects of its design warranted explicit representation. I then recovered or constructed models and used them to guide further implementation. Other engineering problems, particularly those involving substantial risk, warranted modeling and analysis before implementation. In MAGE, what matters is what a model helps us understand or accomplish, rather than when we construct it.",
+    "role": "Debate",
+    "judgment": "Reasonable methodological objection grounded in actual author experience."
+  },
+  {
+    "theme": "8. MAGE and Waterfall",
+    "file": "part8/8.2-software-rejoins-engineering.tex",
+    "line": 11,
+    "anchor": "\\chapter{Back to Models, but Not Back to Waterfall}",
+    "text": "\\chapter{Back to Models, but Not Back to Waterfall}",
+    "role": "Thesis",
+    "judgment": "Title names a reasonable professional concern; not a gratuitous apology."
+  },
+  {
+    "theme": "8. MAGE and Waterfall",
+    "file": "part8/8.2-software-rejoins-engineering.tex",
+    "line": 13,
+    "anchor": "distinguished the chronology of engineering decisions",
+    "text": "\\magevalue{chapter:engineering} distinguished the chronology of engineering decisions from their explicitness. Commodity intelligence gives us reason to reconsider both. Cheaper realization allows us to defer some decisions until we have learned from experimentation. Cheaper modeling allows us to preserve those decisions more explicitly once we have made them. We may therefore find ourselves developing products more incrementally while maintaining more extensive engineering models than we did before.",
+    "role": "Debate",
+    "judgment": "Introduces changed costs and potential for incremental work with richer models."
+  },
+  {
+    "theme": "8. MAGE and Waterfall",
+    "file": "part8/8.2-software-rejoins-engineering.tex",
+    "line": 61,
+    "anchor": "Chronology and explicitness remain separate choices",
+    "text": "There is consequently no need to choose between learning through working software and maintaining useful engineering models. Chronology and explicitness remain separate choices. We can defer a decision until experimentation supplies the evidence, then preserve that decision in a model and check its consequences during later work. More incremental development and more extensive modeling can support each other. The practical question is how much modeling machinery a particular project can afford, and what useful work it enables.",
+    "role": "Synthesize",
+    "judgment": "Argument has now supplied reasons for compatibility; retains memorable conclusion."
+  },
+  {
+    "theme": "8. MAGE and Waterfall",
+    "file": "part8/8.2-software-rejoins-engineering.tex",
+    "line": 86,
+    "anchor": "Test-driven development offers a familiar combination",
+    "text": "DocAble's episodes in \\magevalue{chapter:one-problem-many-models} show why a project need not occupy a fixed point on this spectrum. I constructed some models to guide proposed changes and others to investigate problems exposed by implementation. Test-driven development offers a familiar combination: expected behavior is specified before implementation, while tests and implementation evolve together; Agile methods likewise make learning through successive results part of the process~\\citep{beck2003tdd,agile-principles2001}. As the costs of modeling and realization change, engineers can reconsider which decisions to investigate through each, while preserving the requirements already established.",
+    "role": "Substantiate",
+    "judgment": "Actual mixed model timing then TDD/Agile connection supports methodological claim."
+  }
+]

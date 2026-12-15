@@ -1977,7 +1977,7 @@
           "section_id": "up-front-encode-what-you-already-know",
           "level": 2,
           "heading_text": "Establishing Known Requirements",
-          "topic_sentence": "Some engineering requirements are known before implementation begins.",
+          "topic_sentence": "As we progressively determine a product ([ref:chapter:1.3-specification]), we can establish machinery to preserve the requirements we have settled.",
           "id_source": "explicit",
           "block_index": 12,
           "points": [

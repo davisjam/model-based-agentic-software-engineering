@@ -108,7 +108,7 @@ We can also check some of these relationships mechanically. Static references ca
 
 The appropriate evidence depends on the property. An architectural requirement may be evaluated through static dependency analysis, while a behavioral requirement may require execution traces. These are not exclusive categories: static analysis can examine state-machine structure, and runtime instrumentation can expose architectural interactions that source-level analysis misses.
 
-These mechanisms can detect changes that break known model--implementation relationships without requiring an engineer to rediscover those relationships manually. Their assurance remains limited by the relationships represented and the evidence obtained. Where that evidence is adequate, we can require the checks to pass before accepting a change.
+These mechanisms can detect changes that break known model--implementation relationships without requiring an engineer to rediscover those relationships manually. A source-level dependency check, for example, may miss a connection from Reporting to BillingDB established through generic networking. We must therefore consider both what the model represents and what the checking machinery can observe. Where the evidence is adequate, we can require the checks to pass before accepting a change.
 
 \section{DocAble: From Correspondence to Enforcement}\label{heading:docable-from-correspondence-to-enforcement}
 

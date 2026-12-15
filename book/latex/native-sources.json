@@ -905,8 +905,8 @@
     {
       "source": "book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex",
       "projection": "book/part3/3.2-constructing-and-using-engineering-models.md",
-      "source_hash": "df3c5eafe340b067035b639cd54d62d9cd0014fd01e08f6953d3053e85977b80",
-      "projection_hash": "f3d4b024d44151008739361a042acb911c346471187f9305cfafbf4a735a2615"
+      "source_hash": "844131e4cfa7f12ce1c09198bf9a7a58478dbf6ec5f165927a8122356af626d4",
+      "projection_hash": "2f3a5f6b23c82ed67bd097cbfc221d7d88ab5d780d10085e70453f5526f54cc3"
     },
     {
       "source": "book/latex/sources/part3/3.3-structural.tex",
@@ -947,8 +947,8 @@
     {
       "source": "book/latex/sources/part4/4.1-from-engineering-models-to-enforcement.tex",
       "projection": "book/part4/4.1-from-engineering-models-to-enforcement.md",
-      "source_hash": "2cab3d6d9ed3110b9c82c9d4a553732bef6d4f61216b35a77281f2c3fdc6df89",
-      "projection_hash": "25281aba6c7cf0f5c12a5e784baa92ae257d946d14a5d201ff85341b72c9a211"
+      "source_hash": "876a43a0cf1ae1999b12c1252b031ef7b97ae16e78ef0b1ef6cc6efe6e483f4f",
+      "projection_hash": "ebb444b3213fbf40213dd7044905c11ae0059a2917e75a8406f5a5f2bce151dc"
     },
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
@@ -965,8 +965,8 @@
     {
       "source": "book/latex/sources/part4/4.4-governance-conversion.tex",
       "projection": "book/part4/4.4-governance-conversion.md",
-      "source_hash": "6a2e2d5049d059d17b46aa4d60d4cf54d50436e8da44cbe59df9fccfc912bc10",
-      "projection_hash": "75a30fdb8e5fa0d0e5f89be337320c39ba39855696a2ca0a9d6276ca59e1fa4d"
+      "source_hash": "bb55fef30d75c909e027fc504317ca1c9ddb127a6e15500b0382bb67e15430da",
+      "projection_hash": "beccc86fe178dc497761a8253bd61207c35094be83a3c31b00407b4bfd719ce2"
     },
     {
       "source": "book/latex/sources/part4/4.5-when-guardrails-collide.tex",

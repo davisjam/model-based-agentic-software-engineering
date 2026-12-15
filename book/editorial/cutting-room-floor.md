@@ -45484,3 +45484,31 @@ Source revision: `856f79d746796643a64630a8e1914c12f01da8f8`; original passage ne
 ```latex
 \section{Models Are Not a Silver Bullet}
 ```
+
+## Review C — final approved replacements (15 December 2026)
+
+### C38
+
+Source: `book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex`, revision `ae36214de5acfd39a9f035aa7f73a4d6541329b1`, line 144. Recast with author-approved copy to preserve the teaching while improving its organization.
+
+```latex
+We obtain these capabilities without pretending that the prose in every slot is a formal specification.
+```
+
+### C39
+
+Source: `book/latex/sources/part4/4.1-from-engineering-models-to-enforcement.tex`, revision `ae36214de5acfd39a9f035aa7f73a4d6541329b1`, line 111. Recast with author-approved copy to preserve the teaching while improving its organization.
+
+```latex
+These mechanisms can detect changes that break known model--implementation relationships without requiring an engineer to rediscover those relationships manually. Their assurance remains limited by the relationships represented and the evidence obtained. Where that evidence is adequate, we can require the checks to pass before accepting a change.
+```
+
+### C41
+
+Source: `book/latex/sources/part4/4.4-governance-conversion.tex`, revision `ae36214de5acfd39a9f035aa7f73a4d6541329b1`, line 42. Recast with author-approved copy to preserve the teaching while improving its organization.
+
+```latex
+Some engineering requirements are known before implementation begins. We can represent a required output format with a schema, a forbidden dependency with an architectural model and checker, or a permitted lifecycle with a state-transition model. Permissions and narrow interfaces can restrict operations whose consequences we already understand.
+
+Establishing these mechanisms in advance can be worthwhile when a violation would be costly or when the requirement will need to be evaluated repeatedly. \magevalue{chapter:one-problem-many-models} examines how engineers choose which protections to establish before undertaking a transformation.
+```
