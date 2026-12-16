@@ -3,10 +3,10 @@
   "_counts": {
     "tracked_slugs": 31,
     "slugs_rendered": 25,
-    "total_sites": 758,
+    "total_sites": 759,
     "by_projection": {
       "book-pdf": 17,
-      "book-web": 405,
+      "book-web": 406,
       "website-catalogue": 222,
       "website-industry-cases": 51,
       "website-landing": 15,
@@ -53,7 +53,7 @@
           },
           {
             "file": "book/web/docs/3.1-context-is-the-first-modeling-problem.md",
-            "occ": 20
+            "occ": 18
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
@@ -989,7 +989,7 @@
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
-            "occ": 57
+            "occ": 59
           },
           {
             "file": "book/web/docs/3.3-structural.md",
@@ -2334,6 +2334,10 @@
             "occ": 4
           },
           {
+            "file": "book/web/docs/3.1-context-is-the-first-modeling-problem.md",
+            "occ": 1
+          },
+          {
             "file": "book/web/docs/7.2-what-the-theory-predicts.md",
             "occ": 1
           },
@@ -2349,7 +2353,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 6
+            "occ": 7
           }
         ]
       },

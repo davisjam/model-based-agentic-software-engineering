@@ -45934,3 +45934,44 @@ Source: `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex:
 ```latex
 The tolerances and degrees of freedom introduced in \magevalue{chapter:engineering} guide the choice of representation. A response-time model must preserve the workload and timing bound needed to evaluate a service, while leaving algorithmic choices open unless the question depends on them. \autoref{realization-space} showed how several requirements jointly bound the acceptable implementation space. A useful model need not select one implementation from that space.
 ```
+
+
+## 2026-12-15 — Chapter 3 reuse review: R10–R12 and semantic commitment
+
+Source revision: `dc090906529b9e249d22e3712d0f728f7c92a7cc`. User-approved callbacks replace repeated explanation. Preserve the Anthropic, Kiro, and MBSE examples; Brooks and the concrete model failure modes; modeling chronology’s opening and examples; and the opportunities for Alignment following semantic commitment.
+
+### `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex:142`
+
+```latex
+Research on context engineering and agent architectures examines how the organization of work affects what an agent can recover at each step. External memory keeps earlier decisions available; retrieval and task decomposition determine which of them reach the agent when it needs to act~\citep{mei2025contextengineering,wang2024autonomousagents}.
+```
+
+### `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex:144`
+
+```latex
+Engineering models give those steps a common account of the system.
+```
+
+### `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex:151`
+
+```latex
+As \magevalue{chapter:engineering} established, conformance to a representation does not establish fitness for use. Engineers must judge whether their models preserve the consequential distinctions and whether their assumptions remain appropriate. A model earns its place by the question it settles, not by how much of the system it represents.
+```
+
+### `book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex:19`
+
+```latex
+We can model a system before we build it, after we build it, or while we build it.
+```
+
+### `book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex:35`
+
+```latex
+ Modeling continues throughout development as new evidence changes what engineers need to understand and preserve.
+```
+
+### `book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex:146`
+
+```latex
+Increasing semantic commitment need not change when the engineering decision is made; it changes how much of that decision later reasoners and tools must reconstruct.
+```
