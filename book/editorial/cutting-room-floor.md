@@ -46028,3 +46028,12 @@ Source: `book/latex/sources/part3/3.4-behavioral.tex:256`; revision `b7e6763a8dc
 ```latex
 The overlap follows from the distinction introduced at the opening of the chapter: model classes identify engineering questions, not mutually exclusive data structures. One representation can serve several questions when it preserves the facts each requires. \magevalue{sec:scenarios-and-the-joined-model} develops this idea further by connecting models through shared identities.
 ```
+
+
+## 2026-12-15 — N14: Economic opportunity and engineering responsibility
+
+Source: `book/latex/sources/part2/2.1-the-printer.tex:21`; revision `7bc13e0da28c3135e53efe116296ba126387e1bb`. Approved replacement retains the argumentative position while explaining that engineering methods must satisfy the product requirements rather than presenting safety and economic opportunity as competing priorities.
+
+```latex
+I argue that we should. The potential economic benefits---dramatically faster product development---are too great to abandon the technology on grounds of safety alone. But this does not mean applying rapid prototyping techniques to the development of high-criticality systems. We must adapt our engineering methodology to the requirements of the product and the consequences of failure.
+```
