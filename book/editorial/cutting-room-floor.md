@@ -46001,3 +46001,12 @@ Source: `book/latex/sources/part3/3.5-decision.tex:83`; revision `ad7f822eb3d7f6
 ```latex
 Checking \textbf{conformance} asks whether a particular decision or observed action agrees with the declared policy. For the service graph, compare the observed edges with the permitted set. For the entitlement table, use the inputs to select a row and compare its verdict with the service's actual response. Neither comparison settles whether the policy expresses the right judgment. A consistent policy could permit the very call the architect meant to exclude, just as an optimizer could minimize cost while omitting a requirement users care about. Engineers must examine the choice of inputs and criteria as well as the decisions made from them.
 ```
+
+
+## 2026-12-15 — R56: Repeated modeling-class roadmap
+
+Source: `book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex:231`; revision `f08172c065070a24591f58fdf9be60d0fa1660b8`. Replaced with the approved shorter transition, preserving shared entities without repeating the three questions already introduced.
+
+```latex
+We will examine three familiar kinds of engineering question. Structural models help us ask what is connected to what; behavioral models, what may happen; and decision models, what should happen next. A single system can raise all three questions, and their answers can draw on the same entities.
+```
