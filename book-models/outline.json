@@ -27,7 +27,7 @@
           "section_id": "the-mage-method",
           "level": 2,
           "heading_text": "MAGE: Model-Based Agentic Engineering",
-          "topic_sentence": "*Agentic engineering* is the engineering of systems and environments in which autonomous agents perform consequential work.",
+          "topic_sentence": "The central idea of this book is contained in its title: Model-Based Agentic Engineering.",
           "id_source": "explicit",
           "block_index": 5,
           "points": []
@@ -38,7 +38,7 @@
           "heading_text": "Why MAGE? Why Models?",
           "topic_sentence": "One way to understand MAGE is as a classical software-engineering move: **add a level of indirection.**[^indirection] Engineering models preserve knowledge and decisions independently of their realization in a particular product.",
           "id_source": "explicit",
-          "block_index": 13,
+          "block_index": 16,
           "points": []
         },
         {
@@ -47,7 +47,7 @@
           "heading_text": "The origins of MAGE",
           "topic_sentence": "MAGE grew out of an engineering problem I encountered while building DocAble, a service for making documents accessible to people with disabilities.",
           "id_source": "explicit",
-          "block_index": 17,
+          "block_index": 20,
           "points": []
         },
         {
@@ -56,7 +56,7 @@
           "heading_text": "Who this book is for",
           "topic_sentence": "This book is for software engineers who want to understand what changes when implementation can be delegated to capable agents.",
           "id_source": "explicit",
-          "block_index": 21,
+          "block_index": 24,
           "points": []
         }
       ],
