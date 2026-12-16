@@ -614,7 +614,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-106",
+          "element": "6.2-inside-docables-software-factory::block-107",
           "role": "paragraph-point"
         }
       ]
@@ -834,7 +834,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-83",
+          "element": "6.2-inside-docables-software-factory::block-84",
           "role": "paragraph-point"
         }
       ]
@@ -2024,7 +2024,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-103",
+          "element": "6.2-inside-docables-software-factory::block-104",
           "role": "paragraph-point"
         }
       ]
@@ -2344,7 +2344,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-121",
+          "element": "6.2-inside-docables-software-factory::block-122",
           "role": "paragraph-point"
         }
       ]
@@ -2804,7 +2804,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-98",
+          "element": "6.2-inside-docables-software-factory::block-99",
           "role": "paragraph-point"
         }
       ]
@@ -3394,7 +3394,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-105",
+          "element": "6.2-inside-docables-software-factory::block-106",
           "role": "paragraph-point"
         }
       ]
@@ -3404,7 +3404,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-95",
+          "element": "6.2-inside-docables-software-factory::block-96",
           "role": "paragraph-point"
         }
       ]
@@ -3484,7 +3484,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-118",
+          "element": "6.2-inside-docables-software-factory::block-119",
           "role": "paragraph-point"
         }
       ]
@@ -3894,7 +3894,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-69",
+          "element": "6.2-inside-docables-software-factory::block-70",
           "role": "paragraph-point"
         }
       ]
@@ -3904,7 +3904,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-74",
+          "element": "6.2-inside-docables-software-factory::block-75",
           "role": "paragraph-point"
         }
       ]
@@ -4074,7 +4074,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-114",
+          "element": "6.2-inside-docables-software-factory::block-115",
           "role": "paragraph-point"
         }
       ]
@@ -4184,7 +4184,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-72",
+          "element": "6.2-inside-docables-software-factory::block-73",
           "role": "paragraph-point"
         }
       ]
@@ -4474,7 +4474,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-86",
+          "element": "6.2-inside-docables-software-factory::block-87",
           "role": "paragraph-point"
         }
       ]
@@ -4524,7 +4524,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-85",
+          "element": "6.2-inside-docables-software-factory::block-86",
           "role": "paragraph-point"
         }
       ]
@@ -4554,7 +4554,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-111",
+          "element": "6.2-inside-docables-software-factory::block-112",
           "role": "paragraph-point"
         }
       ]
@@ -4674,7 +4674,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-134",
+          "element": "6.2-inside-docables-software-factory::block-135",
           "role": "paragraph-point"
         }
       ]
@@ -4754,7 +4754,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-87",
+          "element": "6.2-inside-docables-software-factory::block-88",
           "role": "paragraph-point"
         }
       ]
@@ -4834,7 +4834,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-90",
+          "element": "6.2-inside-docables-software-factory::block-91",
           "role": "paragraph-point"
         }
       ]
@@ -7869,12 +7869,7 @@
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-83",
-          "role": "paragraph-term[tier-2]"
-        },
-        {
-          "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-85",
+          "element": "6.2-inside-docables-software-factory::block-84",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -7885,6 +7880,11 @@
         {
           "view": "outline",
           "element": "6.2-inside-docables-software-factory::block-87",
+          "role": "paragraph-term[tier-2]"
+        },
+        {
+          "view": "outline",
+          "element": "6.2-inside-docables-software-factory::block-88",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -7914,7 +7914,7 @@
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-68",
+          "element": "6.2-inside-docables-software-factory::block-69",
           "role": "section-term[tier-1]"
         }
       ]
@@ -8829,12 +8829,12 @@
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-121",
+          "element": "6.2-inside-docables-software-factory::block-122",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-134",
+          "element": "6.2-inside-docables-software-factory::block-135",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8844,7 +8844,7 @@
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-90",
+          "element": "6.2-inside-docables-software-factory::block-91",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8874,12 +8874,12 @@
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-110",
+          "element": "6.2-inside-docables-software-factory::block-111",
           "role": "section-term[tier-1]"
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-133",
+          "element": "6.2-inside-docables-software-factory::block-134",
           "role": "section-term[tier-1]"
         },
         {
@@ -9099,17 +9099,17 @@
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-110",
+          "element": "6.2-inside-docables-software-factory::block-111",
           "role": "section-term[tier-1]"
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-133",
+          "element": "6.2-inside-docables-software-factory::block-134",
           "role": "section-term[tier-1]"
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-68",
+          "element": "6.2-inside-docables-software-factory::block-69",
           "role": "section-term[tier-1]"
         }
       ]
@@ -9699,17 +9699,17 @@
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-69",
+          "element": "6.2-inside-docables-software-factory::block-70",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-72",
+          "element": "6.2-inside-docables-software-factory::block-73",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-74",
+          "element": "6.2-inside-docables-software-factory::block-75",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -9764,7 +9764,7 @@
         },
         {
           "view": "outline",
-          "element": "6.2-inside-docables-software-factory::block-68",
+          "element": "6.2-inside-docables-software-factory::block-69",
           "role": "section-term[tier-1]"
         }
       ]

@@ -75,8 +75,7 @@
     "support-ratio-curve": {
       "width_bp": 450,
       "placement": "centered",
-      "float_placement": "!htb",
-      "before_following_prose": true
+      "float_placement": "!htb"
     },
     "process-design-and-tolerance": {
       "width_bp": 405,
