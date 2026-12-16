@@ -45992,3 +45992,12 @@ Different questions require different views of the same system. Following Fairba
 ```latex
 The relationship between abstraction levels recalls the classical technique of \textbf{stepwise refinement}~\citep{wirth1971program}: progressively transforming an abstract description into a more detailed realization while preserving its required properties. In agentic engineering, an agent can perform much of this refinement, choosing algorithms, data structures, and internal organization within the freedom left by the higher-level model. The engineer remains responsible for deciding which properties must survive that translation. Explicit relationships between abstraction levels make those requirements available for analysis and checking rather than relying on the agent to infer them correctly.
 ```
+
+
+## 2026-12-15 — Decision-model verification and validation
+
+Source: `book/latex/sources/part3/3.5-decision.tex:83`; revision `ad7f822eb3d7f623125ebe399d34ddec4cfc60f2`. User-approved replacement explicitly distinguishes verification and validation while retaining the service-graph and entitlement-table comparisons and the policy/optimization examples.
+
+```latex
+Checking \textbf{conformance} asks whether a particular decision or observed action agrees with the declared policy. For the service graph, compare the observed edges with the permitted set. For the entitlement table, use the inputs to select a row and compare its verdict with the service's actual response. Neither comparison settles whether the policy expresses the right judgment. A consistent policy could permit the very call the architect meant to exclude, just as an optimizer could minimize cost while omitting a requirement users care about. Engineers must examine the choice of inputs and criteria as well as the decisions made from them.
+```
