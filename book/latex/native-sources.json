@@ -917,8 +917,8 @@
     {
       "source": "book/latex/sources/part3/3.4-behavioral.tex",
       "projection": "book/part3/3.4-behavioral.md",
-      "source_hash": "7acd8a1fadfd126815edb1ca19077e83fd06e9cd54b2cf89d2611d0912f3c559",
-      "projection_hash": "7d4934f4b2f319633cf7f1a7b2d6a91db777ccde0db7203a043f73170518eed4"
+      "source_hash": "c2ccbc4529986de67c785457f633d0ec3a2273a32feffe498e92fe31573e82a5",
+      "projection_hash": "432f52f545fbfc445c40ae9fd180e619e4dfcedfcc98eea48ebd70c8cd62e0ea"
     },
     {
       "source": "book/latex/sources/part3/3.5-decision.tex",
@@ -935,8 +935,8 @@
     {
       "source": "book/latex/sources/part3/3.7-modeling-summary.tex",
       "projection": "book/part3/3.7-modeling-summary.md",
-      "source_hash": "5875f7b92be2e3113122948fff87e68a026e457533afef7d023efa164c8ca3bc",
-      "projection_hash": "57cf71be34df5686dc7f8384ecba4fdc795e1ca807fc98f0237ff496b16a963b"
+      "source_hash": "7e1f3be05124232b156539544dfb1d9feafc1aa3bee236059e04565741ea08da",
+      "projection_hash": "d9624bcd465bfc40fa7608a791633c37921c5f2bbea6315c551edd1eb005a73e"
     },
     {
       "source": "book/latex/sources/part4/00-part-intro.tex",

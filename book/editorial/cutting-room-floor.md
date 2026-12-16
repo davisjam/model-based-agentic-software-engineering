@@ -46010,3 +46010,21 @@ Source: `book/latex/sources/part3/3.2-constructing-and-using-engineering-models.
 ```latex
 We will examine three familiar kinds of engineering question. Structural models help us ask what is connected to what; behavioral models, what may happen; and decision models, what should happen next. A single system can raise all three questions, and their answers can draw on the same entities.
 ```
+
+
+## 2026-12-15 — R20: Chapter 3 summary and implementer scaffolding
+
+Source: `book/latex/sources/part3/3.7-modeling-summary.tex:20`; revision `b7e6763a8dcf739a7811e9780577acf32a31b25e`. Approved summary revision distinguishes underlying requirements from implementer-dependent scaffolding and retains purposeful reduction.
+
+```latex
+\textbf{Preserve degrees of freedom deliberately.} State the requirements every acceptable implementation must satisfy. Where several choices satisfy those requirements, leave the choice to the implementer.
+```
+
+
+## 2026-12-15 — One representation, several questions; one question, several representations
+
+Source: `book/latex/sources/part3/3.4-behavioral.tex:256`; revision `b7e6763a8dcf739a7811e9780577acf32a31b25e`. Approved revision clarifies the complementary relationship developed in Section 3.6 without prematurely introducing shared identities. The subsequent transition to decision models remains unchanged.
+
+```latex
+The overlap follows from the distinction introduced at the opening of the chapter: model classes identify engineering questions, not mutually exclusive data structures. One representation can serve several questions when it preserves the facts each requires. \magevalue{sec:scenarios-and-the-joined-model} develops this idea further by connecting models through shared identities.
+```
