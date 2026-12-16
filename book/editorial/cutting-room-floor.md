@@ -45975,3 +45975,20 @@ We can model a system before we build it, after we build it, or while we build i
 ```latex
 Increasing semantic commitment need not change when the engineering decision is made; it changes how much of that decision later reasoners and tools must reconstruct.
 ```
+
+
+## 2026-12-15 — R17–R18: Connecting models and stepwise refinement
+
+Source revision: `09edd650fafd3052791d93df898542b2f1f6fbd9`. Approved callbacks to Chapter 1 replace repeated definitions while preserving the host-memory example, the application to agents, and the Fairbanks and Wirth citations. The following shared-identity and MBSE paragraph remains unchanged.
+
+### `book/latex/sources/part3/3.6-system-knowledge.tex:11`
+
+```latex
+Different questions require different views of the same system. Following Fairbanks, we understand software architecture as the structures needed to reason about a system, including the software elements, the relations among them, and properties of both~\citep{fairbanks2010}. A component view exposes decomposition, a behavioral view shows legal transitions, a deployment view records allocation, and a quantitative view can supply a resource bound. An architectural decision can draw on several of these views. To decide whether two workers can share a host within its memory budget, for example, an engineer needs to know which workers may run together, how much memory each needs, and how much the host provides.
+```
+
+### `book/latex/sources/part3/3.6-system-knowledge.tex:72`
+
+```latex
+The relationship between abstraction levels recalls the classical technique of \textbf{stepwise refinement}~\citep{wirth1971program}: progressively transforming an abstract description into a more detailed realization while preserving its required properties. In agentic engineering, an agent can perform much of this refinement, choosing algorithms, data structures, and internal organization within the freedom left by the higher-level model. The engineer remains responsible for deciding which properties must survive that translation. Explicit relationships between abstraction levels make those requirements available for analysis and checking rather than relying on the agent to infer them correctly.
+```
