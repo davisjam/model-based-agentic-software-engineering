@@ -97,7 +97,7 @@ A model can retain too much or omit too much. Suppose we add reporting to our pa
 
 % <!-- point: reduction-preserves-degrees-of-freedom | Requirements rarely fix one implementation; a tolerance bounds permitted variation, a degree of freedom is a choice left open. | terms: model-as-map, scope-of-modeling, degrees-of-freedom, tolerance -->
 
-The tolerances and degrees of freedom introduced in \magevalue{chapter:engineering} guide the choice of representation. A response-time model must preserve the workload and timing bound needed to evaluate a service, while leaving algorithmic choices open unless the question depends on them. \autoref{realization-space} showed how several requirements jointly bound the acceptable implementation space. A useful model need not select one implementation from that space.
+\autoref{realization-space} showed how requirements jointly bound the acceptable implementation space. The tolerances and degrees of freedom introduced there guide our choice of representation. A response-time model must preserve the workload and timing bound needed to evaluate a service, while leaving algorithmic choices open unless the question depends on them. We can thus represent what an acceptable implementation must satisfy without selecting one particular implementation.
 
 % <!-- point: freedom-defers-commitment | Preserving a degree of freedom defers a decision to a reasoner better positioned to make it: information may arrive later, and the implementing agent can acquire evidence before deciding. | terms: degrees-of-freedom, scope-of-modeling -->
 

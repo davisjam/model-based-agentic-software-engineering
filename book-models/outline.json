@@ -524,7 +524,7 @@
           "section_id": "obligations-and-degrees-of-freedom",
           "level": 3,
           "heading_text": "Requirements and Degrees of Freedom",
-          "topic_sentence": "The tolerances and degrees of freedom introduced in Chapter 1 guide the choice of representation.",
+          "topic_sentence": "[ref:realization-space] showed how requirements jointly bound the acceptable implementation space.",
           "id_source": "explicit",
           "block_index": 37,
           "points": [

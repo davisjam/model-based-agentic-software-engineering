@@ -45925,3 +45925,12 @@ Engineers have long relied on models, even when those models were only partly ex
 ```latex
 Traceability records that relationship so a later engineer can reconsider the model when the requirement changes.
 ```
+
+
+## 2026-12-15 — R08: Requirements and degrees of freedom
+
+Source: `book/latex/sources/part3/3.1-context-is-the-first-modeling-problem.tex:100`; revision `c156345607c9d0b310c8069b50f4733ef98a1501`. Reorganized with the foundational figure reference first, preserving the response-time example and the following paragraph.
+
+```latex
+The tolerances and degrees of freedom introduced in \magevalue{chapter:engineering} guide the choice of representation. A response-time model must preserve the workload and timing bound needed to evaluate a service, while leaving algorithmic choices open unless the question depends on them. \autoref{realization-space} showed how several requirements jointly bound the acceptable implementation space. A useful model need not select one implementation from that space.
+```
