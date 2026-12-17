@@ -239,52 +239,8 @@ Coverage does not mean mechanizing every requirement. Some properties admit dete
 
 These properties help us find out what is slowing the work down or allowing failures to escape. They identify different possible weaknesses, not stages of a maturity model~\citep{bollinger1991critical}. Repeated reconstruction suggests a representation problem; escaped failures call for examining coverage and enforcement; and excessive control friction may justify reconciliation or retirement rather than additional machinery.
 
-% <!-- point: definitions-of-the-three-outcomes | Durable throughput, defect escape and human-attention burden are outcomes; their candidate observables require explicit measurement choices. -->
+% <!-- point: outcomes-orient-the-propositions | Durable throughput, defect escape, and human attention distinguish engineering outcomes from implementation activity; the research agenda develops their measurement. -->
 
-\paragraph{How Do We Measure Progress?}
+To assess progress, we need to distinguish the engineering environment from the results it produces. \textbf{Durable throughput} concerns engineering requests completed per unit time that satisfy independent acceptance criteria and remain acceptable over a declared observation period. \textbf{Defect escape} concerns consequential failures that reach later lifecycle stages or production. \textbf{Human-attention burden} concerns the human effort required to achieve those results. We must consider these outcomes together with cost: faster delivery may require more review or admit more defects. \autoref{7.4-research-agenda:heading:research-measuring-engineering-progress} develops their measurement.
 
-% <!-- point: activity-counts-are-not-outcome | Easy-to-count quantities (commits, lines, control files, support ratio) measure activity or investment, not outcome. -->
-
-The dynamic model distinguishes the engineering environment from the results it produces. That distinction matters when evaluating MAGE. Adding models, validators, or controls changes the environment, but their existence does not establish that engineering has improved. Likewise, additional agent invocations, commits, or lines of code show that work occurred, not that the resulting software is more useful or dependable.\magefootnote{activity-data}{The activity-versus-outcome gap also appears in industry data. LinearB\textquotesingle s 2026 benchmark covers 83,000 developers across 253 organizations and compares merge rates from June 2025 to May 2026~\citep{linearb2026}. Among the heaviest AI users, merge rates roughly doubled while pull-request yield---the share of opened requests merged within 30 days---fell. The association does not establish that AI caused either change, and neither measure establishes durable progress. An industry analyst reads the same period as rising AI spend without proportionate shipping velocity, the difficulty having moved from comprehension to confidence~\citep{riggins2026}.}
-
-We therefore need measures of what the engineering process accomplishes. \textbf{Durable throughput} measures engineering requests completed per unit time that satisfy independent acceptance criteria and remain acceptable over a declared observation period. Churn and rework help explain that outcome; they may represent productive learning and should not automatically be subtracted from progress. \textbf{Defect escape} records consequential failures that reach later lifecycle stages or production. \textbf{Human-attention burden} captures the engineering judgment required to achieve those results. \autoref{mage-outcomes} identifies candidate observations for each.
-
-These outcomes should be examined together. A factory may increase throughput by accepting more defects, or reduce defect escape by requiring extensive human inspection. It may also invest heavily in controls that produce little benefit for the work being performed. Comparing the outcomes against changes in the GEE helps distinguish increased implementation activity, stronger assurance, and genuine improvements in engineering productivity. The cost model tells us what acceptable delivery costs; these additional measures help establish whether the delivered work remains useful, what failures escape, and how much human judgment the process consumes.
-
-{\footnotesize
-\begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
-\caption[The three MAGE outcomes and their observables]{\emph{Outcomes of the theory.} Raw implementation activity is an input. The theory is interested in how much survives as durable progress, what failures escape, and how much scarce human judgment that progress consumes.}\label{mage-outcomes}\tabularnewline
-\toprule\noalign{}
-\begin{minipage}[b]{\linewidth}\raggedright
-Outcome
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-What it measures
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Candidate observables
-\end{minipage} \\
-\midrule\noalign{}
-\endfirsthead
-\toprule\noalign{}
-\begin{minipage}[b]{\linewidth}\raggedright
-Outcome
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-What it measures
-\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Candidate observables
-\end{minipage} \\
-\midrule\noalign{}
-\endhead
-\bottomrule\noalign{}
-\endlastfoot
-Durable throughput & Useful delivery that remains acceptable & Requests completed per unit time, independently accepted and remaining acceptable over a declared observation period \\
-Defect escape & Relevant failures reaching later lifecycle stages or production & escaped-defect rate; reopen rate; silent-corruption escape \\
-Human-attention burden & Human judgment required per unit of durable output & interventions per landed change; review time; conversion effort \\
-\end{longtable}
-}
-
-% <!-- point: three-anchors-open-four-propositions | The schematic descriptions motivate four conditional propositions about useful progress, but supply no measured effect sizes. -->
-
-None of these descriptions supplies a measured effect size. Together they support a more focused question: under what conditions do representations, independent enforcement, and accumulated engineering knowledge turn additional agentic capacity into useful progress? The next section develops four propositions that evidence could challenge.
+These distinctions let us ask how representations, independent enforcement, and accumulated engineering knowledge turn additional agentic capacity into useful progress. The next section develops six propositions about these relationships.

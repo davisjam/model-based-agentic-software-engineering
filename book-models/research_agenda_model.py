@@ -1,6 +1,6 @@
-"""The four Chapter 6 proposition-testing directions as a typed, drift-checked index.
+"""The six Chapter 7 proposition-testing directions as a typed, drift-checked index.
 
-Active joins resolve only against the four theoretical propositions. RA1–RA4
+Active joins resolve only against the six theoretical propositions. RA1–RA4
 check schema, proposition and source joins, and the authored count. RA5 checks
 each direction's heading exactly once in its actual source page. The optional
 index-table and node-manifest renderers remain available to tooling; neither is
@@ -24,7 +24,7 @@ _THEORY_DECLARED = os.path.join(_HERE, "theory_of_mage_declared.json")
 
 #: The ratified count — encode the author's set so a silent add/drop reddens (the theory model's
 #: EXPECT_PROPOSITIONS analogue: the count guard is the backstop against silent agenda drift).
-EXPECT_AGENDA_ITEMS = 4
+EXPECT_AGENDA_ITEMS = 6
 
 #: The coda index columns (the header the projection emits and the page carries; parity is exact).
 _COLUMNS = ("Kind", "Open direction", "Home")
@@ -124,7 +124,7 @@ def derive_model(raw: "dict | None" = None) -> AgendaModel:
 
 def _proposition_ids() -> "set[str]":
     """Every active proposition id declared in the theory model — the RA2 join universe (IC4's
-    analogue: the agenda references P1–P4, single-sourced in the theory model)."""
+    analogue: the agenda references P1–P6, single-sourced in the theory model)."""
     if not os.path.exists(_THEORY_DECLARED):
         return set()
     with open(_THEORY_DECLARED, encoding="utf-8") as fh:
@@ -249,7 +249,7 @@ def parity_findings(model: "AgendaModel | None" = None) -> "list[str]":
     """Each active research direction must occur exactly once as a heading in its actual home.
 
     The retired coda table and unused seven-topic SVG are no longer projection targets.
-    The active four-direction index follows the native-source Markdown projection.
+    The active six-direction index follows the native-source Markdown projection.
     """
     import re
     if model is None:

@@ -3,10 +3,10 @@
   "_counts": {
     "tracked_slugs": 31,
     "slugs_rendered": 25,
-    "total_sites": 761,
+    "total_sites": 758,
     "by_projection": {
       "book-pdf": 17,
-      "book-web": 408,
+      "book-web": 405,
       "website-catalogue": 222,
       "website-industry-cases": 51,
       "website-landing": 15,
@@ -133,11 +133,11 @@
           },
           {
             "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
-            "occ": 25
+            "occ": 24
           },
           {
             "file": "book/web/docs/7.2-what-the-theory-predicts.md",
-            "occ": 14
+            "occ": 15
           },
           {
             "file": "book/web/docs/7.3-scope-conditions.md",
@@ -145,11 +145,7 @@
           },
           {
             "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 6
-          },
-          {
-            "file": "book/web/docs/7.5-what-the-theory-claims.md",
-            "occ": 1
+            "occ": 4
           },
           {
             "file": "book/web/docs/8.1-reorganization-of-se.md",
@@ -255,7 +251,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 58
+            "occ": 57
           }
         ]
       },
@@ -649,7 +645,7 @@
           },
           {
             "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
-            "occ": 2
+            "occ": 1
           },
           {
             "file": "book/web/docs/7.2-what-the-theory-predicts.md",
@@ -657,7 +653,7 @@
           },
           {
             "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 1
+            "occ": 2
           },
           {
             "file": "book/web/docs/book-index.md",
@@ -846,10 +842,6 @@
             "occ": 2
           },
           {
-            "file": "book/web/docs/7.5-what-the-theory-claims.md",
-            "occ": 1
-          },
-          {
             "file": "book/web/docs/book-index.md",
             "occ": 2
           },
@@ -861,7 +853,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 8
+            "occ": 7
           }
         ]
       },
@@ -1077,23 +1069,23 @@
           },
           {
             "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
-            "occ": 50
+            "occ": 42
           },
           {
             "file": "book/web/docs/7.2-what-the-theory-predicts.md",
-            "occ": 53
+            "occ": 74
           },
           {
             "file": "book/web/docs/7.3-scope-conditions.md",
-            "occ": 17
+            "occ": 18
           },
           {
             "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 61
+            "occ": 56
           },
           {
             "file": "book/web/docs/7.5-what-the-theory-claims.md",
-            "occ": 7
+            "occ": 8
           },
           {
             "file": "book/web/docs/8.1-reorganization-of-se.md",
@@ -1217,7 +1209,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 184
+            "occ": 186
           },
           {
             "file": "book/web/docs/book-index.md",
@@ -1241,7 +1233,7 @@
           },
           {
             "file": "book/web/docs/list-of-figures.md",
-            "occ": 37
+            "occ": 38
           },
           {
             "file": "book/web/docs/part-1-intro.md",
@@ -1269,7 +1261,7 @@
           },
           {
             "file": "book/web/docs/part-7-intro.md",
-            "occ": 17
+            "occ": 16
           },
           {
             "file": "book/web/docs/part-8-intro.md",
@@ -1452,16 +1444,12 @@
           {
             "file": "book/web/docs/figures.md",
             "occ": 8
-          },
-          {
-            "file": "book/web/docs/part-7-intro.md",
-            "occ": 1
           }
         ],
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 17
+            "occ": 16
           }
         ]
       },
@@ -1673,19 +1661,19 @@
           },
           {
             "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
-            "occ": 27
+            "occ": 25
           },
           {
             "file": "book/web/docs/7.2-what-the-theory-predicts.md",
-            "occ": 20
+            "occ": 21
           },
           {
             "file": "book/web/docs/7.3-scope-conditions.md",
-            "occ": 2
+            "occ": 4
           },
           {
             "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 20
+            "occ": 10
           },
           {
             "file": "book/web/docs/8.1-reorganization-of-se.md",
@@ -2555,11 +2543,11 @@
           },
           {
             "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
-            "occ": 26
+            "occ": 25
           },
           {
             "file": "book/web/docs/7.2-what-the-theory-predicts.md",
-            "occ": 4
+            "occ": 7
           },
           {
             "file": "book/web/docs/7.3-scope-conditions.md",
@@ -2567,7 +2555,7 @@
           },
           {
             "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 5
+            "occ": 6
           },
           {
             "file": "book/web/docs/8.1-reorganization-of-se.md",
@@ -2631,7 +2619,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 158
+            "occ": 160
           },
           {
             "file": "book/web/docs/book-index.md",
@@ -2889,7 +2877,7 @@
           },
           {
             "file": "book/web/docs/7.2-what-the-theory-predicts.md",
-            "occ": 1
+            "occ": 3
           },
           {
             "file": "book/web/docs/7.3-scope-conditions.md",
@@ -2949,7 +2937,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 62
+            "occ": 64
           },
           {
             "file": "book/web/docs/figures.md",
@@ -3051,7 +3039,7 @@
           },
           {
             "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 4
+            "occ": 1
           },
           {
             "file": "book/web/docs/8.1-reorganization-of-se.md",

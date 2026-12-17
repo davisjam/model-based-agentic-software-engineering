@@ -6,34 +6,35 @@
 
 \chapter{What the Theory Predicts}
 
-% <!-- point: predictions-fall-into-three-families | Four theoretical propositions connect representation leverage, representation-enabled enforcement, accumulated engineering capital and governable acceleration. -->
+% <!-- point: predictions-fall-into-three-families | Six propositions connect representation and enforcement, investment and reuse, and acceleration and shifting constraints. -->
 
-The preceding section modeled faithful production, its cost, and the evolution of the engineering environment. We now develop four propositions about the relationships among these quantities (\autoref{mage-propositions}). The propositions draw on the engineering experience examined in Chapters \magevalue{chapter:one-problem-many-models|num} and \magevalue{chapter:software-factories|num}. \magevalue{sec:scope-conditions} examines their conditions of applicability, and \magevalue{sec:research-agenda} proposes experiments to test them.
+The preceding section modeled faithful production, its cost, and the evolution of the engineering environment. We now develop six propositions about the relationships among these quantities (\autoref{mage-propositions}). The propositions draw on established engineering principles and the engineering experience examined in Chapters \magevalue{chapter:one-problem-many-models|num} and \magevalue{chapter:software-factories|num}. \magevalue{sec:scope-conditions} examines their conditions of applicability, and \magevalue{sec:research-agenda} considers how to investigate their effects and develop the machinery they describe.
 
 {\footnotesize
 \begin{longtable}[]{@{}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.28}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.34}}
-  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.38}}@{}}
-\caption[Four propositions of MAGE theory]{\emph{Four propositions of MAGE theory.} Each identifies a predicted relationship and the evidence needed to evaluate it.}\label{mage-propositions}\tabularnewline
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.36}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.64}}@{}}
+\caption[Six propositions of MAGE theory]{\emph{Six propositions of MAGE theory.}}\label{mage-propositions}\tabularnewline
 \toprule\noalign{}
-Proposition & Predicted relationship & What a comparison must establish \\
+Proposition & Predicted relationship \\
 \midrule\noalign{}
 \endfirsthead
 \toprule\noalign{}
-Proposition & Predicted relationship & What a comparison must establish \\
+Proposition & Predicted relationship \\
 \midrule\noalign{}
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-P1. Representation leverage & Useful representations reduce reconstruction and extend reasoning capacity & Correct delivery and reasoning cost at matched quality, including representation upkeep \\
-P2. Representation-enabled enforcement & Explicit models enable independent evaluation and enforcement & Evaluation reliability, coverage and cost; defect escape, false rejection and correct delivery \\
-P3. Governance conversion and engineering capital & Preserving judgments reduces reconstruction and improves subsequent work relative to resolving them anew & Later capability and cost relative to local repair or on-demand reconstruction \\
-P4. Governable acceleration & Increased implementation rate or concurrency yields greater durable throughput gains under adequate governance & Capacity-by-environment effects on durable throughput, defect escape, and human attention \\
+P1. Representation leverage & Useful representations reduce reconstruction and extend reasoning capacity. \\
+P2. Representation-enabled enforcement & Explicit models enable independent evaluation and enforcement. \\
+P3. Economics of explicit engineering & Commodity intelligence makes more investments in explicit representations and controls economically justified. \\
+P4. Governance conversion and engineering capital & Preserved judgments improve subsequent work relative to resolving them anew. \\
+P5. Governable acceleration & Adequate governance increases the durable throughput gained from additional implementation capacity. \\
+P6. Migration of engineering bottlenecks & Relieving one constraint exposes others; sustained acceleration requires addressing successive constraints. \\
 \end{longtable}
 }
 
-\section{Proposition 1: Representation Leverage (P1)}\label{heading:p1-representation-leverage}
+\section{Representation Leverage (P1)}\label{heading:p1-representation-leverage}
 
 % <!-- point: p1-representation-leverage | Trustworthy task-relevant representations can reduce reconstruction and extend reasoning reach at matched quality and resources, when their value justifies construction and upkeep. -->
 
@@ -71,7 +72,7 @@ Representation innovation goes beyond recovering latent structure. A reasoner ma
 
 A machine-proposed representation, like any model in \magevalue{chapter:modeling}, claims a relationship to the system. A recovered model can be checked against the implementation it purports to summarize; a genuinely novel abstraction poses the harder question of what evidence establishes that it preserves the distinctions required by its intended engineering use. Correspondence alone is insufficient: a synchronized model may omit the requirements that matter, while a model of intended architecture may correctly disagree with the current implementation.\magefootnote{oracle-overfit}{Automation that optimizes against a visible oracle can satisfy that oracle while violating properties it does not check~\citep{smith2015overfitting}. A recent audit of a coding benchmark likewise identified flawed tests alongside contamination~\citep{openai2026swebench}. Neither fidelity to an artifact nor success against a visible test establishes that the intended requirement was adequately represented.} The stronger the reasoning, assurance, or enforcement built on the representation, the stronger the evidence for its intended use must be.
 
-\section{Proposition 2: Representation-Enabled Enforcement (P2)}\label{heading:p2-representation-enabled-enforcement}
+\section{Representation-Enabled Enforcement (P2)}\label{heading:p2-representation-enabled-enforcement}
 
 % <!-- point: p2-representation-enabled-enforcement | Representations can make selected requirements independently evaluable, while Alignment binds those evaluations to admission. -->
 
@@ -153,13 +154,25 @@ The frontier does not imply that every judgment can become mechanical. Better re
 
 Traceability models (\autoref{chapter:1.6-traceability}) can also make engineering-process requirements mechanically evaluable. For example, a gate can reject a change that introduces a requirement without a corresponding verification artifact, or a control without a recorded justification. Such checks establish structural coverage rather than semantic adequacy.
 
-\section{Proposition 3: Governance Conversion and Engineering Capital (P3)}\label{heading:p3-governance-conversion-and-engineering-capital}
+\section{Economics of Explicit Engineering (P3)}\label{heading:p3-economics-of-explicit-engineering}
 
-% <!-- point: p3-governance-conversion-and-engineering-capital | Useful engineering judgment can become inherited productive capacity, whose return depends on reuse or consequence, propagation, maintenance and continuing fit. -->
+% <!-- point: p3-economics-of-explicit-engineering | Commodity intelligence can lower the cost and increase the return of explicit representations and controls, expanding the range of justified engineering investments. -->
 
-\emph{Proposition 3. Preserving engineering judgments in reusable representations and controls reduces repeated reconstruction and improves subsequent engineering capability relative to resolving those judgments anew during comparable work.}
+\emph{Proposition 3. Commodity intelligence expands the range of engineering knowledge and requirements for which explicit representation and independent enforcement are economically justified.}
 
-The dynamic model in \autoref{7.1-toward-a-theory-of-mage:heading:the-dynamic-model} represents the environment available for task \(T_i\) as \(\mathcal{G}_i\). Work during one episode can change the representations, procedures, and controls available for the next. P3 predicts that some of those changes create productive capacity beyond the immediate implementation. Their return depends on what subsequent work can accomplish and on the construction and carrying costs in \autoref{7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately}.
+Commodity intelligence changes both sides of the investment decision. Delegating more work increases the potential value of representations that preserve knowledge across tasks and mechanisms that enforce requirements across realizations. The same intelligence can help construct and maintain those representations and mechanisms, reducing the cost of obtaining their benefits. An investment that previously required too much engineering effort may therefore become worthwhile. The principles of model-based engineering and formal verification remain applicable; the economic conditions under which we apply them have changed.
+
+Recall the distinction between requirements and scaffolding in \autoref{3.1-context-is-the-first-modeling-problem:heading:scaffolding-the-implementer}. A more capable agent may need less guidance to satisfy the same requirement. At the same time, it may make a richer architectural model or more extensive verification machinery economical to construct. These changes are compatible: engineers can leave more implementation choices to agents while investing more in the knowledge and evidence through which they exercise informed control. P3 concerns which investments become worthwhile; P4 concerns how the resulting machinery improves subsequent work.
+
+A corollary concerns experimentation. As \magevalue{chapter:engineering} explained, inexpensive realization makes experimentation attractive for more engineering questions. Inexpensive modeling can help preserve what those experiments teach, while enforcement can protect established requirements during subsequent experiments. Engineering can become more experimental while its accumulated knowledge becomes more explicit. \magevalue{chapter:profession} develops the implications for engineering processes.
+
+\section{Governance Conversion and Engineering Capital (P4)}\label{heading:p4-governance-conversion-and-engineering-capital}
+
+% <!-- point: p4-governance-conversion-and-engineering-capital | Useful engineering judgment can become inherited productive capacity, whose return depends on reuse or consequence, propagation, maintenance and continuing fit. -->
+
+\emph{Proposition 4. Preserving engineering judgments in reusable representations and controls reduces repeated reconstruction and improves subsequent engineering capability relative to resolving those judgments anew during comparable work.}
+
+The dynamic model in \autoref{7.1-toward-a-theory-of-mage:heading:the-dynamic-model} represents the environment available for task \(T_i\) as \(\mathcal{G}_i\). Work during one episode can change the representations, procedures, and controls available for the next. P4 predicts that some of those changes create productive capacity beyond the immediate implementation. Their return depends on what subsequent work can accomplish and on the construction and carrying costs in \autoref{7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately}.
 
 \subsection{How Engineering Capital Accumulates}\label{heading:how-engineering-capital-accumulates}
 
@@ -173,7 +186,7 @@ Recall DocAble's completed-phase gate (\autoref{7.1-toward-a-theory-of-mage:head
 The return is broader than defect reduction. An architectural model may let an engineer assess a change that would otherwise be too expensive to understand. A typed operation can make a previously risky mutation routine. A validator can provide evidence earlier, and a recovery procedure can make a failed experiment cheap enough to attempt. In each case, earlier work has changed what later engineers and agents can accomplish, what they must reconstruct, or what risk they must bear.
 
 % Evidence: E32 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E32.md | kind: incident-and-illustrative-alternatives
-Recall the cherry-pick recovery incident in \cref{5.4-engineering-the-environment:heading:lifecycle-models-and-recovery}. I learned that abandoning a failed cherry-pick sequence need not undo the commits already applied. I could have recorded that lesson in my engineering notes, incorporated it into an agent's instructions, or built it into the recovery machinery. These arrangements would differ in how reliably subsequent work benefited from the lesson and how much they cost to establish and maintain. A note that nobody consults provides no such benefit. A procedure that agents can use without my involvement may spare me from making the same judgment again. Governance conversion produces reusable engineering structure; whether that structure becomes productive engineering capital depends on its subsequent use. P3 predicts such a return, rather than assuming it.
+Recall the cherry-pick recovery incident in \cref{5.4-engineering-the-environment:heading:lifecycle-models-and-recovery}. I learned that abandoning a failed cherry-pick sequence need not undo the commits already applied. I could have recorded that lesson in my engineering notes, incorporated it into an agent's instructions, or built it into the recovery machinery. These arrangements would differ in how reliably subsequent work benefited from the lesson and how much they cost to establish and maintain. A note that nobody consults provides no such benefit. A procedure that agents can use without my involvement may spare me from making the same judgment again. Governance conversion produces reusable engineering structure; whether that structure becomes productive engineering capital depends on its subsequent use. P4 predicts such a return, rather than assuming it.
 
 % <!-- point: capital-transfer-is-partial-judgment-needed-again-on-change | The transfer is partial: capital carries only what it represents, so change requires expert judgment again. -->
 
@@ -207,17 +220,17 @@ The analogy to technical debt is intentional.\magefootnote{capital-and-debt}{Sto
 
 Estimating the return on engineering capital requires comparing subsequent work with what the same work would have cost without the asset, under comparable conditions. The comparison must account for construction, maintenance, useful life, depreciation, and human attention. Changes in the price and capability of agents affect both the cost of acquiring engineering capital and the cost of doing without it. An investment pays when the value of the work it enables or saves exceeds its costs over its useful life.
 
-\section{Proposition 4: Governable Acceleration (P4)}\label{heading:p4-governable-acceleration}
+\section{Governable Acceleration (P5)}\label{heading:p5-governable-acceleration}
 
-% <!-- point: p4-governable-acceleration | Additional agentic capacity can amplify the fit or inadequacy of the inherited GEE; durable gains depend on representation, assurance and adaptation. -->
+% <!-- point: p5-governable-acceleration | Additional agentic capacity can amplify the fit or inadequacy of the inherited GEE; durable gains depend on representation, assurance and adaptation. -->
 
-\emph{Proposition 4. Increasing the rate or concurrency of agentic implementation yields greater gains in durable engineering throughput when the engineering environment adequately represents and governs the requirements relevant to that work.}
+\emph{Proposition 5. Increasing the rate or concurrency of agentic implementation yields greater gains in durable engineering throughput when the engineering environment adequately represents and governs the requirements relevant to that work.}
 
-In \autoref{7.1-toward-a-theory-of-mage:heading:the-dynamic-model}, the likelihood of faithful production depends on the task, foundation model, and GEE. \autoref{mage-dynamic-model} relates agentic capacity and that environment to attempted work, realized performance, and subsequent adaptation. P4 predicts the direction of an interaction between these inputs: increasing implementation rate or concurrency should yield greater durable throughput gains when relevant requirements are adequately represented and governed. Faster implementation increases the arrival rate of candidate changes; more concurrent agents also increase the demand for evaluation, integration, and supervision.
+In \autoref{7.1-toward-a-theory-of-mage:heading:the-dynamic-model}, the likelihood of faithful production depends on the task, foundation model, and GEE. \autoref{mage-dynamic-model} relates agentic capacity and that environment to attempted work, realized performance, and subsequent adaptation. P5 predicts the direction of an interaction between these inputs: increasing implementation rate or concurrency should yield greater durable throughput gains when relevant requirements are adequately represented and governed. Faster implementation increases the arrival rate of candidate changes; more concurrent agents also increase the demand for evaluation, integration, and supervision.
 
 \subsection{Capacity and Environment}\label{heading:capacity-and-environment}
 
-The capacity being balanced includes requirements discovery, design, and assurance. An integration gate can keep up with incoming changes while the organization falls behind in deciding what should change or obtaining evidence of fitness for use. P4 therefore concerns the engineering environment that supports the work as a whole; faster implementation and merge checks alone do not establish governable acceleration.
+The capacity being balanced includes requirements discovery, design, and assurance. An integration gate can keep up with incoming changes while the organization falls behind in deciding what should change or obtaining evidence of fitness for use. P5 therefore concerns the engineering environment that supports the work as a whole; faster implementation and merge checks alone do not establish governable acceleration.
 
 We can reach a point where agents build more than we can judge. Where representations and assurance adequately support the work, added capacity can produce more durable progress without proportionate growth in human inspection. Where the GEE fits poorly, the same capacity can instead produce more churn, intervention, or escaped failure. Raw implementation activity may rise in either case.
 
@@ -238,6 +251,8 @@ Reasoning capability and engineering structure can substitute for or complement 
 
 These substitutions concern both production and evaluation, but their economics can differ. An agent that readily reconstructs an architectural requirement may need little assistance in satisfying it, while an explicit architectural model remains valuable for independently evaluating its work. The appropriate investment therefore depends on what the representation contributes to production, assurance, and subsequent engineering.
 
+Where should we spend the next increment of effort or money? I expect improving the engineering environment eventually to offer a greater marginal return than upgrading the reasoner. Indeed, I suspect we have already reached that point for some classes of software-engineering work. We can compare the marginal returns of these investments as foundation models, tasks, and engineering environments evolve.
+
 \subsection{When the Work Becomes More Demanding}\label{heading:when-the-work-becomes-more-demanding}
 
 % <!-- point: pressure-does-not-automatically-create-adaptation | Faster failure can reveal structural pressure, but adaptation requires diagnosis and authority; it may also involve retiring machinery. -->
@@ -252,3 +267,17 @@ Faster implementation can also produce \emph{compressed experience}: findings fr
 An improved engineering environment may also change which tasks are practical to undertake. A team that can reliably govern ordinary changes may eventually attempt cross-service migrations, larger architectural revisions, or greater concurrency. These changes were previously possible in principle, but their supervision and integration costs may have made them uneconomical. The relevant question is how much work the team can undertake with adequate assurance and acceptable cost.
 
 More ambitious work exposes new demands on the environment. Larger tasks may introduce dependencies, failure modes, and assurance requirements that were absent from smaller work. Improving the GEE can therefore make more ambitious work possible while also creating new reasons to revise it.
+
+\section{Migration of Engineering Bottlenecks (P6)}\label{heading:p6-migration-of-engineering-bottlenecks}
+
+% <!-- point: p6-migration-of-engineering-bottlenecks | Relieving a constraint on engineering progress exposes other limiting activities; sustained acceleration requires successive changes to capacity and process. -->
+
+\emph{Proposition 6. As commodity intelligence relieves constraints in particular engineering activities, progress becomes limited by activities whose capacity has not increased commensurately. Sustained acceleration requires addressing these successive constraints.}
+
+Accelerating one activity need not accelerate the whole undertaking proportionately. Amdahl's analysis of computation shows how work that has not been accelerated limits the overall gain~\citep{amdahl1967}. Goldratt's theory of constraints directs attention to the activity limiting a production system's throughput: improving other activities may accomplish little, while relieving the limiting constraint can expose another~\citep{goldratt1984}. Applied to engineering, this reasoning suggests that faster implementation may increase pressure on requirements discovery, evaluation, integration, or deployment. Which activity becomes limiting depends on the work and the available engineering machinery.
+
+Recent studies illustrate this imbalance. Demirer and colleagues found that gains in coding activity across successive generations of AI tools attenuated substantially before reaching software releases~\citep{demirer2026shipping}. In an enterprise study by He and colleagues, merged pull requests per engineer roughly doubled, but so did reviewer load; automated review overtook human review while merge and revert rates remained steady~\citep{he2027mandate}. These observations connect increased implementation activity to changes elsewhere in the production process. They do not establish a permanent bottleneck in human review, nor do stable merge and revert rates establish unchanged product quality.
+
+The engineering process can also change. The activities described in \magevalue{chapter:engineering} are interdependent, and their organization is an engineering decision. Cheaper realization can make additional design experiments worthwhile; reusable evaluation can make more of those experiments practical; improved models can reduce the judgment required for subsequent changes. P6 therefore concerns successive adjustments to the process as well as increases in the capacity of individual activities. A process organized around yesterday's relative costs may poorly exploit today's machinery.
+
+P5 predicts that suitable governance increases the benefit of additional implementation capacity. P6 explains why that investment cannot be settled once for all: as one constraint recedes, another can become consequential. Engineers must identify what now limits useful progress and reconsider where to invest. \magevalue{chapter:profession} examines how this changing balance affects engineering practice and the responsibilities engineers retain.

@@ -1055,38 +1055,38 @@
     {
       "source": "book/latex/sources/part7/00-part-intro.tex",
       "projection": "book/part7/00-part-intro.md",
-      "source_hash": "c6a914e220640884daf111dbe18a69e487311605e7a0479a6424de38eed2a9eb",
-      "projection_hash": "07320627c59d19ac3def5deca71e8a207242d67d83c6f461692efc2cfdd0e62a"
+      "source_hash": "6a17756ebceacdc33416962cd1247eab80c5aee0ab602fb876efd11bc8cf7211",
+      "projection_hash": "5be1b6ab5d5f3b8a268b066d7d3ad26baf935640c724502f0637afdc02e015c5"
     },
     {
       "source": "book/latex/sources/part7/7.1-toward-a-theory-of-mage.tex",
       "projection": "book/part7/7.1-toward-a-theory-of-mage.md",
-      "source_hash": "2e05867666356172b9aa8c4cadb33c5dbffe6437a7642bd4cd4869606c22bdf2",
-      "projection_hash": "867e67692c07275531a5febce645a4ba14749e49139d74545f0106b1ad22a121"
+      "source_hash": "b6dcb532ac0dba4cc620aab091053cb48fda07ba47c25775dfbc7bb52d1969d6",
+      "projection_hash": "52ef29f84ca54b720132b9607d43bac62ad825b3b4bddc21e7d738f2d27118e4"
     },
     {
       "source": "book/latex/sources/part7/7.2-what-the-theory-predicts.tex",
       "projection": "book/part7/7.2-what-the-theory-predicts.md",
-      "source_hash": "4f027238d501c20807ab8e9c43b65328d192217d5958b9e74bf987e1f6099122",
-      "projection_hash": "80e89039ade3d511952698a5a00840b5cdcc4c4dbb57dfd9ff7bd270f35d2ffa"
+      "source_hash": "5fcf2e79026bf94656e7e67444c2f6335fef02c9a81510ad2f7c224ed8b8d21e",
+      "projection_hash": "6d88024637cb720b18661bd394e99ca53fc15a33bf287d801acb5d2786cddb63"
     },
     {
       "source": "book/latex/sources/part7/7.3-scope-conditions.tex",
       "projection": "book/part7/7.3-scope-conditions.md",
-      "source_hash": "24ba13933620bcce1b05fb31183b27e3c09bb1b3ddc81a279e7d895c768f52aa",
-      "projection_hash": "a06f6ac4c89ebaabeb65498b66c178e91372d90c8522a4f8b999a94aca8c94cc"
+      "source_hash": "4c8b75476cc9f4b96666fa075d5d848dfa8db26a218e3eb94ee757505cb38259",
+      "projection_hash": "b0671f2184ed2a0c52728a93ec14bcafa692d0dd849b812a064a913daf28f784"
     },
     {
       "source": "book/latex/sources/part7/7.4-research-agenda.tex",
       "projection": "book/part7/7.4-research-agenda.md",
-      "source_hash": "eb696a4687747f7df7b9c01ec6864c1afe0079b484dc2ea608b7727ec5ad0a2e",
-      "projection_hash": "800524ebcbaa8702f42de9345943d398d4ddc59a2f72b7501b27595dd46f260a"
+      "source_hash": "868e870eedd404e9a28de71c82b0db2632b0de6604eacf9ae966aa86d35d0bd7",
+      "projection_hash": "34637bb7b18e2443a6515db5b507013ccb7bf8c10995b57664c7a5a269b5ac4c"
     },
     {
       "source": "book/latex/sources/part7/7.5-what-the-theory-claims.tex",
       "projection": "book/part7/7.5-what-the-theory-claims.md",
-      "source_hash": "633158e6f21db151ce14eaedeed09503127447796a5fc59ff0363b38b994199f",
-      "projection_hash": "1df737c166e61663cc8d2f1fa3baac28f83a1fca2799b467503822cd09f0642f"
+      "source_hash": "01413ab5e6a85918c37b7f5aa5319d43971149563b5689e11f30558451aa875b",
+      "projection_hash": "10f65119b2298668ccd0904f956dac4bfaf35c8458ab6862706af8085f9b652a"
     },
     {
       "source": "book/latex/sources/part8/00-part-intro.tex",
@@ -1097,8 +1097,8 @@
     {
       "source": "book/latex/sources/part8/8.1-reorganization-of-se.tex",
       "projection": "book/part8/8.1-reorganization-of-se.md",
-      "source_hash": "55beb7feefeffd2f833eb19092f1a8bb86f715b24d1305b5fba2c89ccf849cbf",
-      "projection_hash": "e98ca8cbe15ae19f7cd087663bc3d1b6be1bb89459b0fe1c4002a1baf573c229"
+      "source_hash": "913f4df06e7b8b8d3c453d6c2ffd30c39f9faa735309bc1d2a8804d56fca76f2",
+      "projection_hash": "945922bb19da228e0d1070f6901d86b119a81f6281fc0c9e11803e6e893b3744"
     },
     {
       "source": "book/latex/sources/part8/8.2-software-rejoins-engineering.tex",

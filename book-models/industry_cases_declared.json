@@ -404,7 +404,7 @@
       "result_sentence": "Cloudflare independently built a governed engineering environment whose strongest mechanisms fall under the Alignment Principle, at an organizational scale the DocAble case cannot reach.",
       "propositions": [
         "P2-representation-enabled-enforcement",
-        "P3-governance-conversion-and-engineering-capital"
+        "P4-governance-conversion-and-engineering-capital"
       ],
       "theory_component_scope": [
         {
@@ -414,12 +414,12 @@
         },
         {
           "legacy_id": "H6-oversight-amortization",
-          "proposition": "P3-governance-conversion-and-engineering-capital",
+          "proposition": "P4-governance-conversion-and-engineering-capital",
           "scope": "Governance conversion"
         },
         {
           "legacy_id": "H8-learning-propagation",
-          "proposition": "P3-governance-conversion-and-engineering-capital",
+          "proposition": "P4-governance-conversion-and-engineering-capital",
           "scope": "Learning propagation"
         }
       ],
@@ -553,15 +553,15 @@
       "index_blurb": "Governed its software estate for years, then swapped in a reasoning agent and left the surrounding machinery standing — the environment came first.",
       "result_sentence": "Spotify built a standardized, model-backed, automatically-governed engineering substrate for humans and deterministic bots over several years, then swapped the deterministic transformation function for a probabilistic reasoner when autonomous coding agents arrived and left the surrounding targeting, verification, admission, and monitoring machinery essentially unchanged - the sample's cleanest demonstration that the governed environment is conceptually prior to the agent.",
       "propositions": [
-        "P4-governable-acceleration",
+        "P5-governable-acceleration",
         "P2-representation-enabled-enforcement",
         "P1-representation-leverage",
-        "P3-governance-conversion-and-engineering-capital"
+        "P4-governance-conversion-and-engineering-capital"
       ],
       "theory_component_scope": [
         {
           "legacy_id": "H2-governance-moderation",
-          "proposition": "P4-governable-acceleration",
+          "proposition": "P5-governable-acceleration",
           "scope": "Environment fit"
         },
         {
@@ -576,7 +576,7 @@
         },
         {
           "legacy_id": "H6-oversight-amortization",
-          "proposition": "P3-governance-conversion-and-engineering-capital",
+          "proposition": "P4-governance-conversion-and-engineering-capital",
           "scope": "Governance conversion"
         }
       ],
@@ -707,14 +707,14 @@
       "index_blurb": "Made every agent session a public, searchable artifact over one shared work surface, so one engineer's experience compounds into everyone's.",
       "result_sentence": "Shopify made the engineering environment itself - a shared monorepo, reproducible Nix execution, a public agent corpus, and a common agent runtime - into compounding organizational memory, giving MAGE its strongest external instance of engineering capital and the refinement that experience must become observable before it can compound.",
       "propositions": [
-        "P4-governable-acceleration",
+        "P5-governable-acceleration",
         "P2-representation-enabled-enforcement",
-        "P3-governance-conversion-and-engineering-capital"
+        "P4-governance-conversion-and-engineering-capital"
       ],
       "theory_component_scope": [
         {
           "legacy_id": "H2-governance-moderation",
-          "proposition": "P4-governable-acceleration",
+          "proposition": "P5-governable-acceleration",
           "scope": "Environment fit"
         },
         {
@@ -724,12 +724,12 @@
         },
         {
           "legacy_id": "H6-oversight-amortization",
-          "proposition": "P3-governance-conversion-and-engineering-capital",
+          "proposition": "P4-governance-conversion-and-engineering-capital",
           "scope": "Governance conversion"
         },
         {
           "legacy_id": "H8-learning-propagation",
-          "proposition": "P3-governance-conversion-and-engineering-capital",
+          "proposition": "P4-governance-conversion-and-engineering-capital",
           "scope": "Learning propagation"
         }
       ],
@@ -859,7 +859,7 @@
       "result_sentence": "Uber engineers the economics and reasoning-horizon of the environment around replaceable models, reaching a knowledge/context tier without an executable model of the system's behavior.",
       "propositions": [
         "P1-representation-leverage",
-        "P3-governance-conversion-and-engineering-capital",
+        "P4-governance-conversion-and-engineering-capital",
         "P2-representation-enabled-enforcement"
       ],
       "theory_component_scope": [
@@ -875,7 +875,7 @@
         },
         {
           "legacy_id": "H6-oversight-amortization",
-          "proposition": "P3-governance-conversion-and-engineering-capital",
+          "proposition": "P4-governance-conversion-and-engineering-capital",
           "scope": "Governance conversion"
         },
         {
@@ -1206,7 +1206,7 @@
         "result_sentence": "Cloudflare independently built a governed engineering environment whose strongest mechanisms fall under the Alignment Principle, at an organizational scale the DocAble case cannot reach.",
         "propositions": [
           "P2-representation-enabled-enforcement",
-          "P3-governance-conversion-and-engineering-capital"
+          "P4-governance-conversion-and-engineering-capital"
         ],
         "theory_component_scope": [
           {
@@ -1216,12 +1216,12 @@
           },
           {
             "legacy_id": "H6-oversight-amortization",
-            "proposition": "P3-governance-conversion-and-engineering-capital",
+            "proposition": "P4-governance-conversion-and-engineering-capital",
             "scope": "Governance conversion"
           },
           {
             "legacy_id": "H8-learning-propagation",
-            "proposition": "P3-governance-conversion-and-engineering-capital",
+            "proposition": "P4-governance-conversion-and-engineering-capital",
             "scope": "Learning propagation"
           }
         ]
@@ -1413,15 +1413,15 @@
         "index_blurb": "Governed its software estate for years, then swapped in a reasoning agent and left the surrounding machinery standing — the environment came first.",
         "result_sentence": "Spotify built a standardized, model-backed, automatically-governed engineering substrate for humans and deterministic bots over several years, then swapped the deterministic transformation function for a probabilistic reasoner when autonomous coding agents arrived and left the surrounding targeting, verification, admission, and monitoring machinery essentially unchanged - the sample's cleanest demonstration that the governed environment is conceptually prior to the agent.",
         "propositions": [
-          "P4-governable-acceleration",
+          "P5-governable-acceleration",
           "P2-representation-enabled-enforcement",
           "P1-representation-leverage",
-          "P3-governance-conversion-and-engineering-capital"
+          "P4-governance-conversion-and-engineering-capital"
         ],
         "theory_component_scope": [
           {
             "legacy_id": "H2-governance-moderation",
-            "proposition": "P4-governable-acceleration",
+            "proposition": "P5-governable-acceleration",
             "scope": "Environment fit"
           },
           {
@@ -1436,7 +1436,7 @@
           },
           {
             "legacy_id": "H6-oversight-amortization",
-            "proposition": "P3-governance-conversion-and-engineering-capital",
+            "proposition": "P4-governance-conversion-and-engineering-capital",
             "scope": "Governance conversion"
           }
         ]
@@ -1625,14 +1625,14 @@
         "index_blurb": "Made every agent session a public, searchable artifact over one shared work surface, so one engineer's experience compounds into everyone's.",
         "result_sentence": "Shopify made the engineering environment itself - a shared monorepo, reproducible Nix execution, a public agent corpus, and a common agent runtime - into compounding organizational memory, giving MAGE its strongest external instance of engineering capital and the refinement that experience must become observable before it can compound.",
         "propositions": [
-          "P4-governable-acceleration",
+          "P5-governable-acceleration",
           "P2-representation-enabled-enforcement",
-          "P3-governance-conversion-and-engineering-capital"
+          "P4-governance-conversion-and-engineering-capital"
         ],
         "theory_component_scope": [
           {
             "legacy_id": "H2-governance-moderation",
-            "proposition": "P4-governable-acceleration",
+            "proposition": "P5-governable-acceleration",
             "scope": "Environment fit"
           },
           {
@@ -1642,12 +1642,12 @@
           },
           {
             "legacy_id": "H6-oversight-amortization",
-            "proposition": "P3-governance-conversion-and-engineering-capital",
+            "proposition": "P4-governance-conversion-and-engineering-capital",
             "scope": "Governance conversion"
           },
           {
             "legacy_id": "H8-learning-propagation",
-            "proposition": "P3-governance-conversion-and-engineering-capital",
+            "proposition": "P4-governance-conversion-and-engineering-capital",
             "scope": "Learning propagation"
           }
         ]
@@ -1836,14 +1836,14 @@
         "index_blurb": "Its agents arrive into decades of executable engineering models, with source code just one downstream artifact those models generate.",
         "result_sentence": "Siemens is the sample's case where the governed artifact is not source code but decades of executable engineering models, a digital thread, deterministic solvers, and governed change workflows, and MAGE's structural half maps onto it with almost no contortion - the strongest external support for treating software as one instance of Model-Based Agentic Engineering - with one honest soft spot exactly where MAGE is most distinctive: adaptive governance / governance conversion is not evidenced.",
         "propositions": [
-          "P4-governable-acceleration",
+          "P5-governable-acceleration",
           "P2-representation-enabled-enforcement",
           "P1-representation-leverage"
         ],
         "theory_component_scope": [
           {
             "legacy_id": "H2-governance-moderation",
-            "proposition": "P4-governable-acceleration",
+            "proposition": "P5-governable-acceleration",
             "scope": "Environment fit"
           },
           {
@@ -2042,7 +2042,7 @@
         "result_sentence": "Uber engineers the economics and reasoning-horizon of the environment around replaceable models, reaching a knowledge/context tier without an executable model of the system's behavior.",
         "propositions": [
           "P1-representation-leverage",
-          "P3-governance-conversion-and-engineering-capital",
+          "P4-governance-conversion-and-engineering-capital",
           "P2-representation-enabled-enforcement"
         ],
         "theory_component_scope": [
@@ -2058,7 +2058,7 @@
           },
           {
             "legacy_id": "H6-oversight-amortization",
-            "proposition": "P3-governance-conversion-and-engineering-capital",
+            "proposition": "P4-governance-conversion-and-engineering-capital",
             "scope": "Governance conversion"
           },
           {
@@ -2248,14 +2248,14 @@
         "index_blurb": "A durable trust layer around replaceable models: the Orbit context/causal graph plus governance around the agent (identity, policy, approval, audit).",
         "result_sentence": "GitLab makes the Governed Engineering Environment explicit—context, provenance, and authority around a replaceable reasoner—reaching a knowledge/provenance tier without an executable model of system behavior.",
         "propositions": [
-          "P3-governance-conversion-and-engineering-capital",
+          "P4-governance-conversion-and-engineering-capital",
           "P2-representation-enabled-enforcement",
           "P1-representation-leverage"
         ],
         "theory_component_scope": [
           {
             "legacy_id": "H8-learning-propagation",
-            "proposition": "P3-governance-conversion-and-engineering-capital",
+            "proposition": "P4-governance-conversion-and-engineering-capital",
             "scope": "Learning propagation"
           },
           {
@@ -2265,7 +2265,7 @@
           },
           {
             "legacy_id": "H6-oversight-amortization",
-            "proposition": "P3-governance-conversion-and-engineering-capital",
+            "proposition": "P4-governance-conversion-and-engineering-capital",
             "scope": "Governance conversion"
           },
           {

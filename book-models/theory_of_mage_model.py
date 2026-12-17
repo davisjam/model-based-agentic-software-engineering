@@ -1,7 +1,7 @@
-"""Project and validate Chapter 6's four active theoretical propositions.
+"""Project and validate Chapter 7's six active theoretical propositions.
 
 Native prose and the declared model must agree on the summary table. The guard
-checks the exact P1–P4 set, structural links, and byte-equal Markdown projection.
+checks the exact P1–P6 set, structural links, and byte-equal Markdown projection.
 Historical IDs are crosswalk data only; they are not extra claims or table rows.
 """
 from __future__ import annotations
@@ -21,11 +21,13 @@ _PAGE_REL = chapter_identity.filename("what-the-theory-predicts")
 EXPECTED_IDS = (
     "P1-representation-leverage",
     "P2-representation-enabled-enforcement",
-    "P3-governance-conversion-and-engineering-capital",
-    "P4-governable-acceleration",
+    "P3-economics-of-explicit-engineering",
+    "P4-governance-conversion-and-engineering-capital",
+    "P5-governable-acceleration",
+    "P6-migration-of-engineering-bottlenecks",
 )
-EXPECT_PROPOSITIONS = 4
-_COLUMNS = ("Proposition", "Predicted relationship", "What a comparison must establish")
+EXPECT_PROPOSITIONS = 6
+_COLUMNS = ("Proposition", "Predicted relationship")
 _TABLE_HEADER = "| " + " | ".join(_COLUMNS) + " |"
 _TABLE_RULE = "|" + "---|" * len(_COLUMNS)
 
@@ -62,21 +64,21 @@ def derive_propositions(raw: dict | None = None) -> list[Proposition]:
 def render_table_rows(model: TheoryModel | None = None) -> list[str]:
     if model is None:
         model = derive_model()
-    return [f"| {p.short_id}. {p.name} | {p.mechanism} | {p.core_quantity} |"
+    return [f"| {p.short_id}. {p.name} | {p.mechanism} |"
             for p in model.propositions]
 
 def render_propositions_table_md(model: TheoryModel | None = None) -> str:
     return "\n".join([_TABLE_HEADER, _TABLE_RULE, *render_table_rows(model)])
 
 def render_hypotheses_table_md(model: TheoryModel | None = None) -> str:
-    """Compatibility name for callers; always returns the four-proposition table."""
+    """Compatibility name for callers; always returns the six-proposition table."""
     return render_propositions_table_md(model)
 
 def parity_findings(model: TheoryModel | None = None) -> list[str]:
     return page_block_parity(
         os.path.join(_BOOK, _PAGE_REL), _TABLE_HEADER,
         render_propositions_table_md(model).splitlines(),
-        display=_PAGE_REL, label="four-proposition table", regen_hint="propositions-table")
+        display=_PAGE_REL, label="six-proposition table", regen_hint="propositions-table")
 
 def structural_findings(model: TheoryModel | None = None) -> list[str]:
     if model is None:
@@ -90,9 +92,9 @@ def count_guard_findings(model: TheoryModel | None = None) -> list[str]:
     shorts = tuple(p.short_id for p in model.propositions)
     findings = []
     if ids != EXPECTED_IDS:
-        findings.append(f"count/set: expected exactly ordered P1–P4 IDs {EXPECTED_IDS!r}; found {ids!r}")
-    if shorts != ("P1", "P2", "P3", "P4"):
-        findings.append(f"numbering: expected P1–P4, found {shorts!r}")
+        findings.append(f"count/set: expected exactly ordered P1–P6 IDs {EXPECTED_IDS!r}; found {ids!r}")
+    if shorts != tuple(f"P{i}" for i in range(1, EXPECT_PROPOSITIONS + 1)):
+        findings.append(f"numbering: expected P1–P6, found {shorts!r}")
     return findings
 
 def proposition_findings(raw: dict | None = None) -> list[str]:
@@ -120,7 +122,7 @@ def main(argv: list[str]) -> int:
             for finding in findings:
                 print("  " + finding)
             return 1
-        print("theory-of-mage is in sync (four propositions; strict joins and table parity)")
+        print("theory-of-mage is in sync (six propositions; strict joins and table parity)")
         return 0
     print(f"usage: {argv[0]} [verify|propositions-table|show]")
     return 2

@@ -774,7 +774,7 @@ def _prepare_record(task):
                                   row_gap_bp=0, row_stretch=1)
     latex = layout_selected_table(latex, 'interlude-model-family', (.35, .65),
                                   row_gap_bp=3, row_stretch=1.05)
-    latex = layout_selected_table(latex, 'engineering-measures', (.20, .54, .26),
+    latex = layout_selected_table(latex, 'engineering-measures', (.26, .74),
                                   row_gap_bp=3, row_stretch=1.05)
     latex = layout_selected_table(latex, 'theory-experimental-comparisons', (.20, .45, .35),
                                   row_gap_bp=3, row_stretch=1.05)

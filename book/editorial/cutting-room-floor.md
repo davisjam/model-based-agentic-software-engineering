@@ -46338,3 +46338,780 @@ The theory developed here began with one longitudinal study, supplemented by the
 
 The comparisons also matter to engineering practice. The organizations examined in \magevalue{chapter:software-factories} differ in the knowledge they preserve, the controls they enforce, and the capabilities available to them. A useful representation in one environment may duplicate knowledge already available in another; a new validator may reduce costly failures or merely add friction. Measuring these effects can guide which parts of MAGE an organization adopts, where it invests next, and when an existing arrangement should be reconsidered. This section develops the measurements, experimental designs, and engineering decisions that follow from the four propositions.
 ```
+
+
+## 2026-12-17 — Chapter 7: six propositions and a compact research agenda
+
+Author-directed structural revision: move detailed measurement to the research agenda, remove separately named hypotheses, retain substantive comparisons and constructive research, and distinguish investment economics from capital reuse and acceleration from bottleneck migration. The source snapshots below preserve the original passages and citations before replacement.
+
+### book/latex/sources/part7/7.1-toward-a-theory-of-mage.tex
+
+Source: `7b0d3e245`, lines 1–290.
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-title: The Theory -->
+
+% <!-- chapter-title: From Production to Cumulative Progress -->
+
+\chapter{From Production to Cumulative Progress}
+
+% <!-- point: the-pieces-this-chapter-assembles | Chapter 5 examined the complete software factory; the theory focuses on its GEE and how reusable engineering structure supports the encoding and realization of intent. -->
+
+Producing more software changes is not necessarily progress. The changes must do what engineers intended, be worth the cost of producing them, and leave the system in a condition that supports further work.
+
+These are three different questions. We will examine each in turn, beginning with what it means for an agent to produce the software an engineer actually wanted.
+
+\section{Did We Build What We Intended?}\label{heading:encoding-and-realization}
+
+% <!-- point: the-starting-point-is-the-master-equation | The encoding–realization decomposition applies the chain rule to distinguish adequate encoding from fulfillment, before extending the account to delivery cost and accumulated structure. -->
+
+In \cref{2.4-the-agentic-substrate:heading:a-simple-probabilistic-model-of-success-with-agents}, we examined how the probability of successfully implementing individual features affects the probability of successfully implementing a whole system. Let us now examine what determines the probability of success on an individual engineering task.
+
+When we delegate implementation, two things must go right. We must adequately express the requirements that the resulting system should satisfy, and the resulting implementation must satisfy those requirements. Either can fail. An encoding may omit an important requirement, or an agent may produce an implementation that violates a requirement we expressed correctly.
+
+Let \(E\) denote the event that the encoding adequately captures the consequential engineering intent, and \(F\) the event that the resulting artifact fulfills the encoded requirements. Let \(R\) denote the representational arrangement used to communicate that intent, such as a natural-language prompt, an engineering model, or a collection of requirements and design documents. It identifies the arrangement, rather than one particular completed encoding. Some representations make it easier than others to express the intended requirements adequately. The probability that both events occur is
+
+\[
+p_R = P(E \cap F \mid R) = \underbrace{P(E \mid R)}_{\substack{\text{Encoding: adequately}\\\text{express intent}}} \;\underbrace{P(F \mid E,R)}_{\substack{\text{Realization: fulfill}\\\text{those requirements}}}.
+\]
+
+The first term is the probability that we adequately encode what we want to build. The second is the probability that, given an adequate encoding, the resulting artifact fulfills the encoded requirements. Unlike the calculation in \magevalue{chapter:problem}, this \textbf{encoding–realization decomposition} does not assume independence between events.\magefootnote{encoding-realization-chain-rule}{In general, the probability that two events \(A\) and \(B\) both occur is the probability of \(A\) multiplied by the probability of \(B\) given \(A\): \(P(A\cap B)=P(A)P(B\mid A)\). This is the probability chain rule; it does not require the events to be independent. Here we apply the same identity conditional on the representation \(R\), with \(A=E\) (adequate encoding) and \(B=F\) (fulfillment), yielding \(P(E\cap F\mid R)=P(E\mid R)P(F\mid E,R)\).}
+
+We will call the joint event \(E\cap F\) \textbf{faithful production}: we adequately express what we intend to build, and the production process realizes it. We write \(p_R\) as a shorthand for this joint probability. Realization includes interpreting the representation, planning, implementing, checking, and correcting the result. An agent need not get everything right on its first attempt.
+
+Faithful production is relative to engineering intent. If that intent rests on unsuitable requirements, an adequate encoding and a faithful realization can still produce an unsuitable product. Successful engineering therefore requires judgments about intended use that this decomposition does not model. Nor are \(E\) and \(F\) names for validation and verification: they are events concerning adequacy of encoding and fulfillment. Verification and validation are activities that gather and assess evidence about relevant claims; performing them does not make those claims true.
+
+Notice that faithful production requires both events to occur. We can fulfill every requirement in an encoding and still produce the wrong software if the encoding itself is inadequate. Conversely, a capable agent may produce correct software despite an inadequate encoding. We will examine that possibility shortly.
+
+% <!-- point: the-probabilities-belong-to-a-production-system | The probabilities belong to a production system: the factory of Chapter 5, redrawn with each step of the realization path carrying the probability that it succeeds and the encoded requirements supplying the properties the result is evaluated against. | terms: tolerance -->
+
+\autoref{probability-in-the-software-factory} places this decomposition inside the software factory introduced in \autoref{process-design-and-tolerance}. The earlier diagram distinguished process design from tolerances. Here, we divide production into encoding and realization. The encoded requirements establish properties against which we can evaluate the resulting artifact. Independent evidence can inform the admission decision, although satisfying the encoded requirements does not establish that the encoding was adequate. The figure omits the conditioning on \(R\) for legibility.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/probability-in-the-software-factory-13c48ad51e.pdf}
+\caption{\emph{Probability in the software factory.} Engineering intent is encoded into requirements that agents attempt to fulfill. The encoded requirements define a region against which realizations can be evaluated, allowing independent evidence to inform admission or rejection. Adequacy of the originating requirements for intended use lies outside this decomposition.}
+\label{probability-in-the-software-factory}
+\end{figure}
+
+\paragraph{What Affects the Two Probabilities?}
+
+% <!-- point: the-encoding-term-is-also-a-human-channel | A representation can improve P(E | R) by helping the engineer express intent correctly even if conditional realization is unchanged; Modeling improves the human channel as well as the agent channel. -->
+
+The first term is easy to overlook in an agentic setting. A structured model may help a machine interpret intent more reliably than prose, and it can also help the engineer express the intended property correctly in the first place. Different representations make different distinctions visible, force different decisions to be made explicitly, and make omissions easier or harder to notice. A representation can therefore improve \(P(E \mid R)\) even if it leaves \(P(F \mid E,R)\) unchanged. This is one reason Modeling is an engineering activity rather than merely a technique for supplying context to an agent.
+
+These probabilities also depend on the work and the engineering arrangement in which the representation is used. A dependency model that helps an agent modify a familiar service may be inadequate for a new architectural design. The same representation may produce different results with different agents, tools, or evaluation procedures. Comparing representations therefore requires attention to the tasks and conditions under which they are used, rather than treating the probability of success as an intrinsic property of the representation.
+
+% <!-- point: the-two-factory-techniques-act-on-different-factors | Process design changes the conditions and cost of realization. Explicit tolerances help encode intent and make selected properties available for independent evaluation. | terms: tolerance -->
+
+Process design changes the conditions under which agents realize intent: context, tools, decomposition, routing, permissions, and other features of the harness can change \(P(F\mid E,R)\), its cost, or both. A better agent can improve the same term. Explicit tolerances help engineers state the intended property and make it available for independent evaluation. Tests, analysis, measurement, or human judgment can assess whether a realization falls within that tolerance. Where the evidence supports enforcement, a gate can reject work that violates the requirement. This separates helping production succeed from deciding whether its result should be admitted.
+
+Some parts of realization need not depend on an agent interpreting the representation. As \autoref{4.2-governance-mechanisms:heading:semantic-commitment-and-mechanization} showed, a model with sufficiently defined semantics can determine parts of an implementation mechanically, or supply rules that executable machinery interprets directly. For the properties preserved by a correct transformation or interpreter, fulfillment no longer depends on the reliability of an agent's interpretation. The correctness of the encoding and of the machinery remains an engineering concern.
+
+\paragraph{Correctness Through Inference}
+
+% <!-- point: stronger-reasoners-can-recover-meaning | A capable reasoner may satisfy an omitted requirement without making the encoding adequate; unavailable information still requires evidence or an engineering decision. -->
+
+An agent can sometimes produce correct software despite an inadequate encoding. Recall DocAble's requirement to preserve the original document's textual content. Suppose we ask an agent to implement a remediation operation but omit that requirement from the encoding available to it. Preservation is an established requirement in this example, not a discretionary implementation choice. \autoref{encoding-fulfillment-correctness} compares four possible outcomes.
+
+{\footnotesize
+\begin{longtable}[]{@{}p{.255\linewidth}p{.255\linewidth}cccc@{}}
+\caption[Adequate encoding, fulfillment, and correctness]{\emph{Adequate encoding, fulfillment, and correctness.} The engineer requires both accessibility remediation and preservation of the original textual content. All four implementations successfully perform the requested remediation; all other requirements are adequately expressed and satisfied.}\label{encoding-fulfillment-correctness}\tabularnewline
+\toprule\noalign{}
+Encoding & Resulting implementation & \(E\) & \(F\) & \(E\cap F\) & Correct? \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+Encoding & Resulting implementation & \(E\) & \(F\) & \(E\cap F\) & Correct? \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Requires preservation & Preserves content & Yes & Yes & Yes & Yes \\
+Requires preservation & Alters content & Yes & No & No & No \\
+Omits preservation requirement & Independently preserves content & No & Yes & No & Yes \\
+Omits preservation requirement & Alters content & No & Yes & No & No \\
+\end{longtable}
+}
+
+Recall the distinction between an omitted requirement and a degree of freedom (\cref{3.1-context-is-the-first-modeling-problem:heading:obligations-and-degrees-of-freedom}). Had the engineer been indifferent to whether the original content was preserved, leaving that choice open would not have made the encoding inadequate. Here, however, preservation is an engineering requirement. In the third row, the agent satisfies that requirement despite its omission from the encoding. In the fourth row, it does not. Both fulfill the encoded requirements, but only one produces an acceptable result. Our decomposition measures faithful production through adequate encoding, not every way an agent might produce correct software.
+
+The distinction also prevents us from treating every unspecified choice alike. Omitting an established requirement makes the encoding inadequate. Leaving a genuinely acceptable alternative open preserves a degree of freedom. Adding an unnecessary restriction narrows that freedom, while leaving an unresolved engineering question unstated conceals a decision still to be made. Silence alone cannot tell us which case we face; the applicable requirements and the authority of the representation determine its meaning.
+
+Recall from \cref{2.4-the-agentic-substrate:heading:foundation-models-the-source-of-commodity-intelligence} that a foundation model can acquire considerable knowledge of established engineering practices. An agent may draw on that knowledge, inspect the surrounding system, or obtain additional evidence through its tools. A more capable agent may therefore compensate for an omission that a less capable agent misses. This improves the result without making the original encoding adequate.
+
+Implicit information differs from unavailable information. A reasoner may recover an unstated requirement from domain knowledge, surrounding code, or evidence it can obtain. But if two cases require different decisions and nothing available to the reasoner distinguishes them, further reasoning over the same information cannot determine which decision is appropriate. Progress then requires additional evidence or an engineering decision and, where necessary, a revised representation that preserves the distinction.
+
+% <!-- point: reliable-realization-does-not-repair-wrong-encoding | With the probability of adequate encoding fixed, reliable conditional fulfillment leaves faithful production bounded by that encoding probability; inference may separately compensate for omissions. -->
+
+Suppose the probability of adequate encoding remains fixed while agents become increasingly reliable at fulfilling adequately encoded requirements. As \(P(F\mid E,R)\) approaches one, the probability of faithful production approaches \(P(E\mid R)\). Better inference may also compensate for omissions, as \autoref{encoding-fulfillment-correctness} illustrates, but more reliable fulfillment of encoded requirements does not by itself correct the encoding. When capable agents repeatedly produce software that we do not want, we should examine what we have asked them to build.
+
+\paragraph{Co-designing Engineering Models}
+
+% <!-- point: capable-agents-can-raise-the-encoding-term-through-feedback | Engineers and agents can collaboratively discover and express requirements, improving encoding as well as realization while retaining engineering authority. -->
+
+The collaborative model construction developed in \magevalue{chapter:modeling} changes the economics of both terms. Engineers can sometimes reduce the cost of establishing confidence by changing the product's design rather than by constructing a more sophisticated evaluator for an unchanged product. Discovering and recording an omitted requirement can increase \(P(E\mid R)\); making that requirement usable by production and checking machinery can increase \(P(F\mid E,R)\). Agents may also lower the cost of constructing and maintaining models and their consumers. The relevant comparison includes the evidence needed to trust them, along with the later reconstruction they avoid.
+
+% <!-- point: the-bound-does-not-argue-for-complete-specification | Useful freedom lets agents choose satisfactory realizations while engineers specify consequential requirements; complete specification is not the objective. -->
+
+The appropriate degree of specification depends on the work. Some transformations leave little useful freedom, and the cost of ambiguity may outweigh any benefit from delegation. Elsewhere, specifying nearly every realization decision in advance recreates much of the specification cost discussed in \magevalue{chapter:software-factories}. It also sacrifices a major advantage of commodity intelligence: agents can explore implementation choices that engineers need not make themselves. The engineer can establish consequential requirements, leave other choices open, and let the agent find a satisfactory realization. The economic value of Modeling and Alignment therefore depends partly on how much useful freedom the environment can preserve while maintaining adequate control.
+
+\section{What Did It Cost?}\label{heading:cost-and-failure-separately}
+
+% <!-- point: lifecycle-cost-counts-correct-delivery | Cost per correct admitted change counts initial construction, further investment, all attempts and upkeep over comparable requested work and a declared horizon. -->
+
+Having considered whether an agent produces the intended result, we turn to what it costs. Software development has always required implementation, review, testing, integration, and repair, with different amounts of human effort and automation. Conventional development provides a baseline against which to evaluate agentic alternatives. The relevant comparison is not how much an agent costs to produce code, but how much each arrangement costs to deliver acceptable software.
+
+Agentic development changes that accounting. Inference, subscriptions, orchestration, and computing infrastructure introduce expenditures of their own. Engineers may spend less time implementing and more time specifying work, examining evidence, diagnosing failures, or maintaining the machinery that governs agents. The required expertise, staffing, and distribution of work may also change. Some costs fall, others rise, and some are newly introduced. Whether the overall arrangement is economical depends on the work delivered, its quality, and the full cost of producing and maintaining it.
+
+An agent may finish a change quickly, yet leave the engineer with hours of checking and repair. Another arrangement may take longer to prepare because it needs a model or a new check, but require fewer attempts. Comparing their costs means counting the preparation and failed attempts as well as the change we eventually accept. For \(N\) requested changes, let \(D_N\) count those independently verified as correct and admitted within a declared evaluation horizon. Each request may require several attempts. The total cost and cost per correct admitted change are
+
+\[
+C_N=C_{\text{build}}+\sum_{i=1}^{N}\bigl(C_{\text{run},i}+C_{\text{invest},i}+C_{\text{carry},i}\bigr),\qquad c_N=\frac{C_N}{D_N},\qquad D_N>0.
+\]
+
+Construction covers the initial investment in the engineering environment. Running costs include production, checking, human review, and repair across all attempts. Further investment covers new models, controls, and other reusable machinery constructed during engineering; carrying costs cover the upkeep of that machinery. A failed or abandoned task still contributes its costs to the numerator. If nothing correct is delivered, report that result and the expenditure rather than assigning a cost per delivery. Shared costs need an explicit allocation, and human effort and machine expenditure need declared valuations before they can be added. Elapsed time remains a separate outcome.
+
+% <!-- point: cost-comparisons-retain-work-quality-and-horizon | Comparable requested work, quality and horizon prevent an attractive cost ratio from concealing rejected or unfinished work. -->
+
+This accounting does not assume that tasks cost the same, that retries are independent, or that the environment stands still. It does require comparable work. An engineering process that accepts only easy changes may have an attractive \(c_N\) while leaving important requests unfinished. Comparisons should therefore hold the requested work and evaluation horizon fixed, report what was delivered and left unresolved, and measure escaped failures and false rejection alongside cost. Repeated attempts often change the specification, tools, or next plan; observed delivery costs can count that learning without pretending that every retry starts over under identical conditions.
+
+\paragraph{The Cost of Production and Assurance.}
+
+% <!-- point: assurance-without-modeling-can-be-expensive | Validation, false rejection, and repair consume running cost even when the admission mechanism’s protection stays unchanged. -->
+
+Admission adds the cost of gathering evidence and acting on it. A gate can provide the same protection while one representation causes agents to collide with it much more often than another. Each rejected candidate may require further inference, diagnosis, or human attention. These costs belong in \(C_{\text{run},i}\), whether the rejection catches a real defect or mistakenly turns away correct work.
+
+% <!-- point: human-attention-belongs-in-lifecycle-cost | Human review and intervention consume engineering resources even when machine execution is inexpensive. -->
+
+Human attention is part of this accounting. A production system that generates changes cheaply but requires an expert to reconstruct each one has moved work onto that expert. The relevant cost includes the time needed to interpret the evidence, diagnose failures, and decide whether the result is acceptable. The following inset explains why increasing output can make this cost decisive.
+
+% <!-- point: human-attention-is-a-conserved-resource | Human attention is an engineering resource. -->
+
+% <!-- box-family: inset -->
+
+% <!-- inset-domain: HUMAN FACTORS -->
+
+% mage-box-prefix: Inset —
+
+\begin{bookbox}{inset}{Human Attention Is Not a Free Control}
+\label{inset-human-attention-not-a-free-control}
+Software engineering has long relied on human review, but review is neither free nor perfectly reliable. Engineers who implement a change acquire context through the work itself. A reviewer must reconstruct enough of that context to judge the result, often without having participated in the decisions that produced it. Studies of code review document useful corrections and associations with post-release quality, but also show that larger reviews require more effort and yield a smaller proportion of useful feedback~\citep{beller2014modern, mcintosh2014impact, bosu2015useful}.
+
+Agentic development can widen this difference. An agent may produce a substantial change quickly, while the engineer responsible for accepting it must determine what the agent changed, why it made those decisions, and whether the result satisfies the intended requirements. The engineer's effectiveness as an inspector need not match their effectiveness as an implementer, or their effectiveness when reviewing work produced through conventional collaboration. More output can therefore increase both the amount of review required and the difficulty of performing it well.
+
+This resembles the ironies of automation identified by Bainbridge~\citep{bainbridge1983}. Automation can remove routine execution while leaving people responsible for detecting unusual failures and intervening when the system behaves unexpectedly. Humans are not particularly good at sustained vigilance, especially when the system usually behaves correctly. An engineer who has not participated in implementation may also lack the context needed to diagnose a rare failure quickly.
+
+MAGE offers an alternative to inspecting every implementation decision. Recurring requirements can be represented explicitly, checked independently, and enforced where the evidence permits. Human attention can then concentrate on uncertain evidence, novel failures, tradeoffs, and decisions requiring expert judgment. Whether this arrangement improves review quality and reduces total attention is an empirical question, examined in the proposed review experiment in \autoref{7.4-research-agenda:heading:capacity-and-environment}.
+\end{bookbox}
+
+\paragraph{Maintaining or Reconstructing Knowledge.}
+
+% <!-- point: carrying-cost-completes-the-comparison | A representation earns its construction and upkeep through useful work enabled or later costs avoided, compared with inference over less explicit knowledge. -->
+
+Should we keep the knowledge explicit or pay to figure out the same thing again? Carrying cost is part of that comparison. The factories in \magevalue{chapter:software-factories} preserve engineering knowledge in models, instructions, policies, skills, tests, and context systems. All require some effort to remain useful as the software changes. A structured model earns its construction and upkeep when it enables valuable work or reduces later reconstruction, realization, failure, or assurance costs enough over its useful life. For a simple or infrequent task, a natural-language description may already do the job at very little cost.
+
+The alternative is often to buy inference when the question arises. A capable agent may reconstruct a dependency from source cheaply enough that a maintained graph would not repay its cost. For another task family, reconstructing that same dependency hundreds of times may be much more expensive than keeping it explicit. The comparison depends on the work, the available reasoner, the assurance required, and the expected reuse of the representation. A model can also repay its cost in a single use when the question is sufficiently consequential.
+
+A similar comparison applies to the machinery that consumes models. We can construct a separate check for each architectural requirement, or invest in a common representation and checker that accommodate many requirements. The latter arrangement incurs an initial cost but can reduce the marginal cost of establishing further controls. Its return depends on both the number of requirements it serves and the number of times those requirements must be evaluated.
+
+% <!-- point: vendor-factory-tests-representation-versus-inference | A packaged agent system may substitute capable inference and generic machinery for some explicit structure; compare what it delivers, costs, and leaves for later work. -->
+
+This gives packaged agent systems a place in the theory. A capable reasoner and generic supervisory machinery may economically replace some structure that a weaker reasoner would need. How much can they replace, and for which requirements? We can compare what those arrangements deliver, what escapes their assurance, and what they cost, while also asking what engineering knowledge survives for the next task.
+
+% <!-- point: accounting-compares-arrangements-but-choice-remains-open | Lifecycle accounting supports comparison; choosing reasoning, representation and assurance is a constrained engineering decision. -->
+
+This accounting makes alternative engineering arrangements comparable, but it does not tell us which arrangement to choose. A stronger foundation model may reduce the need for explicit representations; a better representation may let a cheaper foundation model perform the same work. A gate may reduce escaped failures while increasing rejection and repair costs. The engineering problem is to choose among these arrangements under requirements for correct delivery, acceptable risk, and human attention. The cheapest implementation attempt need not be the cheapest way to deliver acceptable work.
+
+\section{How Does Today's Work Affect Tomorrow's?}\label{heading:the-dynamic-model}
+
+% <!-- point: se-needs-a-model-where-each-realization-changes-the-next | Models, controls and architectural changes affect the reliability and cost of later work. -->
+
+The cost of one engineering change is not the whole story. A change can also affect how easily the next change can be made. Adding a dependency model may spare later agents from reconstructing the architecture; adding a validator may prevent a recurring defect; and correcting an architectural irregularity may make subsequent implementation more reliable. Conversely, a change that introduces inconsistency or obscures important relationships can make later work harder.
+
+Maintained traceability relationships (\autoref{chapter:1.6-traceability}) have similar continuing value: they reduce the work of determining why earlier decisions were made and what subsequent changes affect.
+
+We can now extend the analysis beyond individual tasks. The probability model in \autoref{7.1-toward-a-theory-of-mage:heading:encoding-and-realization} distinguished adequate encoding from faithful realization of a delegated task, while \autoref{7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately} accounted for the cost of delivering acceptable work. In practice, the models, controls, and procedures available for one task can be changed by earlier engineering work. We therefore need to represent how the engineering environment evolves.
+
+% <!-- point: independence-omits-the-inherited-environment | Faithful production depends schematically on the task, foundation model, and available GEE; an episode can change that GEE without necessarily improving it. -->
+
+Let \(T_i\) be the task undertaken at step \(i\), \(M\) the foundation model, and \(\mathcal{G}_i\) the governed engineering environment available at that step. The environment contains the representations, tools, procedures, and controls used to direct and evaluate work. We write \(p_i\) for the probability of faithful production on task \(T_i\). It is the same kind of probability introduced in \autoref{7.1-toward-a-theory-of-mage:heading:encoding-and-realization}, now evaluated for a particular task under the available model and engineering environment. The representation \(R\) is one part of \(\mathcal{G}_i\).
+
+Let \(a_i\) describe the engineering work performed during the episode, including any changes to the environment itself. We can then write
+
+\[
+p_i=p(T_i,M,\mathcal{G}_i),
+\qquad \mathcal{G}_{i+1}=f(\mathcal{G}_i,a_i).
+\]
+
+The first relation says that the probability of faithful production depends on the task, the available reasoner, and the engineering environment. The second says that the work performed during an episode can change that environment. A failed implementation may still produce a useful model or control, while an accepted change may introduce complexity that makes later work harder.
+
+For now, holding the foundation model fixed lets us examine the effects of changes to the GEE. The model can also change over longer periods. These relations describe dependencies worth investigating; they do not assign numerical effects or imply that every engineering episode improves the environment.
+
+% <!-- point: theory-of-mage-informal-statement | Agentic capacity and the available GEE jointly shape what the factory can accomplish; experience can change the GEE and affect later production. -->
+
+Agentic capacity and the GEE jointly shape what a software factory can accomplish, but they play different roles. Work orders specify the intended changes; foundation-model capability, concurrency, and implementation speed determine the available agentic capacity. The GEE supplies the representations, procedures, evidence, and controls through which that capacity is directed and governed. \autoref{mage-dynamic-model} relates these inputs to attempted work and realized performance, then shows how experience can change the environment available for later work.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/mage-dynamic-model-62588a5597.pdf}
+\caption{\emph{The MAGE Dynamic Model.} Prior engineering knowledge seeds the governed engineering environment (GEE). Work orders specify intended changes, agentic capacity enables their implementation, and the GEE governs attempted work. Observed problems can prompt diagnosis and governance adaptation, revising the environment available for later work. An improved GEE may also support more ambitious tasks, exposing new demands on its representations and controls.}
+\label{mage-dynamic-model}
+\end{figure}
+
+% <!-- point: diagnosis-and-authority-connect-pressure-to-adaptation | Corrective feedback requires structural diagnosis and authority to adapt the GEE; the resulting changes affect subsequent work. -->
+
+% Evidence: E57 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E57.md | kind: dated-case-evidence
+The corrective feedback path begins when attempted work exposes recurring failures, escaped defects, repeated human intervention, or friction from existing controls. Engineers diagnose whether the problem is local to an implementation or reflects a deficiency in the GEE. DocAble's completed-phase gate illustrates the feedback path in \autoref{mage-dynamic-model}: repeated assignments prompted a reusable control over subsequent dispatch (\autoref{chapter:appendix-a-governed-delegation}). Such adaptation may introduce a representation or stronger enforcement, reconcile conflicting mechanisms, or retire an obsolete control; improving the GEE's fit can require removing machinery. When changes address the underlying cause, subsequent work can avoid repeating the failure. Without diagnosis and authority to revise the shared environment, the organization may instead repeat local repairs indefinitely.
+
+% <!-- point: four-properties-of-an-effective-environment | Useful representations, adequate coverage, coherence and economy describe GEE fit independently of machinery counts. -->
+
+% <!-- print-keep-with-next: 8 -->
+
+\paragraph{What Makes the Environment Useful?}
+
+The dynamic model raises a practical question: which changes to the GEE actually improve subsequent engineering? Adding more models or controls is not necessarily beneficial. An environment may contain extensive machinery that no longer corresponds to the system, duplicates existing checks, or obstructs legitimate work.
+
+Four properties help assess whether the GEE is suited to the work it supports:
+
+\begin{enumerate}
+\tightlist
+\item \textbf{Useful representations.} The information needed for the work is explicit at an appropriate level of abstraction.
+\item \textbf{Adequate coverage.} Important requirements have appropriate evidence and enforcement.
+\item \textbf{Coherence.} Models and mechanisms reinforce one another rather than contradicting or needlessly duplicating.
+\item \textbf{Economy.} Their future value justifies their maintenance, friction, and context cost.
+\end{enumerate}
+
+Coverage does not mean mechanizing every requirement. Some properties admit deterministic checks; others require statistical evidence, semantic evaluation, or human judgment. A useful GEE makes those boundaries explicit.
+
+% <!-- point: not-a-maturity-model-improve-the-limiting-part | The properties are dimensions for diagnosing what limits the work, not maturity stages; the appropriate response may improve representations or assurance, or reconcile and retire controls. -->
+
+These properties help us find out what is slowing the work down or allowing failures to escape. They identify different possible weaknesses, not stages of a maturity model~\citep{bollinger1991critical}. Repeated reconstruction suggests a representation problem; escaped failures call for examining coverage and enforcement; and excessive control friction may justify reconciliation or retirement rather than additional machinery.
+
+% <!-- point: definitions-of-the-three-outcomes | Durable throughput, defect escape and human-attention burden are outcomes; their candidate observables require explicit measurement choices. -->
+
+\paragraph{How Do We Measure Progress?}
+
+% <!-- point: activity-counts-are-not-outcome | Easy-to-count quantities (commits, lines, control files, support ratio) measure activity or investment, not outcome. -->
+
+The dynamic model distinguishes the engineering environment from the results it produces. That distinction matters when evaluating MAGE. Adding models, validators, or controls changes the environment, but their existence does not establish that engineering has improved. Likewise, additional agent invocations, commits, or lines of code show that work occurred, not that the resulting software is more useful or dependable.\magefootnote{activity-data}{The activity-versus-outcome gap also appears in industry data. LinearB\textquotesingle s 2026 benchmark covers 83,000 developers across 253 organizations and compares merge rates from June 2025 to May 2026~\citep{linearb2026}. Among the heaviest AI users, merge rates roughly doubled while pull-request yield---the share of opened requests merged within 30 days---fell. The association does not establish that AI caused either change, and neither measure establishes durable progress. An industry analyst reads the same period as rising AI spend without proportionate shipping velocity, the difficulty having moved from comprehension to confidence~\citep{riggins2026}.}
+
+We therefore need measures of what the engineering process accomplishes. \textbf{Durable throughput} measures engineering requests completed per unit time that satisfy independent acceptance criteria and remain acceptable over a declared observation period. Churn and rework help explain that outcome; they may represent productive learning and should not automatically be subtracted from progress. \textbf{Defect escape} records consequential failures that reach later lifecycle stages or production. \textbf{Human-attention burden} captures the engineering judgment required to achieve those results. \autoref{mage-outcomes} identifies candidate observations for each.
+
+These outcomes should be examined together. A factory may increase throughput by accepting more defects, or reduce defect escape by requiring extensive human inspection. It may also invest heavily in controls that produce little benefit for the work being performed. Comparing the outcomes against changes in the GEE helps distinguish increased implementation activity, stronger assurance, and genuine improvements in engineering productivity. The cost model tells us what acceptable delivery costs; these additional measures help establish whether the delivered work remains useful, what failures escape, and how much human judgment the process consumes.
+
+{\footnotesize
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\caption[The three MAGE outcomes and their observables]{\emph{Outcomes of the theory.} Raw implementation activity is an input. The theory is interested in how much survives as durable progress, what failures escape, and how much scarce human judgment that progress consumes.}\label{mage-outcomes}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Outcome
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+What it measures
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Candidate observables
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Outcome
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+What it measures
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Candidate observables
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Durable throughput & Useful delivery that remains acceptable & Requests completed per unit time, independently accepted and remaining acceptable over a declared observation period \\
+Defect escape & Relevant failures reaching later lifecycle stages or production & escaped-defect rate; reopen rate; silent-corruption escape \\
+Human-attention burden & Human judgment required per unit of durable output & interventions per landed change; review time; conversion effort \\
+\end{longtable}
+}
+
+% <!-- point: three-anchors-open-four-propositions | The schematic descriptions motivate four conditional propositions about useful progress, but supply no measured effect sizes. -->
+
+None of these descriptions supplies a measured effect size. Together they support a more focused question: under what conditions do representations, independent enforcement, and accumulated engineering knowledge turn additional agentic capacity into useful progress? The next section develops four propositions that evidence could challenge.
+
+```
+
+### book/latex/sources/part7/7.2-what-the-theory-predicts.tex
+
+Source: `7b0d3e245`, lines 1–254.
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-title: The Theory -->
+
+% <!-- chapter-title: What the Theory Predicts -->
+
+\chapter{What the Theory Predicts}
+
+% <!-- point: predictions-fall-into-three-families | Four theoretical propositions connect representation leverage, representation-enabled enforcement, accumulated engineering capital and governable acceleration. -->
+
+The preceding section modeled faithful production, its cost, and the evolution of the engineering environment. We now develop four propositions about the relationships among these quantities (\autoref{mage-propositions}). The propositions draw on the engineering experience examined in Chapters \magevalue{chapter:one-problem-many-models|num} and \magevalue{chapter:software-factories|num}. \magevalue{sec:scope-conditions} examines their conditions of applicability, and \magevalue{sec:research-agenda} proposes experiments to test them.
+
+{\footnotesize
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.28}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.34}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.38}}@{}}
+\caption[Four propositions of MAGE theory]{\emph{Four propositions of MAGE theory.} Each identifies a predicted relationship and the evidence needed to evaluate it.}\label{mage-propositions}\tabularnewline
+\toprule\noalign{}
+Proposition & Predicted relationship & What a comparison must establish \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+Proposition & Predicted relationship & What a comparison must establish \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+P1. Representation leverage & Useful representations reduce reconstruction and extend reasoning capacity & Correct delivery and reasoning cost at matched quality, including representation upkeep \\
+P2. Representation-enabled enforcement & Explicit models enable independent evaluation and enforcement & Evaluation reliability, coverage and cost; defect escape, false rejection and correct delivery \\
+P3. Governance conversion and engineering capital & Preserving judgments reduces reconstruction and improves subsequent work relative to resolving them anew & Later capability and cost relative to local repair or on-demand reconstruction \\
+P4. Governable acceleration & Increased implementation rate or concurrency yields greater durable throughput gains under adequate governance & Capacity-by-environment effects on durable throughput, defect escape, and human attention \\
+\end{longtable}
+}
+
+\section{Proposition 1: Representation Leverage (P1)}\label{heading:p1-representation-leverage}
+
+% <!-- point: p1-representation-leverage | Trustworthy task-relevant representations can reduce reconstruction and extend reasoning reach at matched quality and resources, when their value justifies construction and upkeep. -->
+
+\emph{Proposition 1. Trustworthy, task-relevant representations reduce the reasoning required to complete engineering work at a given quality level and extend the range of work that engineers and agents can accomplish.}
+
+Representations can improve either term of the encoding–realization decomposition (\autoref{7.1-toward-a-theory-of-mage:heading:encoding-and-realization}). P1 concerns how they change the reasoning required to perform engineering work and, consequently, its cost and tractability.
+
+\subsection{Why Representations Change Reasoning}\label{heading:why-representations-change-reasoning}
+
+% <!-- point: reconstruction-precedes-reasoning-about-the-question | DocAble’s large-document representation exposes the choice between purchasing more context and reducing what each judgment requires. -->
+
+% Evidence: E52 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E52.md | kind: implementation
+% <!-- point: context-postpones-but-a-model-changes-the-problem | DocAble’s HTML/CSS export was estimated at roughly 590,000 tokens against a 272,000-token context; windowing and compression reduced the information required for each judgment. -->
+
+% Evidence: E52 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E52.md | kind: historical-report
+Consider an agent asked to remediate a large document. The agent needs information about the document's content and structure, but presenting the entire document may exceed its working context. DocAble encountered this problem in September 2026, when one document's HTML/CSS export was estimated at roughly 590,000 tokens using a characters-divided-by-four heuristic, against a 272,000-token context window. A foundation model with a larger context window was one possible response. Another was to reduce the information needed for each decision. Windowing and whole-document compression reduced the information required for individual judgments. The engineering choice concerned both the available inference capacity and the reasoning burden imposed by the representation.
+
+% <!-- point: the-general-move-presents-consequential-structure | A representation can change the reasoning required, a mechanism established in external-representation research and applied here to maintained engineering models. -->
+
+This is an instance of representation leverage: the representation changes the work required of the reasoner. A dependency graph similarly makes service relationships available without requiring an engineer or agent to reconstruct them from source code. State machines expose transitions, contracts expose requirements, traceability models expose their relationships to engineering decisions, and assurance arguments relate claims to evidence. Research on external representations has long shown that the organization of information changes the effort required to reason with it~\citep{larkin1987diagram, zhang1994representations}.
+
+% <!-- point: a-model-shortens-the-reasoning-path | A useful model can preserve earlier reasoning so that later work begins with the consequential structure, while remaining bounded by its coverage. -->
+
+The benefit can be greater than a reduction in inference cost. A representation may bring a task within the effective reasoning horizon of a human or agent that could not otherwise complete it reliably. The representation must preserve the distinctions needed for the task, however. Compressing a document is useful only if the information discarded is unnecessary for the judgments that follow. A smaller representation that omits a consequential relationship may make reasoning cheaper while making the result worse.
+
+\subsection{Recovering and Inventing Representations}\label{heading:recovering-and-inventing-representations}
+
+% <!-- point: representations-human-designed-induced-and-innovated | Representations can be designed, recovered from existing systems, or invented to expose previously impractical relationships; each requires validation for its claimed use. -->
+
+The proposition does not require engineers to design every representation in advance. \cref{chapter:5.3-brownfield-engineering} showed how engineers and agents can recover consequential structure from existing implementations. Repeated structures may reveal a domain concept that the implementation already embodies but has never named. Recovery makes that structure explicit, leaving engineers to determine whether the observed behavior is the behavior the system ought to have.
+
+Representation innovation goes beyond recovering latent structure. A reasoner may propose a different decomposition, relation, or state space that makes an engineering question tractable, even when that representation was neither supplied by an engineer nor plainly latent in the implementation. A new representation is valuable if it lets us answer an engineering question that was previously difficult or impossible to answer. Drawing a new diagram is not enough. We must show what it helps us understand or do.
+
+% <!-- point: discovery-does-not-confer-trust-a-representation-must-earn-it | Discovery does not confer trust: a machine-proposed representation still must earn trust in the relationship it claims. -->
+
+A machine-proposed representation, like any model in \magevalue{chapter:modeling}, claims a relationship to the system. A recovered model can be checked against the implementation it purports to summarize; a genuinely novel abstraction poses the harder question of what evidence establishes that it preserves the distinctions required by its intended engineering use. Correspondence alone is insufficient: a synchronized model may omit the requirements that matter, while a model of intended architecture may correctly disagree with the current implementation.\magefootnote{oracle-overfit}{Automation that optimizes against a visible oracle can satisfy that oracle while violating properties it does not check~\citep{smith2015overfitting}. A recent audit of a coding benchmark likewise identified flawed tests alongside contamination~\citep{openai2026swebench}. Neither fidelity to an artifact nor success against a visible test establishes that the intended requirement was adequately represented.} The stronger the reasoning, assurance, or enforcement built on the representation, the stronger the evidence for its intended use must be.
+
+\section{Proposition 2: Representation-Enabled Enforcement (P2)}\label{heading:p2-representation-enabled-enforcement}
+
+% <!-- point: p2-representation-enabled-enforcement | Representations can make selected requirements independently evaluable, while Alignment binds those evaluations to admission. -->
+
+\emph{Proposition 2. Explicit representations can make engineering requirements independently evaluable where their evaluation would otherwise require repeated judgment. Binding these evaluations to admission reduces the escape of covered failures relative to relying on the producing agent's compliance.}
+
+The encoding–realization decomposition (\autoref{7.1-toward-a-theory-of-mage:heading:encoding-and-realization}) concerns the reliability of production: whether we adequately express our intent and whether the resulting artifact fulfills the encoded requirements. Alignment introduces a separate decision: whether the resulting work may be admitted. A gate can reject a violating realization even when the agent misunderstands or ignores the requirement. This allows engineers to improve the reliability of admitted work without improving the reliability of production, although doing so incurs the costs of evaluation, rejection, and repair (\autoref{7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately}).
+
+\subsection{Production and Admission}\label{heading:production-and-admission}
+
+% <!-- point: dependency-model-and-admission-make-distinct-contributions | A dependency model guides production; an independent gate governs which results are admitted, whether or not the producer consulted the model. -->
+
+Recall the architectural dependency rule requiring paths from Reporting to BillingDB to pass through BillingAPI. Giving the agent the architectural model can improve production; independently enforcing the rule protects admission. These interventions also interact economically. Supplying the model may reduce the frequency with which agents propose changes that the gate must reject, without changing the gate’s protection. \autoref{modeling-alignment-quadrants} separates these effects.
+
+{\footnotesize
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\caption[Effects of Modeling and Alignment on production and admission]{\emph{Effects of Modeling and Alignment on production and admission.} Modeling can improve the economics and reliability of production; Alignment can independently protect admission. The table assumes sound enforcement of the covered requirements.}\label{modeling-alignment-quadrants}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Modeling ↓ / Alignment →
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+No Alignment
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Alignment
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Modeling ↓ / Alignment →
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+No Alignment
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Alignment
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+No Modeling & Repeated reconstruction; violations may be admitted. & Covered violations are blocked, potentially at substantial rejection and repair cost. \\
+Modeling & Production becomes cheaper or more reliable; violations may still be admitted. & Production becomes cheaper or more reliable while covered violations remain blocked. \\
+\end{longtable}
+}
+
+% <!-- point: independent-assurance-has-covered-obligations-and-errors | A sound mechanism excludes its covered failure class; practical assurance must also account for scope, false rejection, missed failures and wrong requirements. -->
+
+The strongest assurance claim is local to a covered property. If a sound admission mechanism rejects every violation of that property, admitted work cannot contain that violation, regardless of how often the producer makes the mistake. That does not establish that the property is the right one, that the representation covers every consequential concern, or that the mechanism's implementation is sound. Those remain engineering requirements.
+
+Most assurance is less decisive. Tests can miss failures, validators can reject useful work, and statistical checks can be uncertain. A lower escape rate may simply reflect rejecting more candidates. Comparisons therefore need independent assessment of correct delivery and false rejection as well as escaped failure, with the cost of sustaining delivery included. Independence here concerns the mechanism's ability to act without relying on the producer to obey; it does not mean that every source of error is statistically independent.
+
+\subsection{The Determinization Frontier}\label{heading:the-determinization-frontier}
+
+% <!-- point: representation-can-turn-reconstruction-into-a-predicate | A representation can expose the relation that a repeatable predicate needs, reducing per-instance semantic reconstruction for a covered requirement. -->
+
+Modeling can change which requirements admit such mechanisms. The dependency rule may be difficult to assess by repeatedly asking a reasoner to interpret source files, configuration, and conventions. Once an appropriate model exposes the relevant services and dependency edges, checking the forbidden relation becomes a repeatable predicate. The engineer still has to establish the graph's claimed correspondence with the system; the mechanical check is only as relevant as that correspondence makes it.
+
+% <!-- point: determinization-frontier-defined | The determinization frontier separates judgment supplied per instance from judgment the environment can carry repeatably — in factory terms, an economic boundary between judgments still bought probabilistically through the production process and properties made durable as tolerances. | terms: tolerance -->
+
+The \textbf{determinization frontier} separates judgments that require fresh interpretation from those that can be evaluated mechanically. Some properties already admit a practical mechanical check. Others require a different representation, additional instrumentation, or a more precise account of the requirement before such a check becomes possible. Modeling can establish these conditions; Alignment can make the resulting evaluation consequential (\autoref{determinization-frontier}). The engineering opportunity is to replace repeated probabilistic reasoning with reusable machinery wherever the requirement and available evidence permit it.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/determinization-frontier-39a0624cba.pdf}
+\caption{\emph{The Determinization Frontier.} Alignment can enforce an evaluation that is already available. Modeling can change the representation so that a property previously requiring semantic reconstruction becomes mechanically evaluable. Both routes move repeated judgment into machinery.}
+\label{determinization-frontier}
+\end{figure}
+
+% <!-- point: determinization-retains-judgment-at-the-boundary | Some judgments yield checkable properties while others remain semantic; the determinization frontier moves through representation and adequate evidence, not assertion. -->
+
+% Evidence: E09 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E09.md | kind: dated-case-evidence
+DocAble illustrates the distinction. Determining what an image means and writing an adequate description require semantic judgment. Once a description is attached to an object in the document model, checking its presence and placement can be mechanical. That check does not establish that the description is adequate. Modeling has made a narrower property mechanically evaluable, and Alignment can enforce it without repeating the original semantic judgment.
+
+% Evidence: AA1 | source: book/data/local-evidence/automated-alignment-11242026/records/AA1.md | kind: implementation
+A representation can also move a family of judgments across this frontier. Recall DocAble's architectural dependency checker. A common representation of permitted dependencies allows one mechanism to evaluate many architectural requirements. Subsequent requirements expressed in the same vocabulary do not require another checker. The investment was in a class of engineering judgments rather than a single judgment.
+
+The frontier does not imply that every judgment can become mechanical. Better representations may improve human or agent evaluation even when no definitive predicate is available. Where a property does become mechanically evaluable, the question is whether the resulting evidence and enforcement are trustworthy enough for the consequence attached to them. P2 would be challenged if the proposed representation fails to make the important property checkable, or if apparent assurance gains disappear once coverage, false rejection, correct throughput, and cost are compared fairly.
+
+Traceability models (\autoref{chapter:1.6-traceability}) can also make engineering-process requirements mechanically evaluable. For example, a gate can reject a change that introduces a requirement without a corresponding verification artifact, or a control without a recorded justification. Such checks establish structural coverage rather than semantic adequacy.
+
+\section{Proposition 3: Governance Conversion and Engineering Capital (P3)}\label{heading:p3-governance-conversion-and-engineering-capital}
+
+% <!-- point: p3-governance-conversion-and-engineering-capital | Useful engineering judgment can become inherited productive capacity, whose return depends on reuse or consequence, propagation, maintenance and continuing fit. -->
+
+\emph{Proposition 3. Preserving engineering judgments in reusable representations and controls reduces repeated reconstruction and improves subsequent engineering capability relative to resolving those judgments anew during comparable work.}
+
+The dynamic model in \autoref{7.1-toward-a-theory-of-mage:heading:the-dynamic-model} represents the environment available for task \(T_i\) as \(\mathcal{G}_i\). Work during one episode can change the representations, procedures, and controls available for the next. P3 predicts that some of those changes create productive capacity beyond the immediate implementation. Their return depends on what subsequent work can accomplish and on the construction and carrying costs in \autoref{7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately}.
+
+\subsection{How Engineering Capital Accumulates}\label{heading:how-engineering-capital-accumulates}
+
+We build engineering capital by making things that help with later work. A recurring failure may lead to a validator; an architectural distinction may become a model; an operational lesson may become a procedure; a newly understood requirement may become part of the maintained specification. These changes preserve selected engineering judgments in forms that later engineers and agents can use without reconstructing the original reasoning. Engineering capital can also be created deliberately before a failure occurs or transferred from another system.
+
+% Evidence: E57 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E57.md | kind: dated-case-evidence
+Recall DocAble's completed-phase gate (\autoref{7.1-toward-a-theory-of-mage:heading:the-dynamic-model} and \autoref{chapter:appendix-a-governed-delegation}). Repeated dispatch of completed work exposed a missing lifecycle control. The gate checks the recorded completion state before allowing a later assignment to proceed. When its phase-identity extractor misidentified a phase, the gate rejected legitimate work and required correction. The episode exposes both sides of the investment: a reusable check over later work and machinery whose interpretation must itself be maintained.
+
+% <!-- point: capital-enables-work-beyond-defect-reduction | Engineering capital includes reasoning reach, earlier evidence, safer actions and cheaper recovery; fewer repeated defects are only one possible return. -->
+
+The return is broader than defect reduction. An architectural model may let an engineer assess a change that would otherwise be too expensive to understand. A typed operation can make a previously risky mutation routine. A validator can provide evidence earlier, and a recovery procedure can make a failed experiment cheap enough to attempt. In each case, earlier work has changed what later engineers and agents can accomplish, what they must reconstruct, or what risk they must bear.
+
+% Evidence: E32 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E32.md | kind: incident-and-illustrative-alternatives
+Recall the cherry-pick recovery incident in \cref{5.4-engineering-the-environment:heading:lifecycle-models-and-recovery}. I learned that abandoning a failed cherry-pick sequence need not undo the commits already applied. I could have recorded that lesson in my engineering notes, incorporated it into an agent's instructions, or built it into the recovery machinery. These arrangements would differ in how reliably subsequent work benefited from the lesson and how much they cost to establish and maintain. A note that nobody consults provides no such benefit. A procedure that agents can use without my involvement may spare me from making the same judgment again. Governance conversion produces reusable engineering structure; whether that structure becomes productive engineering capital depends on its subsequent use. P3 predicts such a return, rather than assuming it.
+
+% <!-- point: capital-transfer-is-partial-judgment-needed-again-on-change | The transfer is partial: capital carries only what it represents, so change requires expert judgment again. -->
+
+The transfer is necessarily partial. Durable structure carries only the judgment it successfully represents or mechanizes. When requirements change, a new failure appears, or the representation itself becomes inadequate, engineering judgment is needed again. Engineering capital changes which questions require fresh expert attention; it does not eliminate expertise.
+
+% <!-- point: governance-conversion-needs-diagnosis-and-authority | Shared learning requires a path from diagnosis to changes in the environment; local fixes and interpersonal memory may leave the original failure class intact. -->
+
+That benefit also depends on how an engineering lesson reaches later work. An engineer who can repair only the current patch may leave the same boundary error for later agents to encounter. Connecting the diagnosis to a shared model and validator makes the distinction available across changes. Authority can be distributed among people, but there must be a way to revise the shared environment.
+
+\subsection*{Reuse Across Tasks and Requirements}\label{heading:reuse-across-tasks-and-obligations}
+
+Engineering capital can earn its return in two ways. A model or control can serve many subsequent implementation tasks, preserving a judgment that would otherwise need to be reconstructed or evaluated repeatedly. Machinery can also serve additional engineering requirements, reducing the work required to extend the governed engineering environment itself.
+
+The latter arrangement is familiar in model-based engineering. An organization can invest in a modeling language and its associated analyses, transformations, and validation rules. Engineers subsequently use that vocabulary to express additional engineering knowledge without constructing new machinery for every model element. The same investment may serve several generations of a product or several products~\citep{schmidt2006model,kelly2008domain}.
+
+% Evidence: AA1 | source: book/data/local-evidence/automated-alignment-11242026/records/AA1.md | kind: implementation
+% Evidence: AA2 | source: book/data/local-evidence/automated-alignment-11242026/records/AA2.md | kind: implementation
+I developed similar arrangements incrementally in DocAble. Recall the architectural checker in \autoref{4.2-governance-mechanisms:heading:semantic-commitment-and-mechanization}. With a representation of permitted dependencies and a reusable checker available, adding another dependency restriction requires extending the model rather than constructing another checker. The verification-tier machinery similarly determines the kind of verification artifact required for additional behavioral requirements expressed in its modeling vocabulary; the artifact must still be constructed and evaluated.
+
+Commodity intelligence may change the economics of developing such machinery. Where constructing a domain-specific modeling environment previously required substantial specialist effort, agents may make smaller, project-specific investments economical. An engineer can begin with a modest representation and develop its semantics and consumers as further engineering questions arise.
+
+The cost of common machinery can be amortized across both the requirements it serves and the subsequent tasks in which those requirements matter. Its return depends on the scope and stability of the modeling vocabulary, the usefulness of its consumers, and the cost of maintaining them. A requirement outside that vocabulary may require new machinery, and premature generalization can create more maintenance work than reuse saves. The engineering question is which families of engineering problems justify such an investment.
+
+\subsection{The Return on Engineering Capital}\label{heading:the-return-on-engineering-capital}
+
+% <!-- point: debt-vs-capital-governance-includes-retirement | Debt makes change costly, capital makes it productive; neither is permanent, so governance includes retirement. -->
+
+The analogy to technical debt is intentional.\magefootnote{capital-and-debt}{Storey distinguishes technical, cognitive, and intent debt in AI-assisted software~\citep{storey2026}. A team can accumulate implementation faster than it maintains shared understanding or preserves why the system should behave as it does. Explicit models and evidence can preserve consequential understanding and intent as well as executable checks.} Debt makes future change more expensive; capital makes future change more productive. Neither status is permanent. Models grow stale, checks outlive their purpose, and once-useful constraints begin blocking legitimate work. These are forms of capital depreciation as systems, requirements, and tools change. Governance therefore includes maintenance, reconciliation, and retirement.
+
+% <!-- point: capital-return-includes-construction-carrying-cost-and-comparison | A claim of capital return requires comparable work and full costs; reduced construction cost can move the threshold without guaranteeing a return. -->
+
+Estimating the return on engineering capital requires comparing subsequent work with what the same work would have cost without the asset, under comparable conditions. The comparison must account for construction, maintenance, useful life, depreciation, and human attention. Changes in the price and capability of agents affect both the cost of acquiring engineering capital and the cost of doing without it. An investment pays when the value of the work it enables or saves exceeds its costs over its useful life.
+
+\section{Proposition 4: Governable Acceleration (P4)}\label{heading:p4-governable-acceleration}
+
+% <!-- point: p4-governable-acceleration | Additional agentic capacity can amplify the fit or inadequacy of the inherited GEE; durable gains depend on representation, assurance and adaptation. -->
+
+\emph{Proposition 4. Increasing the rate or concurrency of agentic implementation yields greater gains in durable engineering throughput when the engineering environment adequately represents and governs the requirements relevant to that work.}
+
+In \autoref{7.1-toward-a-theory-of-mage:heading:the-dynamic-model}, the likelihood of faithful production depends on the task, foundation model, and GEE. \autoref{mage-dynamic-model} relates agentic capacity and that environment to attempted work, realized performance, and subsequent adaptation. P4 predicts the direction of an interaction between these inputs: increasing implementation rate or concurrency should yield greater durable throughput gains when relevant requirements are adequately represented and governed. Faster implementation increases the arrival rate of candidate changes; more concurrent agents also increase the demand for evaluation, integration, and supervision.
+
+\subsection{Capacity and Environment}\label{heading:capacity-and-environment}
+
+The capacity being balanced includes requirements discovery, design, and assurance. An integration gate can keep up with incoming changes while the organization falls behind in deciding what should change or obtaining evidence of fitness for use. P4 therefore concerns the engineering environment that supports the work as a whole; faster implementation and merge checks alone do not establish governable acceleration.
+
+We can reach a point where agents build more than we can judge. Where representations and assurance adequately support the work, added capacity can produce more durable progress without proportionate growth in human inspection. Where the GEE fits poorly, the same capacity can instead produce more churn, intervention, or escaped failure. Raw implementation activity may rise in either case.
+
+% <!-- point: capacity-amplifies-the-environment-through-its-mechanisms | A capacity increase reaches durable output only through the specific representations and controls that support its task family. -->
+
+To examine this interaction, consider two agents making more changes against the same service boundary. An explicit dependency model may spare both agents repeated reconstruction; a gate may keep the covered architectural violation out of admitted work. Those mechanisms can support a higher rate of acceptable changes. If the model is stale or the gate enforces the wrong rule, more activity can instead multiply the resulting repair and review. The proposition concerns these mechanisms and their fit to the tasks, rather than a blanket advantage for a GEE described as stronger.
+
+% Evidence: E34 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E34.md | kind: dated-case-evidence
+DocAble provides the motivating case: agentic implementation activity and its environment of models, validators, and operational controls changed together (\autoref{6.2-inside-docables-software-factory:heading:building-the-factory} and \autoref{6.2-inside-docables-software-factory:heading:inside-the-factory}). The case shows how those mechanisms were constructed and used, but does not isolate their effect on throughput or the effect of increasing agentic capacity.
+
+% <!-- point: fit-cannot-be-defined-only-by-success | GEE quality must be assessed separately from outcomes, or a claim that better GEEs perform better is circular. -->
+
+To test that claim, GEE quality has to be characterized independently of the outcomes it is supposed to explain. The four dimensions in \magevalue{sec:toward-a-theory-of-mage} provide questions about representation usefulness, requirement coverage, coherence, and economy. They do not yet supply a validated universal score. Counting checks would be easier, but an overgrown collection of conflicting checks can make the GEE less useful. A comparison must identify which relevant properties differ, then observe what additional capacity does under those conditions.
+
+% <!-- point: capacity-environment-substitution-and-complementarity-remain-open | Whether better environments substitute for raw reasoning capability or complement it is empirical and can vary across requirements and task families. -->
+
+Reasoning capability and engineering structure can substitute for or complement one another. A useful representation may let a less capable agent accomplish work that previously required a more capable one. Conversely, a more capable agent may reconstruct engineering knowledge cheaply enough to make maintaining a separate representation uneconomical. It may also exploit representations that a less capable agent cannot use effectively. Packaged agent systems offer another form of substitution: general-purpose engineering machinery can reduce the need for project-specific machinery.
+
+These substitutions concern both production and evaluation, but their economics can differ. An agent that readily reconstructs an architectural requirement may need little assistance in satisfying it, while an explicit architectural model remains valuable for independently evaluating its work. The appropriate investment therefore depends on what the representation contributes to production, assurance, and subsequent engineering.
+
+\subsection{When the Work Becomes More Demanding}\label{heading:when-the-work-becomes-more-demanding}
+
+% <!-- point: pressure-does-not-automatically-create-adaptation | Faster failure can reveal structural pressure, but adaptation requires diagnosis and authority; it may also involve retiring machinery. -->
+
+Cheaper implementation can also change how engineers learn. They can build and compare alternatives that were previously too expensive to try, then use the results to clarify what they want the system to do. These trials improve understanding only when the engineer can evaluate their consequences and revise the intended requirements.
+
+% Evidence: lecture-design-15 | source: book/data/local-evidence/lecture-transcripts-2026-12-12/07-design-proposals.md | kind: theoretical callback to author experience and hypothetical example
+Faster implementation can also produce \emph{compressed experience}: findings from different engineering tasks arrive close enough together for an engineer to recognize a shared problem. The error-message example in \autoref{4.4-governance-conversion:heading:as-you-learn-convert-what-the-work-teaches} illustrates this opportunity. Turning those observations into better engineering requires both diagnosis and authority to change the shared design or engineering environment. Otherwise, the organization may simply produce local patches faster. Useful adaptation can also involve removing obsolete constraints or duplicated controls.
+
+% <!-- point: new-capacity-reopens-the-frontier | A more capable environment can enable more ambitious work, so progress need not end the demand for engineering judgment. -->
+
+An improved engineering environment may also change which tasks are practical to undertake. A team that can reliably govern ordinary changes may eventually attempt cross-service migrations, larger architectural revisions, or greater concurrency. These changes were previously possible in principle, but their supervision and integration costs may have made them uneconomical. The relevant question is how much work the team can undertake with adequate assurance and acceptable cost.
+
+More ambitious work exposes new demands on the environment. Larger tasks may introduce dependencies, failure modes, and assurance requirements that were absent from smaller work. Improving the GEE can therefore make more ambitious work possible while also creating new reasons to revise it.
+
+```
+
+### book/latex/sources/part7/7.4-research-agenda.tex
+
+Source: `7b0d3e245`, lines 1–169.
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-title: The Theory -->
+
+% <!-- chapter-title: Testing the Theory -->
+
+\chapter{Testing the Theory}
+
+% <!-- point: comparisons-test-propositions-and-guide-investment | Shared measurements and experimental designs support tests of all four propositions and decisions about engineering investment. -->
+
+Testing the four propositions requires comparisons across tasks, systems, engineering environments, and agents. Establishing where the predicted relationships hold and the magnitude of their effects would also inform engineering practice. The results could help engineers decide which representations and controls to establish, where to invest in their engineering environments, and when to reconsider existing arrangements. This section proposes measurements and experiments for these purposes, along with research directions for improving the available engineering machinery.
+
+\section{Measuring Engineering Progress}\label{heading:research-measuring-engineering-progress}
+
+Lines of code, commits, and token expenditure cannot by themselves establish engineering progress. Agents can produce large quantities of code with little human effort, while substantial engineering work may produce no code. Tokens measure resources consumed: Agarwal and colleagues found wide variation in token expenditure across weeks with similar commit counts, and engineers reported using agents for analysis, research, and planning as well as implementation~\citep{agarwal2026tokens}.
+
+\autoref{engineering-measures} distinguishes candidate measures of implementation, engineering models, the GEE, and engineering activity. Model-based engineering offers relevant precedents in its measures of model maturity, traceability, verification, rework, and engineering effort~\citep{garcia2021modelproductivity,henderson2023digitalmetrics,campo2023mbse}. These categories describe different aspects of output, capability, and activity; they are not components of a prescribed productivity score.
+
+The number of requirements served by a reusable mechanism describes its reach; the effort required to add another requirement describes the cost of extending it.
+
+Requirements-facing machinery admits concrete comparisons within these measures. Give engineers comparable requirement changes and measure the effort and accuracy of identifying affected artifacts, or ask them to recover the justification for an existing control. Record missing and stale relationships, and independently assess whether requirement-to-evidence mappings address the claims they purport to support. Classify failures attributable to inadequate requirements or specifications separately from failures to realize established requirements. Count the effort of constructing and maintaining the traces as well as the work subsequently saved.
+
+{\footnotesize
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.20}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.54}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.26}}@{}}
+\caption[Candidate measures of agentic engineering]{\emph{Candidate measures of agentic engineering.} Implementation measures describe changes to the product; modeling measures describe explicit engineering knowledge; GEE measures describe the machinery supporting controlled change; activity measures describe resources consumed and work performed. Examples are illustrative rather than exhaustive.}\label{engineering-measures}\tabularnewline
+\toprule\noalign{}
+Measurement target & Candidate measures & What they characterize \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+Measurement target & Candidate measures & What they characterize \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Implementation & LOC added, deleted, or retained; code churn; commits and merged changes; completed features; escaped defects; rework; accepted changes per unit time & Product change, delivery, and durability \\
+Engineering models & Model elements or size; model maturity; represented requirements and properties; model coverage; relationships across views or abstraction levels; traceability completeness; properties analyzed or validated & Explicit engineering knowledge, relationships, and evidence \\
+Governed engineering environment (GEE) & Number and coverage of constraints, sensors, and gates; requirements with independent checks; modeled requirements served by reusable mechanisms; marginal effort to establish enforcement for an additional requirement; model–implementation correspondence; violations detected or blocked; false rejections; human interventions; control maintenance cost; changes admitted without human inspection & Capacity to direct, evaluate, and govern implementation \\
+Engineering activity and resources & Agent invocations; tokens consumed; inference expenditure; agent execution time; human engineering and review time; dispatches; retries; tool calls; validation runs & Work performed and resources consumed \\
+\end{longtable}
+}
+
+The categories need not move together. A migration may change thousands of lines while preserving externally visible behavior. A model can make an architectural requirement explicit without changing the implementation; a gate can prevent violations without adding a feature. Conversely, an agent may complete substantial implementation without improving the environment. The engineering question determines which measures matter: accepted changes for implementation capacity, represented properties and analyses for Modeling, or coverage and intervention for Alignment.
+
+Durability also has more than one object. Product functionality may survive subsequent changes, while a model continues to answer consequential questions or a control remains effective as the system evolves. These are different forms of durable engineering progress.
+
+\autoref{theory-experimental-comparisons} relates these measures to the four propositions. Each comparison holds the proposed intervention against an alternative that could plausibly work.
+
+{\footnotesize
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.20}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.45}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.35}}@{}}
+\caption[Comparisons that distinguish MAGE's proposed effects]{Four comparisons connecting the theoretical propositions to observable outcomes.}\label{theory-experimental-comparisons}\tabularnewline
+\toprule\noalign{}
+Proposition & Comparison & What to measure \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+Proposition & Comparison & What to measure \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Representation leverage (P1) & Structured representation versus prose with the same relevant information and requirements; separate elicitation comparison & Correctness, requirement completeness, and reasoning cost \\
+Representation-enabled enforcement (P2) & Implementation inspection versus model-based evaluation; producer guidance crossed with enforcement & Evaluation reliability, coverage and cost; escape, false rejection and correct delivery \\
+Governance conversion and engineering capital (P3) & Local repair or on-demand reconstruction versus reusable models, procedures, or controls & Later capability, recurrence, and full cost, including construction and upkeep \\
+Governable acceleration (P4) & Implementation rate or concurrency crossed with specified representations, controls, or evidence pipelines & Durable throughput, defect escape, and human attention \\
+\end{longtable}
+}
+
+Independent assessment of accepted work and the lifecycle accounting in \magevalue{sec:toward-a-theory-of-mage} provide a common basis. Comparisons must include failed attempts, repair, human attention, and upkeep, report unresolved requests, and use declared quality requirements and evaluation horizons. This permits an early construction cost to be compared with later savings without concealing work that was never delivered.
+
+\section{Designing the Comparisons}\label{heading:research-designing-the-comparisons}
+
+\emph{Controlled comparisons} hold tasks, acceptance criteria, and relevant resources fixed while varying an intervention. Random assignment and repeated trials, where feasible, help distinguish its effect from differences among tasks and agent executions. The mechanism under test must not be the sole judge of whether its results are acceptable. All conditions need independent outcome assessment. Where an intervention changes shared engineering machinery or knowledge, comparisons may need to assign whole repositories, subsystems, or teams to conditions rather than individual tasks. A shared control can affect nominally untreated tasks, and engineers may retain knowledge from a model when later performing baseline work.
+
+\emph{Factorial comparisons} vary factors independently to reveal their interaction: a representation may substitute for a stronger reasoner, or become more useful when a stronger reasoner can exploit it. Crossing these factors distinguishes their individual effects from changes in the value of one when the other is present.
+
+\emph{Longitudinal comparisons} follow the introduction, reuse, maintenance, and retirement of engineering assets. Staged introductions across comparable subsystems or teams can help distinguish an intervention from changes already occurring over time. Such studies are needed when an investment changes later work rather than merely the next task. Teams, task families, or repositories within one organization can supply comparisons, provided differences in difficulty, personnel, requirements, and existing engineering knowledge are accounted for.
+
+GEE conditions should differ in specified representations, controls, or evidence pipelines, with their adequacy assessed independently of the measured outcomes. The dimensions established in \autoref{7.1-toward-a-theory-of-mage:heading:the-dynamic-model} guide that characterization. A condition cannot be called better simply because it produces better results. Each study can begin with a particular engineering problem, such as repeated reconstruction or expensive review, and use the relevant proposition to identify the relationship to test.
+
+\section{Testing Representation Leverage (P1)}\label{heading:representation-engineering}
+
+\emph{Hypothesis H1 (Representation leverage). For tasks requiring substantial reconstruction of engineering knowledge, task-relevant representations reduce the cost of obtaining results at matched, independently assessed quality relative to less informative or less usable representations.}
+
+% <!-- point: natural-language-descriptions-are-models-so-compare-against-strong-baselines | Compare structured representations with equivalent prose to isolate form; study elicitation separately to learn whether engineers encode better requirements. -->
+
+One experiment compares a structured representation with prose conveying the same relevant engineering information and requirements, holding the task, foundation model, tools, and admission mechanism fixed while varying representation form. Measure correct delivery, attempts, reconstruction effort, inference cost, and human interpretation or repair. Reasoning expenditure may appear in inference, retrieval, tool use, repeated attempts, or human interpretation; no single measure need capture all of it. Include construction and maintenance over the declared horizon. This tests fulfillment with the same relevant information and encoded requirements. If structured models consistently add cost without improving accepted delivery, H1 would be weakened for those task families.
+
+A separate elicitation experiment should test whether structured representations help engineers discover additional information or express requirements they would otherwise omit. Engineers could receive the same problem and background evidence but use different representational forms; independent domain assessment would examine the resulting requirements before realization. This tests the encoding contribution without assuming that treatments begin with equally complete specifications. The two experiments distinguish a useful form from additional information supplied only to one condition.
+
+We could also vary the assistance available during encoding. Engineers working alone and engineers working with agents could construct models of the same proposed system. Independent domain assessment could examine the requirements they discover, the omissions and incorrect assumptions that remain, and the engineering effort required. This would help establish whether commodity intelligence improves the encoding itself, separately from its ability to realize an encoding.
+
+% <!-- point: experiment-compares-authored-induced-and-innovated-representations | Compare designed, recovered and invented representations using independent correspondence evidence and held-out engineering questions, including costs and later benefit. -->
+
+Further experiments can compare engineer-designed representations, representations recovered from implementation, and agent-proposed abstractions, using raw implementation as a common baseline. Recovery should expose consequential structure already present; innovation should make useful relationships available that existing representations do not. Held-out engineering questions and failures can test usefulness beyond the demonstration. Assess claimed correspondence independently, along with human comprehensibility, reconstruction cost, reasoning success, and maintenance. The comparison should also ask whether the structure is more economical to retain or reconstruct when needed.
+
+% <!-- point: representation-has-oversight-value-beyond-realization | Representation studies should test effects on human engineering decisions as well as production; the review experiment under P4 examines one such use. -->
+
+Representations can also change human engineering decisions. The review experiment under P4 examines whether models and evidence help engineers judge the growing volume of agent-produced work.
+
+\section{Testing Representation-Enabled Enforcement (P2)}\label{heading:research-representation-enabled-enforcement}
+
+\emph{Hypothesis H2 (Representation-enabled enforcement). For requirements that admit reliable independent checks, binding those checks to admission reduces the escape of covered violations relative to relying on the producing agent's compliance.}
+
+% <!-- point: fixed-gate-comparison-and-factorial-extension | Crossing producer access to the model with independent enforcement separates effects on fulfillment from effects on admission, including their costs and interaction. -->
+
+A four-condition experiment crosses producer access to the model with independent enforcement of its requirements. Hold the task, producer, existing checks, and independent acceptance criteria fixed. Giving the producer the model may change the likelihood of a satisfactory candidate; adding a validator and gate may change which candidates are admitted. Measure correct delivery, covered violations in proposed and admitted work, false rejection, rejected attempts, repair, and human review. This separates improved production from improved admission and exposes the cost of achieving either.
+
+A complementary experiment would hold the engineering requirement fixed while comparing repeated evaluation through inspection of the implementation with evaluation through an explicit engineering model. Measure the reliability and coverage of each evaluation, the cost of establishing its machinery, and the marginal cost of subsequent evaluations. This comparison examines whether Modeling makes reliable evaluation practical and economical; the four-condition experiment examines how producer guidance and independent enforcement affect delivery.
+
+% Evidence: E15 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E15.md | kind: implementation
+
+DocAble's controlled-mutation interface suggests a concrete test: vary whether a reasoner receives the typed-operation model and whether an independent applier enforces selected guards. Evaluate the resulting mutations independently. A reduction in escaped failures could otherwise conceal a mechanism that rejects most work, while apparent compliance with the guards could conceal requirements they do not cover.
+
+For a sound gate over a covered property, exclusion follows from its assumptions. Trials can expose violations of those assumptions and measure practical coverage and cost; they cannot by themselves prove universal soundness. H2 would be weakened if the added enforcement does not reduce covered escape, while false rejection or disproportionate repair could make the intervention economically unattractive even when it does. Semantic requirements outside the check's scope remain part of the independent assessment.
+
+\section{Testing Governance Conversion (P3)}\label{heading:governance-and-engineering-capital}
+
+\emph{Hypothesis H3 (Governance conversion). Preserving consequential engineering judgments in reusable models, procedures, instructions, or controls reduces repeated reconstruction, failures, or human intervention during subsequent comparable work relative to local repair or on-demand reconstruction.}
+
+% <!-- point: event-centered-design-tests-conversion-and-propagation | Following a failure class can reveal inheritance, but comparisons with local repair or later work without the originator are needed to distinguish conversion from learning or changed tasks. -->
+
+An event-centered longitudinal study follows a failure class from first occurrence through diagnosis, local repair, any durable conversion, later reuse, and maintenance or retirement. Record what the intervention enables as well as which failures recur: a model may make larger changes tractable, while a procedure may let another engineer handle an exception. Instructions qualify when their later use and effects can be observed; conversion need not produce an executable gate.
+
+A decline in recurrence alone cannot establish its cause. The engineer may have become more experienced, or the work may have changed. Compare similar work receiving local repair or on-demand reconstruction, and observe whether benefits persist without the originating engineer. Continued benefit under new personnel or agents is evidence that the environment preserves useful judgment. Repeated dependence on the originator would weaken that interpretation. Across organizations, the same design can examine how authority connects local diagnosis to changes in the shared environment.
+
+% <!-- point: capital-measurement-includes-upkeep-retirement-and-attribution | Capital comparisons require full cost and continuing fit, and must account for shared or interacting assets instead of assigning every gain to the newest control. -->
+
+Measure construction, carrying cost, and reconciliation or retirement as assets lose fit. Several assets may contribute jointly: a model, typed operation, and admission check can reinforce one another. Estimate their return as a bundle or allocate shared costs and gains explicitly. H3 concerns subsequent capability; whether that gain justifies its cost is a further comparison. An asset may reduce recurrence yet cost more than local repair, making continued investment unwarranted.
+
+A further comparison can examine reuse across requirements. Construct separate checks for an initial population of architectural requirements in one condition, and a common model and reusable checker in another. Subsequently introduce additional requirements of the same kind. Measure the effort required to represent and enforce them, the adequacy of their enforcement, and the maintenance costs of both arrangements. This comparison would test whether the initial investment in common machinery reduces the cost of extending the GEE, rather than merely reducing the cost of evaluating existing requirements.
+
+Such comparisons should also account for engineering machinery available before agents are introduced. An organization with established modeling languages, transformations, and verification tools may obtain benefits from agentic implementation without constructing additional representations. Another may benefit from using agents to construct project-specific machinery. Comparing these arrangements would help distinguish the value of existing model-based engineering investments from the effects of commodity intelligence on the cost of acquiring further engineering capital.
+
+\section{Testing Governable Acceleration (P4)}\label{heading:capacity-and-environment}
+
+\emph{Hypothesis H4 (Governable acceleration). Increasing the rate or concurrency of agentic implementation yields larger gains in durable throughput when the engineering environment adequately represents and governs consequential requirements than when those requirements remain implicit or unenforced.}
+
+% <!-- point: crossed-capability-and-environment-design-tests-substitution | Cross agentic capacity with independently characterized GEE conditions over matched tasks to distinguish substitution, complementarity and negligible effects. -->
+
+A factorial study crosses implementation rate or the number of concurrent agents with specified environmental changes, holding reasoning capability fixed. Vary rate and concurrency separately so their effects remain distinguishable. Vary the offered workload as well as available implementation capacity so that the comparison can expose when evaluation, integration, or human supervision becomes limiting. Unlike P3's study of effects over time, this comparison asks how the same increase in implementation capacity performs under different arrangements. Measure correct admitted work, escape, intervention, and lifecycle cost over a common horizon.
+
+% <!-- point: independently-assessed-gee-conditions-ground-comparison | A dependency model and admission check can be assessed for correspondence and coverage before both conditions receive the same independent outcome evaluation. -->
+
+One experimental arrangement would compare agents working with source files and ordinary review against agents supported by a validated dependency model and independent admission checks. This tests the combined effect of the representation and enforcement arrangement; the preceding experiments distinguish their individual contributions. The environments use the same codebase, task population, and production tools; assess the dependency model's correspondence and the check's coverage before measuring outcomes. Both conditions receive the same independent outcome assessment. Equivalent gains from added capacity, or gains favoring ordinary review, would challenge H4 under these conditions. Other task families require other specified investments. A separate comparison can vary reasoning capability while holding implementation rate and concurrency fixed. This examines whether stronger reasoners substitute for explicit representations, exploit them more effectively, or change which tasks are feasible. Larger context windows and better tools can likewise change reconstruction costs and the feasible task population; these effects should be distinguished from simply producing more candidate changes.
+
+% <!-- point: environment-investment-may-dominate-marginal-reasoner-gains | The author conjectures that better environments may offer greater marginal value than stronger reasoners for some task classes; this crossover is not established by controlled evidence. -->
+
+Where should we spend the next increment of effort or money? I expect improving the engineering environment eventually to offer a greater marginal return than upgrading the reasoner. Indeed, I suspect we have already reached that point for some classes of software-engineering work. The experiments would test this conjecture by comparing investment in more capable agents with investment in the conditions under which they work, including the costs of each arrangement. Repeating the comparison as tasks and GEEs evolve would show whether any advantage persists.
+
+% <!-- point: human-review-compares-fixed-attention-and-misleading-evidence | Compare review surfaces at equal time budgets with access to code, including false reassurance from incorrect requirements or stale evidence. -->
+
+Human review deserves a direct comparison within this design. Give engineers the same review-time budget, but vary whether they begin with code or with changed models and verification evidence, retaining access to code when needed. Include cases where a passing check rests on an incorrect requirement or stale evidence; a reassuring display can make the wrong decision easier. As agent output increases, measure whether engineers still distinguish acceptable changes from faulty ones and how much correct work is admitted. Faster approval alone would not support P4 if more violations enter the system.
+
+\section*{Constructing the Engineering Machinery}\label{heading:constructing-the-engineering-machinery}
+
+The experiments above should be accompanied by research on constructing the machinery they evaluate. Agents can help recover candidate requirements from existing artifacts, propose models, and construct the means of checking them. Automatically recovering likely invariants has a substantial history~\citep{ernst1999invariants}; recent work extends the repertoire to generating formal program specifications and constructing verification artifacts tailored to particular safety properties~\citep{ma2025specgen,amusuo2026autosoup}. Specular retains models, properties, and checking machinery across code revisions~\citep{cheng2026specular}, while research on deriving runtime checkers from tests shows how existing engineering knowledge can support continuing evaluation~\citep{lou2025t2c}. These are engineering products in their own right, whose adequacy and cost can be investigated.
+
+Much of the preceding research starts from an existing implementation, recovering engineering knowledge and constructing representations through which the implementation can be evaluated. The software factories of \magevalue{chapter:software-factories} suggest a broader opportunity: engineering models can participate in both the production and evaluation of software. As realization becomes increasingly delegated, engineers need representations through which they can understand their systems, investigate alternatives, make consequential decisions, and direct subsequent work. We should therefore investigate not only how agents can construct models for automated analysis, but also how they can help engineers develop and maintain models through which they exercise informed control. The value of these representations should be assessed in part by what they enable engineers to understand and decide, independently of their contribution to automated realization and evaluation. \magevalue{chapter:profession} considers the implications for engineering practice and competence.
+
+Formal behavioral models are one instance of this opportunity: analogous research can reduce the cost of constructing, evaluating, and maintaining structural, quantitative, requirements, and traceability models, together with the machinery that makes them useful. Research on recovering requirements traceability links provides one example beyond formal behavioral modeling~\citep{hey2025traceability}. Which representations are worth retaining, and which can be reconstructed when needed? What effort is required to establish their adequacy and keep them useful as the system changes? These questions connect the construction of engineering machinery to the lifecycle costs examined throughout this chapter.
+
+These economic changes may reinforce one another. Cheaper realization increases the potential value of models and controls that support repeated changes. The same intelligence can help construct and maintain that machinery, making further delegation economical. More delegated work can, in turn, increase the return on further investment in engineering capital. We should investigate the conditions under which this relationship holds, accounting for the costs of construction, evaluation, repair, and maintenance, as well as the demands on human engineering judgment.
+
+```
+
+### book/latex/sources/part7/7.5-what-the-theory-claims.tex
+
+Source: `7b0d3e245`, lines 1–27.
+
+```latex
+
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-title: The Theory -->
+
+% <!-- chapter-title: Summary -->
+
+\chapter{Summary}
+
+The chapter's account of MAGE rests on five connected ideas.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Agentic capacity acts through an engineered environment.} Capability alone does not determine engineering progress. Representations, process, evidence, constraints, and controls shape how much raw capacity becomes durable output.
+\item
+  \textbf{Modeling and Alignment act on different parts of the problem.} Modeling helps engineers and agents discover and express consequential requirements and can make satisfactory realization more likely or cheaper. Alignment gives selected requirements independent evidence and enforcement, reducing the probability that covered failures escape.
+\item
+  \textbf{Engineering work changes the environment inherited by later work.} Realizations are not independent. They can degrade the reasoning surface or leave behind models, constraints, sensors, architecture, and other engineering capital that make later work easier to govern.
+\item
+  \textbf{Engineering can move judgment into machinery.} Alignment can enforce evaluations that are already available. Modeling can change the representation so that some judgments previously reconstructed through inference cross the determinization frontier and become repeatable decisions.
+\item
+  \textbf{The engineering problem is economic.} Durable structure costs something to build and carry. The objective is therefore not maximum Modeling or Alignment, but an economical division of labor among probabilistic reasoning, deterministic machinery, and human judgment.
+\end{enumerate}
+
+Together, these claims explain the dynamic at the center of MAGE. Commodity intelligence increases what an agent can attempt. Engineering determines how much of that capacity becomes reliable, governable, and cumulative. As the relative costs of reasoning, representation, and assurance change, so may the work engineers choose to perform themselves. \magevalue{chapter:profession} examines what those changing choices mean for the profession.
+
+```

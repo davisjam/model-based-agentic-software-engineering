@@ -1,7 +1,7 @@
 {
-  "_provenance": "Hand-authored active theory source. The Chapter 7 four-proposition table is projected and checked against these P1–P4 records; native prose remains authoritative. Legacy IDs are archived crosswalk data, not additional active claims.",
-  "_intent": "Describe a conditional, middle-range theory through four developed propositions, inherited environment dynamics, three outcomes and explicit scope; no calibrated coefficients are claimed.",
-  "hedge": "N=1: one repository, one fleet, one operator, ~20 weeks focused. These are ANALYTIC-generalization claims (about a mechanism and its scope conditions), not statistical generalization to a population. They are stated so future multi-case / longitudinal / controlled work can test them. Directional and middle-range, not fitted.",
+  "_provenance": "Hand-authored active theory source. The Chapter 7 six-proposition overview is projected and checked against these P1–P6 records; native prose remains authoritative. Legacy IDs are archived crosswalk data, not additional active claims.",
+  "_intent": "Describe six developed propositions grounded in established engineering principles and engineering experience, distinguishing investment economics from capital reuse and governable acceleration from bottleneck migration. Empirical effect sizes, economic returns, and conditions of applicability remain subjects for comparison.",
+  "hedge": "The propositions combine established engineering and computational principles with engineering experience and contemporary empirical studies. Their foundations and evidentiary scope differ. The DocAble case supplies longitudinal mechanism evidence, not population estimates; the magnitude, economics, and applicability of the proposed effects require appropriate independent comparisons. No calibrated coefficients are claimed.",
   "spine": {
     "_note": "The shared left-to-right system the four loops run over, read clockwise. Each construct id is reused by the loops, moderators, and hypotheses below.",
     "order": [
@@ -165,11 +165,11 @@
     {
       "id": "durable-throughput",
       "name": "Durable throughput",
-      "measures": "Raw implementation converted into lasting system progress.",
+      "measures": "Engineering requests completed per unit time that satisfy independent acceptance criteria and remain acceptable over a declared observation period.",
       "observables": [
-        "landed changes net of rework",
-        "churn share",
-        "slope of sustained throughput"
+        "requests completed per unit time",
+        "independent acceptance results",
+        "continued acceptability over a declared observation period"
       ]
     },
     {
@@ -185,7 +185,7 @@
     {
       "id": "human-attention-burden",
       "name": "Human-attention burden",
-      "measures": "Human judgment required per unit of durable output. State as a RATE, not a ceiling — per-change attention amortizes even while total governance work grows.",
+      "measures": "Human effort required per unit of durable output, including review, intervention, diagnosis, and engineering.",
       "observables": [
         "interventions per landed change",
         "review time",
@@ -200,7 +200,7 @@
       "short_id": "P1",
       "name": "Representation leverage",
       "statement": "Trustworthy, task-relevant representations reduce the reasoning required to complete engineering work at a given quality level and extend the range of work that engineers and agents can accomplish.",
-      "mechanism": "Useful representations reduce reconstruction and extend reasoning capacity",
+      "mechanism": "Useful representations reduce reconstruction and extend reasoning capacity.",
       "scope_conditions": [
         "Reconstruction and effective reasoning horizon, not merely context size.",
         "Trustworthy task-relevant distinctions, descriptive/normative correspondence, usefulness and upkeep.",
@@ -235,8 +235,8 @@
       "id": "P2-representation-enabled-enforcement",
       "short_id": "P2",
       "name": "Representation-enabled enforcement",
-      "statement": "Explicit representations can make engineering requirements independently evaluable that would otherwise require repeated judgment. Binding these evaluations to admission reduces the escape of covered failures relative to relying on the producing agent's compliance.",
-      "mechanism": "Explicit models enable independent evaluation and enforcement",
+      "statement": "Explicit representations can make engineering requirements independently evaluable where their evaluation would otherwise require repeated judgment. Binding these evaluations to admission reduces the escape of covered failures relative to relying on the producing agent's compliance.",
+      "mechanism": "Explicit models enable independent evaluation and enforcement.",
       "scope_conditions": [
         "Representation can make a selected requirement mechanically evaluable.",
         "Alignment gives that requirement consequence independently of producer compliance.",
@@ -263,11 +263,32 @@
       ]
     },
     {
-      "id": "P3-governance-conversion-and-engineering-capital",
+      "id": "P3-economics-of-explicit-engineering",
       "short_id": "P3",
+      "name": "Economics of explicit engineering",
+      "statement": "Commodity intelligence expands the range of engineering knowledge and requirements for which explicit representation and independent enforcement are economically justified.",
+      "mechanism": "Commodity intelligence makes more investments in explicit representations and controls economically justified.",
+      "scope_conditions": [
+        "Investment compares the benefits of preserved knowledge and enforcement with construction, validation, maintenance, and use costs.",
+        "Additional delegated work can increase opportunities for reuse; agents can also reduce the cost of acquiring and maintaining machinery.",
+        "More capable reasoners can reduce the need for implementer-specific scaffolding or make on-demand reconstruction cheaper than preservation.",
+        "The worthwhile range can expand without every representation or control becoming more valuable; domain expertise and evidence acquisition may remain costly."
+      ],
+      "potential_disconfirmation": "Across comparable engineering needs and assurance levels, lower acquisition costs and increased delegated use do not make additional representations or controls worthwhile once reconstruction alternatives and full lifecycle costs are included.",
+      "core_quantity": "Construction and upkeep costs, benefits across expected use, and which investments become economically justified",
+      "loops": [
+        "L1-bootstrap",
+        "L3-governance-adaptation"
+      ],
+      "frame": "offered-for-replication",
+      "legacy_components": []
+    },
+    {
+      "id": "P4-governance-conversion-and-engineering-capital",
+      "short_id": "P4",
       "name": "Governance conversion and engineering capital",
       "statement": "Preserving engineering judgments in reusable representations and controls reduces repeated reconstruction and improves subsequent engineering capability relative to resolving those judgments anew during comparable work.",
-      "mechanism": "Preserving judgments reduces reconstruction and improves subsequent work relative to resolving them anew",
+      "mechanism": "Preserved judgments improve subsequent work relative to resolving them anew.",
       "scope_conditions": [
         "Earlier judgment becomes inherited productive capacity: reasoning reach, useful abstractions, safer action, evidence, recovery—not only fewer defects.",
         "Lessons propagate to later work and beyond their originator through trustworthy shared structure.",
@@ -300,11 +321,11 @@
       ]
     },
     {
-      "id": "P4-governable-acceleration",
-      "short_id": "P4",
+      "id": "P5-governable-acceleration",
+      "short_id": "P5",
       "name": "Governable acceleration",
       "statement": "Increasing the rate or concurrency of agentic implementation yields greater gains in durable engineering throughput when the engineering environment adequately represents and governs the requirements relevant to that work.",
-      "mechanism": "Increased implementation rate or concurrency yields greater durable throughput gains under adequate governance",
+      "mechanism": "Adequate governance increases the durable throughput gained from additional implementation capacity.",
       "scope_conditions": [
         "Capacity acts through the environment; it can amplify good fit or inadequacy.",
         "Adequate representations and assurance can turn capacity into durable useful work; weak fit may produce churn, escape or repeated intervention.",
@@ -326,6 +347,27 @@
           "name": "Environment fit"
         }
       ]
+    },
+    {
+      "id": "P6-migration-of-engineering-bottlenecks",
+      "short_id": "P6",
+      "name": "Migration of engineering bottlenecks",
+      "statement": "As commodity intelligence relieves constraints in particular engineering activities, progress becomes limited by activities whose capacity has not increased commensurately. Sustained acceleration requires addressing these successive constraints.",
+      "mechanism": "Relieving one constraint exposes others; sustained acceleration requires addressing successive constraints.",
+      "scope_conditions": [
+        "Engineering activities are interdependent, and useful progress can be limited by their relative capacities.",
+        "Relieving a limiting activity differs from speeding an activity that was not constraining throughput.",
+        "Sufficient offered work and observations of queues, waiting, task mix, and process changes are needed to identify capacity constraints.",
+        "The engineering process can be reorganized; neither its activity decomposition nor a permanent human bottleneck is assumed."
+      ],
+      "potential_disconfirmation": "Under sufficient demand, independently identified and relieved constraints do not yield the predicted changes in durable throughput or the location of limiting work after task mix, quality, and process changes are accounted for.",
+      "core_quantity": "Durable throughput, queues and waiting, relative activity capacity, and successive limiting activities",
+      "loops": [
+        "L3-governance-adaptation",
+        "L4-capability-amplification"
+      ],
+      "frame": "offered-for-replication",
+      "legacy_components": []
     }
   ],
   "evolution": {
@@ -364,15 +406,15 @@
     "H1-failure-class-exposure": "P2-representation-enabled-enforcement",
     "H9-representation-innovation": "P1-representation-leverage",
     "H3-mechanized-assurance": "P2-representation-enabled-enforcement",
-    "H6-oversight-amortization": "P3-governance-conversion-and-engineering-capital",
-    "H8-learning-propagation": "P3-governance-conversion-and-engineering-capital",
-    "H2-governance-moderation": "P4-governable-acceleration",
-    "H7-conversion-conditions": "P3-governance-conversion-and-engineering-capital",
+    "H6-oversight-amortization": "P4-governance-conversion-and-engineering-capital",
+    "H8-learning-propagation": "P4-governance-conversion-and-engineering-capital",
+    "H2-governance-moderation": "P5-governable-acceleration",
+    "H7-conversion-conditions": "P4-governance-conversion-and-engineering-capital",
     "H4a-representation-efficiency": "P1-representation-leverage",
     "H4b-synchronization-signal": "P1-representation-leverage",
     "reasoning-horizon-proposition": "P1-representation-leverage",
-    "compounding-governance-proposition": "P3-governance-conversion-and-engineering-capital",
-    "R1-churn": "P4-governable-acceleration",
+    "compounding-governance-proposition": "P4-governance-conversion-and-engineering-capital",
+    "R1-churn": "P5-governable-acceleration",
     "R2-two-regime-escape": "P2-representation-enabled-enforcement"
   }
 }

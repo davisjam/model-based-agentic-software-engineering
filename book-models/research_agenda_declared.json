@@ -1,6 +1,6 @@
 {
-  "_provenance": "Hand-authored index of the four proposition-testing directions in Chapter 7 Testing the Theory; related_propositions resolves only to active P1–P4 records. Source headings and joins are checked against the chapter.",
-  "_intent": "Index the four empirical tests, supported by shared measurement, experimental design, and research on constructing engineering machinery, without reproducing proposition text.",
+  "_provenance": "Hand-authored index of the six proposition-testing directions in Chapter 7 A Research Agenda; related_propositions resolves only to active P1–P6 records. Source headings and joins are checked against the chapter.",
+  "_intent": "Index six empirical comparisons supported by shared outcome and arrangement measurements, independent assessment, lifecycle accounting, and research on constructing engineering machinery.",
   "kinds": [
     {
       "id": "frontier",
@@ -40,7 +40,7 @@
   "agenda": [
     {
       "id": "representation-engineering",
-      "title": "Testing Representation Leverage (P1)",
+      "title": "Representation Leverage (P1)",
       "kind": "frontier",
       "status": "open",
       "one_line": "Distinguish representation form from requirement completeness, and compare designed, recovered, and invented representations.",
@@ -51,7 +51,7 @@
     },
     {
       "id": "representation-enabled-enforcement",
-      "title": "Testing Representation-Enabled Enforcement (P2)",
+      "title": "Representation-Enabled Enforcement (P2)",
       "kind": "measurement",
       "status": "open",
       "one_line": "Cross producer access to models with independent enforcement; measure escaped violations, false rejection, repair, and correct delivery.",
@@ -61,25 +61,47 @@
       ]
     },
     {
+      "id": "economics-of-explicit-engineering",
+      "title": "Economics of Explicit Engineering (P3)",
+      "kind": "measurement",
+      "status": "open",
+      "one_line": "Compare agent-assisted construction, validation, and maintenance against alternatives across use and assurance needs to establish which investments become worthwhile.",
+      "source_section": "7.4-research-agenda",
+      "related_propositions": [
+        "P3-economics-of-explicit-engineering"
+      ]
+    },
+    {
       "id": "governance-and-engineering-capital",
-      "title": "Testing Governance Conversion (P3)",
+      "title": "Governance Conversion and Engineering Capital (P4)",
       "kind": "dynamics",
       "status": "open",
       "one_line": "Track reuse of models, procedures, instructions, and controls, including originator independence, maintenance, retirement, and full cost.",
       "source_section": "7.4-research-agenda",
       "related_propositions": [
-        "P3-governance-conversion-and-engineering-capital"
+        "P4-governance-conversion-and-engineering-capital"
       ]
     },
     {
       "id": "capacity-and-environment",
-      "title": "Testing Governable Acceleration (P4)",
+      "title": "Governable Acceleration (P5)",
       "kind": "measurement",
       "status": "open",
       "one_line": "Cross agentic capacity with specified environmental investments and assess durable delivery and review under fixed human attention.",
       "source_section": "7.4-research-agenda",
       "related_propositions": [
-        "P4-governable-acceleration"
+        "P5-governable-acceleration"
+      ]
+    },
+    {
+      "id": "migration-of-engineering-bottlenecks",
+      "title": "Migration of Engineering Bottlenecks (P6)",
+      "kind": "dynamics",
+      "status": "open",
+      "one_line": "Follow successive constraints through changes in activity capacity, queues, durable throughput, task mix, and engineering process under sufficient demand.",
+      "source_section": "7.4-research-agenda",
+      "related_propositions": [
+        "P6-migration-of-engineering-bottlenecks"
       ]
     }
   ]

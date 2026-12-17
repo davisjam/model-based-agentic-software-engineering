@@ -88,7 +88,7 @@
         "DASH:model-claim-coverage",
         "DASH:model-sync-efficacy",
         "CONC:churn",
-        "THEORY:P4-governable-acceleration"
+        "THEORY:P5-governable-acceleration"
       ],
       "assessment_signals": [
         "recurring-failure-count"
@@ -124,7 +124,7 @@
       "operator_question": "Where is human attention going, and what do we keep deciding again?",
       "evidence_refs": [
         "THEORY:human-attention-burden",
-        "THEORY:P3-governance-conversion-and-engineering-capital",
+        "THEORY:P4-governance-conversion-and-engineering-capital",
         "CONC:governance-conversion",
         "LIFE:L1-manage-agents"
       ],
@@ -145,7 +145,7 @@
       "family": "compounding",
       "operator_question": "Is accumulated engineering structure producing value for later work?",
       "evidence_refs": [
-        "THEORY:P3-governance-conversion-and-engineering-capital",
+        "THEORY:P4-governance-conversion-and-engineering-capital",
         "CONC:compounding",
         "THEORY:L3-governance-adaptation",
         "THEORY:L4-capability-amplification",
@@ -171,7 +171,7 @@
       "evidence_refs": [
         "CONC:governance-conversion",
         "THEORY:L3-governance-adaptation",
-        "THEORY:P3-governance-conversion-and-engineering-capital",
+        "THEORY:P4-governance-conversion-and-engineering-capital",
         "DASH:control-growth",
         "CH:4.4-governance-conversion"
       ],
