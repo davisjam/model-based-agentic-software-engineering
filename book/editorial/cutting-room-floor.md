@@ -46037,3 +46037,14 @@ Source: `book/latex/sources/part2/2.1-the-printer.tex:21`; revision `7bc13e0da28
 ```latex
 I argue that we should. The potential economic benefits---dramatically faster product development---are too great to abandon the technology on grounds of safety alone. But this does not mean applying rapid prototyping techniques to the development of high-criticality systems. We must adapt our engineering methodology to the requirements of the product and the consequences of failure.
 ```
+
+
+## Formal-methods inset expansion — 16 December 2026
+
+- Source: `book/latex/sources/part4/4.2-governance-mechanisms.tex`, Commodity Intelligence and Formal Methods, line 250.
+- Source revision: `f9f3ef7e5b2c5aa69d90ffc543a4a6bbbb139afe`.
+- Reason: replaced with the approved account of explicit-state exploration and agent-assisted abstraction; deductive verification and the concluding delegation point are retained.
+
+```latex
+Similar arrangements are possible with other formal methods. An agent investigating a concurrent protocol can propose an invariant and use a model checker or solver to investigate whether it holds. A counterexample gives the agent a concrete case to examine. In deductive program verification, an agent can help construct the annotations and invariants needed to establish that an implementation satisfies a formal specification~\citep{poesia2024dafnyannotator}. These arrangements allow us to delegate some of the difficult work of verification without relying on the agent to judge the validity of its own reasoning.
+```

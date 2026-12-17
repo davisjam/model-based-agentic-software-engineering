@@ -3,10 +3,10 @@
   "_counts": {
     "tracked_slugs": 31,
     "slugs_rendered": 25,
-    "total_sites": 759,
+    "total_sites": 761,
     "by_projection": {
       "book-pdf": 17,
-      "book-web": 406,
+      "book-web": 408,
       "website-catalogue": 222,
       "website-industry-cases": 51,
       "website-landing": 15,
@@ -989,7 +989,7 @@
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
-            "occ": 58
+            "occ": 59
           },
           {
             "file": "book/web/docs/3.3-structural.md",
@@ -1089,7 +1089,7 @@
           },
           {
             "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 65
+            "occ": 77
           },
           {
             "file": "book/web/docs/7.5-what-the-theory-claims.md",
@@ -1217,7 +1217,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 181
+            "occ": 184
           },
           {
             "file": "book/web/docs/book-index.md",
@@ -1427,7 +1427,7 @@
           },
           {
             "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 3
+            "occ": 4
           },
           {
             "file": "book/web/docs/7.5-what-the-theory-claims.md",
@@ -1589,7 +1589,7 @@
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
-            "occ": 58
+            "occ": 60
           },
           {
             "file": "book/web/docs/3.3-structural.md",
@@ -1617,7 +1617,7 @@
           },
           {
             "file": "book/web/docs/4.2-governance-mechanisms.md",
-            "occ": 92
+            "occ": 95
           },
           {
             "file": "book/web/docs/4.3-where-obligations-can-be-enforced.md",
@@ -1685,7 +1685,7 @@
           },
           {
             "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 22
+            "occ": 24
           },
           {
             "file": "book/web/docs/8.1-reorganization-of-se.md",
@@ -1777,7 +1777,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 14
+            "occ": 16
           },
           {
             "file": "book/web/docs/book-index.md",
@@ -2483,7 +2483,7 @@
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
-            "occ": 1
+            "occ": 2
           },
           {
             "file": "book/web/docs/3.3-structural.md",
@@ -2566,6 +2566,10 @@
             "occ": 7
           },
           {
+            "file": "book/web/docs/7.4-research-agenda.md",
+            "occ": 5
+          },
+          {
             "file": "book/web/docs/8.1-reorganization-of-se.md",
             "occ": 46
           },
@@ -2627,7 +2631,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 155
+            "occ": 158
           },
           {
             "file": "book/web/docs/book-index.md",
@@ -2685,7 +2689,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 69
+            "occ": 70
           }
         ]
       },
@@ -2841,7 +2845,7 @@
           },
           {
             "file": "book/web/docs/3.2-constructing-and-using-engineering-models.md",
-            "occ": 1
+            "occ": 2
           },
           {
             "file": "book/web/docs/4.1-from-engineering-models-to-enforcement.md",
@@ -2890,6 +2894,10 @@
           {
             "file": "book/web/docs/7.3-scope-conditions.md",
             "occ": 1
+          },
+          {
+            "file": "book/web/docs/7.4-research-agenda.md",
+            "occ": 2
           },
           {
             "file": "book/web/docs/8.1-reorganization-of-se.md",
@@ -2941,7 +2949,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 60
+            "occ": 62
           },
           {
             "file": "book/web/docs/figures.md",
@@ -2963,7 +2971,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 46
+            "occ": 47
           }
         ]
       },

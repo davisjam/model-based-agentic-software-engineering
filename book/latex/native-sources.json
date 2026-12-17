@@ -905,8 +905,8 @@
     {
       "source": "book/latex/sources/part3/3.2-constructing-and-using-engineering-models.tex",
       "projection": "book/part3/3.2-constructing-and-using-engineering-models.md",
-      "source_hash": "90cf10942d921526bcaebf47baa21a42f31b558ed35743701e29eef2076aee42",
-      "projection_hash": "bd5ad42cb73f82772dfd73b24a78668207f85e6ec7358274b2d7c985ce09bcbf"
+      "source_hash": "2925867722439bd726349f4971f840e24d77a82f7d4ce8cb7c065ccebcf54e3f",
+      "projection_hash": "01b85b881cdda7f38d1af8bc19144785587ea752c7a896d561edc60cd98fec8d"
     },
     {
       "source": "book/latex/sources/part3/3.3-structural.tex",
@@ -917,8 +917,8 @@
     {
       "source": "book/latex/sources/part3/3.4-behavioral.tex",
       "projection": "book/part3/3.4-behavioral.md",
-      "source_hash": "c2ccbc4529986de67c785457f633d0ec3a2273a32feffe498e92fe31573e82a5",
-      "projection_hash": "432f52f545fbfc445c40ae9fd180e619e4dfcedfcc98eea48ebd70c8cd62e0ea"
+      "source_hash": "beac8b403e9ed358dcd95da77beb4c2351323947435408540ec7a2cbd918da6c",
+      "projection_hash": "88b02803dac8b1b6876ed22b10a4b9c05ba3a301ec235d54c849bc967a212e0f"
     },
     {
       "source": "book/latex/sources/part3/3.5-decision.tex",
@@ -953,8 +953,8 @@
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
       "projection": "book/part4/4.2-governance-mechanisms.md",
-      "source_hash": "ff44f539b796aaf282d585894fbb2648dbae4645d5a7c21b3e94af6fe6ea0362",
-      "projection_hash": "0f9cb881eec4326ed4daa5b41b94c59857b52276ff67da0b5a506383fde93a7c"
+      "source_hash": "4158d84d70a6c623a8b201c55f95ae72ba176332c097af77730ffaba1e870e91",
+      "projection_hash": "ab606864257b3b33c42bf68536f4a986def4ac33ef551c1f2825bfdf19058514"
     },
     {
       "source": "book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex",
@@ -1079,8 +1079,8 @@
     {
       "source": "book/latex/sources/part7/7.4-research-agenda.tex",
       "projection": "book/part7/7.4-research-agenda.md",
-      "source_hash": "2f52302d2be8a22bf49f477ef9d3a139605f42d22ba228dffa3a03be9de6c957",
-      "projection_hash": "1ecdc791c8efffeb0a20420971a538f6341e883d76c00ffba4b59b9603700231"
+      "source_hash": "ea6233c36d3ab324317bb4b0403cbad30f730589d846fda72dd4eb6d12f1917b",
+      "projection_hash": "c777fa26b81bb28a53144af4093879d76d1cab2e6e5964eb7e6d7375e3dff9a0"
     },
     {
       "source": "book/latex/sources/part7/7.5-what-the-theory-claims.tex",
