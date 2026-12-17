@@ -51,7 +51,7 @@
         "the governing apparatus — constraints, sensors, and gates preserve selected requirements across changes",
         "per-change human inspection — re-reading each change by hand"
       ],
-      "home": "sign-off-moves-toward-models-and-evidence",
+      "home": "engineering-judgment-and-technical-acceptance",
       "asserted_at": [],
       "contradicted_by": "Prose treating recurring per-change human review as the reliability mechanism, rather than the governing apparatus that holds every change automatically.",
       "watch_phrases": [],
@@ -175,9 +175,9 @@
         "a point on the velocity↔oversight dial",
         "changes what reliability is made of — pay per-class-of-failure"
       ],
-      "home": "sign-off-moves-toward-models-and-evidence",
+      "home": "engineering-judgment-and-technical-acceptance",
       "asserted_at": [
-        "sign-off-moves-toward-models-and-evidence"
+        "engineering-judgment-and-technical-acceptance"
       ],
       "contradicted_by": "Prose placing governance as a midpoint / balance on the speed-safety dial (the resolved 'midway' framing).",
       "watch_phrases": [
