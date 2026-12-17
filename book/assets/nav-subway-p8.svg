@@ -23,8 +23,7 @@
   <text x="680.0" y="141.0" text-anchor="middle" font-size="20" font-weight="normal" fill="#57534e">Software</text>
   <text x="680.0" y="164.0" text-anchor="middle" font-size="20" font-weight="normal" fill="#57534e">Factories</text>
   <circle cx="800.0" cy="100" r="9" fill="#fdfcf9" stroke="#57534e" stroke-width="3"/>
-  <text x="800.0" y="141.0" text-anchor="middle" font-size="20" font-weight="normal" fill="#57534e">Model-Based</text>
-  <text x="800.0" y="164.0" text-anchor="middle" font-size="20" font-weight="normal" fill="#57534e">Factory</text>
+  <text x="800.0" y="141.0" text-anchor="middle" font-size="20" font-weight="normal" fill="#57534e">MAGE</text>
   <circle cx="920.0" cy="100" r="15" fill="#1c1917" stroke="#1c1917" stroke-width="3"/>
   <text x="920.0" y="141.0" text-anchor="middle" font-size="20" font-weight="bold" fill="#1c1917">Profession</text>
 </svg>

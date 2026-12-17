@@ -47199,3 +47199,266 @@ Source: `book/latex/sources/part7/7.1-a-vision-for-model-based-software-factorie
 ```tex
 An engineer could work with such a factory at several levels of abstraction. We could investigate a proposed requirement by examining its consequences for the existing architecture, or compare alternative architectures through analyses of their expected properties. We could commission the realization of a design, leaving agents to determine the details that our models leave open. The factory could also construct much of the machinery needed to evaluate those realizations: tests derived from behavioral models, monitors for runtime properties, architectural checkers, and formal verification artifacts. Where the semantics permit, some of this work could be performed mechanically; elsewhere, we could delegate it to agents.
 ```
+
+
+## Chapter 7–8 boundary reconciliation — 2026-12-17
+
+Original passages from the approved boundary reconciliation. Each block records its destination or consolidation. The six propositions and later professional discussion are preserved.
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 8–30.
+
+### A1 — book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex
+
+Replace §7.1’s body with three numbered subsections: factory organization and lineage; engineering through that environment; engineering the environment itself. Consolidate §§8.1.2–3 into the first subsection, synthesize the two new Chapter 5 callback paragraphs in the second, and preserve the current figure/caption verbatim. Do not retell episodes. Retain the stable filename/chapter label; the separate title edit changes display text only.
+
+```latex
+DocAble illustrates several of the possibilities, but its engineering environment developed incrementally in response to the problems I encountered. Much of its machinery is specific to DocAble, and I still perform considerable work in deciding what to model, what evidence to obtain, and how to govern subsequent engineering. Could we develop more general machinery for this work?
+
+\autoref{model-based-factory} illustrates one possible organization of such a factory. At its center is an engineering model registry, connecting requirements, design decisions, implementations, and evidence. Different representations serve different engineering questions, as we saw in \magevalue{chapter:modeling}. Their connections allow engineers and agents to locate the knowledge needed for a particular investigation or change. The registry organizes access to this knowledge; its contents can remain distributed across specialized tools and need not employ a single modeling language.
+
+An established engineering organization may already possess much of this knowledge, distributed across specialized models, requirements repositories, design documents, and operational records. Experienced engineers learn where to find it, which representations to trust, and how to reconcile disagreements among them. Agents could help recover these relationships and make existing models and analysis machinery available for engineering activities beyond those for which they were originally developed.
+
+\begin{figure}
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/model-based-factory.pdf}
+\caption{\emph{One possible organization of a model-based software factory.} Agents and mechanical tools work through connected engineering representations to investigate, realize, and evaluate changes. Constraints, sensors, and gates govern this work on both the product and the factory. Engineers retain authority over consequential decisions. Changes to either output require renewed attention to correspondence.}\label{model-based-factory}
+\end{figure}
+
+Much of this architecture will be familiar to readers who have worked with CASE, integrated software engineering environments, model-driven engineering, or model-based systems engineering. The ambition to organize engineering around connected models and machinery for their analysis, realization, and evaluation is longstanding~\citep{wasserman1990integration,france2007roadmap}. What interests me is how commodity intelligence changes our ability to pursue that ambition.
+
+Model-driven engineering obtains automation through representations with defined semantics and transformations that exploit them~\citep{schmidt2006model}. With agents, we have an additional means of realization. We can delegate decisions that our models deliberately leave open, and use independently established requirements and evaluation machinery to judge the results. An agent can investigate alternatives, interpret partially formalized knowledge, and propose a realization without our first constructing a transformation for that particular task. Mechanical and agentic realization can coexist within the same component. Earlier model-driven practice also accommodated partial generation and selective modeling~\citep{whittle2014practice}; commodity intelligence changes the work we can delegate within these arrangements.
+
+An engineer could work with such a factory at several levels of abstraction: investigating a requirement's consequences for the architecture, comparing designs through analysis, or commissioning a realization within the freedom left by the models. Agents could also help construct the engineering machinery: recovering candidate requirements, developing and connecting models, writing test drivers, integrating analyzers, and investigating disagreements between models and implementations. We can therefore reconsider both how extensively to use model-based engineering and how much supporting machinery to develop for a particular product or organization.
+
+The factory itself would be subject to the same engineering methodology. Its models would describe the requirements, organization, and behavior of the machinery through which engineering work proceeds. We could investigate the adequacy of its controls, identify conflicts among them, and commission improvements. When experience revealed a deficiency in the product or in the way we engineer it, the resulting investigation could improve the models and machinery available for subsequent work. Those changes would themselves require evaluation against the requirements they must satisfy.
+
+The aim is to make the knowledge needed to understand, evaluate, and direct engineering work readily available, and to undertake substantial changes without repeatedly reconstructing that knowledge. Models used internally by analytical tools need not all serve as human explanations, but the environment must help engineers understand the system and the evidence on which consequential decisions depend.
+
+The factory in \autoref{model-based-factory} illustrates a range of engineering possibilities. Organizations would benefit from different portions of this machinery. An engineer might acquire some capabilities from commercial tools, construct others for a particular system, and rely on human or agent judgment elsewhere. These choices are themselves engineering decisions. To make them well, we need to understand how representations and controls affect the reliability and cost of engineering, and how investments in the factory change what we can accomplish through subsequent work.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 4–4.
+
+### A0 — book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex
+
+Latest display-title instruction; keep filename and stable chapter label.
+
+```latex
+\chapter{A Vision for Model-Based Software Factories}
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 39–69.
+
+### A2 — book/latex/sources/part8/8.1-reorganization-of-se.tex
+
+Remove the two historical subsections after A1 preserves their distinctive content. Keep §8.1.1’s skeptical objection, evidence inset, and rebuttal intact.
+
+```latex
+\section{Agentic Software Engineering Began with Implementation}\label{heading:agents-entered-an-implementation-centered-discipline}
+
+% <!-- point: agents-inherited-the-implementation-centered-object | The first agentic-SE research inherited the engineering object in front of it — a repository and a task — and asked how to make a stronger reasoner perform it. -->
+
+The first generation of agentic software-engineering research inherited the engineering object already in front of it: a repository and a software-development task. The central question was how to make an increasingly capable reasoner perform that task more effectively.
+
+% <!-- point: repocoder-sweagent-autocoderover-share-an-orientation | Retrieval, purpose-built interfaces, program analysis, and specification inference differ, but they share an orientation: improve the machinery an agent uses to act on the software artifact. -->
+
+The progression is instructive. Early agentic software-engineering research improved agents\textquotesingle{} ability to work with existing software artifacts. Repository retrieval made relevant code and documentation available during implementation~\citep{zhang2023repocoder}. Purpose-built interfaces improved an agent\textquotesingle s ability to navigate repositories, edit files, and execute tests~\citep{yang2024sweagent}. Program analysis helped agents locate and reason about changes by exploiting program structure rather than treating a project as a collection of files~\citep{zhang2024autocoderover}. More recent work has also attempted to infer specifications from existing artifacts~\citep{ruan2025specrover}. These developments improve how agents understand and modify software, and establish important foundations for autonomous implementation. They share an orientation: improving the machinery an agent uses to act on the software artifact.
+
+% <!-- point: agent-governance-research-is-another-antecedent | Agent-governance research translates requirements into controls across design-time, runtime, and assurance layers, evaluates actions against path-dependent policies, and integrates enforcement into an agent's operating environment; MAGE's governance-conversion process adds how implementation reveals missing requirements. | terms: governance-conversion, alignment-principle -->
+
+Research on agent governance provides another important antecedent. Existing methods translate organizational and regulatory obligations into technical controls and assign those controls across design-time, runtime, and assurance layers~\citep{koch2026governance}. Other frameworks evaluate a proposed action against policies that depend on the agent\textquotesingle s execution history~\citep{kaptein2026runtime}. Governance-by-construction systems demonstrate how policy enforcement can be integrated into an agent\textquotesingle s operating environment~\citep{shlomov2026construction}. These approaches develop architectures and methods for governing agentic systems. MAGE\textquotesingle s governance-conversion process additionally accounts for how failures encountered during implementation reveal missing requirements or controls, and how engineers preserve those lessons for subsequent work.
+
+% <!-- point: mage-accepts-machinery-and-changes-the-object | MAGE accepts that machinery and enlarges the engineering object: what durable environment should be engineered around autonomous implementation. -->
+
+MAGE accepts that machinery and enlarges the engineering object. The question is no longer only how an agent should navigate a repository, retrieve context, use tools, or construct a patch. It is what durable environment should be engineered around autonomous implementation: which system properties deserve explicit representation; which requirements deserve enforcement; what evidence work must produce; how representations remain in correspondence with the implementation; and how recurring judgment becomes machinery inherited by later work.
+
+% <!-- point: the-difference-is-level-not-opposition | Retrieval, code search, interfaces, tests, and tools belong inside a governed engineering environment — pieces of a larger engineered substrate, not accessories to a coding agent. -->
+
+The difference is one of level, not opposition. Repository retrieval, structured code search, agent-computer interfaces, tests, and tool use all belong inside a governed engineering environment. MAGE\textquotesingle s claim is that they are pieces of a larger engineered substrate rather than accessories to a coding agent.
+
+\section{The Old Dream, with a New Substrate}\label{heading:the-old-dream-with-a-new-substrate}
+
+% <!-- point: the-old-dream-with-a-new-substrate | The intelligent-programming-partner dream is decades old; commodity intelligence finally lets us run much of it at production scale, where its next-order problems become visible. -->
+
+The ambition predates today\textquotesingle s coding agents. In the 1980s, Charles Rich and Richard Waters\textquotesingle s Programmer\textquotesingle s Apprentice envisioned an AI system not merely as a programming tool but as an agent in the software process. The engineer would share programming knowledge with the Apprentice and delegate work across implementation, design, requirements, verification, explanation, and documentation~\citep{rich-waters}. Its internal representations made programming concepts explicit so that routine questions could be answered from represented knowledge rather than reconstructed from first principles.
+
+The project realized important pieces of that vision, but under different constraints. Its intelligence depended heavily on programming knowledge deliberately encoded into specialized representations; Rich and Waters themselves observed that the economics failed when too much knowledge had to be supplied for each problem. Commodity intelligence changes that premise. A general-purpose reasoner can now arrive with substantial prior competence, enter an unfamiliar repository, use tools, interpret natural-language intent, and construct substantial implementations without the engineering organization first encoding everything it might need to know.
+
+Earlier systems could demonstrate pieces of that vision; today\textquotesingle s systems realize enough of it to expose the next-order engineering problems: keeping representations trustworthy, deciding which requirements deserve enforcement, producing evidence at agentic velocity, and converting recurring judgment into machinery that later work inherits.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 163–163.
+
+### B1 — book/latex/sources/part7/7.3-what-the-theory-predicts.tex
+
+Move the unique certification-cost evidence and organizational adoption citation from §8.2.1 to P3. Proposition statements remain unchanged.
+
+```latex
+Commodity intelligence changes both sides of the investment decision. Delegating more work increases the potential value of representations that preserve knowledge across tasks and mechanisms that enforce requirements across realizations. The same intelligence can help construct and maintain those representations and mechanisms, reducing the cost of obtaining their benefits. An investment that previously required too much engineering effort may therefore become worthwhile. The principles of model-based engineering and formal verification remain applicable; the economic conditions under which we apply them have changed.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 203–203.
+
+### B2 — book/latex/sources/part7/7.3-what-the-theory-predicts.tex
+
+Carry the third supporting reference from removed §8.2.2 into the existing modeling-language investment paragraph.
+
+```latex
+The latter arrangement is familiar in model-based engineering. An organization can invest in a modeling language and its associated analyses, transformations, and validation rules. Engineers subsequently use that vocabulary to express additional engineering knowledge without constructing new machinery for every model element. The same investment may serve several generations of a product or several products~\citep{schmidt2006model,kelly2008domain}.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 209–209.
+
+### B3 — book/latex/sources/part7/7.3-what-the-theory-predicts.tex
+
+Merge §8.2.2’s useful distinctions into P4, under Reuse Across Tasks and Requirements. The next unchanged paragraph supplies return, carrying-cost, and premature-generalization qualifications. Preserve the newly approved organizational-depreciation paragraph farther below.
+
+```latex
+Commodity intelligence may change the economics of developing such machinery. Where constructing a domain-specific modeling environment previously required substantial specialist effort, agents may make smaller, project-specific investments economical. An engineer can begin with a modest representation and develop its semantics and consumers as further engineering questions arise.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 179–179.
+
+### B4 — book/latex/sources/part7/7.3-what-the-theory-predicts.tex
+
+Preserve the Infrastructure/Policy as Code analogy from §8.1.5 beside P4’s definition of accumulated capital. Do not move the whole production-system introduction.
+
+```latex
+We build engineering capital by making things that help with later work. A recurring failure may lead to a validator; an architectural distinction may become a model; an operational lesson may become a procedure; a newly understood requirement may become part of the maintained specification. These changes preserve selected engineering judgments in forms that later engineers and agents can use without reconstructing the original reasoning. Engineering capital can also be created deliberately before a failure occurs or transferred from another system.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 103–103.
+
+### C1 — book/latex/sources/part8/8.1-reorganization-of-se.tex
+
+Compress the probability-model recap. Table 8.1 and its equations remain; §7.2 owns the derivation.
+
+```latex
+Where that displaced effort settles depends on which parts of the production system become cheaper and more reliable. \magevalue{chapter:theory} supplies the distinctions. Faithful production through a representation \(R\) depends on whether it encodes the consequential requirements (\(E\)), expressed as \(P(E \mid R)\), and whether the agent fulfills them (\(F\)), expressed as \(P(F \mid E,R)\). Interpretation contributes to the second term. Governance separately concerns which unacceptable results the mechanisms detect, reject, or prevent. Cost includes realization attempts and the work required to keep representations and controls useful as the software changes. The engineer chooses the representation and the Alignment strategy together against those quantities.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 107–107.
+
+### C2 — book/latex/sources/part8/8.1-reorganization-of-se.tex
+
+Shorten the second explanation before Table 8.1 while preserving uncertainty about combinations.
+
+```latex
+Technological progress can move these terms independently. Reasoners can improve. So can the machinery for constructing and maintaining representations, the machinery for realizing them, and the machinery for detecting and refusing unacceptable results. \autoref{effort-trajectories} sketches how each would redirect engineering effort. A technical advance could change several terms at once, and representation machinery changes probabilities and costs alike.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 175–183.
+
+### C3 — book/latex/sources/part8/8.1-reorganization-of-se.tex
+
+Refocus §8.1.5 on review work. Retain its stable label, the Bosu/SCOPE citations, all four review questions, and the following implementation-as-evidence paragraph. Move the infrastructure analogy via B4.
+
+```latex
+\section{Engineering the Production System}\label{heading:engineering-the-production-system}
+
+% <!-- point: two-places-engineering-attention-can-go | Chapter 5 distinguished two places engineering attention can go as realization becomes abundant: operating agentic machinery, and engineering the production system around it so selected knowledge, evidence, and controls persist across acts of realization. -->
+
+\magevalue{chapter:software-factories} distinguished two places engineering attention can go as realization becomes abundant. Engineers can spend increasing effort operating agentic machinery: supplying work and context, coordinating agents, inspecting output, and resolving exceptions. They can also engineer the production system around that machinery so that selected knowledge, evidence, and controls persist across acts of realization.
+
+\magevalue{chapter:engineering} argued that a successful engineering process produces both a product and an engineering basis for understanding, evaluating, and changing it. Commodity intelligence allows us to reconsider what that engineering basis can contain. Agents can help recover and maintain engineering knowledge, making more extensive representations economical; they can also construct machinery that uses it. DevOps offers a close precedent for this second step. Infrastructure as Code and Policy as Code moved knowledge that once lived in operating practice into executable artifacts. MAGE generalizes the move without insisting on code as the form: an engineering decision might become a type, model, schema, validator, permission, workflow, or documented review requirement. Engineers must decide which knowledge to preserve and how later work should use it.
+
+Code review provides one example of how this changes engineering practice. At low change volume, an experienced engineer can treat the diff as the principal reasoning surface: inspect the implementation, reconstruct the surrounding architecture, examine the tests, and decide whether the change belongs. That strategy becomes increasingly costly as implementation grows abundant. Earlier empirical work found that larger changes taxed human review and reduced useful feedback~\citep{bosu2015useful}. Greiler\textquotesingle s SCOPE proposal responds to agentic development by moving detailed implementation review into the developer--agent loop and making team review risk-proportional~\citep{greiler2026scope}. MAGE additionally changes the surfaces available to the reviewer. When the environment holds explicit models of structure, behavior, ownership, execution, measurement, and provenance, those models become review surfaces in their own right.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 201–203.
+
+### C4 — book/latex/sources/part8/8.1-reorganization-of-se.tex
+
+Remove the concluding return to constructing machinery, already explained in §7.1/P4. End the review subsection on evaluation cost versus producer success.
+
+```latex
+% <!-- point: not-a-new-lifecycle-phase-but-a-new-means-of-exercising-it | Cheaper construction and maintenance of engineering machinery make more preserved decisions operational in subsequent work. -->
+
+Engineering organizations have long preserved knowledge so that subsequent engineers can use it. Commodity intelligence creates an opportunity to make more of that knowledge operational. A decision that once had to be understood and applied by each engineer can become part of the machinery through which subsequent work proceeds. Agents can help construct this machinery as well as use it. As the cost of doing so falls, engineers can reconsider which portions of their accumulated knowledge should remain records for consultation and which should become active parts of the production system.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 15–15.
+
+### D1 — book/latex/sources/part8/8.2-software-rejoins-engineering.tex
+
+Retain the opening on chronology versus explicitness and Salado’s framing; turn the final sentence from reopening economics to applying it.
+
+```latex
+\cref{chapter:1.7-software-as-an-engineering-medium} examined the properties of software that helped shape this balance. As Salado emphasizes, engineering involves disciplined decision-making under uncertainty and competing objectives~\citep{salado2026}. Which representations are worth constructing depends on the decisions they help us make. We can now reconsider the economics of model-based engineering and the ways it can be combined with incremental development.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 17–47.
+
+### D2 — book/latex/sources/part8/8.2-software-rejoins-engineering.tex
+
+Keep the skeptical question and methodological answer. Move certification evidence through B1. Consolidate other machinery explanations into existing §§7.1, 7.2.2 and P1–P4 rather than copying them again. Keep the existing stable section label; remove the obsolete What Commodity Intelligence Changes subsection.
+
+```latex
+\section{Reconsidering Model-Based Software Engineering}\label{heading:why-software-often-modeled-differently}
+
+Software engineers have heard proposals for more extensive modeling before. Some have spent considerable time and money adopting the approaches discussed in \cref{chapter:1.7-software-as-an-engineering-medium}. An engineer who has worked with these approaches may reasonably ask why their economics should be different now.
+
+Recall the economic choice developed in \cref{chapter:1.7-software-as-an-engineering-medium}. Software engineers already had a precise representation they could inspect, analyze, and execute: the implementation. An additional model had to justify the effort of constructing it, using it, and maintaining its relationship to the program. The economic concern is reasonable. If implementing an experiment would answer the question sooner and more reliably, why first construct a separate representation?
+
+Whittle and colleagues reported an MDE case in which the poor readability and inefficiency of generated code increased certification costs eightfold~\citep{whittle2014practice}. Such experiences show why the economic comparison must include the surrounding engineering work and organizational changes, rather than code production alone~\citep{orlikowski1993case}.
+
+Consider an architectural model that records the dependencies in our payment service. A manually maintained diagram may be useful during design but cease to be trustworthy after several revisions. If engineers must repeatedly inspect the implementation to determine whether the diagram is current, consulting it has not eliminated much work. A representation used frequently to evaluate changes has a different value from one produced once for a review and then neglected. The question is what engineering work the model enables and what it costs to keep that work dependable.
+
+\subsection{What Commodity Intelligence Changes}
+
+% <!-- point: commodity-intelligence-moves-the-price-ratio | Commodity intelligence can lower the costs of implementation and of constructing and maintaining engineering representations. -->
+
+Commodity intelligence changes both sides of this comparison. Agents can reduce the labor of implementing and revising a program, making direct experimentation more attractive. They can also help construct models, write their analyses, and maintain the machinery that connects them to implementation. Lower implementation cost therefore does not settle the argument against modeling. Implementation and modeling can become cheaper together, and the appropriate balance depends on the questions engineers need to answer.
+
+% Evidence: lecture-framework-modeling | source: book/data/local-evidence/lecture-transcripts-2026-12-12/originals/en-Davis - 8_27 - SE with GenAI (MAGE - Course Conceptual Framework).txt | lines: 1090–1141, 1227–1234, 1352–1383 | kind: adapted teaching argument
+
+The demand for explicit engineering knowledge can increase at the same time. An agent entering a task may otherwise need to recover the architecture, constraints, and rationale from source code and scattered records. Repeating that investigation for each task consumes effort and creates repeated opportunities for a wrong inference. An architectural graph can expose the dependencies relevant to a decision without requiring the reasoner to reconstruct them from all the code that implements its components. Its value comes from selecting the distinctions needed for the question, as well as from preserving work already done.
+
+Maintaining such a representation need not mean keeping a diagram synchronized by hand. Engineers can derive descriptive views from implementation, generate selected artifacts from authoritative models, or check correspondence between representations. These are established model-based techniques. Agents can help construct and extend the machinery, while its analyses and checks supply evidence about whether the intended relationships still hold. The construction and carrying costs examined in \magevalue{sec:scope-conditions} remain part of the decision; cheaper machinery is valuable when it makes dependable engineering work economical.
+
+Model-driven engineering already accommodates models of selected concerns, partial generation, and combinations of modeling techniques~\citep{whittle2014practice}. Some approaches obtain their advantages through transformations designed for particular modeling languages and target platforms~\citep{schmidt2006model,kelly2008domain}. An agent adds another way to use a model: it can interpret the represented decisions and propose an implementation without requiring engineers to construct a custom transformation for every such task. The engineering environment must still establish whether that proposal satisfies the requirements. A deterministic transformation may remain preferable where its scope and guarantees fit the work.
+
+This makes heterogeneous and partially determined designs useful inputs to delegated engineering work. Requirements, architectural rules, behavioral models, and implementation evidence can constrain different aspects of a proposed change. An agent can investigate or realize the remaining choices within those constraints. Such models need not collectively determine every implementation detail. The distinction among unknown, tacit, and genuinely free choices still determines which decisions can responsibly remain open.
+
+The episodes in \magevalue{chapter:one-problem-many-models} show how this investment can develop through iteration. A failed realization exposes a missing distinction; investigation supplies a better model; a check or constraint preserves what has been learned during later changes. Experiments need not leave their results only in the implementation or the engineer's memory. Successive iterations can accumulate explicit engineering knowledge and machinery that lets subsequent work proceed with less repeated investigation and intervention.
+
+% <!-- point: the-separation-is-not-absolute | Implementation remains a source of engineering evidence while additional models support reasoning and delegated realization. -->
+
+There is consequently no need to choose between learning through working software and maintaining useful engineering models. Chronology and explicitness remain separate choices. We can defer a decision until experimentation supplies the evidence, then preserve that decision in a model and check its consequences during later work. More incremental development and more extensive modeling can support each other. The practical question is how much modeling machinery a particular project can afford, and what useful work it enables.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 49–55.
+
+### D3 — book/latex/sources/part8/8.2-software-rejoins-engineering.tex
+
+Remove §8.2.2 after B2/B3 incorporate its references and distinctive economic claims into P4. Keep the next methodological-spectrum section.
+
+```latex
+\section{Model-Based Engineering at Smaller Scales}\label{heading:model-based-engineering-at-smaller-scales}
+
+Model-based engineering has long required investment in modeling languages, editors, analyses, simulation, transformations, and verification tools. Domain-specific modeling makes the economic relationship explicit: a vocabulary and its associated machinery can reduce repeated engineering work, but their construction and maintenance must be justified by the problems they serve and the opportunities for reuse~\citep{schmidt2006model,kelly2008domain,kautz2018mbse}.
+
+
+
+Commodity intelligence may change the scale at which such investments become economical. If agents reduce the effort required to construct and maintain a representation and its consumers, a project, subsystem, or individual engineering problem may justify machinery that previously required broader reuse to repay its cost. An organization with established model-based engineering practices may instead use agents to extend its existing assets. Lower construction costs expand the engineering choices available; engineers must still judge which investments are worthwhile and whether the resulting machinery supplies dependable evidence.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 59–59.
+
+### D4 — book/latex/sources/part8/8.2-software-rejoins-engineering.tex
+
+Replace the missing smaller-scales antecedent with P4. Keep the complete model-first/model-last distinction and every subsequent paragraph, especially the Siemens–DocAble personal comparison.
+
+```latex
+If engineers can economically introduce modeling machinery for individual engineering problems, when should they construct the models? At one end of the spectrum, \emph{model-first} engineering develops representations of the intended system before realization, using them to guide design, analysis, and implementation. At the other, \emph{model-last} engineering begins with a working implementation and develops models afterward, to understand its behavior, recover its architecture, or establish properties that have become consequential. These are two possible arrangements of the engineering work, not mutually exclusive commitments.
+```
+
+Source revision: 4bb3909e5742d68a74e5e4f0440cd6a7a23c7226 plus approved working-tree refinements; original lines 46–46.
+
+### E1 — book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex
+
+Repair the only live manuscript pointer found to the removed smaller-scales subsection. No substantive §8.3 change; preserve its registry/digital-twin bridge.
+
+```latex
+The possibility raised in \autoref{8.2-software-rejoins-engineering:heading:model-based-engineering-at-smaller-scales} also matters here: agents may change the scale at which such engineering environments become economical. Smaller organizations could then construct project-specific models and analyses without first developing a comprehensive modeling infrastructure.
+```

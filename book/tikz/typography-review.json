@@ -10,23 +10,23 @@
     {
       "source": "book/assets/book-map.svg",
       "candidate": "book/tikz/figures/book-map.tex",
-      "source_sha256": "63fbca9c9d82160ba4c7a10c3587a397738a3b4bb3e760fd28b58fa43c4c3ff4",
-      "candidate_sha256": "2f286fc7faa14a6702233c5376f3a99208557221f69866aea5390e25e4e82e7f",
+      "source_sha256": "0ba8f1db101d384fd7f35b051d360567784778cfa2acdc6ea0dce6432c6b22cc",
+      "candidate_sha256": "8d03315be204c0855b98c4e4b0196efb732b8305d88e1b72cc023c0c0e81eb82",
       "decision": "refined",
       "reviewed_visually": true,
       "reason": "Construction-first Chapter 7: updated book map and navigation; new factory view shows agents alongside mechanical tools across engineering activities. Reviewed native figure proofs and common navigation layout.",
       "validation": {
         "date": "2026-12-17",
         "status": "passed",
-        "proof": "book/data/local-evidence/factory-vision-20261217/candidates.pdf",
-        "proof_sha256": "25e6b4e7e719de795a251b676de1eaeb236f2985ff65619a2df388980407eb4f",
+        "proof": "book/data/local-evidence/ch7-ch8-boundary-20261217/candidates.pdf",
+        "proof_sha256": "ed12baa1632de60e0e03031130723755740b75e0a7fbd6eb4567ec61e1f5ea60",
         "page": 1,
-        "width_bp": 205.97500610351562,
-        "height_bp": 514.9719848632812,
+        "width_bp": 205.975,
+        "height_bp": 514.972,
         "geometry_findings": 0,
         "typography_findings": 0,
         "reviewed_visually": true,
-        "scope": "Native figure pool; book-map, new factory architecture, and longest navigation label visually inspected. Shared navigation geometry checked mechanically across all variants."
+        "scope": "Chapter 7 synthesis: title and navigation updated; factory spacing tightened without reducing type; native pool geometry and typography passed."
       },
       "revision_date": "2026-12-17",
       "receipt": "book/tikz/receipts/book-map.json",
@@ -108,7 +108,7 @@
           "italic": true
         },
         {
-          "text": "7 The Model-Based",
+          "text": "7 Model-Based Agentic",
           "bold": true,
           "italic": false
         },
@@ -29721,23 +29721,23 @@
     {
       "source": "book/assets/nav-subway-p1.svg",
       "candidate": "book/tikz/figures/nav-subway-p1.tex",
-      "source_sha256": "bb629ec0525ca05d74d911b103e477247010b38160f0e5c3b0913f9ece0dbe0f",
-      "candidate_sha256": "a47c377fcaf63544a19f46740c4b4519cf952444d6f0b2194356748b7f3efec9",
+      "source_sha256": "d229e2cc3ce52692081ab5d9c1c8c5c2ea6725116a0f09964229ae3fc5173b4c",
+      "candidate_sha256": "93d8b83dd21479e2ce583b424cbf233c5a722dd2ff54f75e8c0e287e9b6ef23d",
       "decision": "refined",
       "reviewed_visually": true,
       "reason": "Construction-first Chapter 7: updated book map and navigation; new factory view shows agents alongside mechanical tools across engineering activities. Reviewed native figure proofs and common navigation layout.",
       "validation": {
         "date": "2026-12-17",
         "status": "passed",
-        "proof": "book/data/local-evidence/factory-vision-20261217/candidates.pdf",
-        "proof_sha256": "25e6b4e7e719de795a251b676de1eaeb236f2985ff65619a2df388980407eb4f",
+        "proof": "book/data/local-evidence/ch7-ch8-boundary-20261217/candidates.pdf",
+        "proof_sha256": "ed12baa1632de60e0e03031130723755740b75e0a7fbd6eb4567ec61e1f5ea60",
         "page": 144,
-        "width_bp": 449.15399169921875,
-        "height_bp": 77.81999969482422,
+        "width_bp": 449.154,
+        "height_bp": 75.977,
         "geometry_findings": 0,
         "typography_findings": 0,
         "reviewed_visually": true,
-        "scope": "Native figure pool; book-map, new factory architecture, and longest navigation label visually inspected. Shared navigation geometry checked mechanically across all variants."
+        "scope": "Chapter 7 synthesis: title and navigation updated; factory spacing tightened without reducing type; native pool geometry and typography passed."
       },
       "checks": [
         {
@@ -29771,7 +29771,7 @@
           "italic": false
         },
         {
-          "text": "Model-Based",
+          "text": "MAGE",
           "bold": false,
           "italic": false
         },
@@ -29811,23 +29811,23 @@
     {
       "source": "book/assets/nav-subway-p2.svg",
       "candidate": "book/tikz/figures/nav-subway-p2.tex",
-      "source_sha256": "f34d2e5590be62c33ccb8f14b2003de2515a96a67e94d9ff59e3a4351107638b",
-      "candidate_sha256": "b189a31f6c377777120e28de90e554a5d0ddc59bb8935445cf7c500c33a46c0f",
+      "source_sha256": "871b8e661a1aa150ff48aa974c5fd1307799d96ec7edf855ba4f62817aca3b66",
+      "candidate_sha256": "72b9b47f5e61954f7b42be44e12234feee6048620fd7fefcbef49807f441a88a",
       "decision": "refined",
       "reviewed_visually": true,
       "reason": "Construction-first Chapter 7: updated book map and navigation; new factory view shows agents alongside mechanical tools across engineering activities. Reviewed native figure proofs and common navigation layout.",
       "validation": {
         "date": "2026-12-17",
         "status": "passed",
-        "proof": "book/data/local-evidence/factory-vision-20261217/candidates.pdf",
-        "proof_sha256": "25e6b4e7e719de795a251b676de1eaeb236f2985ff65619a2df388980407eb4f",
+        "proof": "book/data/local-evidence/ch7-ch8-boundary-20261217/candidates.pdf",
+        "proof_sha256": "ed12baa1632de60e0e03031130723755740b75e0a7fbd6eb4567ec61e1f5ea60",
         "page": 145,
-        "width_bp": 449.15399169921875,
-        "height_bp": 77.81999969482422,
+        "width_bp": 449.154,
+        "height_bp": 75.977,
         "geometry_findings": 0,
         "typography_findings": 0,
         "reviewed_visually": true,
-        "scope": "Native figure pool; book-map, new factory architecture, and longest navigation label visually inspected. Shared navigation geometry checked mechanically across all variants."
+        "scope": "Chapter 7 synthesis: title and navigation updated; factory spacing tightened without reducing type; native pool geometry and typography passed."
       },
       "checks": [
         {
@@ -29861,7 +29861,7 @@
           "italic": false
         },
         {
-          "text": "Model-Based",
+          "text": "MAGE",
           "bold": false,
           "italic": false
         },
@@ -29901,23 +29901,23 @@
     {
       "source": "book/assets/nav-subway-p3.svg",
       "candidate": "book/tikz/figures/nav-subway-p3.tex",
-      "source_sha256": "9b409367d7287ea19737955363d826f39160c94eecd3069e905b496123d3cb20",
-      "candidate_sha256": "53e6b765afe90abcd493ef1b337293123867c88b0e77d846bcbe7deb8af71280",
+      "source_sha256": "9415e1186385790965a1ed7dea5290eb368d21adc66e9c6ec3f7ef70c6b6168c",
+      "candidate_sha256": "f984d21c48c3e2126c421b2ad835b7ef7443e3acaf3621c483254dd3e549f347",
       "decision": "refined",
       "reviewed_visually": true,
       "reason": "Construction-first Chapter 7: updated book map and navigation; new factory view shows agents alongside mechanical tools across engineering activities. Reviewed native figure proofs and common navigation layout.",
       "validation": {
         "date": "2026-12-17",
         "status": "passed",
-        "proof": "book/data/local-evidence/factory-vision-20261217/candidates.pdf",
-        "proof_sha256": "25e6b4e7e719de795a251b676de1eaeb236f2985ff65619a2df388980407eb4f",
+        "proof": "book/data/local-evidence/ch7-ch8-boundary-20261217/candidates.pdf",
+        "proof_sha256": "ed12baa1632de60e0e03031130723755740b75e0a7fbd6eb4567ec61e1f5ea60",
         "page": 146,
-        "width_bp": 449.15399169921875,
-        "height_bp": 77.81999969482422,
+        "width_bp": 449.154,
+        "height_bp": 75.977,
         "geometry_findings": 0,
         "typography_findings": 0,
         "reviewed_visually": true,
-        "scope": "Native figure pool; book-map, new factory architecture, and longest navigation label visually inspected. Shared navigation geometry checked mechanically across all variants."
+        "scope": "Chapter 7 synthesis: title and navigation updated; factory spacing tightened without reducing type; native pool geometry and typography passed."
       },
       "checks": [
         {
@@ -29951,7 +29951,7 @@
           "italic": false
         },
         {
-          "text": "Model-Based",
+          "text": "MAGE",
           "bold": false,
           "italic": false
         },
@@ -29991,23 +29991,23 @@
     {
       "source": "book/assets/nav-subway-p4.svg",
       "candidate": "book/tikz/figures/nav-subway-p4.tex",
-      "source_sha256": "ee3b5deda4e3ed5dd794f881e06633d99ddc9e48be134a6c766da0f325b8eb3c",
-      "candidate_sha256": "488452579bb99b03bc25804dee1c239ea5003cef931ad2b6e862bde3c38193f2",
+      "source_sha256": "b1565b9d452a5bb39c05fefe8d0df7750c7f348e91b5f5422b6d71a98b6a9112",
+      "candidate_sha256": "54312c09a02feeb022a6a8ec8b28f8f954b3513a23074fffa96d2f8b5cbae7f7",
       "decision": "refined",
       "reviewed_visually": true,
       "reason": "Construction-first Chapter 7: updated book map and navigation; new factory view shows agents alongside mechanical tools across engineering activities. Reviewed native figure proofs and common navigation layout.",
       "validation": {
         "date": "2026-12-17",
         "status": "passed",
-        "proof": "book/data/local-evidence/factory-vision-20261217/candidates.pdf",
-        "proof_sha256": "25e6b4e7e719de795a251b676de1eaeb236f2985ff65619a2df388980407eb4f",
+        "proof": "book/data/local-evidence/ch7-ch8-boundary-20261217/candidates.pdf",
+        "proof_sha256": "ed12baa1632de60e0e03031130723755740b75e0a7fbd6eb4567ec61e1f5ea60",
         "page": 147,
-        "width_bp": 449.15399169921875,
-        "height_bp": 77.81999969482422,
+        "width_bp": 449.154,
+        "height_bp": 75.977,
         "geometry_findings": 0,
         "typography_findings": 0,
         "reviewed_visually": true,
-        "scope": "Native figure pool; book-map, new factory architecture, and longest navigation label visually inspected. Shared navigation geometry checked mechanically across all variants."
+        "scope": "Chapter 7 synthesis: title and navigation updated; factory spacing tightened without reducing type; native pool geometry and typography passed."
       },
       "checks": [
         {
@@ -30041,7 +30041,7 @@
           "italic": false
         },
         {
-          "text": "Model-Based",
+          "text": "MAGE",
           "bold": false,
           "italic": false
         },
@@ -30081,23 +30081,23 @@
     {
       "source": "book/assets/nav-subway-p5.svg",
       "candidate": "book/tikz/figures/nav-subway-p5.tex",
-      "source_sha256": "fdf327bf384ce6c2be76ff2163a2f058fe7657ad03f50f78dabb2a0002249a1b",
-      "candidate_sha256": "6c86b9d07d2e216470e13a58b09ff3630ccbd3e20fa1ae38f47d87a1b92ac020",
+      "source_sha256": "e68156704add289f9ce7da247a7d405abb07e1ff4c8d59dd08d27a2d6bbe12dc",
+      "candidate_sha256": "6ee5cacd51d228627ec26bea5d7df6aa3e686bfdc62e038dbdaf7032ca446cfc",
       "decision": "refined",
       "reviewed_visually": true,
       "reason": "Construction-first Chapter 7: updated book map and navigation; new factory view shows agents alongside mechanical tools across engineering activities. Reviewed native figure proofs and common navigation layout.",
       "validation": {
         "date": "2026-12-17",
         "status": "passed",
-        "proof": "book/data/local-evidence/factory-vision-20261217/candidates.pdf",
-        "proof_sha256": "25e6b4e7e719de795a251b676de1eaeb236f2985ff65619a2df388980407eb4f",
+        "proof": "book/data/local-evidence/ch7-ch8-boundary-20261217/candidates.pdf",
+        "proof_sha256": "ed12baa1632de60e0e03031130723755740b75e0a7fbd6eb4567ec61e1f5ea60",
         "page": 148,
-        "width_bp": 449.15399169921875,
-        "height_bp": 77.81999969482422,
+        "width_bp": 449.154,
+        "height_bp": 75.977,
         "geometry_findings": 0,
         "typography_findings": 0,
         "reviewed_visually": true,
-        "scope": "Native figure pool; book-map, new factory architecture, and longest navigation label visually inspected. Shared navigation geometry checked mechanically across all variants."
+        "scope": "Chapter 7 synthesis: title and navigation updated; factory spacing tightened without reducing type; native pool geometry and typography passed."
       },
       "checks": [
         {
@@ -30131,7 +30131,7 @@
           "italic": false
         },
         {
-          "text": "Model-Based",
+          "text": "MAGE",
           "bold": false,
           "italic": false
         },
@@ -30172,23 +30172,23 @@
     {
       "source": "book/assets/nav-subway-p6.svg",
       "candidate": "book/tikz/figures/nav-subway-p6.tex",
-      "source_sha256": "802291d13531960a0a0dc7cfb32beaa7729085b376759f4f0769111d1fa9e472",
-      "candidate_sha256": "ecb9526113d52356cf9bca55e142aa17171ba2e50395bac82eedd403d71759c3",
+      "source_sha256": "5750514d39511263bafbd90c73fe01b672f6c9bb30e3635458302dad43bc9591",
+      "candidate_sha256": "344a9246d594985849c3361f3aad2b627b8c5dd1461b9a46660f213daa7e9fe7",
       "decision": "refined",
       "reviewed_visually": true,
       "reason": "Construction-first Chapter 7: updated book map and navigation; new factory view shows agents alongside mechanical tools across engineering activities. Reviewed native figure proofs and common navigation layout.",
       "validation": {
         "date": "2026-12-17",
         "status": "passed",
-        "proof": "book/data/local-evidence/factory-vision-20261217/candidates.pdf",
-        "proof_sha256": "25e6b4e7e719de795a251b676de1eaeb236f2985ff65619a2df388980407eb4f",
+        "proof": "book/data/local-evidence/ch7-ch8-boundary-20261217/candidates.pdf",
+        "proof_sha256": "ed12baa1632de60e0e03031130723755740b75e0a7fbd6eb4567ec61e1f5ea60",
         "page": 149,
-        "width_bp": 449.15399169921875,
-        "height_bp": 77.81999969482422,
+        "width_bp": 449.154,
+        "height_bp": 75.867,
         "geometry_findings": 0,
         "typography_findings": 0,
         "reviewed_visually": true,
-        "scope": "Native figure pool; book-map, new factory architecture, and longest navigation label visually inspected. Shared navigation geometry checked mechanically across all variants."
+        "scope": "Chapter 7 synthesis: title and navigation updated; factory spacing tightened without reducing type; native pool geometry and typography passed."
       },
       "checks": [
         {
@@ -30222,7 +30222,7 @@
           "italic": false
         },
         {
-          "text": "Model-Based",
+          "text": "MAGE",
           "bold": false,
           "italic": false
         },
@@ -30262,23 +30262,23 @@
     {
       "source": "book/assets/nav-subway-p7.svg",
       "candidate": "book/tikz/figures/nav-subway-p7.tex",
-      "source_sha256": "12370901b6bc0f8ed9917645880451455b5cf8344d614c6517edc768822eb4c5",
-      "candidate_sha256": "777255d464a42e6e6d6deecb7e23143d6dcd1dd5e95bf60da61da2c8ae7e87e2",
+      "source_sha256": "aac5f960995dab5d6fa7b6a67ac02e46126a23f978adf17b9dbe44348ccd1e35",
+      "candidate_sha256": "4f651b346ec26f4b11b0bf86af217ab09e0ef3a3b8ac2c8794ef3091ba8cc0b7",
       "decision": "refined",
       "reviewed_visually": true,
       "reason": "Construction-first Chapter 7: updated book map and navigation; new factory view shows agents alongside mechanical tools across engineering activities. Reviewed native figure proofs and common navigation layout.",
       "validation": {
         "date": "2026-12-17",
         "status": "passed",
-        "proof": "book/data/local-evidence/factory-vision-20261217/candidates.pdf",
-        "proof_sha256": "25e6b4e7e719de795a251b676de1eaeb236f2985ff65619a2df388980407eb4f",
+        "proof": "book/data/local-evidence/ch7-ch8-boundary-20261217/candidates.pdf",
+        "proof_sha256": "ed12baa1632de60e0e03031130723755740b75e0a7fbd6eb4567ec61e1f5ea60",
         "page": 150,
-        "width_bp": 449.15399169921875,
-        "height_bp": 77.41300201416016,
+        "width_bp": 449.154,
+        "height_bp": 75.977,
         "geometry_findings": 0,
         "typography_findings": 0,
         "reviewed_visually": true,
-        "scope": "Native figure pool; book-map, new factory architecture, and longest navigation label visually inspected. Shared navigation geometry checked mechanically across all variants."
+        "scope": "Chapter 7 synthesis: title and navigation updated; factory spacing tightened without reducing type; native pool geometry and typography passed."
       },
       "checks": [
         {
@@ -30312,7 +30312,7 @@
           "italic": false
         },
         {
-          "text": "Model-Based",
+          "text": "MAGE",
           "bold": true,
           "italic": false
         },
@@ -30324,10 +30324,10 @@
       ],
       "evidence": [
         {
-          "source_text": "Theory",
+          "source_text": "MAGE",
           "source_style": "bold current station, regular peers",
           "semantic_role": "Current chapter locator",
-          "candidate_text": "Theory",
+          "candidate_text": "MAGE",
           "candidate_style": "bold current station, regular peers"
         }
       ],
@@ -37086,23 +37086,23 @@
     {
       "source": "book/assets/nav-subway-p8.svg",
       "candidate": "book/tikz/figures/nav-subway-p8.tex",
-      "source_sha256": "964312a3868bbcde77ab5c789da2d0fbb0ffef2339576db750fa993900962e66",
-      "candidate_sha256": "4b40f1c1fa72b2a48baf0ec4c539509e4129cb3860918a2cbbf5b4c0d4447baf",
+      "source_sha256": "003c16e382f41395882b7efa09206177a2dd95717dfdd608cf9f0f49232c38fb",
+      "candidate_sha256": "f0a989eba14a6df4d19d370c4cf64832e6973e691a4b923ddf1cebff6eacbb30",
       "decision": "new",
       "reviewed_visually": true,
       "reason": "Construction-first Chapter 7: updated book map and navigation; new factory view shows agents alongside mechanical tools across engineering activities. Reviewed native figure proofs and common navigation layout.",
       "validation": {
         "date": "2026-12-17",
         "status": "passed",
-        "proof": "book/data/local-evidence/factory-vision-20261217/candidates.pdf",
-        "proof_sha256": "25e6b4e7e719de795a251b676de1eaeb236f2985ff65619a2df388980407eb4f",
+        "proof": "book/data/local-evidence/ch7-ch8-boundary-20261217/candidates.pdf",
+        "proof_sha256": "ed12baa1632de60e0e03031130723755740b75e0a7fbd6eb4567ec61e1f5ea60",
         "page": 151,
-        "width_bp": 449.15399169921875,
-        "height_bp": 77.6719970703125,
+        "width_bp": 449.154,
+        "height_bp": 75.829,
         "geometry_findings": 0,
         "typography_findings": 0,
         "reviewed_visually": true,
-        "scope": "Native figure pool; book-map, new factory architecture, and longest navigation label visually inspected. Shared navigation geometry checked mechanically across all variants."
+        "scope": "Chapter 7 synthesis: title and navigation updated; factory spacing tightened without reducing type; native pool geometry and typography passed."
       },
       "checks": [
         {
@@ -37136,7 +37136,7 @@
           "italic": false
         },
         {
-          "text": "Model-Based",
+          "text": "MAGE",
           "bold": false,
           "italic": false
         },
@@ -37410,7 +37410,7 @@
       "candidate": "book/tikz/figures/model-based-factory.tex",
       "decision": "new",
       "reviewed_visually": true,
-      "reason": "Construction-first Chapter 7: updated book map and navigation; new factory view shows agents alongside mechanical tools across engineering activities. Reviewed native figure proofs and common navigation layout.",
+      "reason": "Existing assets feed knowledge acquisition; specialized tools retain representations and semantics; product and factory evolution feed continuing correspondence work. Native proof visually reviewed.",
       "checks": [
         {
           "text": "Engineers",
@@ -37463,21 +37463,21 @@
           "italic": false
         }
       ],
-      "source_sha256": "76dc166fc460b717b40d36d21eae7a9f07f5ccdf2489abdefb03f5af35712ef4",
-      "candidate_sha256": "c7c4ef637109e341666ef6c49f30587663ca61d3898b49220fb105fd88fdfbd9",
+      "source_sha256": "3ce41fc3ed7ef59a067db6755d68847b1b5dac83706cf6560f5a35598412dff1",
+      "candidate_sha256": "73e3990f16189e576335a46d4911725df64cd933643a143282a06b0946e1b13d",
       "revision_date": "2026-12-17",
       "validation": {
         "date": "2026-12-17",
         "status": "passed",
-        "proof": "book/data/local-evidence/factory-vision-20261217/candidates.pdf",
-        "proof_sha256": "25e6b4e7e719de795a251b676de1eaeb236f2985ff65619a2df388980407eb4f",
+        "proof": "book/data/local-evidence/ch7-ch8-boundary-20261217/candidates.pdf",
+        "proof_sha256": "ed12baa1632de60e0e03031130723755740b75e0a7fbd6eb4567ec61e1f5ea60",
         "page": 70,
-        "width_bp": 445.9729919433594,
-        "height_bp": 493.97198486328125,
+        "width_bp": 445.973,
+        "height_bp": 491.972,
         "geometry_findings": 0,
         "typography_findings": 0,
         "reviewed_visually": true,
-        "scope": "Native figure pool; book-map, new factory architecture, and longest navigation label visually inspected. Shared navigation geometry checked mechanically across all variants."
+        "scope": "Chapter 7 synthesis: title and navigation updated; factory spacing tightened without reducing type; native pool geometry and typography passed."
       }
     }
   ],

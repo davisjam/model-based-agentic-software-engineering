@@ -779,8 +779,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex",
       "projection": "book/frontmatter/0.1-how-to-read-this-book.md",
-      "source_hash": "378889554d65cbd7fd2425b6c476ec16d4600c94a910fd902b1606f4bdc0d40a",
-      "projection_hash": "f73088469d62ed275b8aa97371df1c72edc48c6654b90d4ffa7827346c73a961"
+      "source_hash": "7497fb1b9d6472ef61739610d942cf4051bbf0f35db8efd45b35cfe6f8466e20",
+      "projection_hash": "d7978317205680977efc688922c917df23bdd12302ad83b14e9d22e7d9d69355"
     },
     {
       "source": "book/latex/sources/frontmatter/0.2-what-this-book-argues.tex",
@@ -803,8 +803,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.5-preface.tex",
       "projection": "book/frontmatter/0.5-preface.md",
-      "source_hash": "c842925d50c888ccf3b8a4255f9164daace3ccad7c4b16d5ff03ed83abc820fc",
-      "projection_hash": "0d4f78292a3d76d2ae8d12b5ec3ec4361b709cf889fa987425b510388f6f2585"
+      "source_hash": "657530c4427cfd0181f844d7b92379cb8fecdd39da7a95729e66f8bcd6f576af",
+      "projection_hash": "3d8f04ef52d03cc2bedeaea0603c3c4503e3e150b243d4f245ad23f923442993"
     },
     {
       "source": "book/latex/sources/part1/00-part-intro.tex",
@@ -1061,56 +1061,56 @@
     {
       "source": "book/latex/sources/part7/7.2-toward-a-theory-of-mage.tex",
       "projection": "book/part7/7.2-toward-a-theory-of-mage.md",
-      "source_hash": "25b33d689348d2dfedfed3bc8cf7f85019338bc36b7660ce2712a3d7527a3672",
-      "projection_hash": "3d677e43f2813df0fd0ddfd7383e0b162bb42415469b39925a0518fefede6991"
+      "source_hash": "d1225a132d5b2c4c43f5667454045c0d75d9cecffccdf2f9f858b606c76152cd",
+      "projection_hash": "f73c9a8750bd51c998696ae3557042cebbfca79c0207dfa76ad8b3aa5c4284c9"
     },
     {
       "source": "book/latex/sources/part7/7.3-what-the-theory-predicts.tex",
       "projection": "book/part7/7.3-what-the-theory-predicts.md",
-      "source_hash": "360b7f901db508ed4ef648bda6bdea6091973e0acd70513b4a65fb908fff4cb0",
-      "projection_hash": "9ce3f2309eee5e0281e68558d02a9ab912653aa2a6f717af2bae9f2a63f09230"
+      "source_hash": "8fbb92cb78423f8dbc7fe38ab288edffba241d59efaedd0b7b85041976e0296d",
+      "projection_hash": "b57c143935d95b592f628ad5ac655ddf187da7403afac8605183794c0a51699b"
     },
     {
       "source": "book/latex/sources/part7/7.4-scope-conditions.tex",
       "projection": "book/part7/7.4-scope-conditions.md",
-      "source_hash": "0c242da5c7d36562b02e60bb5c84e69f7a0c1f61e5151196843cbe60e2dbf3a7",
-      "projection_hash": "311e817917a8f75b70709acd8c8aad5c850e85c22faa38cfcc3ba60fb628e266"
+      "source_hash": "adf6e3f4f93b03fde9408f6f21cc3449e166d3c561a4414ca0becaac7bd78788",
+      "projection_hash": "93cea0d97e980f1ed89e2d84190a5f4037a0aa948e313d1f39a6123767968c94"
     },
     {
       "source": "book/latex/sources/part7/7.5-research-agenda.tex",
       "projection": "book/part7/7.5-research-agenda.md",
-      "source_hash": "000624c7a3f6ed70a22b8039e6cf77f81e23d2f36a6f42505982687133d05f74",
-      "projection_hash": "ca3f2c4c6c679ac97ba6e722620fa565966545f649edb891f24180dc3034cef0"
+      "source_hash": "eaa087dfb70a0a33f57a50652fcc395acf776e89a25840bf706aca7ec2df4ef4",
+      "projection_hash": "00a3e8330601dc2532a85c9dac723182c03bc0e17534e8e9b0a91d97c5ca17bc"
     },
     {
       "source": "book/latex/sources/part7/7.6-what-the-theory-claims.tex",
       "projection": "book/part7/7.6-what-the-theory-claims.md",
-      "source_hash": "41c9843b954f14c8e11fcc73d01df67ddceb38ed3ab0ba67f44120e182f106ef",
-      "projection_hash": "f19649ad7734e31bb632e328a6f9b0a46bd85d782a49c0d02797ab9a6e018d29"
+      "source_hash": "ed9ebabb01ead4875f26abe5ea3d816541ae4f26b359075b9a65b5811addfd1f",
+      "projection_hash": "e5e37aefee4be31419f03c1a1156ec83dfe3aba14470445c381188788bf7ba49"
     },
     {
       "source": "book/latex/sources/part8/00-part-intro.tex",
       "projection": "book/part8/00-part-intro.md",
-      "source_hash": "6e8f856c799d47a30843beea17dc5554be435475ceb10983976b1bf3b7236228",
-      "projection_hash": "3e5ea632f12fcda6552525ae7d2cddb51a85a4f4130b3cc46c765ca43577684f"
+      "source_hash": "f398c8aea53f8965cd6b96012f18b74a5b9ba629db70845838f78f5cb4a10693",
+      "projection_hash": "cd3aa0be8b4214a052c0eac195124d798af419321faa463ac326d9161c279748"
     },
     {
       "source": "book/latex/sources/part8/8.1-reorganization-of-se.tex",
       "projection": "book/part8/8.1-reorganization-of-se.md",
-      "source_hash": "24219e41c6865c7b6b3a4385a46af67f84f8cb1ee2df8c7defcaf045448a520a",
-      "projection_hash": "262118ad43e2d66a09cf867b8a0af00b98211ac7f9437f83d155df9536ae360b"
+      "source_hash": "ce423a5c88af7991cf6c28f387ba82f7d6c82b54ca364e5cfb9dda52006935db",
+      "projection_hash": "50575e376087213ea3927c6ea250423ea62ba006b2c859b234a4c097deb8ef6f"
     },
     {
       "source": "book/latex/sources/part8/8.2-software-rejoins-engineering.tex",
       "projection": "book/part8/8.2-software-rejoins-engineering.md",
-      "source_hash": "e777c6909252860898e2ba818917e1183c4d650886d219b8a7eb8e91ef32a8d0",
-      "projection_hash": "cc4cfe6165405cb619f55145d78c747a8db445bbe4d98e1965ca0b9b9728c792"
+      "source_hash": "a1bba5b59cb86994af7c9b3e2b02828bad0bab21f457fcf42b14b78c3107db8c",
+      "projection_hash": "2b29da2ffa515f38a9a97ac63cd69299c22b1504de237c206a06fdaaa998878a"
     },
     {
       "source": "book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex",
       "projection": "book/part8/8.3-agentic-engineering-beyond-software.md",
-      "source_hash": "b1979971fbaf69cd092c4b2f59b8b6ecffa91643f356b1b6292c5f9462cee115",
-      "projection_hash": "173ccf4a0671a1d85b97ebfb25e809a1c644d91198fe857b55335a4b677e4059"
+      "source_hash": "adfc1c93e1a715223494a7e75b35af994011efd880aef39dda8776e2636b6765",
+      "projection_hash": "fc44c797f08548199df8930b4911188a092f4b4d0060f5938ead807b874093fb"
     },
     {
       "source": "book/latex/sources/part8/8.4-the-engineer.tex",
@@ -1177,8 +1177,8 @@
       "source": "book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex",
       "projection": "book/part7/7.1-a-vision-for-model-based-software-factories.md",
       "publication_status": "published",
-      "source_hash": "06dcc3c600ba181100fd148749d562f8384500aefb604dea603afe748285f74f",
-      "projection_hash": "38b437aa8fdedc7ac64e61959a8ee4cb9c839155725fac15ae02897211e3c52f"
+      "source_hash": "d10717765aa1c6ee2365e3d2bff3dd3979ebb22be4cbd5b6edb6cb853c20d1d2",
+      "projection_hash": "062a72c88a4d7d1b72ce64ffa3d982892a1bdd0f6f71b96e9bf3d955895f0809"
     }
   ],
   "engine_hash": "036a9418568f9c37a9475b0310ece1411f23ed2f65432be0c910ff3dd627b091",
