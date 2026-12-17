@@ -117,6 +117,12 @@
 \makeatother
 \setlist{topsep=0.4em,itemsep=0.15em,parsep=0pt,leftmargin=1.5em}
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+% Reading-guide geometry uses the list interface of the active tagged format.
+\newenvironment{bookreadingroutes}{%
+  \IfFormatAtLeastTF{2025-06-01}
+    {\begin{itemize}[begin-vspace=0pt,left-margin=1em]}
+    {\begin{itemize}[topsep=0pt,leftmargin=1em]}%
+}{\end{itemize}}
 % Tagged lists acquired native, hyphenated keys in LaTeX 2025-06-01.
 % Keep the reviewed claims geometry on both the older local format and CI.
 % https://tagging-project.latex-project.org/documentation/usage-instructions

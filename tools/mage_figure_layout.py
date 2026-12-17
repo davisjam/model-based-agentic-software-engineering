@@ -117,8 +117,8 @@ def reading_guide_columns(latex: str) -> str:
     navigation = '\n\n'.join(paragraphs) + '\n\n' + routes
     navigation = re.sub(r'\bChapter (\d+)', r'Chapter~\1', navigation)
     # Keep the expanded reading routes beside the map without reducing body type.
-    navigation = navigation.replace(r'\begin{itemize}',
-                                    r'\begin{itemize}[topsep=0pt,leftmargin=1em]')
+    navigation = navigation.replace(r'\begin{itemize}', r'\begin{bookreadingroutes}')
+    navigation = navigation.replace(r'\end{itemize}', r'\end{bookreadingroutes}')
     artwork = re.sub(r'^\\begin\{figure\}(?:\[[^]]*\])?', '', figure[0])
     artwork = artwork.removesuffix(r'\end{figure}')
     alt = ('The Preface and eight chapters lead to the Conclusion. '

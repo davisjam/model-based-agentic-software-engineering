@@ -43,6 +43,20 @@ def check_native(directory, expected):
     sources = [directory / "mage-cover.tex", directory / "handbook-cover.tex"]
     for source in sources:
         compile_tex(source)
+    # Exercise layout-specific lists too: enumitem keys accepted by older local
+    # formats are rejected by the native tagged-list interface used in CI.
+    routes = directory / "reading-routes.tex"
+    routes.write_text(r"""\DocumentMetadata{lang=en-US,pdfversion=2.0,testphase={phase-III}}
+\documentclass{book}
+\usepackage[mage]{house}
+\begin{document}
+\begin{bookreadingroutes}\tightlist
+\item Learning software engineering: Chapters 1--8 in order.
+\item Coming from another discipline: Chapters 1--2, 5, and 7.
+\end{bookreadingroutes}
+\end{document}
+""")
+    compile_tex(routes)
     # A behavioral negative control: the actual old cover must still fail. This
     # catches a missing/inactive tag checker, not just a missing wrapper string.
     broken = directory / "unmarked-cover.tex"
@@ -55,7 +69,7 @@ def check_native(directory, expected):
             raise
     else:
         raise RuntimeError("Negative control failed: unmarked shipout artwork was accepted")
-    print("Print tagging: both real covers pass; unmarked artwork is rejected.", flush=True)
+    print("Print tagging: both real covers and reading routes pass; unmarked artwork is rejected.", flush=True)
 
 
 def main():
