@@ -8,15 +8,13 @@
 
 % <!-- point: the-pieces-this-chapter-assembles | Chapter 5 examined the complete software factory; the theory focuses on its GEE and how reusable engineering structure supports the encoding and realization of intent. -->
 
-Producing more software changes is not necessarily progress. The changes must do what engineers intended, be worth the cost of producing them, and leave the system in a condition that supports further work.
-
-These are three different questions. We will examine each in turn, beginning with what it means for an agent to produce the software an engineer actually wanted.
+How should we engineer the factory envisioned in \cref{chapter:7.1-a-vision-for-model-based-software-factories}? To compare alternative arrangements of models, agents, and mechanical tools, we need to understand their effects on engineering work. We will examine three questions: whether we produce what we intend, what it costs us to do so, and how the work we undertake today affects what we can accomplish tomorrow.
 
 \section{Did We Build What We Intended?}\label{heading:encoding-and-realization}
 
 % <!-- point: the-starting-point-is-the-master-equation | The encoding–realization decomposition applies the chain rule to distinguish adequate encoding from fulfillment, before extending the account to delivery cost and accumulated structure. -->
 
-In \cref{2.4-the-agentic-substrate:heading:a-simple-probabilistic-model-of-success-with-agents}, we examined how the probability of successfully implementing individual features affects the probability of successfully implementing a whole system. Let us now examine what determines the probability of success on an individual engineering task.
+Consider the realization machinery in \autoref{model-based-factory}. Engineers and agents can employ different representations, reasoners, and mechanical tools to produce the same intended change. How do these arrangements affect the likelihood of obtaining the intended result? In \cref{2.4-the-agentic-substrate:heading:a-simple-probabilistic-model-of-success-with-agents}, we examined how the reliability of individual implementations affects the reliability of producing a whole system. We now examine what determines that reliability for an individual engineering task.
 
 When we delegate implementation, two things must go right. We must adequately express the requirements that the resulting system should satisfy, and the resulting implementation must satisfy those requirements. Either can fail. An encoding may omit an important requirement, or an agent may produce an implementation that violates a requirement we expressed correctly.
 
@@ -111,7 +109,7 @@ The appropriate degree of specification depends on the work. Some transformation
 
 % <!-- point: lifecycle-cost-counts-correct-delivery | Cost per correct admitted change counts initial construction, further investment, all attempts and upkeep over comparable requested work and a declared horizon. -->
 
-Having considered whether an agent produces the intended result, we turn to what it costs. Software development has always required implementation, review, testing, integration, and repair, with different amounts of human effort and automation. Conventional development provides a baseline against which to evaluate agentic alternatives. The relevant comparison is not how much an agent costs to produce code, but how much each arrangement costs to deliver acceptable software.
+Having examined how alternative engineering arrangements affect the reliability of production, we can consider the costs of establishing and using them. Software development has always required implementation, review, testing, integration, and repair, with different amounts of human effort and automation. Conventional development provides a baseline against which to evaluate agentic alternatives. The relevant comparison is not how much an agent costs to produce code, but how much each arrangement costs to deliver acceptable software.
 
 Agentic development changes that accounting. Inference, subscriptions, orchestration, and computing infrastructure introduce expenditures of their own. Engineers may spend less time implementing and more time specifying work, examining evidence, diagnosing failures, or maintaining the machinery that governs agents. The required expertise, staffing, and distribution of work may also change. Some costs fall, others rise, and some are newly introduced. Whether the overall arrangement is economical depends on the work delivered, its quality, and the full cost of producing and maintaining it.
 
@@ -178,7 +176,7 @@ This accounting makes alternative engineering arrangements comparable, but it do
 
 % <!-- point: se-needs-a-model-where-each-realization-changes-the-next | Models, controls and architectural changes affect the reliability and cost of later work. -->
 
-The cost of one engineering change is not the whole story. A change can also affect how easily the next change can be made. Adding a dependency model may spare later agents from reconstructing the architecture; adding a validator may prevent a recurring defect; and correcting an architectural irregularity may make subsequent implementation more reliable. Conversely, a change that introduces inconsistency or obscures important relationships can make later work harder.
+\autoref{7.1-a-vision-for-model-based-software-factories:heading:engineering-the-factory} considered how engineers could use the factory to improve the machinery through which they engineer. We now examine the cumulative effects of this arrangement. The value of an engineering change includes its effects on the work that follows. Adding a dependency model may spare later agents from reconstructing the architecture; adding a validator may prevent a recurring defect; and correcting an architectural irregularity may make subsequent implementation more reliable. Conversely, a change that introduces inconsistency or obscures important relationships can make later work harder.
 
 Maintained traceability relationships (\autoref{chapter:1.6-traceability}) have similar continuing value: they reduce the work of determining why earlier decisions were made and what subsequent changes affect.
 
@@ -201,7 +199,7 @@ For now, holding the foundation model fixed lets us examine the effects of chang
 
 % <!-- point: theory-of-mage-informal-statement | Agentic capacity and the available GEE jointly shape what the factory can accomplish; experience can change the GEE and affect later production. -->
 
-Agentic capacity and the GEE jointly shape what a software factory can accomplish, but they play different roles. Work orders specify the intended changes; foundation-model capability, concurrency, and implementation speed determine the available agentic capacity. The GEE supplies the representations, procedures, evidence, and controls through which that capacity is directed and governed. \autoref{mage-dynamic-model} relates these inputs to attempted work and realized performance, then shows how experience can change the environment available for later work.
+Agentic capacity and the GEE jointly shape what a software factory can accomplish, but they play different roles. Work orders specify the intended changes; foundation-model capability, concurrency, and implementation speed determine the available agentic capacity. The GEE supplies the representations, procedures, evidence, and controls through which that capacity is directed and governed. \autoref{mage-dynamic-model} develops the factory evolution relationship introduced in \autoref{model-based-factory}, relating the available engineering machinery and agentic capacity to realized performance and subsequent adaptation.
 
 \begin{figure}[htbp]
 \centering

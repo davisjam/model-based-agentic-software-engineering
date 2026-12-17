@@ -1,23 +1,27 @@
 {
   "source": "assets/model-based-factory.svg",
-  "claim": "One possible organization of a model-based software factory. Connected engineering representations support reasoning, realization, evaluation, and governance of both the product and the factory.",
-  "topology": "Existing models, tools, documents, and records inform knowledge acquisition. A registry connects representations and semantics retained by specialized tools. Reasoning, realization, and evaluation feed governed changes to product and factory; their evolution feeds renewed acquisition and correspondence work.",
+  "claim": "Engineers direct a model-based factory that produces software and is itself subject to engineering.",
+  "topology": "Engineers interact with the entire factory. Knowledge acquisition connects existing assets to a federated registry. All three complementary activities exchange knowledge with the registry, combining mechanical tools and agents. Governance applies throughout. One factory produces one software product; product experience returns to engineers. A separate, one-headed reflexive loop denotes factory evolution under engineering authority.",
   "required_terms": [
+    "Engineers",
+    "Knowledge acquisition",
     "Engineering model registry",
+    "Connects representations across tools",
     "Reasoning",
     "Realization",
     "Evaluation",
-    "Governance",
-    "Software product",
-    "Software factory",
-    "Knowledge acquisition",
+    "Mechanical tools",
     "Agents",
-    "Existing models, tools, documents, and records",
-    "Tools retain their representations and semantics",
-    "Product and factory evolution require maintained correspondence"
+    "Governance",
+    "apply throughout",
+    "Software product",
+    "Factory",
+    "evolution",
+    "Engineering",
+    "experience"
   ],
-  "bw_encoding": "White boxes, explicit labels, and arrows; no color semantics.",
-  "redesign": "Author-directed constructive vision, distinct from temporal accumulation model.",
+  "bw_encoding": "Pale gray factory boundary; white mechanical-tool panels and gray agent panels; labeled directed feedback paths.",
+  "redesign": "Author-approved one-factory, one-product composition with distinct experience and factory-evolution feedback paths.",
   "questions": [],
-  "alt": "Engineers direct work through a registry connecting representations retained in specialized tools. Agents and mechanical tools acquire knowledge from existing assets, reason, realize, and evaluate. Governance applies to product and factory changes; both outputs feed back into maintaining correspondence."
+  "alt": "Engineers direct the whole factory. Knowledge acquisition and a federated model registry connect to reasoning, realization, and evaluation, each combining mechanical tools and agents. Governance applies throughout. The software product feeds experience back to engineers; a separate loop shows engineers evolving the factory."
 }

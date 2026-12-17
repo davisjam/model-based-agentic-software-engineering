@@ -12060,9 +12060,9 @@
     {
       "source": "book/assets/model-based-factory.svg",
       "candidate": "book/tikz/figures/model-based-factory.tex",
-      "decision": "new",
+      "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Existing assets feed knowledge acquisition; specialized tools retain representations and semantics; product and factory evolution feed continuing correspondence work. Native proof visually reviewed.",
+      "reason": "Author-directed single product output, separate factory evolution and experience loops, federated registry, bidirectional activity relationships, and crosscutting governance.",
       "contracts": {
         "peer_groups": [
           {
@@ -12083,21 +12083,22 @@
           }
         ]
       },
-      "source_sha256": "3ce41fc3ed7ef59a067db6755d68847b1b5dac83706cf6560f5a35598412dff1",
-      "candidate_sha256": "73e3990f16189e576335a46d4911725df64cd933643a143282a06b0946e1b13d",
+      "source_sha256": "acd2a2d654d87cc62581ddbb3697d1c42f3618a6fbdc059861e90dc86dbcc558",
+      "candidate_sha256": "9d28deb3516c4a9490e215dd7359e2790f91177185dad94043d09fb680a1df56",
       "revision_date": "2026-12-17",
       "validation": {
-        "date": "2026-12-17",
-        "status": "passed",
-        "proof": "book/data/local-evidence/ch7-ch8-boundary-20261217/candidates.pdf",
-        "proof_sha256": "ed12baa1632de60e0e03031130723755740b75e0a7fbd6eb4567ec61e1f5ea60",
+        "proof": "book/data/local-evidence/factory-refinement-20261217/candidates.pdf",
+        "proof_sha256": "bbcebf85c9e27e48ab9f2dd5770cb1f94a0f92b3155ec91c9b15bbf1ea98433e",
         "page": 70,
         "width_bp": 445.973,
-        "height_bp": 491.972,
+        "height_bp": 549.971,
+        "geometry_audit": "book/data/local-evidence/factory-refinement-20261217/geometry-audit.json",
         "geometry_findings": 0,
+        "typography_audit": "book/data/local-evidence/factory-refinement-20261217/typography-audit.json",
         "typography_findings": 0,
+        "monochrome_pixels": true,
         "reviewed_visually": true,
-        "scope": "Chapter 7 synthesis: title and navigation updated; factory spacing tightened without reducing type; native pool geometry and typography passed."
+        "visual_review": "Inspected final pool page at print proportions. Labels fit their panels, feedback paths remain distinct, bidirectional registry connections are visible, and no strokes cross text."
       }
     }
   ],

@@ -275,6 +275,12 @@
       "placement": "centered",
       "width_bp": 240,
       "reason": "Narrow vertical roadmap; preserve legible type and fit the complete sequence on a page."
+    },
+    "model-based-factory": {
+      "width_bp": 450,
+      "placement": "centered",
+      "float_placement": "p",
+      "full_page_reason": "The author-approved architectural overview needs its native print size and complete caption on a dedicated page before Engineering Through the Factory."
     }
   }
 }

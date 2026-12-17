@@ -140,6 +140,12 @@ class FigurePrintLayoutTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'float placement'):
             self.render(self.figure)
 
+    def test_reviewed_full_page_exception_preserves_artwork_and_caption(self):
+        self.rule['figures']['compact'].update(
+            float_placement='p', full_page_reason='Dense architectural overview.')
+        self.assertEqual(self.render(self.figure),
+                         self.figure.replace('[htbp]', '[p]').replace(r'width=\linewidth', 'width=300bp'))
+
     def test_does_not_touch_inline_navigation_or_native_pool_graphics(self):
         native = r'\includegraphics[page=3,alt={Native}]{pool.pdf}'
         self.assertEqual(self.render(native), native)
