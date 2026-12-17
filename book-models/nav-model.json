@@ -99,7 +99,7 @@
       ]
     },
     "6": {
-      "subway_label": "Factories",
+      "subway_label": "Software Factories",
       "subway_label_derived_from": "DocAble Among Other Software Factories",
       "new_here_vocab": [
         "Software factory",
@@ -118,8 +118,8 @@
       ]
     },
     "7": {
-      "subway_label": "Theory",
-      "subway_label_derived_from": "The Theory",
+      "subway_label": "Model-Based Factory",
+      "subway_label_derived_from": "The Model-Based Software Factory",
       "new_here_vocab": [
         "Dynamic Model",
         "Environment quality",

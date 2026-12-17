@@ -47115,3 +47115,87 @@ The chapter's account of MAGE rests on five connected ideas.
 Together, these claims explain the dynamic at the center of MAGE. Commodity intelligence increases what an agent can attempt. Engineering determines how much of that capacity becomes reliable, governable, and cumulative. As the relative costs of reasoning, representation, and assurance change, so may the work engineers choose to perform themselves. \magevalue{chapter:profession} examines what those changing choices mean for the profession.
 
 ```
+
+
+## 2026-12-17 — Construction-first Chapter 7 framing
+
+Source revision: `5877fcabc5bcc9bc35dc63de16baff50d0d2a153`. Replaced on author direction by the factory vision, theoretical foundation, and complementary research agendas. Existing analyses, propositions, and literature retained.
+
+### `book/latex/sources/part7/00-part-intro.tex` (lines 1–22)
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-foreshadows: conversions-compound -->
+
+\magevalue{chapter:software-factories} examined DocAble's software factory and related arrangements reported by other organizations. These organizations differ in the engineering knowledge they preserve, the controls they enforce, and the work they delegate to agents. A representation that saves substantial effort in one environment may duplicate knowledge already available in another; a control that enables safe delegation may also impose costs that outweigh its benefit elsewhere. What determines whether an investment improves the reliability, cost, and cumulative value of engineering?
+
+We begin with three questions: did the agent produce what the engineer intended, what did it cost, and what did the work leave behind for subsequent engineering (\cref{chapter:7.1-toward-a-theory-of-mage})? Six theoretical propositions then examine representation and enforcement, investment and reuse, and acceleration and the migration of bottlenecks (\cref{chapter:7.2-what-the-theory-predicts}). We identify the conditions under which these relationships should matter (\cref{chapter:7.3-scope-conditions}) and then examine how measurements and comparisons can test them and guide engineering investment (\cref{chapter:7.4-research-agenda}).
+
+% <!-- principlebox -->
+
+% <!-- box-family: canonical -->
+
+\begin{quote}
+\mbox{}%
+\subsection{Key Ideas}\label{heading:the-synthesis}
+
+Agentic capacity makes implementation work cheaper, but more implementation does not necessarily mean more engineering progress. MAGE addresses the relationship between the two.
+
+Successful delegation requires engineers to express what they want and agents to produce it. But engineering does not consist of one attempt. Systems change repeatedly, and the work done today can make tomorrow's work easier or harder.
+
+The question is how engineers make today's work useful for later tasks: which knowledge to represent, which requirements to enforce, and which decisions should remain with a reasoner. The objective is durable progress at a justified cost, rather than maximum machinery or maximum implementation speed.
+\end{quote}
+```
+
+### `book/latex/sources/part7/7.4-research-agenda.tex` (lines 1–10)
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+
+% <!-- part-title: The Theory -->
+% <!-- chapter-title: A Research Agenda -->
+\chapter{A Research Agenda}
+
+% <!-- point: comparisons-test-propositions-and-guide-investment | Measurement and comparison establish where the proposed effects are substantial and guide investment; constructive research expands the engineering machinery available. -->
+
+The preceding propositions draw on established engineering principles and the experience examined throughout this book. Important questions remain about the conditions under which their effects are substantial and the economics of alternative engineering arrangements. Answering these questions would help engineers decide where to invest in representations, controls, and other engineering machinery. We consider how to measure these effects, how to investigate the proposed relationships, and how further research can expand the available engineering capabilities.
+
+```
+
+### `book/latex/sources/part7/7.5-what-the-theory-claims.tex` (lines 1–23)
+
+```latex
+% Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
+% <!-- part-title: The Theory -->
+% <!-- chapter-title: Summary -->
+\chapter{Summary}
+
+The chapter connects the reliability of individual realizations to the economics and cumulative effects of engineering work.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{Faithful production depends on encoding and realization.} Engineers must adequately express their intent, and the resulting artifact must fulfill the encoded requirements. Improving realization alone cannot repair an omitted or inappropriate requirement.
+\item
+  \textbf{Representations and enforcement make distinct contributions.} Useful models reduce reconstruction and can extend reasoning capacity. Independent evaluation and admission mechanisms can prevent covered failures from escaping, even when the producer misunderstands or ignores the requirement.
+\item
+  \textbf{Commodity intelligence changes which investments are worthwhile.} Agents can reduce the cost of constructing and maintaining engineering machinery while increased delegation raises its potential value. More capable implementers may need less scaffolding even as more explicit modeling and assurance become economical.
+\item
+  \textbf{Preserved judgment can improve subsequent engineering.} Models, procedures, and controls become engineering capital when later work benefits from them. Their return depends on reuse, consequence, and continuing usefulness, together with construction and carrying costs.
+\item
+  \textbf{Sustained acceleration requires changes to the engineering environment.} Adequate governance helps turn additional implementation capacity into durable progress. As particular constraints are relieved, others can become limiting. Engineers must reconsider both their investments and the organization of their work.
+\end{enumerate}
+
+Research can establish where these effects are substantial and expand the machinery through which engineers exploit them. Its outcomes include stronger automated realization and evaluation, but also better human understanding and judgment. As the relative costs of engineering activities change, so may the work engineers choose to perform themselves. \magevalue{chapter:profession} examines what those changing choices mean for engineering practice and competence.
+```
+
+
+## 2026-12-17 — Factory vision: agentic capability and historical lineage
+
+Source: `book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex`, uncommitted construction-first draft after `5877fcabc5`, capability paragraph (lines 19–19). Superseded to acknowledge CASE/MDE and distinguish agentic interpretation from mechanical transformation without repeating the capability list.
+
+```tex
+An engineer could work with such a factory at several levels of abstraction. We could investigate a proposed requirement by examining its consequences for the existing architecture, or compare alternative architectures through analyses of their expected properties. We could commission the realization of a design, leaving agents to determine the details that our models leave open. The factory could also construct much of the machinery needed to evaluate those realizations: tests derived from behavioral models, monitors for runtime properties, architectural checkers, and formal verification artifacts. Where the semantics permit, some of this work could be performed mechanically; elsewhere, we could delegate it to agents.
+```

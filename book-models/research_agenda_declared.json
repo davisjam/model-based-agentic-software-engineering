@@ -44,7 +44,7 @@
       "kind": "frontier",
       "status": "open",
       "one_line": "Distinguish representation form from requirement completeness, and compare designed, recovered, and invented representations.",
-      "source_section": "7.4-research-agenda",
+      "source_section": "7.5-research-agenda",
       "related_propositions": [
         "P1-representation-leverage"
       ]
@@ -55,7 +55,7 @@
       "kind": "measurement",
       "status": "open",
       "one_line": "Cross producer access to models with independent enforcement; measure escaped violations, false rejection, repair, and correct delivery.",
-      "source_section": "7.4-research-agenda",
+      "source_section": "7.5-research-agenda",
       "related_propositions": [
         "P2-representation-enabled-enforcement"
       ]
@@ -66,7 +66,7 @@
       "kind": "measurement",
       "status": "open",
       "one_line": "Compare agent-assisted construction, validation, and maintenance against alternatives across use and assurance needs to establish which investments become worthwhile.",
-      "source_section": "7.4-research-agenda",
+      "source_section": "7.5-research-agenda",
       "related_propositions": [
         "P3-economics-of-explicit-engineering"
       ]
@@ -77,7 +77,7 @@
       "kind": "dynamics",
       "status": "open",
       "one_line": "Track reuse of models, procedures, instructions, and controls, including originator independence, maintenance, retirement, and full cost.",
-      "source_section": "7.4-research-agenda",
+      "source_section": "7.5-research-agenda",
       "related_propositions": [
         "P4-governance-conversion-and-engineering-capital"
       ]
@@ -88,7 +88,7 @@
       "kind": "measurement",
       "status": "open",
       "one_line": "Cross agentic capacity with specified environmental investments and assess durable delivery and review under fixed human attention.",
-      "source_section": "7.4-research-agenda",
+      "source_section": "7.5-research-agenda",
       "related_propositions": [
         "P5-governable-acceleration"
       ]
@@ -99,7 +99,7 @@
       "kind": "dynamics",
       "status": "open",
       "one_line": "Follow successive constraints through changes in activity capacity, queues, durable throughput, task mix, and engineering process under sufficient demand.",
-      "source_section": "7.4-research-agenda",
+      "source_section": "7.5-research-agenda",
       "related_propositions": [
         "P6-migration-of-engineering-bottlenecks"
       ]

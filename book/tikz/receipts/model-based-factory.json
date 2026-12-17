@@ -1,0 +1,20 @@
+{
+  "source": "assets/model-based-factory.svg",
+  "claim": "One possible organization of a model-based software factory. Connected engineering representations support reasoning, realization, evaluation, and governance of both the product and the factory.",
+  "topology": "Engineers and agents acquire knowledge through connected representations. Agentic and mechanical work coexist across reasoning, realization, and evaluation; governance applies to product and factory.",
+  "required_terms": [
+    "Engineering model registry",
+    "Reasoning",
+    "Realization",
+    "Evaluation",
+    "Governance",
+    "Software product",
+    "Software factory",
+    "Knowledge acquisition",
+    "Agents"
+  ],
+  "bw_encoding": "White boxes, explicit labels, and arrows; no color semantics.",
+  "redesign": "Author-directed constructive vision, distinct from temporal accumulation model.",
+  "questions": [],
+  "alt": "One possible organization of a model-based software factory. Connected engineering representations support reasoning, realization, evaluation, and governance of both the product and the factory."
+}

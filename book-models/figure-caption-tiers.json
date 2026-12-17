@@ -380,10 +380,10 @@
       "rationale": "The caption explains how reusing a model or control can lower the cost of meeting a recurring obligation."
     },
     "assets/book-map.svg": {
-      "tier": "C",
+      "tier": "B",
       "kind": "roadmap",
       "location": "frontmatter",
-      "rationale": "Compact reading-guide reference map: chapter roles are explained beside it; the author requested navigation rather than another introduction."
+      "rationale": "Supporting synthesis of the engineering foundations, methodology, factory vision, and professional implications."
     },
     "assets/docable-glimpse.svg": {
       "tier": "B",

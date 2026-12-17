@@ -30,10 +30,10 @@
     "outcomes_with_elaborative_units": 8,
     "elaborative_links": 11,
     "units_serving_as_elaborative": 10,
-    "sections_total": 221,
+    "sections_total": 223,
     "sections_primary_of_an_outcome": 13,
     "modules": 9,
-    "lessons": 42
+    "lessons": 43
   },
   "taxonomy": {
     "know": [
@@ -351,24 +351,29 @@
         "own_outcomes": [],
         "lessons": [
           {
-            "lesson": "7.1-toward-a-theory-of-mage",
+            "lesson": "7.1-a-vision-for-model-based-software-factories",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "7.2-what-the-theory-predicts",
+            "lesson": "7.2-toward-a-theory-of-mage",
+            "own_outcomes": [],
+            "section_outcomes": []
+          },
+          {
+            "lesson": "7.3-what-the-theory-predicts",
             "own_outcomes": [],
             "section_outcomes": [
               "production-and-admission::recall-the-architectural-dependency-rule-requir"
             ]
           },
           {
-            "lesson": "7.3-scope-conditions",
+            "lesson": "7.4-scope-conditions",
             "own_outcomes": [],
             "section_outcomes": []
           },
           {
-            "lesson": "7.4-research-agenda",
+            "lesson": "7.5-research-agenda",
             "own_outcomes": [],
             "section_outcomes": [
               "representation-engineering::compare-a-structured-representation-with-prose-c",

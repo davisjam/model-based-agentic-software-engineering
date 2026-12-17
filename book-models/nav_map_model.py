@@ -138,8 +138,13 @@ def _stations_svg(labels: "list[str]", y: float, active_idx: "int | None",
         color = _INK if is_active else _MUTED
         weight = "bold" if is_active else "normal"
         size = active_size if is_active else base_size
-        parts.append(f'  <text x="{x:.1f}" y="{y + r + size + 6:.1f}" text-anchor="middle" '
-                     f'font-size="{size}" font-weight="{weight}" fill="{color}">{_esc(lab)}</text>')
+        lines = {"Model-Based Factory": ["Model-Based", "Factory"],
+                 "Software Factories": ["Software", "Factories"],
+                 "MAGE in Motion": ["MAGE in", "Motion"],
+                 "The Problem": ["The", "Problem"]}.get(lab, [lab])
+        for line_no, line in enumerate(lines):
+            parts.append(f'  <text x="{x:.1f}" y="{y + 15 + size + 6 + line_no * (size + 3):.1f}" text-anchor="middle" '
+                         f'font-size="{size}" font-weight="{weight}" fill="{color}">{_esc(line)}</text>')
     return "\n".join(parts) + "\n"
 
 
@@ -149,7 +154,7 @@ def render_subway(active_part: int, model: dict) -> str:
     labels = [model[str(n)]["subway_label"] for n in nums]
     active_idx = nums.index(active_part)
     title = bbh._PART_TITLES.get(active_part, f"Chapter {active_part}")
-    view_h = 180
+    view_h = 195
     out = _header(f"nav-subway-p{active_part}", view_h)
     # Separate header baselines let the longest chapter title keep the same readable size.
     out += (f'  <text x="95" y="30" font-size="{_MIN_LABEL_SIZE}" fill="{_MUTED}">Where am I in the book?</text>\n')

@@ -1,6 +1,6 @@
 % Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
 
-% <!-- part-title: The Theory -->
+% <!-- part-title: The Model-Based Software Factory -->
 
 % <!-- chapter-title: From Production to Cumulative Progress -->
 
@@ -153,7 +153,7 @@ Agentic development can widen this difference. An agent may produce a substantia
 
 This resembles the ironies of automation identified by Bainbridge~\citep{bainbridge1983}. Automation can remove routine execution while leaving people responsible for detecting unusual failures and intervening when the system behaves unexpectedly. Humans are not particularly good at sustained vigilance, especially when the system usually behaves correctly. An engineer who has not participated in implementation may also lack the context needed to diagnose a rare failure quickly.
 
-MAGE offers an alternative to inspecting every implementation decision. Recurring requirements can be represented explicitly, checked independently, and enforced where the evidence permits. Human attention can then concentrate on uncertain evidence, novel failures, tradeoffs, and decisions requiring expert judgment. Whether this arrangement improves review quality and reduces total attention is an empirical question, examined in the proposed review experiment in \autoref{7.4-research-agenda:heading:capacity-and-environment}.
+MAGE offers an alternative to inspecting every implementation decision. Recurring requirements can be represented explicitly, checked independently, and enforced where the evidence permits. Human attention can then concentrate on uncertain evidence, novel failures, tradeoffs, and decisions requiring expert judgment. Whether this arrangement improves review quality and reduces total attention is an empirical question, examined in the proposed review experiment in \autoref{7.5-research-agenda:heading:capacity-and-environment}.
 \end{bookbox}
 
 \paragraph{Maintaining or Reconstructing Knowledge.}
@@ -182,11 +182,11 @@ The cost of one engineering change is not the whole story. A change can also aff
 
 Maintained traceability relationships (\autoref{chapter:1.6-traceability}) have similar continuing value: they reduce the work of determining why earlier decisions were made and what subsequent changes affect.
 
-We can now extend the analysis beyond individual tasks. The probability model in \autoref{7.1-toward-a-theory-of-mage:heading:encoding-and-realization} distinguished adequate encoding from faithful realization of a delegated task, while \autoref{7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately} accounted for the cost of delivering acceptable work. In practice, the models, controls, and procedures available for one task can be changed by earlier engineering work. We therefore need to represent how the engineering environment evolves.
+We can now extend the analysis beyond individual tasks. The probability model in \autoref{7.2-toward-a-theory-of-mage:heading:encoding-and-realization} distinguished adequate encoding from faithful realization of a delegated task, while \autoref{7.2-toward-a-theory-of-mage:heading:cost-and-failure-separately} accounted for the cost of delivering acceptable work. In practice, the models, controls, and procedures available for one task can be changed by earlier engineering work. We therefore need to represent how the engineering environment evolves.
 
 % <!-- point: independence-omits-the-inherited-environment | Faithful production depends schematically on the task, foundation model, and available GEE; an episode can change that GEE without necessarily improving it. -->
 
-Let \(T_i\) be the task undertaken at step \(i\), \(M\) the foundation model, and \(\mathcal{G}_i\) the governed engineering environment available at that step. The environment contains the representations, tools, procedures, and controls used to direct and evaluate work. We write \(p_i\) for the probability of faithful production on task \(T_i\). It is the same kind of probability introduced in \autoref{7.1-toward-a-theory-of-mage:heading:encoding-and-realization}, now evaluated for a particular task under the available model and engineering environment. The representation \(R\) is one part of \(\mathcal{G}_i\).
+Let \(T_i\) be the task undertaken at step \(i\), \(M\) the foundation model, and \(\mathcal{G}_i\) the governed engineering environment available at that step. The environment contains the representations, tools, procedures, and controls used to direct and evaluate work. We write \(p_i\) for the probability of faithful production on task \(T_i\). It is the same kind of probability introduced in \autoref{7.2-toward-a-theory-of-mage:heading:encoding-and-realization}, now evaluated for a particular task under the available model and engineering environment. The representation \(R\) is one part of \(\mathcal{G}_i\).
 
 Let \(a_i\) describe the engineering work performed during the episode, including any changes to the environment itself. We can then write
 
@@ -241,6 +241,6 @@ These properties help us find out what is slowing the work down or allowing fail
 
 % <!-- point: outcomes-orient-the-propositions | Durable throughput, defect escape, and human attention distinguish engineering outcomes from implementation activity; the research agenda develops their measurement. -->
 
-To assess progress, we need to distinguish the engineering environment from the results it produces. \textbf{Durable throughput} concerns engineering requests completed per unit time that satisfy independent acceptance criteria and remain acceptable over a declared observation period. \textbf{Defect escape} concerns consequential failures that reach later lifecycle stages or production. \textbf{Human-attention burden} concerns the human effort required to achieve those results. We must consider these outcomes together with cost: faster delivery may require more review or admit more defects. \autoref{7.4-research-agenda:heading:research-measuring-engineering-progress} develops their measurement.
+To assess progress, we need to distinguish the engineering environment from the results it produces. \textbf{Durable throughput} concerns engineering requests completed per unit time that satisfy independent acceptance criteria and remain acceptable over a declared observation period. \textbf{Defect escape} concerns consequential failures that reach later lifecycle stages or production. \textbf{Human-attention burden} concerns the human effort required to achieve those results. We must consider these outcomes together with cost: faster delivery may require more review or admit more defects. \autoref{7.5-research-agenda:heading:research-measuring-engineering-progress} develops their measurement.
 
 These distinctions let us ask how representations, independent enforcement, and accumulated engineering knowledge turn additional agentic capacity into useful progress. The next section develops six propositions about these relationships.

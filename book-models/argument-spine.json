@@ -163,7 +163,7 @@
       "word_count": 19,
       "statement_hash": "08a72b39d17a",
       "advanced_by": [
-        "7.2-what-the-theory-predicts"
+        "7.3-what-the-theory-predicts"
       ],
       "body_depth": 1,
       "front_loaded": false,
@@ -192,7 +192,7 @@
       "statement_hash": "0e8bfe65336b",
       "advanced_by": [
         "2.5-the-new-engineering-problem",
-        "7.1-toward-a-theory-of-mage"
+        "7.2-toward-a-theory-of-mage"
       ],
       "body_depth": 2,
       "front_loaded": false,
@@ -535,9 +535,9 @@
         "5.2-one-problem-many-models",
         "6.2-inside-docables-software-factory",
         "6.3-evaluating-docable",
-        "7.2-what-the-theory-predicts",
-        "7.3-scope-conditions",
-        "7.4-research-agenda",
+        "7.3-what-the-theory-predicts",
+        "7.4-scope-conditions",
+        "7.5-research-agenda",
         "8.3-agentic-engineering-beyond-software",
         "8.4-the-engineer"
       ],
@@ -572,8 +572,8 @@
       "statement_hash": "3d5cdcd1963c",
       "advanced_by": [
         "5.1-the-dynamics-of-mage",
-        "7.1-toward-a-theory-of-mage",
-        "7.2-what-the-theory-predicts",
+        "7.2-toward-a-theory-of-mage",
+        "7.3-what-the-theory-predicts",
         "8.1-reorganization-of-se",
         "8.2-software-rejoins-engineering",
         "9.1-the-part-that-stays-yours"
@@ -858,7 +858,7 @@
       "exempt": null
     },
     {
-      "slug": "7.1-toward-a-theory-of-mage",
+      "slug": "7.2-toward-a-theory-of-mage",
       "advances": [
         "conversions-compound",
         "three-not-knowings-cause-churn"
@@ -866,7 +866,7 @@
       "exempt": null
     },
     {
-      "slug": "7.2-what-the-theory-predicts",
+      "slug": "7.3-what-the-theory-predicts",
       "advances": [
         "grounded-in-one-case",
         "conversions-compound",
@@ -875,14 +875,14 @@
       "exempt": null
     },
     {
-      "slug": "7.3-scope-conditions",
+      "slug": "7.4-scope-conditions",
       "advances": [
         "grounded-in-one-case"
       ],
       "exempt": "discussion"
     },
     {
-      "slug": "7.4-research-agenda",
+      "slug": "7.5-research-agenda",
       "advances": [
         "grounded-in-one-case"
       ],

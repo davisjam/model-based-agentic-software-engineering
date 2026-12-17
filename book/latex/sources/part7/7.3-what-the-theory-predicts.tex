@@ -1,6 +1,6 @@
 % Authoritative LaTeX manuscript; Markdown is a generated compatibility projection.
 
-% <!-- part-title: The Theory -->
+% <!-- part-title: The Model-Based Software Factory -->
 
 % <!-- chapter-title: What the Theory Predicts -->
 
@@ -40,7 +40,7 @@ P6. Migration of engineering bottlenecks & Relieving one constraint exposes othe
 
 \emph{Proposition 1. Trustworthy, task-relevant representations reduce the reasoning required to complete engineering work at a given quality level and extend the range of work that engineers and agents can accomplish.}
 
-Representations can improve either term of the encoding–realization decomposition (\autoref{7.1-toward-a-theory-of-mage:heading:encoding-and-realization}). P1 concerns how they change the reasoning required to perform engineering work and, consequently, its cost and tractability.
+Representations can improve either term of the encoding–realization decomposition (\autoref{7.2-toward-a-theory-of-mage:heading:encoding-and-realization}). P1 concerns how they change the reasoning required to perform engineering work and, consequently, its cost and tractability.
 
 \subsection{Why Representations Change Reasoning}\label{heading:why-representations-change-reasoning}
 
@@ -78,7 +78,7 @@ A machine-proposed representation, like any model in \magevalue{chapter:modeling
 
 \emph{Proposition 2. Explicit representations can make engineering requirements independently evaluable where their evaluation would otherwise require repeated judgment. Binding these evaluations to admission reduces the escape of covered failures relative to relying on the producing agent's compliance.}
 
-The encoding–realization decomposition (\autoref{7.1-toward-a-theory-of-mage:heading:encoding-and-realization}) concerns the reliability of production: whether we adequately express our intent and whether the resulting artifact fulfills the encoded requirements. Alignment introduces a separate decision: whether the resulting work may be admitted. A gate can reject a violating realization even when the agent misunderstands or ignores the requirement. This allows engineers to improve the reliability of admitted work without improving the reliability of production, although doing so incurs the costs of evaluation, rejection, and repair (\autoref{7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately}).
+The encoding–realization decomposition (\autoref{7.2-toward-a-theory-of-mage:heading:encoding-and-realization}) concerns the reliability of production: whether we adequately express our intent and whether the resulting artifact fulfills the encoded requirements. Alignment introduces a separate decision: whether the resulting work may be admitted. A gate can reject a violating realization even when the agent misunderstands or ignores the requirement. This allows engineers to improve the reliability of admitted work without improving the reliability of production, although doing so incurs the costs of evaluation, rejection, and repair (\autoref{7.2-toward-a-theory-of-mage:heading:cost-and-failure-separately}).
 
 \subsection{Production and Admission}\label{heading:production-and-admission}
 
@@ -172,14 +172,14 @@ A corollary concerns experimentation. As \magevalue{chapter:engineering} explain
 
 \emph{Proposition 4. Preserving engineering judgments in reusable representations and controls reduces repeated reconstruction and improves subsequent engineering capability relative to resolving those judgments anew during comparable work.}
 
-The dynamic model in \autoref{7.1-toward-a-theory-of-mage:heading:the-dynamic-model} represents the environment available for task \(T_i\) as \(\mathcal{G}_i\). Work during one episode can change the representations, procedures, and controls available for the next. P4 predicts that some of those changes create productive capacity beyond the immediate implementation. Their return depends on what subsequent work can accomplish and on the construction and carrying costs in \autoref{7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately}.
+The dynamic model in \autoref{7.2-toward-a-theory-of-mage:heading:the-dynamic-model} represents the environment available for task \(T_i\) as \(\mathcal{G}_i\). Work during one episode can change the representations, procedures, and controls available for the next. P4 predicts that some of those changes create productive capacity beyond the immediate implementation. Their return depends on what subsequent work can accomplish and on the construction and carrying costs in \autoref{7.2-toward-a-theory-of-mage:heading:cost-and-failure-separately}.
 
 \subsection{How Engineering Capital Accumulates}\label{heading:how-engineering-capital-accumulates}
 
 We build engineering capital by making things that help with later work. A recurring failure may lead to a validator; an architectural distinction may become a model; an operational lesson may become a procedure; a newly understood requirement may become part of the maintained specification. These changes preserve selected engineering judgments in forms that later engineers and agents can use without reconstructing the original reasoning. Engineering capital can also be created deliberately before a failure occurs or transferred from another system.
 
 % Evidence: E57 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E57.md | kind: dated-case-evidence
-Recall DocAble's completed-phase gate (\autoref{7.1-toward-a-theory-of-mage:heading:the-dynamic-model} and \autoref{chapter:appendix-a-governed-delegation}). Repeated dispatch of completed work exposed a missing lifecycle control. The gate checks the recorded completion state before allowing a later assignment to proceed. When its phase-identity extractor misidentified a phase, the gate rejected legitimate work and required correction. The episode exposes both sides of the investment: a reusable check over later work and machinery whose interpretation must itself be maintained.
+Recall DocAble's completed-phase gate (\autoref{7.2-toward-a-theory-of-mage:heading:the-dynamic-model} and \autoref{chapter:appendix-a-governed-delegation}). Repeated dispatch of completed work exposed a missing lifecycle control. The gate checks the recorded completion state before allowing a later assignment to proceed. When its phase-identity extractor misidentified a phase, the gate rejected legitimate work and required correction. The episode exposes both sides of the investment: a reusable check over later work and machinery whose interpretation must itself be maintained.
 
 % <!-- point: capital-enables-work-beyond-defect-reduction | Engineering capital includes reasoning reach, earlier evidence, safer actions and cheaper recovery; fewer repeated defects are only one possible return. -->
 
@@ -226,7 +226,7 @@ Estimating the return on engineering capital requires comparing subsequent work 
 
 \emph{Proposition 5. Increasing the rate or concurrency of agentic implementation yields greater gains in durable engineering throughput when the engineering environment adequately represents and governs the requirements relevant to that work.}
 
-In \autoref{7.1-toward-a-theory-of-mage:heading:the-dynamic-model}, the likelihood of faithful production depends on the task, foundation model, and GEE. \autoref{mage-dynamic-model} relates agentic capacity and that environment to attempted work, realized performance, and subsequent adaptation. P5 predicts the direction of an interaction between these inputs: increasing implementation rate or concurrency should yield greater durable throughput gains when relevant requirements are adequately represented and governed. Faster implementation increases the arrival rate of candidate changes; more concurrent agents also increase the demand for evaluation, integration, and supervision.
+In \autoref{7.2-toward-a-theory-of-mage:heading:the-dynamic-model}, the likelihood of faithful production depends on the task, foundation model, and GEE. \autoref{mage-dynamic-model} relates agentic capacity and that environment to attempted work, realized performance, and subsequent adaptation. P5 predicts the direction of an interaction between these inputs: increasing implementation rate or concurrency should yield greater durable throughput gains when relevant requirements are adequately represented and governed. Faster implementation increases the arrival rate of candidate changes; more concurrent agents also increase the demand for evaluation, integration, and supervision.
 
 \subsection{Capacity and Environment}\label{heading:capacity-and-environment}
 

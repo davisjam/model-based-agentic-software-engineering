@@ -460,6 +460,10 @@
       "approved_date": "2026-12-07",
       "reason": "Author-requested monochrome teaching figure shows regulation-grounded project work and reconsideration of earlier decisions.",
       "candidate_sha256": "b77e671884845fa58f3d2a89f6868c62018f676ce09fc62b71af3477a90a6266"
+    },
+    "book/assets/model-based-factory.svg": {
+      "approved_date": "2026-12-17",
+      "reason": "Author requested construction-first architectural vision using the established monochrome figure convention."
     }
   }
 }

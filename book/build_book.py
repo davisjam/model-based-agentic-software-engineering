@@ -566,7 +566,7 @@ _PART_TITLES = {
     4: "Alignment",
     5: "MAGE in Motion: Engineering Through Models",
     6: "DocAble Among Other Software Factories",
-    7: "The Theory",
+    7: "The Model-Based Software Factory",
     8: "The Profession",
     9: "Conclusion",   # the top-level Conclusion — its sole page is titled "Conclusion" too (subtitle dropped 260909), so the header/TOC/divider dedup branches suppress the double print
 }
@@ -623,7 +623,7 @@ _PART_OPENER_QUESTIONS = {
     4: "How can I enforce the requirements expressed in engineering models?",
     5: "How does MAGE work as systems change?",
     6: "How should we organize software production when agents do much of the implementation?",
-    7: "How does MAGE turn agentic capacity into durable engineering progress?",
+    7: "What could a model-based software factory become, and how should we engineer it?",
     8: "What becomes of engineering when agents do more of the work?",
 }
 

@@ -103,7 +103,7 @@ for part in parts:
  for i,label in enumerate(labels):
   active=parts[i]==part
   s+=r'\node[circle,draw,fill='+('black' if active else 'white')+',minimum size='+('10pt' if active else '6pt')+',inner sep=0pt] at ('+str(i*pitch)+',0) {};\n'
-  s+=r'\node[align=center,text width=1.9cm,anchor=north'+(',font=\\bfseries' if active else '')+'] at ('+str(i*pitch)+',-.25) {'+label.replace('MAGE in Motion',r'MAGE in\\Motion').replace('The Problem',r'The\\Problem')+'};\n'
+  s+=r'\node[align=center,text width=2.1cm,anchor=north'+(',font=\\bfseries' if active else '')+'] at ('+str(i*pitch)+',-.25) {'+label.replace('MAGE in Motion',r'MAGE in\\Motion').replace('The Problem',r'The\\Problem').replace('Software Factories',r'Software\\Factories').replace('Model-Based Factory',r'\mbox{Model-Based}\\Factory')+'};\n'
  s+=r'\node[align=center,text width=14cm,font=\bfseries\fontsize{11}{13}\selectfont] at ('+str(span/2)+r',1) {\magebookref{part:'+str(part)+'}{Chapter '+str(part)+'} · '+bb._PART_TITLES[part]+r'};'+'\n'
  write(f'nav-subway-p{part}',s,f'Current chapter {part} emphasized with larger solid station and bold label; ordered spine retained; full chapter heading restored.',[])
 # Historical plots retain their historical window. Never substitute the newer series.

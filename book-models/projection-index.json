@@ -3,10 +3,10 @@
   "_counts": {
     "tracked_slugs": 31,
     "slugs_rendered": 25,
-    "total_sites": 758,
+    "total_sites": 766,
     "by_projection": {
       "book-pdf": 17,
-      "book-web": 405,
+      "book-web": 413,
       "website-catalogue": 222,
       "website-industry-cases": 51,
       "website-landing": 15,
@@ -132,20 +132,24 @@
             "occ": 1
           },
           {
-            "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
+            "file": "book/web/docs/7.1-a-vision-for-model-based-software-factories.md",
+            "occ": 2
+          },
+          {
+            "file": "book/web/docs/7.2-toward-a-theory-of-mage.md",
             "occ": 24
           },
           {
-            "file": "book/web/docs/7.2-what-the-theory-predicts.md",
+            "file": "book/web/docs/7.3-what-the-theory-predicts.md",
             "occ": 15
           },
           {
-            "file": "book/web/docs/7.3-scope-conditions.md",
+            "file": "book/web/docs/7.4-scope-conditions.md",
             "occ": 1
           },
           {
-            "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 4
+            "file": "book/web/docs/7.5-research-agenda.md",
+            "occ": 7
           },
           {
             "file": "book/web/docs/8.1-reorganization-of-se.md",
@@ -251,7 +255,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 57
+            "occ": 58
           }
         ]
       },
@@ -644,15 +648,15 @@
             "occ": 1
           },
           {
-            "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
+            "file": "book/web/docs/7.2-toward-a-theory-of-mage.md",
             "occ": 1
           },
           {
-            "file": "book/web/docs/7.2-what-the-theory-predicts.md",
+            "file": "book/web/docs/7.3-what-the-theory-predicts.md",
             "occ": 1
           },
           {
-            "file": "book/web/docs/7.4-research-agenda.md",
+            "file": "book/web/docs/7.5-research-agenda.md",
             "occ": 2
           },
           {
@@ -905,7 +909,7 @@
           },
           {
             "file": "book/web/docs/0.1-how-to-read-this-book.md",
-            "occ": 12
+            "occ": 13
           },
           {
             "file": "book/web/docs/0.2-what-this-book-argues.md",
@@ -921,7 +925,7 @@
           },
           {
             "file": "book/web/docs/0.5-preface.md",
-            "occ": 47
+            "occ": 49
           },
           {
             "file": "book/web/docs/1.1-engineering-a-product.md",
@@ -949,7 +953,7 @@
           },
           {
             "file": "book/web/docs/1.7-software-as-an-engineering-medium.md",
-            "occ": 30
+            "occ": 37
           },
           {
             "file": "book/web/docs/1.8-summary.md",
@@ -961,7 +965,7 @@
           },
           {
             "file": "book/web/docs/2.2-the-engineering-object.md",
-            "occ": 28
+            "occ": 31
           },
           {
             "file": "book/web/docs/2.3-mage-by-example.md",
@@ -997,7 +1001,7 @@
           },
           {
             "file": "book/web/docs/3.6-system-knowledge.md",
-            "occ": 22
+            "occ": 23
           },
           {
             "file": "book/web/docs/3.7-modeling-summary.md",
@@ -1021,7 +1025,7 @@
           },
           {
             "file": "book/web/docs/4.5-when-guardrails-collide.md",
-            "occ": 15
+            "occ": 16
           },
           {
             "file": "book/web/docs/4.6-alignment-summary.md",
@@ -1037,7 +1041,7 @@
           },
           {
             "file": "book/web/docs/5.3-brownfield-engineering.md",
-            "occ": 31
+            "occ": 32
           },
           {
             "file": "book/web/docs/5.4-engineering-the-environment.md",
@@ -1065,27 +1069,31 @@
           },
           {
             "file": "book/web/docs/6.5-engineering-the-factory.md",
-            "occ": 12
+            "occ": 14
           },
           {
-            "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
+            "file": "book/web/docs/7.1-a-vision-for-model-based-software-factories.md",
+            "occ": 29
+          },
+          {
+            "file": "book/web/docs/7.2-toward-a-theory-of-mage.md",
             "occ": 42
           },
           {
-            "file": "book/web/docs/7.2-what-the-theory-predicts.md",
+            "file": "book/web/docs/7.3-what-the-theory-predicts.md",
             "occ": 74
           },
           {
-            "file": "book/web/docs/7.3-scope-conditions.md",
+            "file": "book/web/docs/7.4-scope-conditions.md",
             "occ": 18
           },
           {
-            "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 56
+            "file": "book/web/docs/7.5-research-agenda.md",
+            "occ": 71
           },
           {
-            "file": "book/web/docs/7.5-what-the-theory-claims.md",
-            "occ": 8
+            "file": "book/web/docs/7.6-what-the-theory-claims.md",
+            "occ": 10
           },
           {
             "file": "book/web/docs/8.1-reorganization-of-se.md",
@@ -1161,7 +1169,7 @@
           },
           {
             "file": "book/web/docs/appendix-b-brownfield-migration.md",
-            "occ": 13
+            "occ": 16
           },
           {
             "file": "book/web/docs/appendix-b-getting-started.md",
@@ -1209,7 +1217,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 186
+            "occ": 190
           },
           {
             "file": "book/web/docs/book-index.md",
@@ -1225,7 +1233,7 @@
           },
           {
             "file": "book/web/docs/figures.md",
-            "occ": 193
+            "occ": 196
           },
           {
             "file": "book/web/docs/index.md",
@@ -1271,7 +1279,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 92
+            "occ": 93
           }
         ]
       },
@@ -1311,7 +1319,7 @@
           },
           {
             "file": "book-models/models-view.html",
-            "occ": 107
+            "occ": 108
           },
           {
             "file": "catalogue-figure.html",
@@ -1414,15 +1422,15 @@
             "occ": 1
           },
           {
-            "file": "book/web/docs/7.2-what-the-theory-predicts.md",
+            "file": "book/web/docs/7.3-what-the-theory-predicts.md",
             "occ": 11
           },
           {
-            "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 3
+            "file": "book/web/docs/7.5-research-agenda.md",
+            "occ": 4
           },
           {
-            "file": "book/web/docs/7.5-what-the-theory-claims.md",
+            "file": "book/web/docs/7.6-what-the-theory-claims.md",
             "occ": 1
           },
           {
@@ -1593,7 +1601,7 @@
           },
           {
             "file": "book/web/docs/3.6-system-knowledge.md",
-            "occ": 36
+            "occ": 37
           },
           {
             "file": "book/web/docs/3.7-modeling-summary.md",
@@ -1660,20 +1668,24 @@
             "occ": 3
           },
           {
-            "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
-            "occ": 25
-          },
-          {
-            "file": "book/web/docs/7.2-what-the-theory-predicts.md",
-            "occ": 21
-          },
-          {
-            "file": "book/web/docs/7.3-scope-conditions.md",
+            "file": "book/web/docs/7.1-a-vision-for-model-based-software-factories.md",
             "occ": 4
           },
           {
-            "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 10
+            "file": "book/web/docs/7.2-toward-a-theory-of-mage.md",
+            "occ": 25
+          },
+          {
+            "file": "book/web/docs/7.3-what-the-theory-predicts.md",
+            "occ": 21
+          },
+          {
+            "file": "book/web/docs/7.4-scope-conditions.md",
+            "occ": 4
+          },
+          {
+            "file": "book/web/docs/7.5-research-agenda.md",
+            "occ": 11
           },
           {
             "file": "book/web/docs/8.1-reorganization-of-se.md",
@@ -1777,7 +1789,7 @@
           },
           {
             "file": "book/web/docs/figures.md",
-            "occ": 135
+            "occ": 137
           },
           {
             "file": "book/web/docs/list-of-figures.md",
@@ -1799,7 +1811,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 65
+            "occ": 66
           }
         ]
       },
@@ -2326,7 +2338,7 @@
             "occ": 1
           },
           {
-            "file": "book/web/docs/7.2-what-the-theory-predicts.md",
+            "file": "book/web/docs/7.3-what-the-theory-predicts.md",
             "occ": 1
           },
           {
@@ -2395,7 +2407,7 @@
         "book-web": [
           {
             "file": "book/web/docs/0.1-how-to-read-this-book.md",
-            "occ": 2
+            "occ": 6
           },
           {
             "file": "book/web/docs/0.2-what-this-book-argues.md",
@@ -2407,11 +2419,11 @@
           },
           {
             "file": "book/web/docs/0.4-the-books-language.md",
-            "occ": 13
+            "occ": 14
           },
           {
             "file": "book/web/docs/0.5-preface.md",
-            "occ": 13
+            "occ": 16
           },
           {
             "file": "book/web/docs/1.1-engineering-a-product.md",
@@ -2439,7 +2451,7 @@
           },
           {
             "file": "book/web/docs/1.7-software-as-an-engineering-medium.md",
-            "occ": 30
+            "occ": 37
           },
           {
             "file": "book/web/docs/1.8-summary.md",
@@ -2451,7 +2463,7 @@
           },
           {
             "file": "book/web/docs/2.2-the-engineering-object.md",
-            "occ": 1
+            "occ": 2
           },
           {
             "file": "book/web/docs/2.3-mage-by-example.md",
@@ -2463,7 +2475,7 @@
           },
           {
             "file": "book/web/docs/2.5-the-new-engineering-problem.md",
-            "occ": 1
+            "occ": 2
           },
           {
             "file": "book/web/docs/3.1-context-is-the-first-modeling-problem.md",
@@ -2483,7 +2495,7 @@
           },
           {
             "file": "book/web/docs/3.6-system-knowledge.md",
-            "occ": 2
+            "occ": 3
           },
           {
             "file": "book/web/docs/4.1-from-engineering-models-to-enforcement.md",
@@ -2502,6 +2514,10 @@
             "occ": 14
           },
           {
+            "file": "book/web/docs/4.5-when-guardrails-collide.md",
+            "occ": 1
+          },
+          {
             "file": "book/web/docs/5.1-the-dynamics-of-mage.md",
             "occ": 10
           },
@@ -2511,7 +2527,7 @@
           },
           {
             "file": "book/web/docs/5.3-brownfield-engineering.md",
-            "occ": 17
+            "occ": 18
           },
           {
             "file": "book/web/docs/5.4-engineering-the-environment.md",
@@ -2523,39 +2539,47 @@
           },
           {
             "file": "book/web/docs/6.1-software-factory.md",
-            "occ": 50
+            "occ": 51
           },
           {
             "file": "book/web/docs/6.2-inside-docables-software-factory.md",
-            "occ": 12
+            "occ": 13
           },
           {
             "file": "book/web/docs/6.3-evaluating-docable.md",
-            "occ": 8
+            "occ": 9
           },
           {
             "file": "book/web/docs/6.4-other-agentic-software-factories.md",
-            "occ": 27
+            "occ": 28
           },
           {
             "file": "book/web/docs/6.5-engineering-the-factory.md",
-            "occ": 4
-          },
-          {
-            "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
-            "occ": 25
-          },
-          {
-            "file": "book/web/docs/7.2-what-the-theory-predicts.md",
             "occ": 7
           },
           {
-            "file": "book/web/docs/7.3-scope-conditions.md",
-            "occ": 7
+            "file": "book/web/docs/7.1-a-vision-for-model-based-software-factories.md",
+            "occ": 23
           },
           {
-            "file": "book/web/docs/7.4-research-agenda.md",
-            "occ": 6
+            "file": "book/web/docs/7.2-toward-a-theory-of-mage.md",
+            "occ": 29
+          },
+          {
+            "file": "book/web/docs/7.3-what-the-theory-predicts.md",
+            "occ": 10
+          },
+          {
+            "file": "book/web/docs/7.4-scope-conditions.md",
+            "occ": 10
+          },
+          {
+            "file": "book/web/docs/7.5-research-agenda.md",
+            "occ": 16
+          },
+          {
+            "file": "book/web/docs/7.6-what-the-theory-claims.md",
+            "occ": 5
           },
           {
             "file": "book/web/docs/8.1-reorganization-of-se.md",
@@ -2575,7 +2599,7 @@
           },
           {
             "file": "book/web/docs/9.1-the-part-that-stays-yours.md",
-            "occ": 6
+            "occ": 7
           },
           {
             "file": "book/web/docs/about-the-author.md",
@@ -2619,7 +2643,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 160
+            "occ": 166
           },
           {
             "file": "book/web/docs/book-index.md",
@@ -2627,57 +2651,57 @@
           },
           {
             "file": "book/web/docs/contents.md",
-            "occ": 6
+            "occ": 8
           },
           {
             "file": "book/web/docs/figures.md",
-            "occ": 20
+            "occ": 30
           },
           {
             "file": "book/web/docs/index.md",
-            "occ": 9
+            "occ": 12
           },
           {
             "file": "book/web/docs/list-of-figures.md",
-            "occ": 1
-          },
-          {
-            "file": "book/web/docs/part-1-intro.md",
-            "occ": 6
-          },
-          {
-            "file": "book/web/docs/part-2-intro.md",
-            "occ": 3
-          },
-          {
-            "file": "book/web/docs/part-3-intro.md",
             "occ": 2
           },
           {
-            "file": "book/web/docs/part-4-intro.md",
+            "file": "book/web/docs/part-1-intro.md",
             "occ": 9
+          },
+          {
+            "file": "book/web/docs/part-2-intro.md",
+            "occ": 6
+          },
+          {
+            "file": "book/web/docs/part-3-intro.md",
+            "occ": 5
+          },
+          {
+            "file": "book/web/docs/part-4-intro.md",
+            "occ": 12
           },
           {
             "file": "book/web/docs/part-5-intro.md",
-            "occ": 3
+            "occ": 6
           },
           {
             "file": "book/web/docs/part-6-intro.md",
-            "occ": 9
+            "occ": 13
           },
           {
             "file": "book/web/docs/part-7-intro.md",
-            "occ": 3
+            "occ": 14
           },
           {
             "file": "book/web/docs/part-8-intro.md",
-            "occ": 7
+            "occ": 10
           }
         ],
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 70
+            "occ": 73
           }
         ]
       },
@@ -2709,7 +2733,7 @@
           },
           {
             "file": "book-models/models-view.html",
-            "occ": 27
+            "occ": 30
           },
           {
             "file": "development-workflow.html",
@@ -2813,10 +2837,14 @@
           },
           {
             "file": "book/web/docs/1.7-software-as-an-engineering-medium.md",
-            "occ": 11
+            "occ": 15
           },
           {
             "file": "book/web/docs/1.8-summary.md",
+            "occ": 1
+          },
+          {
+            "file": "book/web/docs/2.2-the-engineering-object.md",
             "occ": 1
           },
           {
@@ -2872,19 +2900,23 @@
             "occ": 1
           },
           {
-            "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
+            "file": "book/web/docs/7.1-a-vision-for-model-based-software-factories.md",
+            "occ": 5
+          },
+          {
+            "file": "book/web/docs/7.2-toward-a-theory-of-mage.md",
             "occ": 1
           },
           {
-            "file": "book/web/docs/7.2-what-the-theory-predicts.md",
+            "file": "book/web/docs/7.3-what-the-theory-predicts.md",
             "occ": 3
           },
           {
-            "file": "book/web/docs/7.3-scope-conditions.md",
+            "file": "book/web/docs/7.4-scope-conditions.md",
             "occ": 1
           },
           {
-            "file": "book/web/docs/7.4-research-agenda.md",
+            "file": "book/web/docs/7.5-research-agenda.md",
             "occ": 2
           },
           {
@@ -2937,7 +2969,7 @@
           },
           {
             "file": "book/web/docs/bibliography.md",
-            "occ": 64
+            "occ": 68
           },
           {
             "file": "book/web/docs/figures.md",
@@ -2959,7 +2991,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 47
+            "occ": 49
           }
         ]
       },
@@ -3034,11 +3066,11 @@
             "occ": 4
           },
           {
-            "file": "book/web/docs/7.1-toward-a-theory-of-mage.md",
+            "file": "book/web/docs/7.2-toward-a-theory-of-mage.md",
             "occ": 2
           },
           {
-            "file": "book/web/docs/7.4-research-agenda.md",
+            "file": "book/web/docs/7.5-research-agenda.md",
             "occ": 1
           },
           {

@@ -118,8 +118,8 @@ def reading_guide_columns(latex: str) -> str:
     artwork = artwork.removesuffix(r'\end{figure}')
     alt = ('The Preface and eight chapters lead to the Conclusion. '
            'Chapter 1 establishes engineering foundations; Chapters 2--6 form the software-engineering case. '
-           'Two practical companions are Appendix A, Engineering Blueprints, '
-           'and Appendix B, Practicing MAGE.')
+           'Three practical companions are Appendix A, Engineering Blueprints, '
+           'Appendix B, Practicing MAGE, and Appendix C, Teaching with MAGE.')
     return (prefix + marker + '\n\n' +
             r'\noindent\begin{minipage}[t]{.52\linewidth}\vspace{0pt}' +
             r'\raggedright\setlength{\parskip}{0.25\baselineskip}' + '\n' + navigation + '\n' +

@@ -122,7 +122,7 @@ The models require maintenance as component boundaries, dependencies, and valida
 
 ## Adaptation and Limits
 
-Reduced repeated validation must justify the costs of maintaining impact relationships, evaluating the selector, investigating omissions, and running broader checks. The lifecycle account in [ref:7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately] supports that comparison while preserving the required quality of acceptance evidence.
+Reduced repeated validation must justify the costs of maintaining impact relationships, evaluating the selector, investigating omissions, and running broader checks. The lifecycle account in [ref:7.2-toward-a-theory-of-mage:heading:cost-and-failure-separately] supports that comparison while preserving the required quality of acceptance evidence.
 
 The comparison depends on actual work executed, including validation latency, computing cost, omitted-check findings, and model maintenance. A small selected set offers little saving if its executor still runs broad checks; a cheap run can also defer detection or permit a defect to escape.
 

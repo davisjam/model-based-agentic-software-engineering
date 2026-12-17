@@ -75,7 +75,7 @@
     },
     {
       "label": "what-the-theory-claims",
-      "filename": "part7/7.5-what-the-theory-claims.md"
+      "filename": "part7/7.6-what-the-theory-claims.md"
     },
     {
       "label": "what-cannot-be-delegated",
@@ -143,19 +143,19 @@
     },
     {
       "label": "toward-a-theory-of-mage",
-      "filename": "part7/7.1-toward-a-theory-of-mage.md"
+      "filename": "part7/7.2-toward-a-theory-of-mage.md"
     },
     {
       "label": "scope-conditions",
-      "filename": "part7/7.3-scope-conditions.md"
+      "filename": "part7/7.4-scope-conditions.md"
     },
     {
       "label": "what-the-theory-predicts",
-      "filename": "part7/7.2-what-the-theory-predicts.md"
+      "filename": "part7/7.3-what-the-theory-predicts.md"
     },
     {
       "label": "research-agenda",
-      "filename": "part7/7.4-research-agenda.md"
+      "filename": "part7/7.5-research-agenda.md"
     },
     {
       "label": "reorganization-of-se",
@@ -212,6 +212,10 @@
     {
       "label": "summary",
       "filename": "part1/1.8-summary.md"
+    },
+    {
+      "label": "model-based-factory-vision",
+      "filename": "part7/7.1-a-vision-for-model-based-software-factories.md"
     }
   ]
 }

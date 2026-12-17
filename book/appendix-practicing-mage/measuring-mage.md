@@ -1,6 +1,6 @@
 <!-- GENERATED from book/latex/sources/appendix-practicing-mage/measuring-mage.tex; edit the LaTeX source, then run tools/mage_latex.py sync. -->
 
-MAGE aims to increase the reliable engineering work accomplished with a given investment of human effort and supporting machinery. The cost-per-correct-admitted-change equation in [ref:7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately] develops this economic account; [ref:chapter:6.3-evaluating-docable] examines DocAble’s costs and outcomes. The practical question is whether introducing models and controls improves those outcomes enough to justify construction and maintenance.
+MAGE aims to increase the reliable engineering work accomplished with a given investment of human effort and supporting machinery. The cost-per-correct-admitted-change equation in [ref:7.2-toward-a-theory-of-mage:heading:cost-and-failure-separately] develops this economic account; [ref:chapter:6.3-evaluating-docable] examines DocAble’s costs and outcomes. The practical question is whether introducing models and controls improves those outcomes enough to justify construction and maintenance.
 
 ### Metrics for Engineering Performance {#metrics-for-engineering-performance}
 
