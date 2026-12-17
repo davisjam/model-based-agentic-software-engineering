@@ -611,8 +611,8 @@
     {
       "source": "book/latex/sources/appendix-product-lifecycle/from-local-mage-to-the-product-gee.tex",
       "projection": "book/appendix-product-lifecycle/from-local-mage-to-the-product-gee.md",
-      "source_hash": "c52cd0c4f32c6eb093907451dce6069b7c3e13887694c4636d1ebaefdaf8efbb",
-      "projection_hash": "dcf9e5ae5a3da40ad49b71ac5704d94bb71ba203c7fdbb481a0a267f57196b9b",
+      "source_hash": "6b534ae73d57d49e817914a9b71d2a12b9a7c70f582973d506e6cf3b5b48678d",
+      "projection_hash": "00defdacdbb464fb00bd9f5db4a684f7819cbb0056d91285eda8a13d012581b0",
       "publication_status": "retired",
       "retirement_reason": "Retained research/catalogue source; outside the current publication selection."
     },
@@ -1061,14 +1061,14 @@
     {
       "source": "book/latex/sources/part7/7.1-toward-a-theory-of-mage.tex",
       "projection": "book/part7/7.1-toward-a-theory-of-mage.md",
-      "source_hash": "adc5cd088d75de823a17bd48d1857a6ad3384ca8ed3aa4f7ebd92a6ee64206fc",
-      "projection_hash": "8c7715d44dbfbb5295a6cf321b06cb9e0ad9286b22323fb9405418dc4a725546"
+      "source_hash": "2e05867666356172b9aa8c4cadb33c5dbffe6437a7642bd4cd4869606c22bdf2",
+      "projection_hash": "867e67692c07275531a5febce645a4ba14749e49139d74545f0106b1ad22a121"
     },
     {
       "source": "book/latex/sources/part7/7.2-what-the-theory-predicts.tex",
       "projection": "book/part7/7.2-what-the-theory-predicts.md",
-      "source_hash": "e02ff0813bb083ae22c2d8e66d0e011184909e0ccc2cc72fb13ce6a550424c22",
-      "projection_hash": "35bedbaf4ee69a4bf0d75b1fda32b45407de3db4ec590d1f8c9f0266ed25b038"
+      "source_hash": "4f027238d501c20807ab8e9c43b65328d192217d5958b9e74bf987e1f6099122",
+      "projection_hash": "80e89039ade3d511952698a5a00840b5cdcc4c4dbb57dfd9ff7bd270f35d2ffa"
     },
     {
       "source": "book/latex/sources/part7/7.3-scope-conditions.tex",
@@ -1079,8 +1079,8 @@
     {
       "source": "book/latex/sources/part7/7.4-research-agenda.tex",
       "projection": "book/part7/7.4-research-agenda.md",
-      "source_hash": "2d17889bf4c55110f8c8c813600dc63d52d8b568682a2468357a92b17e0a4ff4",
-      "projection_hash": "33ef0215ff24ba33dc059c2079a3d5358e8a9f050df0aafd8e3dc3b1c6c5fc5b"
+      "source_hash": "eb696a4687747f7df7b9c01ec6864c1afe0079b484dc2ea608b7727ec5ad0a2e",
+      "projection_hash": "800524ebcbaa8702f42de9345943d398d4ddc59a2f72b7501b27595dd46f260a"
     },
     {
       "source": "book/latex/sources/part7/7.5-what-the-theory-claims.tex",

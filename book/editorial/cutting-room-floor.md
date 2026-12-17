@@ -46152,3 +46152,189 @@ Perspective and engineering question \\
 \end{longtable}
 }
 ```
+
+## Chapter 7 approved consolidation — 17 December 2026
+
+### R5.1 — §7.1.3 · Keep the continuing value of traceability
+
+- Source: `book/latex/sources/part7/7.1-toward-a-theory-of-mage.tex`, original lines 183–183.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+Requirements knowledge can have the same continuing value. A maintained requirement linked to a design decision, its controls, and its evidence can help a later engineer identify what a revision affects, recover why a boundary exists, and decide whether a control still has a justification. The benefit depends on the relationships remaining meaningful. A stale trace may direct later work confidently toward the wrong artifacts, so reconciliation belongs in the carrying cost.
+```
+
+### E2.1 — §7.2 · Establish the propositions’ basis once
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 11–12.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+\magevalue{sec:toward-a-theory-of-mage} modeled whether delegated work satisfies its intended requirements, what acceptable delivery costs, and how engineering changes the environment available for later work. These models identify quantities to examine. The propositions below state how particular engineering mechanisms are expected to affect them.
+
+A theoretical proposition states a relationship that should hold under identifiable conditions and that evidence could challenge. \autoref{mage-propositions} provides a map of four such claims. We develop their mechanisms and examples before considering what would support or contradict them; \magevalue{sec:research-agenda} develops the corresponding comparisons.
+```
+
+### R4.1 — P1 · Connect representation leverage to the decomposition
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 44–44.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+The encoding–realization model in \autoref{7.1-toward-a-theory-of-mage:heading:encoding-and-realization} treats the representation as part of the conditions under which an agent performs a task. A representation can help engineers and agents discover and express the intended requirements, help the production process fulfill them, or both. It also has a cost. The accounting in \autoref{7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately} asks whether the information it preserves saves enough reasoning or enables enough additional work to justify constructing and maintaining it.
+```
+
+### R5.2 — P1 · Fold traceability into the representation examples
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 58–59.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+This is an instance of representation leverage: the representation changes the work required of the reasoner. A dependency graph similarly makes service relationships available without requiring an engineer or agent to reconstruct them from source code. State machines expose transitions, contracts expose requirements, and assurance arguments relate claims to evidence. Research on external representations has long shown that the organization of information changes the effort required to reason with it~\citep{larkin1987diagram, zhang1994representations}.
+
+Requirements and traceability can similarly reduce the work of reconstructing engineering intent: a change begins with its affected requirements and recorded rationales. P1 predicts a benefit when those relationships are trustworthy and useful for the task; the presence of a registry alone establishes neither condition.
+```
+
+### E2.2 + E4.2 — P1 · End with representation adequacy
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 80–80.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+P1 would be challenged if these representations add interpretation and maintenance work without improving correct delivery, reducing reconstruction cost at matched quality, or extending the scale of work completed. The comparison must include their construction and useful life. More capable agents may reduce the need for some representations by reconstructing the relevant knowledge cheaply; they may also make other representations economical to discover and maintain. The proposition concerns the value of the representation for the work, not the quantity of models an organization accumulates.
+```
+
+### R4.2 — P2 · State the consequence for admitted work
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 88–88.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+The encoding–realization decomposition in \autoref{7.1-toward-a-theory-of-mage:heading:encoding-and-realization} concerns whether the engineering intent is adequately encoded and the encoded requirements are fulfilled. Alignment introduces a separate decision: whether the resulting work may be admitted. A gate that evaluates a requirement independently can reject a violating realization even if the agent misunderstands or ignores the requirement. This separates the reliability of production from the correctness of admitted work, while adding the evidence, rejection, and repair costs accounted for in \autoref{7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately}.
+```
+
+### R4.3 — P2 · Connect production and admission economically
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 94–96.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+Return to our billing architecture. Every dependency path from Reporting to BillingDB must pass through BillingAPI. Giving the agent the architectural model can help it choose a permitted design. A separate gate can compare the resulting dependency graph with the rule and reject a change that violates it. The first intervention helps the agent produce acceptable work; the second governs what is admitted when production goes wrong. The gate can still reject the forbidden dependency even if the agent never consulted the model.
+
+DocAble's controlled-mutation interface illustrates the same separation (\autoref{chapter:appendix-a-controlled-mutation}). Reasoning components propose document changes through typed operations that identify their targets and intended effects. A separate applier resolves the current target and applies selected guards before mutation. Those guards act independently of whether the proposing reasoner has checked the corresponding conditions. The typed vocabulary exposes the operation and its requirements; the applier enforces the selected conditions at the point of mutation.
+
+The distinction also explains why equal protection can come at different cost. A producer without the model may repeatedly propose changes that the gate rejects. Supplying the model can reduce these collisions without changing the gate's guarantee. Conversely, a clear model without enforcement still leaves fulfillment dependent on the producer and whatever subsequent review occurs. \autoref{modeling-alignment-quadrants} separates these possibilities.
+```
+
+### R4.4 — P2 · Clarify the Modeling × Alignment table
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 102–131.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
+\caption[The four Modeling × Alignment combinations]{\emph{Modeling and Alignment are separable levers.} Modeling changes the economics and tractability of reasoning; Alignment determines whether the resulting work may be accepted or acted upon.}\label{modeling-alignment-quadrants}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Modeling ↓ / Alignment →
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+No Alignment
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Alignment
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Modeling ↓ / Alignment →
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+No Alignment
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Alignment
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+No Modeling & Repeated reasoning from a poor surface; residual failure can escape & Covered failure cannot escape, but rejection and regeneration may be expensive \\
+Modeling & Satisfactory realization becomes cheaper or more likely, but residual failure can still escape & Satisfactory realization becomes cheaper while covered failure remains independently blocked \\
+\end{longtable}
+```
+
+### R5.3 — P2 · Retain the engineering-process application
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 167–167.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+Typed traceability relationships extend P2 to engineering-process requirements concerning the production of evidence. A check can detect that a requirement lacks a declared verification artifact or that a control has no recorded justification. Where policy requires those relationships, a gate can reject the incomplete change. These mechanisms check structural coverage, whose distinction from semantic adequacy we examined in \autoref{chapter:1.6-traceability}.
+```
+
+### R5.4 · supersedes E2.4a — P3 · Include requirements among forms of capital
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 179–180.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+We build engineering capital by making things that help with later work. A recurring failure may lead to a validator; an architectural distinction may become a model; an operational lesson may become a procedure. These changes preserve selected engineering judgments in forms that later engineers and agents can use without reconstructing the original reasoning. Engineering capital can also be created deliberately before a failure occurs or transferred from another system.
+
+A corrected requirement and its maintained justification relationships can therefore be products of governance conversion. Their predicted return is the later investigation or repeated error they avoid, including the ability to retire a control whose originating requirement no longer applies. This is an extension of the same proposition, not evidence that richer traceability always pays.
+```
+
+### E2.5 + E4.3 — P3 · Consolidate the investment calculation
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 223–224.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+Estimating the return on engineering capital requires comparing later work with what the same work would have cost without the asset, under comparable capability, quality, and task conditions. The comparison must include construction and maintenance, the asset's useful life and loss of fit, and the value of human attention. Changing foundation-model capabilities and prices affect both sides: cheaper agents may lower the cost of constructing and maintaining an asset, but also the cost of reconstructing the same knowledge on demand. The investment pays where the value of the work it enables or saves justifies those costs over its useful life. The proposition identifies what must be measured without claiming known coefficients.
+
+P3 would be challenged if later work gains no useful capacity over local repair or on-demand reconstruction once the asset's full costs are counted. A decline in recurrence alone is insufficient: the engineer may have become more experienced, or the work may have changed. Reuse by later engineers or agents, including work performed without the originator, provides a stronger test of what the GEE actually preserves. The research agenda returns to how these comparisons can be made.
+```
+
+### E4.4 — P4 · Make substitution and complementarity explicit
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 256–256.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+Improvements in reasoning capability introduce a further relationship. A stronger reasoner may substitute for some engineering representations or make better use of them. The economic value of these arrangements depends on the work and the assurance required. A good representation might let a weaker foundation model perform work that previously required a stronger one. A stronger foundation model might benefit more because it can exploit relationships that the weaker model cannot. Or capable agents might reconstruct the required knowledge so cheaply that maintaining the representation contributes little to production efficiency. Independent assurance may still matter in that last case, because being able to produce a result does not establish that it should be admitted. These possibilities are reasons to compare capability and GEE together, not to assume that more Modeling must always accompany better agents.
+```
+
+### E2.7 — P4 · End on the demands created by more ambitious work
+
+- Source: `book/latex/sources/part7/7.2-what-the-theory-predicts.tex`, original lines 271–272.
+- Source revision: `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Removed/replaced: 2026-12-17, working tree; approved consolidation.
+
+```latex
+More ambitious work exposes new demands on the environment. Larger tasks may introduce dependencies, failure modes, and assurance requirements that were absent from smaller work. Improving the GEE can therefore make more ambitious work possible while also creating new reasons to revise it. This is a potential consequence of engineering capital, not a guarantee of indefinite improvement.
+
+P4 would be challenged if increasing implementation rate or concurrency yields no greater durable throughput gains under independently assessed adequate governance, or if the apparent advantage disappears when task difficulty and quality are matched. Faster approvals alone are not evidence of governable acceleration. The relevant result is more useful work admitted with adequate assurance, while the costs and unresolved demands remain visible.
+```
+
+### E2.8 — Research agenda opening
+
+- Source: `book/latex/sources/part7/7.4-research-agenda.tex`, lines 11–13 at `a6ad706a8ae004f5350a11f7ce094fa8885e9d54`.
+- Replaced 2026-12-17 with the author-approved single-paragraph introduction.
+
+```latex
+The theory developed here began with one longitudinal study, supplemented by the industrial accounts examined in \magevalue{chapter:software-factories}. The preceding sections have used that evidence to develop four propositions about representation, enforcement, engineering capital, and agentic capacity. Testing those propositions requires comparisons across tasks, systems, engineering environments, and agents, including observations that might contradict the predicted relationships.
+
+The comparisons also matter to engineering practice. The organizations examined in \magevalue{chapter:software-factories} differ in the knowledge they preserve, the controls they enforce, and the capabilities available to them. A useful representation in one environment may duplicate knowledge already available in another; a new validator may reduce costly failures or merely add friction. Measuring these effects can guide which parts of MAGE an organization adopts, where it invests next, and when an existing arrangement should be reconsidered. This section develops the measurements, experimental designs, and engineering decisions that follow from the four propositions.
+```

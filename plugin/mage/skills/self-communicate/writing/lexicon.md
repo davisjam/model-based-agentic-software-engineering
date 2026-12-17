@@ -30,6 +30,10 @@ codebase, repository, governed surface, or engineering environment, choose the s
 Stable vocabulary improves precision only when the vocabulary itself preserves the distinctions the
 argument needs.
 
+For traceability, prefer **traceability**, **traceability relationships**, or **traceability models**.
+Reserve **typed** for passages where distinguishing relationship meanings or mechanically interpreting
+their types matters to the argument. Do not establish **typed traceability** as a separate MAGE term.
+
 Two rules govern every row:
 
 - **Name the established term, then link it.** When you reach for a structural idea, name the recognized

@@ -7,7 +7,7 @@ Each surface should retain representations suited to its own questions. What the
 <!-- label: fig-h-product-gee -->
 <!-- figure: assets/h8-product-gee.svg | *From local MAGE adoption to the product GEE.* Each lifecycle surface develops representations suited to its own reasoning problems. Shared identity, relations, provenance, temporal scope, and requirements allow those heterogeneous models to compose without collapsing them into one universal model. Agents reason across the resulting knowledge where semantic or situational judgment remains necessary; Alignment carries the requirements that can responsibly be enforced. Experience from the realized product feeds governance conversion, changing the models and mechanisms future work inherits. -->
 
-This need not be a lifecycle pipeline or a single knowledge system. Tickets, architecture registries, source repositories, telemetry platforms, requirements systems, and evidence stores can remain distinct as long as consequential relationships can be recovered reliably. Shared identifiers, typed relationships, provenance, indexes, APIs, or a knowledge layer can supply the joins.
+This need not be a lifecycle pipeline or a single knowledge system. Tickets, architecture registries, source repositories, telemetry platforms, requirements systems, and evidence stores can remain distinct as long as consequential relationships can be recovered reliably. Shared identifiers, explicit relationships, provenance, indexes, APIs, or a knowledge layer can supply the joins.
 
 The result changes what a short instruction or question can mean because the environment supplies context that would otherwise have to be reconstructed inside each reasoning episode:
 
