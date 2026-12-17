@@ -553,8 +553,8 @@
     {
       "source": "book/latex/sources/appendix-practicing-mage/getting-started.tex",
       "projection": "book/appendix-practicing-mage/getting-started.md",
-      "source_hash": "0df683328ce5e663a34462e049c92f750d92c44586428ee4599f87c7bfbfcf5d",
-      "projection_hash": "0e8cb31c9605a503065319c52e21e1282590eb4a132730989afd6b5e84b9d4d0"
+      "source_hash": "645107a8eaae2f787d060cfa7b0df6b5b615b329cda5c6930bafa24a941b68a3",
+      "projection_hash": "5971cbf28dbf7b8bc533c23e2a7e4df3f32bec6a1ecabb6bc0a1fb1de6cba098"
     },
     {
       "source": "book/latex/sources/appendix-practicing-mage/measuring-mage.tex",
@@ -1079,8 +1079,8 @@
     {
       "source": "book/latex/sources/part7/7.5-research-agenda.tex",
       "projection": "book/part7/7.5-research-agenda.md",
-      "source_hash": "5866cbc3c69e0e9e15676962b3c0993d2bc9b5f994a414aa0e134e2b47a2d723",
-      "projection_hash": "5877b3a8919e71780cc82148a7f539e8e9fea9fc05e31eae40b734d71a557d12"
+      "source_hash": "c22334c0713ad5c8f4f4ba7ff016bf3e3e14bd33ca9aefd9c95d0a738c6c4156",
+      "projection_hash": "e8aab7a778149a6d7c3ce318c6c42a268b7a3ad62ff7824454e81c9776d4cbba"
     },
     {
       "source": "book/latex/sources/part7/7.6-what-the-theory-claims.tex",
@@ -1177,8 +1177,8 @@
       "source": "book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex",
       "projection": "book/part7/7.1-a-vision-for-model-based-software-factories.md",
       "publication_status": "published",
-      "source_hash": "6f4472d4e9420755e25ded636f8ff3de4f9ff2508a58de90ef5761eeb7828286",
-      "projection_hash": "6d12e045d1f7b3419cea1485049e50421cc2fb4eee0f9f9344686d6876b891eb"
+      "source_hash": "17878e9fe8fbb34d4e7772f66c059a2d6d0dfc6c33f9716373dcf38a3306c3cd",
+      "projection_hash": "ecbf01a48bcaad062b49541400d85fca9182aadc65dc10b27041bc9a791bdf6c"
     }
   ],
   "engine_hash": "036a9418568f9c37a9475b0310ece1411f23ed2f65432be0c910ff3dd627b091",
