@@ -7,7 +7,7 @@
     "derived_ids": 77,
     "missing_topic_sentence": 8,
     "sections_drained": 130,
-    "paragraph_points": 450
+    "paragraph_points": 444
   },
   "chapters": [
     {
@@ -4125,49 +4125,19 @@
               "block_index": 24
             },
             {
-              "slug": "better-reasoners-move-effort-toward-choosing-distinctions-not-away-from-encoding-them",
-              "text": "Better reasoners leave more legitimate freedom unresolved; even perfect realization does not establish that the encoding captures the right requirements, so capability does not retire engineering responsibility.",
-              "block_index": 28
-            },
-            {
-              "slug": "cheap-representation-machinery-makes-externalizing-consequential-knowledge-economical",
-              "text": "If explicit representations become cheap to construct, maintain, and reconcile, engineers can profitably externalize more consequential knowledge — choosing, creating, maintaining, and connecting the representations through which humans and machines reason about the system.",
-              "block_index": 29
-            },
-            {
-              "slug": "representation-engineering-broader-than-context-engineering",
-              "text": "Retrieval selects information for a reasoner; representation engineering chooses the form in which the engineering question is expressed. The distinction concerns access and representation, which can be combined.",
-              "block_index": 30
-            },
-            {
-              "slug": "cheap-reliable-realization-moves-effort-upstream",
-              "text": "If realization from a sufficiently complete representation becomes cheap and reliable, engineering effort moves further upstream, toward specifying and validating what should be realized rather than supervising how it is implemented.",
-              "block_index": 31
-            },
-            {
-              "slug": "cabot-is-one-plausible-equilibrium-not-the-prediction",
-              "text": "Model-driven engineering is one plausible destination, reached when representation and realization machinery improve together; MAGE includes that equilibrium without predicting it, and the opposite combination would make separately maintained models less attractive.",
-              "block_index": 32
-            },
-            {
-              "slug": "cheap-controls-let-engineering-tolerate-freedom-without-granting-it-authority",
-              "text": "If strong controls become cheap, engineers can tolerate more freedom in realization without granting that freedom equal authority over consequences; effort then moves toward choosing which requirements deserve enforcement, placing the controls, and judging the residual risk.",
-              "block_index": 33
-            },
-            {
               "slug": "combinations-land-differently-for-different-properties-of-one-system",
               "text": "Real environments combine the trajectories, often differently for different properties of the same system, so the unit of analysis is usually the engineering question or requirement rather than the development methodology.",
-              "block_index": 38
+              "block_index": 28
             },
             {
               "slug": "more-modeling-need-not-mean-more-permanently-maintained-models",
               "text": "More modeling need not mean more permanently maintained models: construction cost can be repaid through repeated reuse or one consequential answer; cheap machine reasoning expands the one-off questions for which a purposeful reduction pays.",
-              "block_index": 41
+              "block_index": 31
             },
             {
               "slug": "recurring-judgment-becomes-engineering-capital-under-any-trajectory",
               "text": "Recurring judgment remains an opportunity for governance conversion; conversion and ratcheteering let later work inherit it while keeping the resulting structure open to correction.",
-              "block_index": 43
+              "block_index": 33
             }
           ]
         },
@@ -4177,7 +4147,7 @@
           "heading_text": "Reviewing Models and Evidence",
           "topic_sentence": "The factory envisioned in [ref:chapter:7.1-a-vision-for-model-based-software-factories] changes the basis on which engineers can review proposed changes.",
           "id_source": "derived",
-          "block_index": 45,
+          "block_index": 35,
           "points": []
         }
       ],
@@ -4283,9 +4253,9 @@
           ]
         },
         {
-          "section_id": "a-research-prediction",
+          "section_id": "testing-the-generalization",
           "level": 2,
-          "heading_text": "A Research Prediction",
+          "heading_text": "Testing the Generalization",
           "topic_sentence": "The generalization makes two testable claims.",
           "id_source": "derived",
           "block_index": 38,
@@ -4395,9 +4365,9 @@
           ]
         },
         {
-          "section_id": "sign-off-moves-toward-models-and-evidence",
+          "section_id": "engineering-judgment-and-technical-acceptance",
           "level": 2,
-          "heading_text": "Sign-Off Moves Toward Models and Evidence",
+          "heading_text": "Engineering Judgment and Technical Acceptance",
           "topic_sentence": "In the factory Chapter 6 examined, the fleet constructed most of the implementation, maintained selected engineering representations, ran validators, and assembled evidence for the claims the design was supposed to satisfy.",
           "id_source": "derived",
           "block_index": 38,
@@ -4629,9 +4599,9 @@
       "part": 9,
       "sections": [
         {
-          "section_id": "the-question-i-asked",
+          "section_id": "the-questions-i-asked",
           "level": 2,
-          "heading_text": "The question I asked",
+          "heading_text": "The questions I asked",
           "topic_sentence": "In the Preface, I asked:",
           "id_source": "derived",
           "block_index": 3,
@@ -4643,7 +4613,7 @@
           "heading_text": "The core of MAGE",
           "topic_sentence": "MAGE rests on two principles, Modeling and Alignment.",
           "id_source": "derived",
-          "block_index": 10,
+          "block_index": 13,
           "points": []
         },
         {
@@ -4652,17 +4622,17 @@
           "heading_text": "The New Engineering Opportunity",
           "topic_sentence": "When commodity intelligence makes realization cheaper, the cost of the surrounding engineering work becomes more important.",
           "id_source": "explicit",
-          "block_index": 18,
+          "block_index": 21,
           "points": [
             {
               "slug": "neither-problem-has-a-fixed-solution",
               "text": "As agents improve, they can help construct models and engineering machinery; the environment governing their work can become more capable too.",
-              "block_index": 20
+              "block_index": 23
             },
             {
               "slug": "richer-machinery-is-the-opportunity",
               "text": "Commodity intelligence may make model-based engineering practical at smaller organizational scales by reducing the cost of constructing and maintaining its machinery.",
-              "block_index": 21
+              "block_index": 24
             }
           ]
         },
@@ -4672,22 +4642,22 @@
           "heading_text": "How much specification, and of what kind?",
           "topic_sentence": "In Chapter 2, I asked how much direction, and of what kind, an agent needs to produce an acceptable result.",
           "id_source": "derived",
-          "block_index": 24,
+          "block_index": 27,
           "points": [
             {
               "slug": "the-encoding-limit-has-two-implications",
               "text": "Making intent explicit can support both realization and assurance: helping an agent produce the intended result and helping the engineer establish that it has done so.",
-              "block_index": 25
+              "block_index": 28
             },
             {
               "slug": "two-open-questions-how-much-and-in-what-form",
               "text": "How much intent to make explicit and in what representation can have different answers for realization and assurance.",
-              "block_index": 27
+              "block_index": 30
             },
             {
               "slug": "commodity-intelligence-moves-the-frontier",
               "text": "Better interpretation can reduce the need for explicit instructions while precise representations remain useful for mechanical analysis, generation, and assurance.",
-              "block_index": 28
+              "block_index": 31
             }
           ]
         },
@@ -4697,22 +4667,22 @@
           "heading_text": "The Authority and Responsibility of the Engineer",
           "topic_sentence": "I would not define the engineer by a permanent collection of tasks that only humans can perform.",
           "id_source": "derived",
-          "block_index": 31,
+          "block_index": 34,
           "points": [
             {
               "slug": "no-stable-set-of-human-only-tasks",
               "text": "The engineer's role need not rest on a fixed collection of human-only tasks; what persists as capabilities change is informed control over consequential work.",
-              "block_index": 32
+              "block_index": 35
             },
             {
               "slug": "responsibility-extends-to-the-structures-that-decide",
               "text": "Responsibility need not mean making every decision personally; MAGE moves suitable decisions and decision-making processes into engineered structures, and the engineer's responsibility extends to designing, governing, and revising them.",
-              "block_index": 34
+              "block_index": 37
             },
             {
               "slug": "not-to-abolish-engineering-but-to-demand-it",
               "text": "The book's last word: commodity intelligence has not come to abolish engineering, but to demand it.",
-              "block_index": 38
+              "block_index": 41
             }
           ]
         }

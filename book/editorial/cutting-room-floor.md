@@ -47487,3 +47487,168 @@ Agents, working with static and dynamic analysis tools, could help recover this 
 An important feature of this undertaking is that the machinery we establish early can help us establish further machinery. A recovered architectural model can guide the construction of behavioral models. Established requirements and traceability relationships can guide the construction of verification artifacts. Reusable evaluation machinery can reduce the cost of governing additional requirements. We would thus be bootstrapping a software factory whose growing engineering capital helps us undertake further engineering of both the product and the factory.
 
 ```
+
+
+## 2026-12-17 — Process modeling, enterprise adoption, and chapter ownership
+
+Approved replacements expand the adoption playbook and consolidate Chapter 8; originals retained below. Source revision: 62be19e1.
+
+### book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex
+
+```latex
+The factory itself would be subject to the same engineering methodology. Its models would describe the requirements, organization, and behavior of the machinery through which engineering work proceeds. We could investigate the adequacy of its controls, identify conflicts among them, and commission improvements. When experience revealed a deficiency in the product or in the way we engineer it, the resulting investigation could improve the models and machinery available for subsequent work. Those changes would themselves require evaluation against the requirements they must satisfy. As the product and factory evolve, engineers would also need to maintain the correspondence between their representations and the systems they describe.
+```
+
+### book/latex/sources/part7/7.5-research-agenda.tex
+
+```latex
+Following P6 (\autoref{7.3-what-the-theory-predicts:heading:p6-migration-of-engineering-bottlenecks}), we should compare alternative organizations of engineering work as well as the introduction of new machinery into existing processes.
+```
+
+### book/latex/sources/part8/8.1-reorganization-of-se.tex
+
+```latex
+Advances in reasoners, representations, realization, and governance may occur independently or together. The table describes the pressures each would create, rather than predicting a single future process.
+
+
+```
+
+### book/latex/sources/part8/8.1-reorganization-of-se.tex
+
+```latex
+These trajectories can proceed independently or in combination. Each changes where engineering effort is most valuable:
+
+% <!-- point: better-reasoners-move-effort-toward-choosing-distinctions-not-away-from-encoding-them | Better reasoners leave more legitimate freedom unresolved; even perfect realization does not establish that the encoding captures the right requirements, so capability does not retire engineering responsibility. -->
+% <!-- point: cheap-representation-machinery-makes-externalizing-consequential-knowledge-economical | If explicit representations become cheap to construct, maintain, and reconcile, engineers can profitably externalize more consequential knowledge — choosing, creating, maintaining, and connecting the representations through which humans and machines reason about the system. -->
+% <!-- point: representation-engineering-broader-than-context-engineering | Retrieval selects information for a reasoner; representation engineering chooses the form in which the engineering question is expressed. The distinction concerns access and representation, which can be combined. -->
+% <!-- point: cheap-reliable-realization-moves-effort-upstream | If realization from a sufficiently complete representation becomes cheap and reliable, engineering effort moves further upstream, toward specifying and validating what should be realized rather than supervising how it is implemented. -->
+% <!-- point: cabot-is-one-plausible-equilibrium-not-the-prediction | Model-driven engineering is one plausible destination, reached when representation and realization machinery improve together; MAGE includes that equilibrium without predicting it, and the opposite combination would make separately maintained models less attractive. -->
+% <!-- point: cheap-controls-let-engineering-tolerate-freedom-without-granting-it-authority | If strong controls become cheap, engineers can tolerate more freedom in realization without granting that freedom equal authority over consequences; effort then moves toward choosing which requirements deserve enforcement, placing the controls, and judging the residual risk. -->
+
+\begin{enumerate}
+\item
+  \textbf{Better reasoners.} As agents become more capable, engineers can leave more legitimate realization choices unresolved. The engineer states the consequential distinctions and lets the agent choose among acceptable implementations. As \magevalue{chapter:theory} showed, if the probability of adequate encoding stays fixed while conditional realization approaches certainty, faithful production approaches that encoding probability. Better agents may infer omitted intent, but reliable realization does not establish that the requirements were right. Engineering effort therefore moves toward deciding which distinctions matter and which freedoms to preserve.
+\item
+  \textbf{Better representation machinery.} Cheaper construction, maintenance, and reconciliation make explicit representations economical for more engineering questions. Retrieval and representation engineering remain different: retrieval selects information for a reasoner, while representation engineering changes the form in which the question is expressed. An agent may reconstruct dependencies from source or work over a dependency model that makes those relationships explicit. Program comprehension and architecture recovery offer established techniques for obtaining such views~\citep{chikofsky1990taxonomy, ducasse2009architecture, cornelissen2009dynamic}. Engineers must decide whether to maintain a representation, derive it when needed, or reason directly over implementation. Recovery can improve realization without establishing that the recovered behavior is what the system ought to do.
+\item
+  \textbf{Better realization machinery.} When a sufficiently complete representation can be transformed into an implementation cheaply and reliably, engineering effort moves toward specifying and validating that representation. Deterministic generation becomes attractive where little consequential freedom remains. Model-driven engineering is one possible destination. Cabot\textquotesingle s vibe-driven model-based engineering proposes a contemporary route in which AI helps construct models and deterministic generators realize them~\citep{cabot2026vibe}. MAGE includes this arrangement without requiring it.
+\item
+  \textbf{Better governance machinery.} Cheaper, more reliable validators, monitors, and admission checks make independent enforcement economical for more requirements. Engineers can permit greater freedom in realization while requiring evidence that consequential properties hold. The engineering work moves toward choosing which requirements deserve enforcement, placing the mechanisms that govern them, and judging residual risk. Stronger controls do not automatically imply more model-driven development; an organization can become more governed without making models the primary source of implementation.
+\end{enumerate}
+
+
+```
+
+### book/latex/sources/part8/8.4-the-engineer.tex
+
+```latex
+\section{Sign-Off Moves Toward Models and Evidence}
+```
+
+### book/latex/sources/part8/8.4-the-engineer.tex
+
+```latex
+Recall the question my manager at IBM asked us as a release approached: ``Can we ship this?'' I find myself answering much the same question today, although I have personally implemented very little of the software I am accepting. What, then, am I signing off on? I am judging whether our engineering decisions are appropriate and whether the evidence establishes the properties we require of the product.
+```
+
+### book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex
+
+```latex
+\section{A Research Prediction}
+```
+
+### book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex
+
+```latex
+\magevalue{chapter:one-problem-many-models} → \magevalue{sec:agentic-engineering-beyond-software}.
+```
+
+### book/latex/sources/conclusion/9.1-the-part-that-stays-yours.tex
+
+```latex
+\section{The question I asked}
+```
+
+### book/latex/sources/conclusion/9.1-the-part-that-stays-yours.tex
+
+```latex
+In the Preface, I asked:
+
+% <!-- inline-quote -->
+
+\begin{quote}
+How do we safely grant autonomy to commodity intelligence?
+\end{quote}
+
+Software engineering provided a concrete setting for the question: if an agent can perform consequential work at extraordinary speed, what must the surrounding environment provide before we can safely grant that capability useful autonomy?
+
+The eight chapters developed an answer. \magevalue{chapter:engineering} established the engineering responsibilities against which that answer must be judged: satisfying requirements and obtaining evidence that the resulting product is fit for its intended use. \magevalue{chapter:problem} identified two engineering problems arising from the delegation of implementation: Representation and Enforcement. Chapters \magevalue{chapter:modeling|num} and \magevalue{chapter:alignment|num} developed a repertoire of engineering models and governance mechanisms, and \magevalue{chapter:one-problem-many-models} showed how I used them while building a system. \magevalue{chapter:software-factories} examined the software factories that such engineering can produce, while \magevalue{chapter:theory} brought these ideas together into a vision for model-based agentic engineering, examined its theoretical foundations, and identified opportunities for further research. \magevalue{chapter:profession} explored what these developments might mean for the engineering profession.
+
+I developed this answer through software engineering because that is where my engineering expertise lies. The underlying question reaches beyond software and perhaps beyond the conventional engineering disciplines. Its answer in another domain will depend on the representations, evidence, and controls available there.
+
+
+```
+
+### book/latex/sources/conclusion/9.1-the-part-that-stays-yours.tex
+
+```latex
+As we saw in \magevalue{chapter:profession}, these capabilities may make model-based engineering practical at a much smaller organizational scale.
+```
+
+### book/latex/sources/conclusion/9.1-the-part-that-stays-yours.tex
+
+```latex
+Others become decidable only after
+```
+
+### book/latex/sources/conclusion/9.1-the-part-that-stays-yours.tex
+
+```latex
+The question from the Preface was how to grant autonomy safely. My answer is to engineer the environment in which autonomous work takes place. We can establish representations through which agents reason, mechanisms that protect the requirements we have established, and evidence through which we evaluate their work. As commodity intelligence becomes more capable, we can use it to improve that environment too. The responsibility for establishing and maintaining informed control remains ours.
+```
+
+# Appendix B displaced prose — 2026-12-17
+
+Source: `book/latex/sources/appendix-practicing-mage/getting-started.tex`, revision `62be19e1a67af9ec42b747a4b7e9e83ea1f29333`. Replaced by approved organizational-adoption treatment.
+
+## Opening sentence (line 3)
+
+Begin with a bounded engineering problem rather than an organization-wide commitment to agentic development.
+
+## Choose the Engineering Activity (line 13, first sentence)
+
+Choose the activity where missing or unreliable engineering knowledge creates the greatest recurring cost.
+
+## From Local Practice to Shared Engineering Infrastructure (lines 62–66)
+
+MAGE can begin with a model of one component, a behavioral specification for one feature, or a gate protecting one requirement. Broader adoption requires shared conventions, stable identities, and agreement about which engineering decisions the environment should preserve. Those arrangements impose coordination and maintenance costs but allow independently produced changes to reuse the same engineering knowledge.
+
+The tradeoff resembles conventional standardization around programming languages, build systems, and repository conventions. A monorepo with common ownership rules constrains individual teams but can simplify cross-component changes. Shared engineering models and controls serve a similar purpose: they reduce the need to reconstruct architectural decisions or negotiate integration requirements for each change.
+
+The appropriate scale depends on expected reuse. A small project may need only local models and checks; a large organization may justify common infrastructure across many teams. Standardization can also become a constraint when the conventions no longer fit. Expand the environment when the benefits of coordination and reuse justify its carrying cost.
+
+## 2026-12-17 — Process-model synthesis refinement
+
+Replaced general process-modeling account with approved recursive application of requirements, traceability, evidence, and authority.
+
+```latex
+We can also model the engineering process itself: its activities, their dependencies, the information and evidence they require and produce, and the allocation of engineering authority. These models can help us identify what limits engineering progress and investigate alternative organizations of the work. Some dependencies follow from established process requirements or from the evidence needed to support an assurance case. Others reflect the historical costs of obtaining information, conducting analyses, or coordinating specialists. As commodity intelligence changes these costs, we can reconsider how the work is organized while preserving the requirements the process must satisfy. Agents can help investigate and redesign the process as well as construct the machinery through which it operates.
+```
+
+## 2026-12-17 — Standards-grounded process modeling
+
+Superseded by the approved standards and automotive change-management treatment.
+
+# Superseded process-modeling treatment — 2026-12-17
+
+Source: `book/latex/sources/appendix-practicing-mage/getting-started.tex`, working tree based on `62be19e1a67af9ec42b747a4b7e9e83ea1f29333`, lines 17–25. Approved five-paragraph addition superseded by the user’s three-paragraph standards-grounded treatment.
+
+If your assignment is to improve an engineering process, begin by modeling how the work proceeds today. Investigate the activities engineers perform, the information they need, the decisions they make, the evidence they produce, and the dependencies among these activities. Agents can help recover this account from process documentation, engineering records, and recorded discussions with practitioners.
+
+Examine where engineers spend their time and where work spends its time waiting. Ask engineers which activities they find costly or frustrating, but also investigate which activities limit overall engineering progress (\autoref{7.3-what-the-theory-predicts:heading:p6-migration-of-engineering-bottlenecks}). The most frustrating activity need not be the limiting one. Repeatedly reconstructing engineering knowledge, waiting for a specialist, and obtaining evidence so late that its findings require substantial rework may each suggest a different investment.
+
+Distinguish the requirements the process must satisfy from the arrangements through which it satisfies them today. An assurance case may require particular evidence before a consequential decision can be authorized; established process requirements may also prescribe procedures or independent review. Within those requirements, investigate whether agents, connected models, or reusable evaluation machinery could make evidence available earlier, reduce the effort required to obtain it, or allow previously sequential activities to proceed concurrently.
+
+Where the available information permits, use the process model to estimate the effects of proposed changes before introducing them. Agents can help construct quantitative models of activity durations, resource availability, dependencies, and waiting times. Such models can help distinguish an attractive local improvement from one likely to improve the performance of the whole process.
+
+Choose an initial intervention whose effects you can evaluate. Model the proposed process, establish its acceptance requirements, and construct enough machinery to exercise it. Measure its effects on the surrounding engineering work as well as the activity being changed. \autoref{chapter:appendix-b-measuring-mage} discusses suitable measures. As the process improves, reconsider which activity now limits progress. The engineering process and its supporting machinery can evolve together.

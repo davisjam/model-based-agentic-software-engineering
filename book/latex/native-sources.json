@@ -547,14 +547,14 @@
     {
       "source": "book/latex/sources/appendix-practicing-mage/brownfield-migration.tex",
       "projection": "book/appendix-practicing-mage/brownfield-migration.md",
-      "source_hash": "e6ef2b25b9e5301813da3f9987134d7fa6622e71e9f06909cf246becd03b64d6",
-      "projection_hash": "e16684298c3a512e90d990e111a04965bb40bda119edc36b8710c6370948e0be"
+      "source_hash": "b9acce53e121a0d7e4ba7969a8400a05ea02c0f074b8fe28d0ed5ffabe4f2950",
+      "projection_hash": "a442d0131ef3f00c28902f6ce8f0d5980e2e87ddeaaf977678160907027548ba"
     },
     {
       "source": "book/latex/sources/appendix-practicing-mage/getting-started.tex",
       "projection": "book/appendix-practicing-mage/getting-started.md",
-      "source_hash": "0c59ce11595e1c1ad5ef1c0448636c2d6327db1c8ffe459d274e36819d5e7aad",
-      "projection_hash": "d311a65d470dedbafa6d64151248869693d5900244643f31f243001140217bfd"
+      "source_hash": "0df683328ce5e663a34462e049c92f750d92c44586428ee4599f87c7bfbfcf5d",
+      "projection_hash": "0e8cb31c9605a503065319c52e21e1282590eb4a132730989afd6b5e84b9d4d0"
     },
     {
       "source": "book/latex/sources/appendix-practicing-mage/measuring-mage.tex",
@@ -767,8 +767,8 @@
     {
       "source": "book/latex/sources/conclusion/9.1-the-part-that-stays-yours.tex",
       "projection": "book/conclusion/9.1-the-part-that-stays-yours.md",
-      "source_hash": "b31b306f86a03bd362277e2c26218c694fd1cf65fa3ddf642171b35be5c037aa",
-      "projection_hash": "719ef327a618bd8cf5968a284121fe204609d2375e04fa96d963991826064b8b"
+      "source_hash": "caa00f489637fd965ab173d07a9511008993e4f37a8994577f2cf3e8f962712e",
+      "projection_hash": "0c37a97e8563ef0a75c80f3ddd0e211c2b59bd7cd97882d13e11f248f94489fc"
     },
     {
       "source": "book/latex/sources/frontmatter/0.0-acknowledgments.tex",
@@ -779,8 +779,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.1-how-to-read-this-book.tex",
       "projection": "book/frontmatter/0.1-how-to-read-this-book.md",
-      "source_hash": "7497fb1b9d6472ef61739610d942cf4051bbf0f35db8efd45b35cfe6f8466e20",
-      "projection_hash": "d7978317205680977efc688922c917df23bdd12302ad83b14e9d22e7d9d69355"
+      "source_hash": "fbad6fd7ad9423ead15e7563a6b4f6d3a96970d1d147712399fadb7e30ddc7f4",
+      "projection_hash": "bd15fb62f94d2d743a0adb614f1a25d939adfcd8f3956d18038bd34abe7457b2"
     },
     {
       "source": "book/latex/sources/frontmatter/0.2-what-this-book-argues.tex",
@@ -1079,8 +1079,8 @@
     {
       "source": "book/latex/sources/part7/7.5-research-agenda.tex",
       "projection": "book/part7/7.5-research-agenda.md",
-      "source_hash": "4fdb7c61aef5fc532b6907926cff8d5eff39a93084c5aa079b423d0a93847fad",
-      "projection_hash": "1f4ae888b01b27eb7c826a7478132e4883e773b3a2a37283422d611de80b4477"
+      "source_hash": "5866cbc3c69e0e9e15676962b3c0993d2bc9b5f994a414aa0e134e2b47a2d723",
+      "projection_hash": "5877b3a8919e71780cc82148a7f539e8e9fea9fc05e31eae40b734d71a557d12"
     },
     {
       "source": "book/latex/sources/part7/7.6-what-the-theory-claims.tex",
@@ -1097,8 +1097,8 @@
     {
       "source": "book/latex/sources/part8/8.1-reorganization-of-se.tex",
       "projection": "book/part8/8.1-reorganization-of-se.md",
-      "source_hash": "fe4d28a0957efe3732bf307b55553e5c2d800057db84426bb59ca8d8fa4c1417",
-      "projection_hash": "50575e376087213ea3927c6ea250423ea62ba006b2c859b234a4c097deb8ef6f"
+      "source_hash": "8e5c33d912e097d01f66272e858eee0818be93735297617e3fdc4afbc068ff65",
+      "projection_hash": "4ffab2c6b7387d82374917a34c9c581032b7b4147e452f988947e5b90802b3ea"
     },
     {
       "source": "book/latex/sources/part8/8.2-software-rejoins-engineering.tex",
@@ -1109,14 +1109,14 @@
     {
       "source": "book/latex/sources/part8/8.3-agentic-engineering-beyond-software.tex",
       "projection": "book/part8/8.3-agentic-engineering-beyond-software.md",
-      "source_hash": "adfc1c93e1a715223494a7e75b35af994011efd880aef39dda8776e2636b6765",
-      "projection_hash": "fc44c797f08548199df8930b4911188a092f4b4d0060f5938ead807b874093fb"
+      "source_hash": "9015e4a62b4b626923fbbb2eaf19856454e3a5561b5b023477f63423600dee34",
+      "projection_hash": "c85871e22337c9a5eeeafb57f9c758c779d854c3b1c34aee6e0f85bd95d8ad75"
     },
     {
       "source": "book/latex/sources/part8/8.4-the-engineer.tex",
       "projection": "book/part8/8.4-the-engineer.md",
-      "source_hash": "797dfd14a043974e4a03906b34059b36878f2f259a37b722d246746c46efb819",
-      "projection_hash": "9596bfc3f01cc9fc8bfe0a37f78f62cde7b9dcaee2e992a3ad0d89f5449f6882"
+      "source_hash": "742e390039405d1fcaa606425edaf70fe55935dfd44bf83b26125545addb5063",
+      "projection_hash": "9fba1fc4a6a0251ae888bb67c35529840dd331002fed3b57149b028f1322c515"
     },
     {
       "source": "book/latex/sources/part8/8.5-what-cannot-be-delegated.tex",
@@ -1177,8 +1177,8 @@
       "source": "book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex",
       "projection": "book/part7/7.1-a-vision-for-model-based-software-factories.md",
       "publication_status": "published",
-      "source_hash": "a0a9a8d2e5ed4dc999c774a971e0e2ba0b57ba5d54017d9d55368b4e2305a41f",
-      "projection_hash": "2e7ffded7df055031f8a2c81281601d004220ef5e0cd773578a079ab89e967bd"
+      "source_hash": "6f4472d4e9420755e25ded636f8ff3de4f9ff2508a58de90ef5761eeb7828286",
+      "projection_hash": "6d12e045d1f7b3419cea1485049e50421cc2fb4eee0f9f9344686d6876b891eb"
     }
   ],
   "engine_hash": "036a9418568f9c37a9475b0310ece1411f23ed2f65432be0c910ff3dd627b091",

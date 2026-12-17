@@ -116,6 +116,9 @@ def reading_guide_columns(latex: str) -> str:
         raise ValueError('Reading guide requires four paragraphs: first-reading advice, argument, refresher, and chapter overview')
     navigation = '\n\n'.join(paragraphs) + '\n\n' + routes
     navigation = re.sub(r'\bChapter (\d+)', r'Chapter~\1', navigation)
+    # Keep the expanded reading routes beside the map without reducing body type.
+    navigation = navigation.replace(r'\begin{itemize}',
+                                    r'\begin{itemize}[topsep=0pt,leftmargin=1em]')
     artwork = re.sub(r'^\\begin\{figure\}(?:\[[^]]*\])?', '', figure[0])
     artwork = artwork.removesuffix(r'\end{figure}')
     alt = ('The Preface and eight chapters lead to the Conclusion. '
@@ -124,7 +127,7 @@ def reading_guide_columns(latex: str) -> str:
            'Appendix B, Practicing MAGE, and Appendix C, Teaching with MAGE.')
     return (prefix + marker + '\n\n' +
             r'\noindent\begin{minipage}[t]{.52\linewidth}\vspace{0pt}' +
-            r'\raggedright\setlength{\parskip}{0.25\baselineskip}' + '\n' + navigation + '\n' +
+            r'\raggedright\setlength{\parskip}{0.15\baselineskip}' + '\n' + navigation + '\n' +
             r'\end{minipage}\hfill\begin{minipage}[t]{.46\linewidth}\vspace{0pt}' + '\n' +
             r'\begin{bookinlinefigure}{' + alt + '}' + artwork +
             r'\end{bookinlinefigure}\end{minipage}\par' + '\n')
