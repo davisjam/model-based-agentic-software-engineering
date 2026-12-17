@@ -104,7 +104,7 @@ PART_TITLES = {
     4: "Alignment",
     5: "MAGE in Motion: Engineering Through Models",
     6: "DocAble Among Other Software Factories",
-    7: "The Theory",
+    7: "The Model-Based Software Factory",
     8: "The Profession",
     9: "Conclusion",
 }
