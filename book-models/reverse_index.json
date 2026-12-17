@@ -14,8 +14,8 @@
     "universe": {
       "section_ids": 217,
       "concepts": 72,
-      "labels": 94,
-      "refs": 95,
+      "labels": 93,
+      "refs": 94,
       "chapters": 97,
       "parts": 10,
       "points": 476,
@@ -974,7 +974,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-67",
+          "element": "7.1-toward-a-theory-of-mage::block-64",
           "role": "paragraph-point"
         }
       ]
@@ -994,7 +994,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-99",
+          "element": "7.1-toward-a-theory-of-mage::block-96",
           "role": "paragraph-point"
         }
       ]
@@ -1204,7 +1204,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-52",
+          "element": "7.1-toward-a-theory-of-mage::block-49",
           "role": "paragraph-point"
         }
       ]
@@ -1294,7 +1294,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-38",
+          "element": "7.1-toward-a-theory-of-mage::block-35",
           "role": "paragraph-point"
         }
       ]
@@ -1394,7 +1394,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-61",
+          "element": "7.1-toward-a-theory-of-mage::block-58",
           "role": "paragraph-point"
         }
       ]
@@ -1634,7 +1634,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-49",
+          "element": "7.1-toward-a-theory-of-mage::block-46",
           "role": "paragraph-point"
         }
       ]
@@ -1724,7 +1724,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-97",
+          "element": "7.1-toward-a-theory-of-mage::block-94",
           "role": "paragraph-point"
         }
       ]
@@ -1814,7 +1814,7 @@
         },
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-83",
+          "element": "7.1-toward-a-theory-of-mage::block-80",
           "role": "paragraph-point"
         }
       ]
@@ -2214,7 +2214,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-85",
+          "element": "7.1-toward-a-theory-of-mage::block-82",
           "role": "paragraph-point"
         }
       ]
@@ -2364,7 +2364,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-54",
+          "element": "7.1-toward-a-theory-of-mage::block-51",
           "role": "paragraph-point"
         }
       ]
@@ -2374,7 +2374,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-56",
+          "element": "7.1-toward-a-theory-of-mage::block-53",
           "role": "paragraph-point"
         }
       ]
@@ -2474,7 +2474,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-74",
+          "element": "7.1-toward-a-theory-of-mage::block-71",
           "role": "paragraph-point"
         }
       ]
@@ -2634,7 +2634,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-43",
+          "element": "7.1-toward-a-theory-of-mage::block-40",
           "role": "paragraph-point"
         }
       ]
@@ -2954,7 +2954,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-95",
+          "element": "7.1-toward-a-theory-of-mage::block-92",
           "role": "paragraph-point"
         }
       ]
@@ -3444,7 +3444,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-35",
+          "element": "7.1-toward-a-theory-of-mage::block-32",
           "role": "paragraph-point"
         }
       ]
@@ -3684,7 +3684,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-70",
+          "element": "7.1-toward-a-theory-of-mage::block-67",
           "role": "paragraph-point"
         }
       ]
@@ -3954,7 +3954,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-28",
+          "element": "7.1-toward-a-theory-of-mage::block-25",
           "role": "paragraph-point"
         }
       ]
@@ -4124,7 +4124,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-40",
+          "element": "7.1-toward-a-theory-of-mage::block-37",
           "role": "paragraph-point"
         }
       ]
@@ -4314,7 +4314,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-21",
+          "element": "7.1-toward-a-theory-of-mage::block-18",
           "role": "paragraph-point"
         }
       ]
@@ -4684,7 +4684,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-17",
+          "element": "7.1-toward-a-theory-of-mage::block-14",
           "role": "paragraph-point"
         }
       ]
@@ -4904,7 +4904,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-8",
+          "element": "7.1-toward-a-theory-of-mage::block-5",
           "role": "paragraph-point"
         }
       ]
@@ -4944,7 +4944,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-24",
+          "element": "7.1-toward-a-theory-of-mage::block-21",
           "role": "paragraph-point"
         }
       ]
@@ -4984,7 +4984,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-80",
+          "element": "7.1-toward-a-theory-of-mage::block-77",
           "role": "paragraph-point"
         }
       ]
@@ -5024,7 +5024,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-104",
+          "element": "7.1-toward-a-theory-of-mage::block-101",
           "role": "paragraph-point"
         }
       ]
@@ -5274,7 +5274,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-65",
+          "element": "7.1-toward-a-theory-of-mage::block-62",
           "role": "paragraph-point"
         }
       ]
@@ -10499,12 +10499,12 @@
         },
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-17",
+          "element": "7.1-toward-a-theory-of-mage::block-14",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "7.1-toward-a-theory-of-mage::block-24",
+          "element": "7.1-toward-a-theory-of-mage::block-21",
           "role": "paragraph-term[tier-2]"
         },
         {

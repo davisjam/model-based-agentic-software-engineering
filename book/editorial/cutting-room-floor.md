@@ -46124,3 +46124,31 @@ Reason: User-approved E5 reduces the earlier telling to one sentence illustratin
 ```latex
 DocAble's duplicate-dispatch episode gives a concrete example (\autoref{chapter:appendix-a-governed-delegation}). Repeated assignments motivated a completed-phase gate governing subsequent assignments. When the gate misidentified a phase and rejected legitimate work, its phase-identity extractor required correction. The episode follows the feedback path in \autoref{mage-dynamic-model}: observed failure, diagnosis, adaptation of the GEE, and changed conditions for later work.
 ```
+
+
+## 2026-12-16 — Remove redundant theory-perspectives table
+
+Source: `book/latex/sources/part7/7.1-toward-a-theory-of-mage.tex`, lines 17–36; revision `29c6cf9adacf0f79ad56d4600208b082e68d78d6`.
+
+Reason: User approved direct deletion of Table 7.1: its three one-line descriptions duplicate the introductory prose and the three following subsections. Retain that prose, removing only its table pointer and obsolete column-layout markers.
+
+```latex
+{\footnotesize
+\begin{longtable}[]{@{}p{\linewidth}@{}}
+\caption[Three perspectives on engineering progress]{Three perspectives on engineering progress.}\label{theory-perspectives}\tabularnewline
+\toprule\noalign{}
+Perspective and engineering question \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+Perspective and engineering question \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+\textbf{Faithful production.} Did we adequately express and realize what we intended? \\
+\textbf{Economical production.} What did it cost to produce and accept the result? \\
+\textbf{Cumulative progress.} Did today's work make subsequent engineering easier or harder? \\
+\end{longtable}
+}
+```

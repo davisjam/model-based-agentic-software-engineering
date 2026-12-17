@@ -3384,17 +3384,17 @@
           "heading_text": "Did We Build What We Intended?",
           "topic_sentence": "In [ref:2.4-the-agentic-substrate:heading:a-simple-probabilistic-model-of-success-with-agents], we examined how the probability of successfully implementing individual features affects the probability of successfully implementing a whole system.",
           "id_source": "explicit",
-          "block_index": 7,
+          "block_index": 4,
           "points": [
             {
               "slug": "the-starting-point-is-the-master-equation",
               "text": "The encoding–realization decomposition applies the chain rule to distinguish adequate encoding from fulfillment, before extending the account to delivery cost and accumulated structure.",
-              "block_index": 8
+              "block_index": 5
             },
             {
               "slug": "the-probabilities-belong-to-a-production-system",
               "text": "The probabilities belong to a production system: the factory of Chapter 5, redrawn with each step of the realization path carrying the probability that it succeeds and the encoded requirements supplying the properties the result is evaluated against.",
-              "block_index": 17
+              "block_index": 14
             }
           ]
         },
@@ -3404,17 +3404,17 @@
           "heading_text": "What Affects the Two Probabilities?",
           "topic_sentence": "The first term is easy to overlook in an agentic setting.",
           "id_source": "derived",
-          "block_index": 20,
+          "block_index": 17,
           "points": [
             {
               "slug": "the-encoding-term-is-also-a-human-channel",
               "text": "A representation can improve P(E",
-              "block_index": 21
+              "block_index": 18
             },
             {
               "slug": "the-two-factory-techniques-act-on-different-factors",
               "text": "Process design changes the conditions and cost of realization. Explicit tolerances help encode intent and make selected properties available for independent evaluation.",
-              "block_index": 24
+              "block_index": 21
             }
           ]
         },
@@ -3424,17 +3424,17 @@
           "heading_text": "Correctness Through Inference",
           "topic_sentence": "An agent can sometimes produce correct software despite an inadequate encoding.",
           "id_source": "derived",
-          "block_index": 27,
+          "block_index": 24,
           "points": [
             {
               "slug": "stronger-reasoners-can-recover-meaning",
               "text": "A capable reasoner may satisfy an omitted requirement without making the encoding adequate; unavailable information still requires evidence or an engineering decision.",
-              "block_index": 28
+              "block_index": 25
             },
             {
               "slug": "reliable-realization-does-not-repair-wrong-encoding",
               "text": "With the probability of adequate encoding fixed, reliable conditional fulfillment leaves faithful production bounded by that encoding probability; inference may separately compensate for omissions.",
-              "block_index": 35
+              "block_index": 32
             }
           ]
         },
@@ -3444,17 +3444,17 @@
           "heading_text": "Co-designing Engineering Models",
           "topic_sentence": "The collaborative model construction developed in Chapter 3 changes the economics of both terms.",
           "id_source": "derived",
-          "block_index": 37,
+          "block_index": 34,
           "points": [
             {
               "slug": "capable-agents-can-raise-the-encoding-term-through-feedback",
               "text": "Engineers and agents can collaboratively discover and express requirements, improving encoding as well as realization while retaining engineering authority.",
-              "block_index": 38
+              "block_index": 35
             },
             {
               "slug": "the-bound-does-not-argue-for-complete-specification",
               "text": "Useful freedom lets agents choose satisfactory realizations while engineers specify consequential requirements; complete specification is not the objective.",
-              "block_index": 40
+              "block_index": 37
             }
           ]
         },
@@ -3464,17 +3464,17 @@
           "heading_text": "What Did It Cost?",
           "topic_sentence": "Having considered whether an agent produces the intended result, we turn to what it costs.",
           "id_source": "explicit",
-          "block_index": 42,
+          "block_index": 39,
           "points": [
             {
               "slug": "lifecycle-cost-counts-correct-delivery",
               "text": "Cost per correct admitted change counts initial construction, further investment, all attempts and upkeep over comparable requested work and a declared horizon.",
-              "block_index": 43
+              "block_index": 40
             },
             {
               "slug": "cost-comparisons-retain-work-quality-and-horizon",
               "text": "Comparable requested work, quality and horizon prevent an attractive cost ratio from concealing rejected or unfinished work.",
-              "block_index": 49
+              "block_index": 46
             }
           ]
         },
@@ -3484,22 +3484,22 @@
           "heading_text": "The Cost of Production and Assurance.",
           "topic_sentence": "Admission adds the cost of gathering evidence and acting on it.",
           "id_source": "derived",
-          "block_index": 51,
+          "block_index": 48,
           "points": [
             {
               "slug": "assurance-without-modeling-can-be-expensive",
               "text": "Validation, false rejection, and repair consume running cost even when the admission mechanism’s protection stays unchanged.",
-              "block_index": 52
+              "block_index": 49
             },
             {
               "slug": "human-attention-belongs-in-lifecycle-cost",
               "text": "Human review and intervention consume engineering resources even when machine execution is inexpensive.",
-              "block_index": 54
+              "block_index": 51
             },
             {
               "slug": "human-attention-is-a-conserved-resource",
               "text": "Human attention is an engineering resource.",
-              "block_index": 56
+              "block_index": 53
             }
           ]
         },
@@ -3509,22 +3509,22 @@
           "heading_text": "Maintaining or Reconstructing Knowledge.",
           "topic_sentence": "Should we keep the knowledge explicit or pay to figure out the same thing again?",
           "id_source": "derived",
-          "block_index": 60,
+          "block_index": 57,
           "points": [
             {
               "slug": "carrying-cost-completes-the-comparison",
               "text": "A representation earns its construction and upkeep through useful work enabled or later costs avoided, compared with inference over less explicit knowledge.",
-              "block_index": 61
+              "block_index": 58
             },
             {
               "slug": "vendor-factory-tests-representation-versus-inference",
               "text": "A packaged agent system may substitute capable inference and generic machinery for some explicit structure; compare what it delivers, costs, and leaves for later work.",
-              "block_index": 65
+              "block_index": 62
             },
             {
               "slug": "accounting-compares-arrangements-but-choice-remains-open",
               "text": "Lifecycle accounting supports comparison; choosing reasoning, representation and assurance is a constrained engineering decision.",
-              "block_index": 67
+              "block_index": 64
             }
           ]
         },
@@ -3534,32 +3534,32 @@
           "heading_text": "How Does Today’s Work Affect Tomorrow’s?",
           "topic_sentence": "The cost of one engineering change is not the whole story.",
           "id_source": "explicit",
-          "block_index": 69,
+          "block_index": 66,
           "points": [
             {
               "slug": "se-needs-a-model-where-each-realization-changes-the-next",
               "text": "Models, controls and architectural changes affect the reliability and cost of later work.",
-              "block_index": 70
+              "block_index": 67
             },
             {
               "slug": "independence-omits-the-inherited-environment",
               "text": "Faithful production depends schematically on the task, foundation model, and available GEE; an episode can change that GEE without necessarily improving it.",
-              "block_index": 74
+              "block_index": 71
             },
             {
               "slug": "theory-of-mage-informal-statement",
               "text": "Agentic capacity and the available GEE jointly shape what the factory can accomplish; experience can change the GEE and affect later production.",
-              "block_index": 80
+              "block_index": 77
             },
             {
               "slug": "diagnosis-and-authority-connect-pressure-to-adaptation",
               "text": "Corrective feedback requires structural diagnosis and authority to adapt the GEE; the resulting changes affect subsequent work.",
-              "block_index": 83
+              "block_index": 80
             },
             {
               "slug": "four-properties-of-an-effective-environment",
               "text": "Useful representations, adequate coverage, coherence and economy describe GEE fit independently of machinery counts.",
-              "block_index": 85
+              "block_index": 82
             }
           ]
         },
@@ -3569,17 +3569,17 @@
           "heading_text": "What Makes the Environment Useful?",
           "topic_sentence": "The dynamic model raises a practical question: which changes to the GEE actually improve subsequent engineering?",
           "id_source": "derived",
-          "block_index": 87,
+          "block_index": 84,
           "points": [
             {
               "slug": "not-a-maturity-model-improve-the-limiting-part",
               "text": "The properties are dimensions for diagnosing what limits the work, not maturity stages; the appropriate response may improve representations or assurance, or reconcile and retire controls.",
-              "block_index": 95
+              "block_index": 92
             },
             {
               "slug": "definitions-of-the-three-outcomes",
               "text": "Durable throughput, defect escape and human-attention burden are outcomes; their candidate observables require explicit measurement choices.",
-              "block_index": 97
+              "block_index": 94
             }
           ]
         },
@@ -3589,17 +3589,17 @@
           "heading_text": "How Do We Measure Progress?",
           "topic_sentence": "The dynamic model distinguishes the engineering environment from the results it produces.",
           "id_source": "derived",
-          "block_index": 98,
+          "block_index": 95,
           "points": [
             {
               "slug": "activity-counts-are-not-outcome",
               "text": "Easy-to-count quantities (commits, lines, control files, support ratio) measure activity or investment, not outcome.",
-              "block_index": 99
+              "block_index": 96
             },
             {
               "slug": "three-anchors-open-four-propositions",
               "text": "The schematic descriptions motivate four conditional propositions about useful progress, but supply no measured effect sizes.",
-              "block_index": 104
+              "block_index": 101
             }
           ]
         }
