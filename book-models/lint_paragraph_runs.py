@@ -34,10 +34,7 @@ BLOCK_RUN = 11        # > 10 paragraphs unbroken -> block (not readable)
 # finding; further expansion beyond the reviewed 13-paragraph run still blocks.
 REVIEWED_RUN_LIMITS = {
     ("7.4", "What Should We Teach?"): 13,
-    # Author instruction, 2026-11-24: add the practical-decision paragraph just
-    # before the final paragraph of the existing engineering-routing exposition.
-    # Retain the equation and its explanations; later expansion still blocks.
-    ("6.4", "Engineering Routing {#research-optimizing-the-engineering-environment}"): 11,
+
 }
 
 

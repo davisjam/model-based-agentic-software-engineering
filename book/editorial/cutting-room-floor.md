@@ -46048,3 +46048,79 @@ I argue that we should. The potential economic benefits---dramatically faster pr
 ```latex
 Similar arrangements are possible with other formal methods. An agent investigating a concurrent protocol can propose an invariant and use a model checker or solver to investigate whether it holds. A counterexample gives the agent a concrete case to examine. In deductive program verification, an agent can help construct the annotations and invariants needed to establish that an implementation satisfies a formal specification~\citep{poesia2024dafnyannotator}. These arrangements allow us to delegate some of the difficult work of verification without relying on the agent to judge the validity of its own reasoning.
 ```
+
+
+## 2026-12-16 — Remove Engineering Routing as a named subsection
+
+User-approved removal of the standalone optimization formulation; its practical investment guidance is retained in Appendix B.4, after the discussion of return on engineering capital. The original formalism and distinction from foundation-model routing remain here for possible research use.
+
+Source: `book/latex/sources/part7/7.4-research-agenda.tex`, lines 173–221; revision `5e35a9098835d28a787ebc2d3af83f0442cb1d92`.
+
+```latex
+\section{Engineering Routing}\label{heading:research-optimizing-the-engineering-environment}
+
+% <!-- point: engineering-routing-chooses-the-production-arrangement | Engineering routing chooses representations, process and assurance as well as the reasoner; a policy can adapt those choices and invest in the GEE. -->
+
+Suppose we have another hour to spend on a difficult change. Should we use it to improve a model, strengthen a check, or let the agents write more code? If the change spans several services, a dependency model may help the agents understand its effects; an admission check may catch a mistake before it reaches production. Either takes effort that could have gone into implementation, but it may also help with the next change. The preceding experiments could inform this choice by showing what each investment achieves and what it costs.
+
+This broader choice is \textbf{engineering routing}. Foundation-model routing selects a reasoner for a task; engineering routing selects the representation, reasoner, tools, iteration, and admission mechanisms through which the task will be realized. It also allows investment in the engineering environment itself. These decisions are coupled: a representation may make a cheaper reasoner sufficient, or support a check that changes how the result can be admitted. A routing decision may therefore favor stronger inference, more explicit structure, or a deterministic operation when the task is sufficiently specified.
+
+% Evidence: AA2 | source: book/data/local-evidence/automated-alignment-11242026/records/AA2.md | kind: implementation
+Some routing decisions can themselves be mechanized. DocAble's verification-tier policy, described in \autoref{4.2-governance-mechanisms:heading:deriving-verification-requirements}, uses modeled properties of a behavioral requirement to determine the kind of verification artifact required. It illustrates how engineers can settle a recurring class of routing decisions and preserve those decisions in reusable machinery.
+
+% <!-- point: engineering-investment-is-a-constrained-sequential-decision | An engineering policy minimizes cost less residual productive value over declared work and a horizon, subject to delivery, heterogeneous assurance and human-attention requirements as the GEE changes. -->
+
+\paragraph{Costs and Future Value.}
+
+The cost model in \autoref{7.1-toward-a-theory-of-mage:heading:cost-and-failure-separately} lets us compare what different arrangements cost. Routing asks which arrangement to choose now, knowing that the choice can change the cost of later work. Saving money by delivering too little, accepting inadequate evidence, or demanding more review than engineers can provide would not solve the problem. The optimization below makes these requirements explicit alongside the expected cost and the value of the engineering environment left for later work. It describes the decision we want to make; it does not yet tell us how to make it.
+
+Let \(\pi\in\Pi\) be an engineering policy selected from the policies available to the engineer. At episode \(i\), the policy selects an arrangement and engineering actions \(a_i\) based on the available environment \(\mathcal{G}_i\) and evidence. For a declared task sequence, let \(H\) be the planning horizon: the number of engineering episodes whose costs and deliveries we examine directly. The environment \(\mathcal{G}_{H+1}\) remains available after the last of those episodes. Its \emph{terminal value}, \(V_H(\mathcal{G}_{H+1})\), estimates the residual productive value available beyond the horizon, expressed in the same units as cost. One formulation is
+
+\[
+\begin{aligned}
+\min_{\pi\in\Pi}\quad& \mathbb{E}_{\pi}\left[\sum_{i=1}^{H} C_i-V_H(\mathcal{G}_{H+1})\right]
+&&\text{cost less residual value}\\
+\text{subject to}\quad& \mathbb{E}_{\pi}[D_H]\ge D_{\min}
+&&\text{delivery}\\
+& \mathcal{A}(\pi,H)=\mathrm{true}
+&&\text{assurance}\\
+& \mathbb{E}_{\pi}[A_H]\le A_{\max}
+&&\text{human attention}\\
+& \mathcal{G}_{i+1}=f(\mathcal{G}_i,a_i)
+&&\text{environment evolves}.
+\end{aligned}
+\]
+
+The objective minimizes expected cost over the horizon less the estimated value remaining afterward. \(C_i\) includes production, checking, repair, valued human attention, and the construction or maintenance of reusable engineering machinery attributable to episode \(i\). Charge initial construction to the first episode and allocate shared costs once across the horizon. The expectation is over outcomes under policy \(\pi\).
+
+Why subtract terminal value? Suppose reconstructing knowledge as needed costs \$100 during the horizon, while constructing a reusable representation costs \$120. If both arrangements meet the delivery and assurance requirements, counting only those costs favors reconstruction. But if the representation is expected to save more than \$20 of later work, net of its future upkeep, the additional investment may be worthwhile. Terminal value allows the comparison to recognize that benefit even when it falls beyond the chosen horizon. It concerns expected future use, not the amount of machinery left behind, and excludes benefits already reflected in the costs within the horizon. Estimating it requires assumptions about future tasks, reuse, maintenance, and loss of usefulness; those assumptions should be stated and examined. Setting \(V_H=0\) recovers the strictly finite-horizon comparison.
+
+The constraints express what cost minimization alone would miss. \(D_H\) counts independently assessed correct admitted delivery, and \(D_{\min}>0\) is the required minimum. \(A_H\) is total human attention over the horizon, measured in a declared unit such as engineer-hours; \(A_{\max}\) bounds its expected use. Human attention is both a valued cost and a limited resource, so the constraint does not add a second charge. The assurance condition \(\mathcal{A}(\pi,H)\) is a declared predicate over the engineering arrangement and its outcomes, rather than a single numerical risk measure. It may combine invariants, probabilistic failure bounds, and required human authorization.
+
+Expected delivery alone permits substantial variation in outcomes. Where commitments require stronger guarantees, that condition can be supplemented by a minimum-delivery probability. Separate requirements for particular requests or task classes may also be needed: a policy could otherwise meet an aggregate delivery target by completing only easy work. These requirements depend on what the organization must deliver and which failures it can tolerate.
+
+The final relation describes the system's dynamics for \(i=1,\ldots,H\): engineering work changes the GEE available to later tasks. Constructing a model or validator incurs an immediate cost but may reduce future inference, repair, or review. Conversely, adding machinery that becomes obsolete or conflicts with existing controls can make later work more expensive. Engineering routing must therefore account for the environment its decisions leave behind, rather than choose the cheapest arrangement for each task in isolation.
+
+% <!-- point: optimal-investment-is-unknown-and-conditions-move | The policy, costs and GEE transitions are uncalibrated; changes in foundation models, tasks and requirements can change which engineering investments pay. -->
+
+We need not solve the general optimization problem to improve a particular engineering decision. We can compare a few plausible arrangements, measure their costs and outcomes on representative work, and reconsider the choice as further evidence becomes available. The models developed in \magevalue{chapter:one-problem-many-models} supported decisions of this kind, even though I could not calculate the optimal allocation of engineering effort across the entire project.
+
+We do not yet know enough about how representations, controls, and agent capabilities affect engineering cost and quality to solve this problem generally. The experiments proposed in this section would begin estimating those relationships. Their results could help engineers decide when to invest in reusable structure, when to rely on more capable inference, and when consequential decisions require human judgment. As foundation models, engineering environments, and requirements change, those decisions may need to be revisited.
+```
+
+The following Appendix B paragraph was replaced by the practical guidance at its new location, avoiding a dangling reference. Source: `book/latex/sources/appendix-practicing-mage/measuring-mage.tex`, line 102; same revision.
+
+```latex
+The measurements can also help determine how to allocate engineering work. \cref{7.4-research-agenda:heading:research-optimizing-the-engineering-environment} describes this choice as an engineering-routing problem. An organization may find that agents are economical for one class of changes, that additional models or controls would make another class economical, and that a third still warrants direct human implementation. Revisit these decisions as agent capabilities, engineering costs, and the governed environment change.
+```
+
+
+## 2026-12-16 — Completed-phase gate: retain detail in P3
+
+Source: `book/latex/sources/part7/7.1-toward-a-theory-of-mage.tex`, line 239; revision `5e35a9098835d28a787ebc2d3af83f0442cb1d92`.
+
+Reason: User-approved E5 reduces the earlier telling to one sentence illustrating the dynamic model. The detailed account, including the phase-identity extractor failure, remains in P3.
+
+```latex
+DocAble's duplicate-dispatch episode gives a concrete example (\autoref{chapter:appendix-a-governed-delegation}). Repeated assignments motivated a completed-phase gate governing subsequent assignments. When the gate misidentified a phase and rejected legitimate work, its phase-identity extractor required correction. The episode follows the feedback path in \autoref{mage-dynamic-model}: observed failure, diagnosis, adaptation of the GEE, and changed conditions for later work.
+```
