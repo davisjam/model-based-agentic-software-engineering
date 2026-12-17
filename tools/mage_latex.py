@@ -775,7 +775,7 @@ def _prepare_record(task):
     latex = layout_selected_table(latex, 'interlude-model-family', (.35, .65),
                                   row_gap_bp=3, row_stretch=1.05)
     latex = layout_selected_table(latex, 'engineering-measures', (.26, .74),
-                                  row_gap_bp=3, row_stretch=1.05)
+                                  row_gap_bp=2, row_stretch=1.05)
     latex = layout_selected_table(latex, 'theory-experimental-comparisons', (.20, .45, .35),
                                   row_gap_bp=3, row_stretch=1.05)
     latex = layout_selected_table(latex, 'encoding-fulfillment-correctness',
