@@ -25,13 +25,14 @@ def box(x,y,w,h,gray=0,stroke=True,radius=4):
     color=255-round(gray*255/100)
     svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{radius}" fill="rgb({color},{color},{color})" stroke="{"black" if stroke else "none"}" stroke-width=".7"/>')
     tex.append(r'\path[rounded corners='+str(radius)+r'bp,fill=black!'+str(gray)+(',draw=black,line width=.7bp' if stroke else '')+f'] ({x},{y}) rectangle ({x+w},{y+h});')
-def mask(x,y,w,h):
+def mask(x,y,w,h,absolute=False):
     # Unboxed edge annotations interrupt the feedback stroke, not a labeled node.
-    bottom = vertical(y+h); y = vertical(y)
+    bottom = y+h if absolute else vertical(y+h)
+    y = y if absolute else vertical(y)
     svg.append(f'<path d="M{x},{y} h{w} V{bottom} h{-w} Z" fill="white" stroke="none"/>')
     tex.append(r'\fill[white] '+f'({x},{y}) rectangle ({x+w},{bottom});')
-def label(x,y,s,bold=False,italic=False,size=9.5):
-    y = vertical(y)
+def label(x,y,s,bold=False,italic=False,size=9.5,absolute=False):
+    y = y if absolute else vertical(y)
     labels.append(dict(text=s,bold=bold,italic=italic))
     svg.append(f'<text x="{x}" y="{y+size*.33}" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="{size}" font-weight="{700 if bold else 400}" font-style="{"italic" if italic else "normal"}">{escape(s)}</text>')
     face=(r'\bfseries' if bold else '')+(r'\itshape' if italic else '')
@@ -142,14 +143,15 @@ label(228,494,'Implementation and runtime behavior')
 
 # Environment evolution starts at the boundary and returns with exactly one arrowhead.
 path([('M',(58,365)),('C',(28,365,19,353,19,329)),('L',(19,202)),('C',(19,179,29,166,58,166))],True,width=1)
-mask(0,219,56,101);icon('gear',28,229)
-label(28,247,'Environment',True,size=9.5);label(28,250,'evolution',True,size=9.5)
-for i,s in enumerate(['Models, tools,','controls, and','workflows']):label(28,279+i*12,s,italic=True)
+# Place annotations in final page coordinates so inter-layer gutters do not split them.
+mask(0,240,56,98,absolute=True);icon('gear',28,241)
+label(28,275,'Environment',True,absolute=True);label(28,287,'evolution',True,absolute=True)
+for i,s in enumerate(['Models, tools,','controls, and','workflows']):label(28,303+i*12,s,italic=True,absolute=True)
 # Product experience returns to engineers, separately from environment evolution.
 path([('M',(332,485)),('L',(400,485)),('C',(424,485,428,448,428,422)),('L',(428,70)),('C',(428,32,411,25,374,25))],True,width=1)
-mask(385,237,55,94)
-label(412,247,'Engineering',True);label(412,250,'experience',True)
-for i,s in enumerate(['Evidence','and lessons','learned']):label(412,283+i*12,s,italic=True)
+mask(385,238,55,68,absolute=True)
+label(412,246,'Engineering',True,absolute=True);label(412,258,'experience',True,absolute=True)
+for i,s in enumerate(['Evidence','and lessons','learned']):label(412,274+i*12,s,italic=True,absolute=True)
 svg.append('</svg>');tex.append(r'\end{tikzpicture}')
 outputs={R/'book/assets/model-based-factory.svg':'\n'.join(svg)+'\n',R/'book/tikz/figures/model-based-factory.tex':'\n'.join(tex)+'\n'}
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('--check',action='store_true');a=p.parse_args()

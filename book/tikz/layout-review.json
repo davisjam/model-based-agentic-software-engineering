@@ -12062,7 +12062,7 @@
       "candidate": "book/tikz/figures/model-based-factory.tex",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Author-directed environment terminology and three independent vertical registry connections, preserving the existing complementary activities and governance.",
+      "reason": "Author-directed compact feedback annotations centered within their loops; independent registry connections and all other figure content retained.",
       "contracts": {
         "peer_groups": [
           {
@@ -12083,22 +12083,22 @@
           }
         ]
       },
-      "source_sha256": "fb90bc0f2b0aba0e56540dbd1a1ba8a06eb1b1375f89417627fc2297b29169b1",
-      "candidate_sha256": "ee70a0f924b283b348438f0ef9feb0d8a83b3afa83988dded452dac0440a8c94",
+      "source_sha256": "2dab0e70de90e33e33a928ab714190aefa40a663a59aeaf0aecb4b326ffadfc6",
+      "candidate_sha256": "787a51067f8badb50fd65557498cbcb40a7bc943905b9647856870ec1bb2733b",
       "revision_date": "2026-12-18",
       "validation": {
-        "proof": "book/data/local-evidence/environment-figure-20261218/candidates.pdf",
-        "proof_sha256": "ca901747bda504007bb7ca06ac59607c413817104fa3dd45a5b92bc78efb4062",
+        "proof": "book/data/local-evidence/environment-label-groups-20261218/candidates.pdf",
+        "proof_sha256": "9dc96973ec70279287b8b3ca56ea510829b08d16ab387ee93476a534eb7c0298",
         "page": 70,
         "width_bp": 445.973,
         "height_bp": 549.971,
-        "geometry_audit": "book/data/local-evidence/environment-figure-20261218/geometry-audit.json",
+        "geometry_audit": "book/data/local-evidence/environment-label-groups-20261218/geometry-audit.json",
         "geometry_findings": 0,
-        "typography_audit": "book/data/local-evidence/environment-figure-20261218/typography-audit.json",
+        "typography_audit": "book/data/local-evidence/environment-label-groups-20261218/typography-audit.json",
         "typography_findings": 0,
         "monochrome_pixels": true,
         "reviewed_visually": true,
-        "visual_review": "Inspected rendered print figure: environment labels fit; each activity has an independent centered vertical bidirectional connection meeting the registry boundary; no shared bus or horizontal activity links remain."
+        "visual_review": "Inspected rendered print proof. Each side heading and italic description form one compact group centered in its feedback loop; line interruptions fit the groups. Registry arrows and all other geometry remain unchanged."
       }
     }
   ],

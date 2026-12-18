@@ -102,19 +102,19 @@
 <text x="228" y="514.63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" font-style="normal">Software product</text>
 <text x="228" y="531.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Implementation and runtime behavior</text>
 <path d="M58 399 C28 399 19 387 19 363 L19 214 C19 191 29 178 58 178" fill="none" stroke="black" stroke-width="1" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M0,231 h56 V354 h-56 Z" fill="white" stroke="none"/>
-<path d="M33.0 241.0 L34.87 242.37 L34.47 243.68 L32.16 243.78 L31.54 244.54 L31.89 246.82 L30.68 247.47 L28.98 245.9 L28.0 246.0 L26.63 247.87 L25.32 247.47 L25.22 245.16 L24.46 244.54 L22.18 244.89 L21.53 243.68 L23.1 241.98 L23.0 241.0 L21.13 239.63 L21.53 238.32 L23.84 238.22 L24.46 237.46 L24.11 235.18 L25.32 234.53 L27.02 236.1 L28.0 236.0 L29.37 234.13 L30.68 234.53 L30.78 236.84 L31.54 237.46 L33.82 237.11 L34.47 238.32 L32.9 240.02 L33.0 241.0" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<circle cx="28" cy="241" r="2" fill="white" stroke="black" stroke-width=".7"/>
-<text x="28" y="262.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Environment</text>
-<text x="28" y="275.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">evolution</text>
-<text x="28" y="316.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Models, tools,</text>
-<text x="28" y="328.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">controls, and</text>
-<text x="28" y="340.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">workflows</text>
+<path d="M0,240 h56 V338 h-56 Z" fill="white" stroke="none"/>
+<path d="M33.0 253.0 L34.87 254.37 L34.47 255.68 L32.16 255.78 L31.54 256.53999999999996 L31.89 258.82 L30.68 259.47 L28.98 257.9 L28.0 258.0 L26.63 259.87 L25.32 259.47 L25.22 257.15999999999997 L24.46 256.53999999999996 L22.18 256.89 L21.53 255.68 L23.1 253.98 L23.0 253.0 L21.13 251.63 L21.53 250.32 L23.84 250.22 L24.46 249.46 L24.11 247.18 L25.32 246.53 L27.02 248.1 L28.0 248.0 L29.37 246.13 L30.68 246.53 L30.78 248.84 L31.54 249.46 L33.82 249.11 L34.47 250.32 L32.9 252.02 L33.0 253.0" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="28" cy="253" r="2" fill="white" stroke="black" stroke-width=".7"/>
+<text x="28" y="278.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Environment</text>
+<text x="28" y="290.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">evolution</text>
+<text x="28" y="306.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Models, tools,</text>
+<text x="28" y="318.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">controls, and</text>
+<text x="28" y="330.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">workflows</text>
 <path d="M332 519 L400 519 C424 519 428 482 428 456 L428 76 C428 32 411 25 374 25" fill="none" stroke="black" stroke-width="1" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M385,249 h55 V365 h-55 Z" fill="white" stroke="none"/>
-<text x="412" y="262.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Engineering</text>
-<text x="412" y="275.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">experience</text>
-<text x="412" y="320.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Evidence</text>
-<text x="412" y="332.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">and lessons</text>
-<text x="412" y="344.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">learned</text>
+<path d="M385,238 h55 V306 h-55 Z" fill="white" stroke="none"/>
+<text x="412" y="249.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Engineering</text>
+<text x="412" y="261.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">experience</text>
+<text x="412" y="277.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Evidence</text>
+<text x="412" y="289.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">and lessons</text>
+<text x="412" y="301.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">learned</text>
 </svg>
