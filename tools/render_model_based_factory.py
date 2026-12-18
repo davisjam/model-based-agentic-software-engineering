@@ -5,11 +5,11 @@ from html import escape
 import argparse
 import math
 R = Path(__file__).resolve().parents[1]
-TITLE = 'One possible organization of a model-based software factory'
-DESC = ('Engineers direct a factory containing knowledge acquisition, a federated engineering model registry, '
+TITLE = 'One possible organization of a model-based engineering environment'
+DESC = ('Engineers direct an environment containing knowledge acquisition, a federated engineering model registry, '
         'and complementary reasoning, realization, and evaluation activities undertaken by mechanical tools and agents. '
-        'Governance applies throughout. The factory produces software; product experience returns to engineers. '
-        'A separate, directed reflexive loop represents engineering the factory under human authority.')
+        'Governance applies throughout. The environment supports software production; product experience returns to engineers. '
+        'A separate, directed reflexive loop represents engineering the environment under human authority.')
 svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 544" role="img" aria-labelledby="title desc"><title id="title">{TITLE}</title><desc id="desc">{DESC}</desc>',
        '<!-- semantic-families: neutral -->',
        '<defs><marker id="arrow" viewBox="0 0 6 6" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="black"/></marker></defs>']
@@ -82,12 +82,12 @@ def icon(kind,x,y):
             pts.append((round(x+r*math.cos(a),2),round(y+r*math.sin(a),2)))
         line(pts+[pts[0]]);circle(x,y,2)
 
-# One factory, one output. The engineer's link terminates on the entire enclosure.
+# One environment, one product output. The engineer's link terminates on the entire enclosure.
 box(66,2,308,48);icon('person',85,19);label(220,17,'Engineers',True,size=11)
 label(220,36,'Investigate · Make decisions · Direct work · Assess evidence')
 line([(220,50),(220,64)],True,True)
 box(58,64,324,383,gray=4)
-label(220,80,'Model-based software factory',True,size=14)
+label(220,80,'Model-based engineering environment',True,size=13)
 
 box(70,94,300,55);icon('search',82,111)
 label(176,108,'Knowledge acquisition',True,size=11)
@@ -103,14 +103,24 @@ label(220,188,'Engineering model registry',True,size=11)
 label(220,201,'Requirements · Models · Realizations · Evidence')
 label(220,213,'Traceability · Correspondence · Authority')
 label(220,228,'Connects representations across tools',italic=True)
-# Bus is two-way for every activity; these are not stages of a pipeline.
-line([(220,250),(220,244)],True)
-line([(118,250),(322,250)])
+# Each activity exchanges knowledge directly with the registry, not through a bus.
+def registry_bottom(x):
+    # Intersect a vertical connector with the cylinder's lower cubic boundary.
+    lo, hi = 0.0, 1.0
+    for _ in range(50):
+        t = (lo + hi) / 2
+        curve_x = 357 - 822*t*t + 548*t*t*t
+        if curve_x > x:
+            lo = t
+        else:
+            hi = t
+    t = (lo + hi) / 2
+    return round(235 + 36*t*(1-t), 3)
 for x,title,kind,tool,agent in [
     (118,'Reasoning','graph',['Solvers, analyzers,','simulation'],['Explore alternatives;','develop models']),
     (220,'Realization','code',['Generators and','transformations'],['Resolve open choices;','implement changes']),
     (322,'Evaluation','check',['Tests, checkers,','and monitors'],['Construct checks;','interpret evidence;','diagnose failures'])]:
-    line([(x,250),(x,262)],True,True)
+    line([(x,registry_bottom(x)),(x,262)],True,True)
     box(x-48,262,96,128)
     box(x-47.6,330,95.2,59.6,gray=8,stroke=False,radius=3)
     line([(x-47.5,330),(x+47.5,330)],width=.4)
@@ -130,12 +140,12 @@ box(108,465,224,40);icon('layers',123,484)
 label(228,477,'Software product',True,size=11)
 label(228,494,'Implementation and runtime behavior')
 
-# Factory evolution starts at the boundary and returns with exactly one arrowhead.
+# Environment evolution starts at the boundary and returns with exactly one arrowhead.
 path([('M',(58,365)),('C',(28,365,19,353,19,329)),('L',(19,202)),('C',(19,179,29,166,58,166))],True,width=1)
 mask(0,219,56,101);icon('gear',28,229)
-label(28,247,'Factory',True,size=11);label(28,250,'evolution',True,size=11)
+label(28,247,'Environment',True,size=9.5);label(28,250,'evolution',True,size=9.5)
 for i,s in enumerate(['Models, tools,','controls, and','workflows']):label(28,279+i*12,s,italic=True)
-# Product experience returns to engineers, separately from factory evolution.
+# Product experience returns to engineers, separately from environment evolution.
 path([('M',(332,485)),('L',(400,485)),('C',(424,485,428,448,428,422)),('L',(428,70)),('C',(428,32,411,25,374,25))],True,width=1)
 mask(385,237,55,94)
 label(412,247,'Engineering',True);label(412,250,'experience',True)

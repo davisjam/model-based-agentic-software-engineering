@@ -1,7 +1,7 @@
 {
   "source": "assets/model-based-factory.svg",
-  "claim": "Engineers direct a model-based factory that produces software and is itself subject to engineering.",
-  "topology": "Engineers interact with the entire factory. Knowledge acquisition connects existing assets to a federated registry. All three complementary activities exchange knowledge with the registry, combining mechanical tools and agents. Governance applies throughout. One factory produces one software product; product experience returns to engineers. A separate, one-headed reflexive loop denotes factory evolution under engineering authority.",
+  "claim": "Engineers direct a model-based environment that produces software and is itself subject to engineering.",
+  "topology": "Engineers interact with the entire environment. Knowledge acquisition connects existing assets to a federated registry. Each complementary activity exchanges knowledge directly with the registry through its own vertical bidirectional connection; there is no shared bus or connection between the activities, combining mechanical tools and agents. Governance applies throughout. One environment produces one software product; product experience returns to engineers. A separate, one-headed reflexive loop denotes environment evolution under engineering authority.",
   "required_terms": [
     "Engineers",
     "Knowledge acquisition",
@@ -15,13 +15,13 @@
     "Governance",
     "apply throughout",
     "Software product",
-    "Factory",
+    "Environment",
     "evolution",
     "Engineering",
     "experience"
   ],
-  "bw_encoding": "Pale gray factory boundary; white mechanical-tool panels and gray agent panels; labeled directed feedback paths.",
-  "redesign": "Author-approved one-factory, one-product composition with distinct experience and factory-evolution feedback paths.",
+  "bw_encoding": "Pale gray environment boundary; white mechanical-tool panels and gray agent panels; labeled directed feedback paths.",
+  "redesign": "Author-approved one-environment, one-product composition with distinct experience and environment-evolution feedback paths.",
   "questions": [],
-  "alt": "Engineers direct the whole factory. Knowledge acquisition and a federated model registry connect to reasoning, realization, and evaluation, each combining mechanical tools and agents. Governance applies throughout. The software product feeds experience back to engineers; a separate loop shows engineers evolving the factory."
+  "alt": "Engineers direct the whole environment. Knowledge acquisition and a federated model registry connect to reasoning, realization, and evaluation, each combining mechanical tools and agents. Governance applies throughout. The software product feeds experience back to engineers; a separate loop shows engineers evolving the environment."
 }

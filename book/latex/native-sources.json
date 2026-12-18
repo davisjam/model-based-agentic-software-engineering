@@ -1061,8 +1061,8 @@
     {
       "source": "book/latex/sources/part7/7.2-toward-a-theory-of-mage.tex",
       "projection": "book/part7/7.2-toward-a-theory-of-mage.md",
-      "source_hash": "577061024f53a193b4f76a88beddfb10a289af13545469fc6e17440ac39d2e3f",
-      "projection_hash": "e770732131fa17a397c8ffc24396a47dab082cd1e0a31c8fc5a3f1ec9bbc7757"
+      "source_hash": "5dc5422c14517da7aec06b014397dcd3da9d62c5daad9dc155edc7887323dbe6",
+      "projection_hash": "68488129619ce301082a467a64c9b4bea2a9abf3b27989debf5ca8f36a0df124"
     },
     {
       "source": "book/latex/sources/part7/7.3-what-the-theory-predicts.tex",
@@ -1177,8 +1177,8 @@
       "source": "book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex",
       "projection": "book/part7/7.1-a-vision-for-model-based-software-factories.md",
       "publication_status": "published",
-      "source_hash": "17878e9fe8fbb34d4e7772f66c059a2d6d0dfc6c33f9716373dcf38a3306c3cd",
-      "projection_hash": "ecbf01a48bcaad062b49541400d85fca9182aadc65dc10b27041bc9a791bdf6c"
+      "source_hash": "576699ca754039a1f09effe1b28aee7e66e46ac317f206f4af3dee76385aef18",
+      "projection_hash": "cd18a26f69d558a20780a767bdedab7c7f1732e557e7218ff1e1d4fa575bfbc9"
     }
   ],
   "engine_hash": "036a9418568f9c37a9475b0310ece1411f23ed2f65432be0c910ff3dd627b091",

@@ -994,14 +994,14 @@
   {
     "chapter": "7.1-a-vision-for-model-based-software-factories",
     "source": "assets/model-based-factory.svg",
-    "caption": "One possible organization of a model-based software factory. Agents and mechanical tools work through connected engineering representations to investigate, realize, and evaluate changes. Constraints, sensors, and gates govern this work on both the product and the factory. Engineers retain authority over consequential decisions.",
+    "caption": "One possible organization of a model-based engineering environment. Agents and mechanical tools work through connected engineering representations to investigate, realize, and evaluate changes. Constraints, sensors, and gates govern engineering work throughout the environment. Engineers retain authority over consequential decisions and can direct changes to both the software product and the machinery through which it is engineered. Engineering experience informs the evolution of both.",
     "native_context": "book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex",
     "native_source": "book/tikz/figures/model-based-factory.tex",
     "generator": "tools/render_model_based_factory.py",
     "data": [],
     "conversion": "Paired native TikZ and SVG from shared authored geometry.",
-    "svg_title": "One possible organization of a model-based software factory",
-    "svg_description": "Engineers direct a factory through connected engineering representations. Agents help acquire knowledge, investigate designs, realize changes, and evaluate results alongside mechanical tools. Governance applies to changes in both the software product and its factory."
+    "svg_title": "One possible organization of a model-based engineering environment",
+    "svg_description": "Engineers direct an environment containing knowledge acquisition, a federated engineering model registry, and complementary reasoning, realization, and evaluation activities undertaken by mechanical tools and agents. Governance applies throughout. The environment supports software production; product experience returns to engineers. A separate, directed reflexive loop represents engineering the environment under human authority."
   },
   {
     "chapter": "6.1-toward-a-theory-of-mage",
