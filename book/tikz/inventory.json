@@ -1001,7 +1001,7 @@
     "data": [],
     "conversion": "Paired native TikZ and SVG from shared authored geometry.",
     "svg_title": "One possible organization of a model-based Governed Engineering Environment (GEE)",
-    "svg_description": "Engineers direct a model-based Governed Engineering Environment organized around engineering knowledge and intent. Within its registry, requirements, models, and realizations are linked to each other and to evidence. Traceability supports relating and traversing artifacts, correspondence checks assess consistency, and authority identifies definitive sources and decisions. Reasoning, realization, and evaluation each exchange knowledge directly with the registry and combine mechanical tools and agents. Governance applies throughout. Product experience returns to engineers, and a separate feedback loop depicts environment evolution."
+    "svg_description": "Engineers direct a model-based Governed Engineering Environment organized around engineering knowledge and intent. Within its registry, requirements, models, and realizations are linked to each other and to evidence. Traceability supports relating and traversing artifacts, correspondence checks assess consistency, and authority identifies definitive sources and decisions. Reasoning, realization, and evaluation exchange knowledge with the registry as a whole through a shared bidirectional connection and combine mechanical tools and agents. Governance applies throughout. Product experience returns to engineers, and a separate feedback loop depicts environment evolution."
   },
   {
     "chapter": "6.1-toward-a-theory-of-mage",

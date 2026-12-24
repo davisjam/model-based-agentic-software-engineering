@@ -37410,7 +37410,7 @@
       "candidate": "book/tikz/figures/model-based-factory.tex",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Native proof visually reviewed on December 24: readable labels, distinct relationships, no text or connector collisions.",
+      "reason": "Shared bidirectional bus connects the registry as a whole to all three engineering activities; native proof visually reviewed with clear arrows and readable labels.",
       "checks": [
         {
           "text": "Engineers",
@@ -37753,8 +37753,8 @@
           "italic": true
         }
       ],
-      "source_sha256": "b6ab86675f736b691f7167134d03cf0312bf4a330f484cac491f343cc7a30b68",
-      "candidate_sha256": "2dfe80ae0e2dfc088cb2ad171e534e7f6f7ef95797292616b9191b3fe6029a25",
+      "source_sha256": "82b292e37a90087af6f67ba022ccb41ea6f4417c940642cb093505adb6d3f9b0",
+      "candidate_sha256": "9e882541214210c71d774bc0b619e5796c03b15e57d9444b991ff392f9a3ca89",
       "revision_date": "2026-12-24"
     },
     {
