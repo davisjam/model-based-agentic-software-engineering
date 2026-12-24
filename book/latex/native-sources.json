@@ -307,8 +307,8 @@
       "source": "book/latex/sources/appendix-handbook/model-based-test-selection.tex",
       "projection": "book/appendix-handbook/model-based-test-selection.md",
       "publication_status": "published",
-      "source_hash": "f5e5d66f4ec808162c1b86dd04f7eb48cccd9e7490b3d45dd618ab9ffa7f5133",
-      "projection_hash": "66725bd69827664696006c36d837f2847f861097209bdd3fef15bc8938b8d3e8"
+      "source_hash": "cb4ef8eb84132a5d92287e081d7a8670d9f02f82c81572a9301387fa53416eb1",
+      "projection_hash": "89c94d61b0ba769b2d18e52cf8b6159551f2bcdfddcca332d438b25a8f26e975"
     },
     {
       "source": "book/latex/sources/appendix-handbook/model-coherence.tex",
@@ -559,8 +559,8 @@
     {
       "source": "book/latex/sources/appendix-practicing-mage/measuring-mage.tex",
       "projection": "book/appendix-practicing-mage/measuring-mage.md",
-      "source_hash": "dd617cf4e9fa2b1cf45a367b1b630ad77a653568b57b332b2658b9a2bd2c3acb",
-      "projection_hash": "aa6440da785f38f72a0200b6d9677410e40be40137aa636ab440682c2b4a7408"
+      "source_hash": "d980151481f7bea9ba434f9853f565778b0d2212135101f695aada9b5a8ad5a7",
+      "projection_hash": "f62bbd3c576fa1396dd3d4bfb9be77e2480a5d4c2f22e25ed1eac3651cfdcd05"
     },
     {
       "source": "book/latex/sources/appendix-practicing-mage/operating-a-gee.tex",
@@ -1031,14 +1031,14 @@
     {
       "source": "book/latex/sources/part6/6.2-inside-docables-software-factory.tex",
       "projection": "book/part6/6.2-inside-docables-software-factory.md",
-      "source_hash": "aff8104850fa0c80adb508e7be81b5ef99dce581b7ba2bef5372cf1c850be9b9",
-      "projection_hash": "d027f5853f3730fb5eb9f0bfd21c16f7ce34c7ae6ae9d5af85439d2dea8459c7"
+      "source_hash": "f9309099405d09d2f939b38c724a84edc2317adc4337a239f88d5c155ed60230",
+      "projection_hash": "6251f7753549cf7762d3ecfca726b802dd5cbabc9617d1509f8c11f58b7729db"
     },
     {
       "source": "book/latex/sources/part6/6.3-evaluating-docable.tex",
       "projection": "book/part6/6.3-evaluating-docable.md",
-      "source_hash": "23064c8b356922873c295e1eb4faacb67569d28bd2260357f9615611b19399f4",
-      "projection_hash": "a0e5140d0c8d62b8093ac1746adea9efc672a12e632e29571c6f5eacf90d211f"
+      "source_hash": "8ec1bd71c3371abb04ecd845c7f50d855860eba81afb653c71125f0f853b7213",
+      "projection_hash": "e9d17cd5a85dfc61cc21df8e872ae73196568c0aba9afa836163a510e5e8ba7d"
     },
     {
       "source": "book/latex/sources/part6/6.4-other-agentic-software-factories.tex",
@@ -1055,20 +1055,20 @@
     {
       "source": "book/latex/sources/part7/00-part-intro.tex",
       "projection": "book/part7/00-part-intro.md",
-      "source_hash": "4313db0b12a92144f9f8076844f9d42cec9db1fe2e4925b5900b42a5a6db2735",
-      "projection_hash": "8c1d3d38c4c559ebc31744e37498da7d752fdc3641bd1f9c8cc290e13de0b745"
+      "source_hash": "b283c2c107e8c0f1670edfbaa262ed194423d1f3c30777ea9444b8e2cf2ad2a2",
+      "projection_hash": "951a72f94066f3913690550b18147b8925976cfaa7746445921c305ccadc371e"
     },
     {
       "source": "book/latex/sources/part7/7.2-toward-a-theory-of-mage.tex",
       "projection": "book/part7/7.2-toward-a-theory-of-mage.md",
-      "source_hash": "5dc5422c14517da7aec06b014397dcd3da9d62c5daad9dc155edc7887323dbe6",
-      "projection_hash": "68488129619ce301082a467a64c9b4bea2a9abf3b27989debf5ca8f36a0df124"
+      "source_hash": "69450a6f355a265ca8135c099a1a0209dea59b95bedf2bc8eb72d7ba64052332",
+      "projection_hash": "b621de5f6adaf156118324422d6ed3a230142f94898a4d4188a8c5f9790ef040"
     },
     {
       "source": "book/latex/sources/part7/7.3-what-the-theory-predicts.tex",
       "projection": "book/part7/7.3-what-the-theory-predicts.md",
-      "source_hash": "8fbb92cb78423f8dbc7fe38ab288edffba241d59efaedd0b7b85041976e0296d",
-      "projection_hash": "b57c143935d95b592f628ad5ac655ddf187da7403afac8605183794c0a51699b"
+      "source_hash": "b1ab0b3435d97c290c13547de32b1313389be181eff01efe0dd01eebee9f198b",
+      "projection_hash": "b1dfdd30f12f955266f5d0bc1d3173c9e09c9a915e5b4f11f9728473777cdea2"
     },
     {
       "source": "book/latex/sources/part7/7.4-scope-conditions.tex",
@@ -1079,14 +1079,14 @@
     {
       "source": "book/latex/sources/part7/7.5-research-agenda.tex",
       "projection": "book/part7/7.5-research-agenda.md",
-      "source_hash": "c22334c0713ad5c8f4f4ba7ff016bf3e3e14bd33ca9aefd9c95d0a738c6c4156",
-      "projection_hash": "e8aab7a778149a6d7c3ce318c6c42a268b7a3ad62ff7824454e81c9776d4cbba"
+      "source_hash": "1383cd6c763725b941d003793f463a8c886b5e847efc5c0e577f95aa59958bb0",
+      "projection_hash": "61a1b3178d958e6a0ade2fb85e69148c409ad65c016c7128952ab486d2bfad20"
     },
     {
       "source": "book/latex/sources/part7/7.6-what-the-theory-claims.tex",
       "projection": "book/part7/7.6-what-the-theory-claims.md",
-      "source_hash": "ed9ebabb01ead4875f26abe5ea3d816541ae4f26b359075b9a65b5811addfd1f",
-      "projection_hash": "e5e37aefee4be31419f03c1a1156ec83dfe3aba14470445c381188788bf7ba49"
+      "source_hash": "5323bb8acf7f5f32b4ee4eef68bbaab62d59a5c8bbbef90d0a26bae94e6d72ea",
+      "projection_hash": "536985e3148f99545db506eab222292e5166d1c2798ae17fdd4043dc3be6efc6"
     },
     {
       "source": "book/latex/sources/part8/00-part-intro.tex",
@@ -1177,8 +1177,8 @@
       "source": "book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex",
       "projection": "book/part7/7.1-a-vision-for-model-based-software-factories.md",
       "publication_status": "published",
-      "source_hash": "576699ca754039a1f09effe1b28aee7e66e46ac317f206f4af3dee76385aef18",
-      "projection_hash": "cd18a26f69d558a20780a767bdedab7c7f1732e557e7218ff1e1d4fa575bfbc9"
+      "source_hash": "93fd52b5b41785c0724344e20418fc7cccfca7f8b94306ae9e6168d3178d317a",
+      "projection_hash": "8f73adf713e0ba7ac75f26532b4ec22f2255502aae752fae787af869247cf3d3"
     }
   ],
   "engine_hash": "036a9418568f9c37a9475b0310ece1411f23ed2f65432be0c910ff3dd627b091",

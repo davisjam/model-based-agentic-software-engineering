@@ -3,8 +3,8 @@
   "minimum_terminal_approach_pt": 9,
   "preferred_terminal_approach_pt": 12,
   "coverage_limits": "Filled Stealth and Latex arrowheads on straight terminal shafts into rectangular or rounded-rectangular text nodes. Curved shafts, open arrowheads and other shapes require visual review. Peer constraints are explicitly reviewed; unrelated containers are not presumed equal.",
-  "candidate_count": 151,
-  "refined_count": 69,
+  "candidate_count": 152,
+  "refined_count": 87,
   "reviewed_peer_groups": 95,
   "figures": [
     {
@@ -12062,7 +12062,7 @@
       "candidate": "book/tikz/figures/model-based-factory.tex",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Author-directed compact feedback annotations centered within their loops; independent registry connections and all other figure content retained.",
+      "reason": "Native proof visually reviewed on December 24: readable labels, distinct relationships, no text or connector collisions.",
       "contracts": {
         "peer_groups": [
           {
@@ -12083,23 +12083,20 @@
           }
         ]
       },
-      "source_sha256": "2dab0e70de90e33e33a928ab714190aefa40a663a59aeaf0aecb4b326ffadfc6",
-      "candidate_sha256": "787a51067f8badb50fd65557498cbcb40a7bc943905b9647856870ec1bb2733b",
-      "revision_date": "2026-12-18",
-      "validation": {
-        "proof": "book/data/local-evidence/environment-label-groups-20261218/candidates.pdf",
-        "proof_sha256": "9dc96973ec70279287b8b3ca56ea510829b08d16ab387ee93476a534eb7c0298",
-        "page": 70,
-        "width_bp": 445.973,
-        "height_bp": 549.971,
-        "geometry_audit": "book/data/local-evidence/environment-label-groups-20261218/geometry-audit.json",
-        "geometry_findings": 0,
-        "typography_audit": "book/data/local-evidence/environment-label-groups-20261218/typography-audit.json",
-        "typography_findings": 0,
-        "monochrome_pixels": true,
-        "reviewed_visually": true,
-        "visual_review": "Inspected rendered print proof. Each side heading and italic description form one compact group centered in its feedback loop; line interruptions fit the groups. Registry arrows and all other geometry remain unchanged."
-      }
+      "source_sha256": "01486c2f416825e49725b07b75783c348bc6506e6442826ed219f5fb13927c21",
+      "candidate_sha256": "99b3deacc7299c38e47ab0bd63d9fde3692dd2df0afd68d074c6063ed51e7396",
+      "revision_date": "2026-12-24"
+    },
+    {
+      "source": "book/assets/content-preservation-trace.svg",
+      "candidate": "book/tikz/figures/content-preservation-trace.tex",
+      "decision": "refined",
+      "reviewed_visually": true,
+      "reason": "Native proof visually reviewed on December 24: readable labels, distinct relationships, no text or connector collisions.",
+      "source_sha256": "ca0adab6a17b25f82159d70a6f8d8301fc31658c524e57c382951e1aba174365",
+      "candidate_sha256": "d3aca4882c72a2667771f2db0812dfcde76e265ea10dcb6d5752a2daca9fa58f",
+      "contracts": {},
+      "revision_date": "2026-12-24"
     }
   ],
   "page_layout_review": {

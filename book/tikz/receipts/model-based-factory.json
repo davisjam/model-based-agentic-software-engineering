@@ -1,12 +1,11 @@
 {
   "source": "assets/model-based-factory.svg",
-  "claim": "Engineers direct a model-based environment that produces software and is itself subject to engineering.",
-  "topology": "Engineers interact with the entire environment. Knowledge acquisition connects existing assets to a federated registry. Each complementary activity exchanges knowledge directly with the registry through its own vertical bidirectional connection; there is no shared bus or connection between the activities, combining mechanical tools and agents. Governance applies throughout. One environment produces one software product; product experience returns to engineers. A separate, one-headed reflexive loop denotes environment evolution under engineering authority.",
+  "claim": "Engineers and agents work through connected engineering knowledge and intent, supported by traceability, correspondence checking, and authority.",
+  "topology": "Engineers direct the environment. Knowledge acquisition connects existing assets to a rectangular federated registry. Requirements, models, and realizations have bidirectional relationships, with evidence connected to all three. Traceability, correspondence, and authority are peer capabilities beneath this knowledge graph. Reasoning, realization, and evaluation each exchange knowledge directly with the registry through independent vertical bidirectional arrows. Governance applies throughout; product experience and environment evolution retain their separate feedback paths.",
   "required_terms": [
     "Engineers",
     "Knowledge acquisition",
     "Engineering model registry",
-    "Connects representations across tools",
     "Reasoning",
     "Realization",
     "Evaluation",
@@ -18,10 +17,18 @@
     "Environment",
     "evolution",
     "Engineering",
-    "experience"
+    "experience",
+    "Engineering knowledge and intent",
+    "Requirements",
+    "Models",
+    "Realizations",
+    "Evidence",
+    "Traceability",
+    "Correspondence",
+    "Authority"
   ],
   "bw_encoding": "Pale gray environment boundary; white mechanical-tool panels and gray agent panels; labeled directed feedback paths.",
-  "redesign": "Author-approved one-environment, one-product composition with distinct experience and environment-evolution feedback paths.",
+  "redesign": "Author-requested expanded registry, following the December 24 target: connected engineering knowledge and intent replaces the storage cylinder.",
   "questions": [],
-  "alt": "Engineers direct the whole environment. Knowledge acquisition and a federated model registry connect to reasoning, realization, and evaluation, each combining mechanical tools and agents. Governance applies throughout. The software product feeds experience back to engineers; a separate loop shows engineers evolving the environment."
+  "alt": "Engineers direct a model-based engineering environment organized around engineering knowledge and intent. Within its registry, requirements, models, and realizations are linked to each other and to evidence. Traceability supports relating and traversing artifacts, correspondence checks assess consistency, and authority identifies definitive sources and decisions. Reasoning, realization, and evaluation each exchange knowledge directly with the registry and combine mechanical tools and agents. Governance applies throughout. Product experience returns to engineers, and a separate feedback loop depicts environment evolution."
 }

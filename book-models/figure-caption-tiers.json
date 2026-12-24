@@ -1476,6 +1476,18 @@
       "kind": "reference-table",
       "location": "part2",
       "rationale": "Names the four categories that organize the worked DocAble example."
+    },
+    "assets/content-preservation-trace.svg": {
+      "tier": "A",
+      "kind": "worked-example",
+      "location": "part6",
+      "rationale": "Connects declared requirements to a reconstructed operational investigation, distinguishing evidence and enforcement."
+    },
+    "inside-docables-software-factory::Structural coverage of DocAble’s engineering knowledge": {
+      "tier": "C",
+      "kind": "empirical-table",
+      "location": "part6",
+      "rationale": "Dated structural coverage measurements; caption identifies their evidentiary scope."
     }
   },
   "historical_tiers": {

@@ -181,7 +181,7 @@ The final snapshot identifies \magevalue{seip_models} model modules, \magevalue{
 In Week 11, I began a deliberate campaign to replace repeated agent audits with deterministic checks. My notes from May 22 and 24 document the accompanying typing, lint-authoring, and repair work. \autoref{realization-over-time}~(b) shows the subsequent growth in static checks.
 
 % Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: author-account
-As the collection of models and controls grew, I began investigating which originating requirements they served. The requirements-traceability work introduced an independently authored requirements population, tried a small structured encoding, and moved its trace checks from an advisory trial to blocking registration. At the December 6 snapshot, the registry contained 22 active requirements organized through six user stories, with 39 links to engineering models, 25 verifier references, and seven enforcer references. A census of internal models alone could not establish this coverage. The work also corrected an early diagnosis: an apparently missing recovery requirement already had related controls in several model families. The problem included recovering and connecting existing knowledge, not simply adding controls.
+As the collection of models and controls grew, I began investigating which originating requirements they served. The requirements-traceability work introduced an independently authored requirements population, tried a small structured encoding, and moved its trace checks from an advisory trial to blocking registration. At the December 6 snapshot, the registry contained 22 active requirements organized through six user stories, with 39 links to engineering models, 25 verifier references, and seven enforcer references. A census of internal models alone could not establish this coverage. The work also corrected an early diagnosis: an apparently missing recovery requirement already had related controls in several model families. The problem included recovering and connecting existing knowledge, not simply adding controls. The subsequent December 23 expansion is reported in \autoref{6.2-inside-docables-software-factory:heading:requirements-and-engineering-traceability}.
 
 \subsection{The Support Ratio}\label{heading:support-ratio-curve}
 
@@ -298,23 +298,66 @@ Which step changed this document element? & Remediation-pass provenance stamps a
 \subsection{Requirements and Engineering Traceability}\label{heading:requirements-and-engineering-traceability}
 
 % Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: implementation
-% Evidence: FS-01 | source: book/data/local-evidence/factory-state-20261207/records/FS-01.md | kind: implementation
-The requirements registry gives the factory a population against which to examine the support its machinery provides. At the December 6, 2026 snapshot, it contains 22 active requirements associated with six user stories: four requirements concern assistive-technology readers, two concern procurement buyers, and sixteen concern administrators and operators. This initial population provides a basis for checking selected relationships, rather than a complete specification of DocAble. Typed EARS fields generate readable requirement sentences; references connect requirements to standards, internal model families, and declared verifiers or enforcers. The fields retain natural-language content while making selected grammatical and relational properties checkable. These detailed records complement the principal requirements in \autoref{docable-requirements}; the two lists have different granularity and scope.
+% Evidence: GT1 | source: book/data/local-evidence/governance-traceability-261223/governance-traceability-and-missing-x-ratchets-261223.md | kind: dated-case-evidence
+The requirements registry gives the factory a population against which to examine the support its machinery provides. I initially established this population independently of the existing models and controls, so that the machinery itself would not determine which requirements I considered. Structured EARS fields generate readable requirement sentences while making selected grammatical and relational properties mechanically checkable. Following the December 6 snapshot reported above, I expanded the registry and the machinery operating on it. By December 23, 2026, it contained 110 active requirements. These detailed records complement the principal requirements in \autoref{docable-requirements}; the two lists have different granularity and scope.
 
-% Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: implementation
-A registered blocking lint checks sentence structure, story and checkpoint membership, and the resolution of model references. An active requirement needs a standard reference or a model satisfier, together with a verifier or enforcer reference. The current exception list is empty. This is a structural admission condition: the lint does not execute the declared evidence, and verifier and enforcer names are checked only for nonemptiness. Model references resolve at the family or module level rather than establishing that a particular invariant satisfies the requirement. A complete row therefore remains a claim to investigate.
+The factory connects these requirements to external standards, engineering models, implementation files, tests, and enforcement mechanisms. Some relationships are declared in the requirements registry; others are recorded alongside the artifacts they concern, such as annotations identifying which requirements a test is intended to verify. A common query interface combines these relationships and resolves their references. Starting from a requirement, I can examine its intended realization and verification machinery. Starting from an implementation change, the factory can identify potentially affected requirements and select associated tests.
 
-% Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: implementation
-A separate review check compares each derived requirement sentence and its referenced identifiers with a stored fingerprint. Changing those fields makes the row differ from the review baseline, which must be deliberately refreshed. This helps expose changed declarations; it does not detect every change in their meaning. Editing the contents of a referenced test or model does not change its identifier, and changing the associated story is outside the fingerprint. The baseline records what was acknowledged by the update procedure, not proof of adequate review.
+Making these relationships explicit also made deficiencies in my engineering mechanically discoverable. I could count requirements without associated tests, model families without recorded requirements justifications, invariants without checker references, and references to verification artifacts that no longer existed. These measurements became inputs to subsequent engineering work. I introduced ratchets (\autoref{5.3-brownfield-engineering:heading:audit-drain-promote-move}) to detect regressions in selected measurements while agents addressed the outstanding deficiencies. A blocking registration check required each active requirement to name a verifier or enforcer. The reverse-coverage and model-coverage ratchets remained advisory at this snapshot.
 
-% Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: author-account
-The reverse question also remains useful: which existing model families lack a requirements justification? A one-off review found many such gaps within its selected population, including some caused by the scope of that selection. Those findings require engineering triage; an absent link does not establish that the model or control is unnecessary. Standing reverse-coverage checks and broader requirements-query integration remain proposed extensions. The implemented registry and checks make selected gaps visible, while engineers still judge the adequacy of requirements, the meaning of their relationships, and the evidence for the product's intended use.
+\autoref{docable-traceability-coverage} reports the field note's measurements. Only 32 of 281 named invariant families had recorded requirements links; most families preceded the requirements registry. An absent link calls for investigation: the model may lack a justification, or the justification may exist without having been recorded. These counts measure relationships and reference resolution. An existing test may not execute, exercise the relevant implementation, or evaluate the intended requirement. Establishing those relationships requires further evidence, including observations of test execution and examination of its assertions. \autoref{7.5-research-agenda:heading:constructing-the-engineering-machinery} develops this opportunity.
+
+% Evidence: GT1 | source: book/data/local-evidence/governance-traceability-261223/governance-traceability-and-missing-x-ratchets-261223.md | kind: dated-case-evidence
+{\footnotesize
+\begin{longtable}[]{@{} >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.78}} >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.22}} @{}}
+\caption[Structural coverage of DocAble's engineering knowledge]{\emph{Structural coverage of DocAble's engineering knowledge, December 23, 2026.} Measurements reported in the field note describe recorded relationships and their resolution, not demonstrated requirement satisfaction.}\label{docable-traceability-coverage}\\
+\toprule
+\textbf{Measured property} & \textbf{Observation} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Measured property} & \textbf{Observation} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Active requirements & 110 \\
+Active requirements naming a test or enforcement mechanism & 110/110 \\
+Active requirements referencing at least one existing test & 107/110 \\
+Active requirements referencing at least two existing tests & 89/110 \\
+Distinct linked test units resolving to existing artifacts & 310 \\
+Modeled invariants with checker references & 550/559 \\
+Named invariant families with recorded requirements links & 32/281 \\
+Unresolved verification or enforcement references & 12/348 \\
+\end{longtable}
+}
+
+\subsubsection*{Following a Content-Preservation Requirement}
+
+% Evidence: CP1 | source: book/data/local-evidence/governance-traceability-261223/content-preservation/CP1.md | kind: implementation-and-dated-execution-record
+Content preservation gives these relationships a concrete purpose (\autoref{content-preservation-trace}). DocAble must improve accessibility without silently deleting the author's content. One recorded requirement concerns body images that disappear during remediation; another requires an operation that changes the representation of content to declare the transformation and its preservation claim. The registry connects these requirements to the document models, comparison machinery, regression tests, and checks on transformation recording. A query starting from the presentation's content-manifest implementation also recovers both requirements. This gives an agent changing the checker a way to find what the change must preserve and which tests bear on it.
+
+The comparison operates on content manifests extracted from the original and remediated documents. These preserve selected observations, including text and references to images, rather than every detail of the file. An image can disappear from a document's body even while its media data remains in the package. A check that merely counts stored image parts can therefore miss the loss. Conversely, converting an equation into the document format's native mathematical representation may legitimately remove its earlier text or picture representation.
+
+I addressed that second problem by making the transformation part of the evidence available to the checker. The operation records what it changed and the preservation claim to be checked. The checker consults records created during the current remediation and examines the corresponding output before allowing a recognized transformation to explain a difference. It retains the original input rather than accepting the changed document as a new baseline. Regression tests exercise both sides: a declared equation conversion can pass, while an unrelated dropped element must still be reported. The checks differed in precision across content representations; some still compared counts rather than tracking each individual element.
+
+Execution supplied further evidence about the machinery itself. In December 2026, a staging deployment rejected legitimate equation conversions in a presentation. Subsequent local integration tests exercised transformation records through saved files and an open document, with a negative control for an uncovered deletion. Those tests passed, but the deployed failure had not yet been resolved at the December 23 checkpoint. I added diagnostics to distinguish a missing transformation record from a failed preservation check. The requirement remained in force while observations changed what I needed to investigate about its realization.
+
+This trace extends from an established requirement to representations, implementation, test evidence, and operational feedback. Some connections are declared and queryable; the sequence of failures and revisions is reconstructed from the engineering record. The checks also had different authority: configured per-pass staging checks blocked progress, while the production content-fidelity check was advisory at this snapshot. The evidence therefore identifies both useful machinery and unfinished work. Assessing whether the resulting documents serve their readers remains a further question, developed in \autoref{chapter:6.3-evaluating-docable}.
+
+% Evidence: CP1 | source: book/data/local-evidence/governance-traceability-261223/content-preservation/CP1.md | kind: implementation-and-dated-execution-record
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{book/latex/assets/content-preservation-trace.pdf}
+\caption[Tracing content preservation through engineering evidence]{\emph{Tracing content preservation through engineering evidence.} Declared relationships connect requirements, their realization, and verification artifacts. The case history adds execution and staging observations that motivated further engineering. Solid arrows denote recorded traceability relationships; dashed arrows reconstruct the investigation. Passing local tests did not establish that the staging failure had been resolved or that the production check enforced the requirement.}
+\label{content-preservation-trace}
+\end{figure}
 
 \subsection{The Joins: Deriving Evidence and Enforcement}\label{heading:the-joins-what-the-factory-can-derive-and-enforce}
 
 % <!-- point: a-repository-of-documentation-is-not-a-supervisory-environment | Connections among models determine required verification, access-grant plans, and recorded evidence, reducing repeated engineering decisions. | terms: alignment-principle -->
 
-In \cref{chapter:3.6-system-knowledge}, we saw how connections among models help engineers answer questions about a system. In DocAble’s factory, these connections also determine what verification is required, what permissions must be granted, and what evidence must be recorded. Consider three examples.
+In \cref{chapter:3.6-system-knowledge}, we saw how connections among models help engineers answer questions about a system. In DocAble’s factory, these connections also determine what verification is required, what permissions must be granted, and what evidence must be recorded. Consider four examples.
 
 % <!-- point: the-invariant-chain-derives-checker-obligations | Modeled property facts determine the required verification artifact; a reusable gate checks its existence without establishing that verification has been performed. | terms: alignment-principle -->
 
@@ -332,6 +375,9 @@ In \cref{chapter:3.6-system-knowledge}, we saw how connections among models help
 
 % Evidence: E14 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E14.md | kind: implementation
 \item \textbf{Mutation → provenance stamp → changelog} (\cref{3.6-system-knowledge:heading:docable-connecting-engineering-models} and \cref{chapter:appendix-a-controlled-mutation}). DocAble records document mutations using a common provenance mechanism, from which it derives customer-facing changelogs. A validator checks that selected mutation paths record the required information or have a justified exemption. When I introduce another remediation operation, I can use the existing machinery to account for its changes rather than construct a separate reporting mechanism.
+
+% Evidence: GT1 | source: book/data/local-evidence/governance-traceability-261223/governance-traceability-and-missing-x-ratchets-261223.md | kind: dated-case-evidence
+\item \textbf{Implementation changes → affected requirements → associated tests} (\autoref{chapter:appendix-a-model-based-test-selection}). The factory resolves changed files through its engineering models to potentially affected requirements, then uses requirements-to-test relationships to select tests for periodic validation. Recognized gaps cause the selector to request the full suite. Predeployment validation continues to use the full suite.
 \end{itemize}
 
 \subsection{Computation Declarations Shared by Execution and Analysis}\label{heading:the-computation-graph-a-representation-that-took-over-execution}

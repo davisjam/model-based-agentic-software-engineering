@@ -462,8 +462,12 @@
       "candidate_sha256": "b77e671884845fa58f3d2a89f6868c62018f676ce09fc62b71af3477a90a6266"
     },
     "book/assets/model-based-factory.svg": {
-      "approved_date": "2026-12-18",
-      "reason": "Author-directed engineering-environment terminology and independent registry connections; monochrome print proof visually reviewed."
+      "approved_date": "2026-12-24",
+      "reason": "Author-requested expanded registry with engineering knowledge and intent, independent activity links, and GEE enclosure; native proof inspected."
+    },
+    "book/assets/content-preservation-trace.svg": {
+      "approved_date": "2026-12-24",
+      "reason": "Author-requested worked trace, evidenced against repository and December 23 case record; native proof visually inspected."
     }
   }
 }

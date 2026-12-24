@@ -2,9 +2,9 @@
   "review": "Semantic typography: boldface, capitals, italics and partial emphasis",
   "date": "2026-10-17",
   "guidelines": "book/tikz/README.md#publisher-grayscale-drawing-guidelines",
-  "candidate_count": 151,
-  "refined_count": 122,
-  "check_count": 1823,
+  "candidate_count": 152,
+  "refined_count": 117,
+  "check_count": 1915,
   "shared_style_sha256": "e2dcd64b2cd8fcd0d5a903d737387957215615b19af2bdbe67653a7ee9363b6a",
   "figures": [
     {
@@ -37410,7 +37410,7 @@
       "candidate": "book/tikz/figures/model-based-factory.tex",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Author-directed compact feedback annotations centered within their loops; independent registry connections and all other figure content retained.",
+      "reason": "Native proof visually reviewed on December 24: readable labels, distinct relationships, no text or connector collisions.",
       "checks": [
         {
           "text": "Engineers",
@@ -37418,7 +37418,12 @@
           "italic": false
         },
         {
-          "text": "Model-based engineering environment",
+          "text": "Investigate \u00b7 Make decisions \u00b7 Direct work \u00b7 Assess evidence",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Governed Engineering Environment (GEE)",
           "bold": true,
           "italic": false
         },
@@ -37428,22 +37433,142 @@
           "italic": false
         },
         {
+          "text": "Agents and tools recover,",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "observe, and investigate",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Existing models, tools,",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "documents, and records",
+          "bold": false,
+          "italic": false
+        },
+        {
           "text": "Engineering model registry",
           "bold": true,
           "italic": false
         },
         {
+          "text": "Engineering knowledge and intent",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Connected knowledge of the product and its engineering:",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "requirements, design decisions, realizations, and evidence",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "Requirements",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "(required properties)",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "Models",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "(structure, behavior,",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "and decisions)",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "Realizations",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "(implementations",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "and configurations)",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "Evidence",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "(analyses, tests, and observations)",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Traceability",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Relate and traverse",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "engineering artifacts",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Correspondence",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Check consistency",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "across representations",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Authority",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Identify definitive",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "sources and decisions",
+          "bold": false,
+          "italic": false
+        },
+        {
           "text": "Reasoning",
-          "bold": true,
-          "italic": false
-        },
-        {
-          "text": "Realization",
-          "bold": true,
-          "italic": false
-        },
-        {
-          "text": "Evaluation",
           "bold": true,
           "italic": false
         },
@@ -37453,8 +37578,83 @@
           "italic": false
         },
         {
+          "text": "Solvers, analyzers,",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "simulation",
+          "bold": false,
+          "italic": false
+        },
+        {
           "text": "Agents",
           "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Explore alternatives;",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "develop models",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Realization",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Generators and",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "transformations",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Resolve open choices;",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "implement changes",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Evaluation",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Tests, checkers,",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "and monitors",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Construct checks;",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "interpret evidence;",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "diagnose failures",
+          "bold": false,
           "italic": false
         },
         {
@@ -37463,8 +37663,18 @@
           "italic": false
         },
         {
+          "text": "Constraints \u00b7 Sensors \u00b7 Gates (apply throughout)",
+          "bold": false,
+          "italic": false
+        },
+        {
           "text": "Software product",
           "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Implementation and runtime behavior",
+          "bold": false,
           "italic": false
         },
         {
@@ -37478,6 +37688,21 @@
           "italic": false
         },
         {
+          "text": "Models, tools,",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "controls, and",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "workflows",
+          "bold": false,
+          "italic": true
+        },
+        {
           "text": "Engineering",
           "bold": true,
           "italic": false
@@ -37486,25 +37711,183 @@
           "text": "experience",
           "bold": true,
           "italic": false
+        },
+        {
+          "text": "Evidence",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "and lessons",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "learned",
+          "bold": false,
+          "italic": true
         }
       ],
-      "source_sha256": "2dab0e70de90e33e33a928ab714190aefa40a663a59aeaf0aecb4b326ffadfc6",
-      "candidate_sha256": "787a51067f8badb50fd65557498cbcb40a7bc943905b9647856870ec1bb2733b",
-      "revision_date": "2026-12-18",
-      "validation": {
-        "proof": "book/data/local-evidence/environment-label-groups-20261218/candidates.pdf",
-        "proof_sha256": "9dc96973ec70279287b8b3ca56ea510829b08d16ab387ee93476a534eb7c0298",
-        "page": 70,
-        "width_bp": 445.973,
-        "height_bp": 549.971,
-        "geometry_audit": "book/data/local-evidence/environment-label-groups-20261218/geometry-audit.json",
-        "geometry_findings": 0,
-        "typography_audit": "book/data/local-evidence/environment-label-groups-20261218/typography-audit.json",
-        "typography_findings": 0,
-        "monochrome_pixels": true,
-        "reviewed_visually": true,
-        "visual_review": "Inspected rendered print proof. Each side heading and italic description form one compact group centered in its feedback loop; line interruptions fit the groups. Registry arrows and all other geometry remain unchanged."
-      }
+      "source_sha256": "01486c2f416825e49725b07b75783c348bc6506e6442826ed219f5fb13927c21",
+      "candidate_sha256": "99b3deacc7299c38e47ab0bd63d9fde3692dd2df0afd68d074c6063ed51e7396",
+      "revision_date": "2026-12-24"
+    },
+    {
+      "source": "book/assets/content-preservation-trace.svg",
+      "candidate": "book/tikz/figures/content-preservation-trace.tex",
+      "decision": "refined",
+      "reviewed_visually": true,
+      "reason": "Native proof visually reviewed on December 24: readable labels, distinct relationships, no text or connector collisions.",
+      "source_sha256": "ca0adab6a17b25f82159d70a6f8d8301fc31658c524e57c382951e1aba174365",
+      "candidate_sha256": "d3aca4882c72a2667771f2db0812dfcde76e265ea10dcb6d5752a2daca9fa58f",
+      "checks": [
+        {
+          "text": "Declared relationships",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Engineering history",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Requirements",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Preserve author content;",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "declare transformations",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Models and realization",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Content manifests,",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "transformation records,",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "and comparison machinery",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Verification artifacts",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Preservation regression tests;",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "checks on transformation",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "recording",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Staging observation",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Legitimate equation",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "conversions rejected",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Local test evidence",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Three integration tests pass;",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "includes an uncovered",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "deletion as a negative control",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Further investigation",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Diagnostics distinguish",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "missing records from",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "failed preservation checks",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Recorded requirement links",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "Staging acceptance still unresolved",
+          "bold": false,
+          "italic": true
+        },
+        {
+          "text": "Declared relationship",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Reconstructed case history",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Production content-fidelity check: advisory (December 23, 2026).",
+          "bold": false,
+          "italic": false
+        }
+      ],
+      "revision_date": "2026-12-24"
     }
   ],
   "historical_figures": [

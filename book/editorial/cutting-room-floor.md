@@ -47652,3 +47652,26 @@ Distinguish the requirements the process must satisfy from the arrangements thro
 Where the available information permits, use the process model to estimate the effects of proposed changes before introducing them. Agents can help construct quantitative models of activity durations, resource availability, dependencies, and waiting times. Such models can help distinguish an attractive local improvement from one likely to improve the performance of the whole process.
 
 Choose an initial intervention whose effects you can evaluate. Model the proposed process, establish its acceptance requirements, and construct enough machinery to exercise it. Measure its effects on the surrounding engineering work as well as the activity being changed. \autoref{chapter:appendix-b-measuring-mage} discusses suitable measures. As the process improves, reconsider which activity now limits progress. The engineering process and its supporting machinery can evolve together.
+
+## Chapter 6 traceability snapshot, 24 December 2026
+
+- Source: `book/latex/sources/part6/6.2-inside-docables-software-factory.tex`, Requirements and Engineering Traceability, lines 300–311.
+- Source revision: `439da553a2e9350baa1f2f8a1ec65c6058139ce7`.
+- Reason: replaced the December 6 implementation account with a dated December 23 update; the original chronology remains in Development Activity. Review-fingerprint detail retained here for possible reuse.
+- Status: superseded account, preserved for review.
+
+```latex
+% Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: implementation
+% Evidence: FS-01 | source: book/data/local-evidence/factory-state-20261207/records/FS-01.md | kind: implementation
+The requirements registry gives the factory a population against which to examine the support its machinery provides. At the December 6, 2026 snapshot, it contains 22 active requirements associated with six user stories: four requirements concern assistive-technology readers, two concern procurement buyers, and sixteen concern administrators and operators. This initial population provides a basis for checking selected relationships, rather than a complete specification of DocAble. Typed EARS fields generate readable requirement sentences; references connect requirements to standards, internal model families, and declared verifiers or enforcers. The fields retain natural-language content while making selected grammatical and relational properties checkable. These detailed records complement the principal requirements in \autoref{docable-requirements}; the two lists have different granularity and scope.
+
+% Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: implementation
+A registered blocking lint checks sentence structure, story and checkpoint membership, and the resolution of model references. An active requirement needs a standard reference or a model satisfier, together with a verifier or enforcer reference. The current exception list is empty. This is a structural admission condition: the lint does not execute the declared evidence, and verifier and enforcer names are checked only for nonemptiness. Model references resolve at the family or module level rather than establishing that a particular invariant satisfies the requirement. A complete row therefore remains a claim to investigate.
+
+% Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: implementation
+A separate review check compares each derived requirement sentence and its referenced identifiers with a stored fingerprint. Changing those fields makes the row differ from the review baseline, which must be deliberately refreshed. This helps expose changed declarations; it does not detect every change in their meaning. Editing the contents of a referenced test or model does not change its identifier, and changing the associated story is outside the fingerprint. The baseline records what was acknowledged by the update procedure, not proof of adequate review.
+
+% Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: author-account
+The reverse question also remains useful: which existing model families lack a requirements justification? A one-off review found many such gaps within its selected population, including some caused by the scope of that selection. Those findings require engineering triage; an absent link does not establish that the model or control is unnecessary. Standing reverse-coverage checks and broader requirements-query integration remain proposed extensions. The implemented registry and checks make selected gaps visible, while engineers still judge the adequacy of requirements, the meaning of their relationships, and the evidence for the product's intended use.
+
+```

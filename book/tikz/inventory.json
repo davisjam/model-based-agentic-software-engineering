@@ -994,14 +994,14 @@
   {
     "chapter": "7.1-a-vision-for-model-based-software-factories",
     "source": "assets/model-based-factory.svg",
-    "caption": "One possible organization of a model-based engineering environment. Agents and mechanical tools work through connected engineering representations to investigate, realize, and evaluate changes. Constraints, sensors, and gates govern engineering work throughout the environment. Engineers retain authority over consequential decisions and can direct changes to both the software product and the machinery through which it is engineered. Engineering experience informs the evolution of both.",
+    "caption": "One possible organization of a model-based Governed Engineering Environment (GEE). An engineering model registry connects knowledge and intent across requirements, models, realizations, and evidence. Agents and mechanical tools use these representations and their relationships to investigate, realize, and evaluate changes. Constraints, sensors, and gates govern engineering work throughout the environment. Engineers retain authority over consequential decisions and can direct changes to both the software product and the machinery through which it is engineered. Engineering experience informs the evolution of both.",
     "native_context": "book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex",
     "native_source": "book/tikz/figures/model-based-factory.tex",
     "generator": "tools/render_model_based_factory.py",
     "data": [],
     "conversion": "Paired native TikZ and SVG from shared authored geometry.",
-    "svg_title": "One possible organization of a model-based engineering environment",
-    "svg_description": "Engineers direct an environment containing knowledge acquisition, a federated engineering model registry, and complementary reasoning, realization, and evaluation activities undertaken by mechanical tools and agents. Governance applies throughout. The environment supports software production; product experience returns to engineers. A separate, directed reflexive loop represents engineering the environment under human authority."
+    "svg_title": "One possible organization of a model-based Governed Engineering Environment (GEE)",
+    "svg_description": "Engineers direct a model-based Governed Engineering Environment organized around engineering knowledge and intent. Within its registry, requirements, models, and realizations are linked to each other and to evidence. Traceability supports relating and traversing artifacts, correspondence checks assess consistency, and authority identifies definitive sources and decisions. Reasoning, realization, and evaluation each exchange knowledge directly with the registry and combine mechanical tools and agents. Governance applies throughout. Product experience returns to engineers, and a separate feedback loop depicts environment evolution."
   },
   {
     "chapter": "6.1-toward-a-theory-of-mage",
@@ -2015,5 +2015,17 @@
     "svg_title": "Regulation-grounded engineering projects",
     "svg_description": "An external obligation begins investigation of needs and practices, identification of engineering opportunities, and establishment of product obligations. Students develop both a product and a governed engineering environment through models, realization, evidence, evaluation, and revision. Demonstration and defense expose evidence that can revise commitments or reopen the investigation.",
     "native_source": "book/tikz/figures/teaching-project.tex"
+  },
+  {
+    "chapter": "6.2-inside-docables-software-factory",
+    "source": "assets/content-preservation-trace.svg",
+    "caption": "Tracing content preservation through engineering evidence. Recorded relationships and reconstructed case history have distinct evidential roles.",
+    "native_context": "book/latex/sources/part6/6.2-inside-docables-software-factory.tex",
+    "native_source": "book/tikz/figures/content-preservation-trace.tex",
+    "generator": "tools/render_content_preservation_trace.py",
+    "data": [],
+    "conversion": "Paired vector geometry keeps declared traceability and reconstructed feedback in separate evidence lanes.",
+    "svg_title": "Content preservation: declared relationships and observed engineering history",
+    "svg_description": "Declared requirements link to content manifests, transformation records, comparison implementations, tests, and recording checks. A separate reconstructed history shows a staging rejection of legitimate equation conversions, passing local integration tests, and diagnostics added for a still-unresolved staging failure. Dashed feedback returns to the checking implementation. Production delivery checks were advisory at the December 23 checkpoint."
   }
 ]

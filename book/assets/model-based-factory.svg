@@ -1,120 +1,173 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 544" role="img" aria-labelledby="title desc"><title id="title">One possible organization of a model-based engineering environment</title><desc id="desc">Engineers direct an environment containing knowledge acquisition, a federated engineering model registry, and complementary reasoning, realization, and evaluation activities undertaken by mechanical tools and agents. Governance applies throughout. The environment supports software production; product experience returns to engineers. A separate, directed reflexive loop represents engineering the environment under human authority.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 670" role="img" aria-labelledby="title desc"><title id="title">A model-based Governed Engineering Environment organized around engineering knowledge and intent</title><desc id="desc">Engineers direct a model-based engineering environment organized around engineering knowledge and intent. Its engineering model registry connects requirements, models, realizations, and evidence. Traceability relates these artifacts; correspondence checks assess their consistency; authority identifies definitive sources and decisions. Reasoning, realization, and evaluation each exchange knowledge directly with the registry and combine mechanical tools with agents. Governance applies throughout. Product experience returns to engineers, while a separate feedback loop represents environment evolution.</desc>
 <!-- semantic-families: neutral -->
 <defs><marker id="arrow" viewBox="0 0 6 6" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto-start-reverse"><path d="M0,0 L6,3 L0,6 Z" fill="black"/></marker></defs>
-<rect x="66" y="2" width="308" height="48" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
-<circle cx="85" cy="14" r="3" fill="white" stroke="black" stroke-width=".7"/>
-<path d="M79 25 C79 16 91 16 91 25 Z" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<text x="220" y="20.63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" font-style="normal">Engineers</text>
-<text x="220" y="39.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Investigate · Make decisions · Direct work · Assess evidence</text>
-<path d="M220 50 L220 70" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
-<rect x="58" y="70" width="324" height="411" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
-<text x="220" y="90.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Model-based engineering environment</text>
-<rect x="70" y="100" width="300" height="55" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
-<circle cx="81" cy="116" r="4" fill="white" stroke="black" stroke-width=".7"/>
-<path d="M84 119 L89 124" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<text x="176" y="117.63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" font-style="normal">Knowledge acquisition</text>
-<text x="165" y="133.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Agents and tools recover,</text>
-<text x="165" y="145.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">observe, and investigate</text>
-<path d="M265 107 L265 148" fill="none" stroke="black" stroke-width="0.5" stroke-linejoin="round"/>
-<text x="317" y="118.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Existing models,</text>
-<text x="317" y="130.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">tools, documents,</text>
-<text x="317" y="142.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">and records</text>
-<path d="M220 155 L220 176" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
-<path d="M83 184 C83 172 357 172 357 184 L357 247 C357 259 83 259 83 247 Z" fill="white" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M83 184 C83 196 357 196 357 184" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<text x="220" y="203.63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" font-style="normal">Engineering model registry</text>
-<text x="220" y="216.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Requirements · Models · Realizations · Evidence</text>
-<text x="220" y="228.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Traceability · Correspondence · Authority</text>
-<text x="220" y="243.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Connects representations across tools</text>
-<path d="M118 253.252 L118 296" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
-<rect x="70" y="296" width="96" height="128" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
-<rect x="70.4" y="364" width="95.2" height="59.60000000000002" rx="3" fill="rgb(235,235,235)" stroke="none" stroke-width=".7"/>
-<path d="M70.5 364 L165.5 364" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
-<path d="M84 303 L78 314 L90 314 L84 303" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<circle cx="84" cy="303" r="2" fill="white" stroke="black" stroke-width=".7"/>
-<circle cx="78" cy="314" r="2" fill="white" stroke="black" stroke-width=".7"/>
-<circle cx="90" cy="314" r="2" fill="white" stroke="black" stroke-width=".7"/>
-<text x="125" y="312.63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" font-style="normal">Reasoning</text>
-<path d="M70.5 322 L165.5 322" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
-<text x="118" y="333.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Mechanical tools</text>
-<text x="118" y="346.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Solvers, analyzers,</text>
-<text x="118" y="358.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">simulation</text>
-<rect x="82" y="374" width="12" height="9" rx="2" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
-<path d="M88 374 L88 370" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<circle cx="88" cy="370" r="1" fill="white" stroke="black" stroke-width=".7"/>
-<circle cx="85" cy="378" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
-<circle cx="91" cy="378" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
-<path d="M86 381 L90 381" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<text x="123" y="381.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Agents</text>
-<text x="118" y="395.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Explore alternatives;</text>
-<text x="118" y="406.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">develop models</text>
-<path d="M220 256.0 L220 296" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
-<rect x="172" y="296" width="96" height="128" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
-<rect x="172.4" y="364" width="95.2" height="59.60000000000002" rx="3" fill="rgb(235,235,235)" stroke="none" stroke-width=".7"/>
-<path d="M172.5 364 L267.5 364" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
-<path d="M182 304 L178 309 L182 314" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M190 304 L194 309 L190 314" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M188 303 L184 315" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<text x="227" y="312.63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" font-style="normal">Realization</text>
-<path d="M172.5 322 L267.5 322" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
-<text x="220" y="333.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Mechanical tools</text>
-<text x="220" y="346.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Generators and</text>
-<text x="220" y="358.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">transformations</text>
-<rect x="184" y="374" width="12" height="9" rx="2" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
-<path d="M190 374 L190 370" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<circle cx="190" cy="370" r="1" fill="white" stroke="black" stroke-width=".7"/>
-<circle cx="187" cy="378" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
-<circle cx="193" cy="378" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
-<path d="M188 381 L192 381" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<text x="225" y="381.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Agents</text>
-<text x="220" y="395.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Resolve open choices;</text>
-<text x="220" y="406.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">implement changes</text>
-<path d="M322 253.252 L322 296" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
-<rect x="274" y="296" width="96" height="128" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
-<rect x="274.4" y="364" width="95.2" height="59.60000000000002" rx="3" fill="rgb(235,235,235)" stroke="none" stroke-width=".7"/>
-<path d="M274.5 364 L369.5 364" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
-<rect x="282" y="303" width="12" height="12" rx="1" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
-<path d="M285 309 L287 311 L292 306" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<text x="329" y="312.63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" font-style="normal">Evaluation</text>
-<path d="M274.5 322 L369.5 322" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
-<text x="322" y="333.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Mechanical tools</text>
-<text x="322" y="346.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Tests, checkers,</text>
-<text x="322" y="358.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">and monitors</text>
-<rect x="286" y="374" width="12" height="9" rx="2" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
-<path d="M292 374 L292 370" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<circle cx="292" cy="370" r="1" fill="white" stroke="black" stroke-width=".7"/>
-<circle cx="289" cy="378" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
-<circle cx="295" cy="378" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
-<path d="M290 381 L294 381" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<text x="327" y="381.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Agents</text>
-<text x="322" y="395.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Construct checks;</text>
-<text x="322" y="406.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">interpret evidence;</text>
-<text x="322" y="417.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">diagnose failures</text>
-<rect x="70" y="433" width="300" height="35" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
-<path d="M171 437 L177 440 L176 447 L171 451 L166 447 L165 440 Z" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<text x="226" y="447.63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" font-style="normal">Governance</text>
-<text x="220" y="461.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Constraints · Sensors · Gates (apply throughout)</text>
-<path d="M220 481 L220 499" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<rect x="108" y="499" width="224" height="40" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
-<path d="M116 515 L123 511 L130 515 L123 519 L116 515" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M116 519 L123 523 L130 519" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<path d="M116 523 L123 527 L130 523" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<text x="228" y="514.63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" font-style="normal">Software product</text>
-<text x="228" y="531.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="normal">Implementation and runtime behavior</text>
-<path d="M58 399 C28 399 19 387 19 363 L19 214 C19 191 29 178 58 178" fill="none" stroke="black" stroke-width="1" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M0,240 h56 V338 h-56 Z" fill="white" stroke="none"/>
-<path d="M33.0 253.0 L34.87 254.37 L34.47 255.68 L32.16 255.78 L31.54 256.53999999999996 L31.89 258.82 L30.68 259.47 L28.98 257.9 L28.0 258.0 L26.63 259.87 L25.32 259.47 L25.22 257.15999999999997 L24.46 256.53999999999996 L22.18 256.89 L21.53 255.68 L23.1 253.98 L23.0 253.0 L21.13 251.63 L21.53 250.32 L23.84 250.22 L24.46 249.46 L24.11 247.18 L25.32 246.53 L27.02 248.1 L28.0 248.0 L29.37 246.13 L30.68 246.53 L30.78 248.84 L31.54 249.46 L33.82 249.11 L34.47 250.32 L32.9 252.02 L33.0 253.0" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
-<circle cx="28" cy="253" r="2" fill="white" stroke="black" stroke-width=".7"/>
-<text x="28" y="278.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Environment</text>
-<text x="28" y="290.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">evolution</text>
-<text x="28" y="306.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Models, tools,</text>
-<text x="28" y="318.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">controls, and</text>
-<text x="28" y="330.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">workflows</text>
-<path d="M332 519 L400 519 C424 519 428 482 428 456 L428 76 C428 32 411 25 374 25" fill="none" stroke="black" stroke-width="1" stroke-linejoin="round" marker-end="url(#arrow)"/>
-<path d="M385,238 h55 V306 h-55 Z" fill="white" stroke="none"/>
-<text x="412" y="249.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">Engineering</text>
-<text x="412" y="261.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="700" font-style="normal">experience</text>
-<text x="412" y="277.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">Evidence</text>
-<text x="412" y="289.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">and lessons</text>
-<text x="412" y="301.135" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="9.5" font-weight="400" font-style="italic">learned</text>
+<rect x="88" y="2" width="364" height="43" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<circle cx="108" cy="17" r="3" fill="white" stroke="black" stroke-width=".7"/>
+<path d="M102 28 C102 19 114 19 114 28 Z" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="270" y="19.62" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" font-style="normal">Engineers</text>
+<text x="278" y="36.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Investigate · Make decisions · Direct work · Assess evidence</text>
+<path d="M270 45 L270 65" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="70" y="65" width="400" height="543" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
+<text x="270" y="85.95" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="15" font-weight="700" font-style="normal">Governed Engineering Environment (GEE)</text>
+<rect x="82" y="98" width="376" height="44" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<circle cx="97" cy="118" r="4" fill="white" stroke="black" stroke-width=".7"/>
+<path d="M100 121 L105 126" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="197" y="113.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Knowledge acquisition</text>
+<text x="194" y="125.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Agents and tools recover,</text>
+<text x="194" y="137.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">observe, and investigate</text>
+<path d="M326 109 L326 135" fill="none" stroke="black" stroke-width="0.5" stroke-linejoin="round"/>
+<text x="391" y="119.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Existing models, tools,</text>
+<text x="391" y="132.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">documents, and records</text>
+<path d="M270 142 L270 163" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="82" y="163" width="376" height="247" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<path d="M147 174 L154 170 L161 174 L154 178 L147 174" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M147 178 L154 182 L161 178" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M147 182 L154 186 L161 182" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="282" y="181.62" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" font-style="normal">Engineering model registry</text>
+<rect x="125" y="193" width="290" height="18" rx="5" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
+<text x="270" y="206.125" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12.5" font-weight="700" font-style="normal">Engineering knowledge and intent</text>
+<text x="270" y="226.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">Connected knowledge of the product and its engineering:</text>
+<text x="270" y="239.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">requirements, design decisions, realizations, and evidence</text>
+<rect x="90" y="252" width="110" height="60" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
+<path d="M140 257 L147 257 L151 261 L151 271 L140 271 Z" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M147 257 L147 261 L151 261" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M143 263 L148 263" fill="none" stroke="black" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M143 266 L148 266" fill="none" stroke="black" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M143 269 L148 269" fill="none" stroke="black" stroke-width="0.5" stroke-linejoin="round"/>
+<text x="145" y="281.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" font-style="normal">Requirements</text>
+<text x="145" y="295.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">(required properties)</text>
+<rect x="215" y="252" width="110" height="60" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
+<path d="M270 258 L264 269 L276 269 L270 258" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="270" cy="258" r="2" fill="white" stroke="black" stroke-width=".7"/>
+<circle cx="264" cy="269" r="2" fill="white" stroke="black" stroke-width=".7"/>
+<circle cx="276" cy="269" r="2" fill="white" stroke="black" stroke-width=".7"/>
+<text x="270" y="281.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" font-style="normal">Models</text>
+<text x="270" y="295.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">(structure, behavior,</text>
+<text x="270" y="307.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">and decisions)</text>
+<rect x="340" y="252" width="110" height="60" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
+<path d="M391 259 L387 264 L391 269" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M399 259 L403 264 L399 269" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M397 258 L393 270" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="395" y="281.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" font-style="normal">Realizations</text>
+<text x="395" y="295.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">(implementations</text>
+<text x="395" y="307.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">and configurations)</text>
+<path d="M200 281 L215 281" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M325 281 L340 281" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="180" y="328" width="180" height="29" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
+<rect x="208" y="332" width="12" height="12" rx="1" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<path d="M211 338 L213 340 L218 335" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="277" y="341.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" font-style="normal">Evidence</text>
+<text x="270" y="353.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">(analyses, tests, and observations)</text>
+<path d="M270 312 L270 328" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M145 312 C145 333 166 342 180 342" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M395 312 C395 333 374 342 360 342" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M90 366 L450 366" fill="none" stroke="black" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M210 372 L210 400" fill="none" stroke="black" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M330 372 L330 400" fill="none" stroke="black" stroke-width="0.5" stroke-linejoin="round"/>
+<path d="M101 374 C104 369 109 369 109 373 C109 375 105 379 103 379" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M103 380 C100 385 95 385 95 381 C95 379 99 375 101 375" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M99 380 L105 374" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="156" y="380.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">Traceability</text>
+<text x="150" y="392.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Relate and traverse</text>
+<text x="150" y="403.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">engineering artifacts</text>
+<path d="M215 374 L229 374" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M229 380 L215 380" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<text x="276" y="380.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">Correspondence</text>
+<text x="270" y="392.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Check consistency</text>
+<text x="270" y="403.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">across representations</text>
+<path d="M342 370 L348 373 L347 380 L342 384 L337 380 L336 373 Z" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="396" y="380.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">Authority</text>
+<text x="390" y="392.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Identify definitive</text>
+<text x="390" y="403.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">sources and decisions</text>
+<path d="M142 410 L142 430" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="84" y="430" width="116" height="120" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<rect x="84.4" y="491" width="115.2" height="58.60000000000002" rx="3" fill="rgb(235,235,235)" stroke="none" stroke-width=".7"/>
+<path d="M99 436 L93 447 L105 447 L99 436" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="99" cy="436" r="2" fill="white" stroke="black" stroke-width=".7"/>
+<circle cx="93" cy="447" r="2" fill="white" stroke="black" stroke-width=".7"/>
+<circle cx="105" cy="447" r="2" fill="white" stroke="black" stroke-width=".7"/>
+<text x="150" y="446.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Reasoning</text>
+<path d="M84.5 454 L199.5 454" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
+<text x="142" y="465.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">Mechanical tools</text>
+<text x="142" y="476.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Solvers, analyzers,</text>
+<text x="142" y="487.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">simulation</text>
+<path d="M84.5 491 L199.5 491" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
+<rect x="97" y="500" width="12" height="9" rx="2" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<path d="M103 500 L103 496" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="103" cy="496" r="1" fill="white" stroke="black" stroke-width=".7"/>
+<circle cx="100" cy="504" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
+<circle cx="106" cy="504" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
+<path d="M101 507 L105 507" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="147" y="507.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">Agents</text>
+<text x="142" y="521.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Explore alternatives;</text>
+<text x="142" y="533.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">develop models</text>
+<path d="M270 410 L270 430" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="212" y="430" width="116" height="120" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<rect x="212.4" y="491" width="115.2" height="58.60000000000002" rx="3" fill="rgb(235,235,235)" stroke="none" stroke-width=".7"/>
+<path d="M223 437 L219 442 L223 447" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M231 437 L235 442 L231 447" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M229 436 L225 448" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="278" y="446.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Realization</text>
+<path d="M212.5 454 L327.5 454" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
+<text x="270" y="465.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">Mechanical tools</text>
+<text x="270" y="476.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Generators and</text>
+<text x="270" y="487.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">transformations</text>
+<path d="M212.5 491 L327.5 491" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
+<rect x="225" y="500" width="12" height="9" rx="2" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<path d="M231 500 L231 496" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="231" cy="496" r="1" fill="white" stroke="black" stroke-width=".7"/>
+<circle cx="228" cy="504" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
+<circle cx="234" cy="504" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
+<path d="M229 507 L233 507" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="275" y="507.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">Agents</text>
+<text x="270" y="521.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Resolve open choices;</text>
+<text x="270" y="533.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">implement changes</text>
+<path d="M398 410 L398 430" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<rect x="340" y="430" width="116" height="120" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<rect x="340.4" y="491" width="115.2" height="58.60000000000002" rx="3" fill="rgb(235,235,235)" stroke="none" stroke-width=".7"/>
+<rect x="349" y="436" width="12" height="12" rx="1" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<path d="M352 442 L354 444 L359 439" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="406" y="446.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Evaluation</text>
+<path d="M340.5 454 L455.5 454" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
+<text x="398" y="465.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">Mechanical tools</text>
+<text x="398" y="476.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Tests, checkers,</text>
+<text x="398" y="487.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">and monitors</text>
+<path d="M340.5 491 L455.5 491" fill="none" stroke="black" stroke-width="0.4" stroke-linejoin="round"/>
+<rect x="353" y="500" width="12" height="9" rx="2" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<path d="M359 500 L359 496" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="359" cy="496" r="1" fill="white" stroke="black" stroke-width=".7"/>
+<circle cx="356" cy="504" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
+<circle cx="362" cy="504" r="0.7" fill="black" stroke="black" stroke-width=".7"/>
+<path d="M357 507 L361 507" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="403" y="507.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">Agents</text>
+<text x="398" y="521.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Construct checks;</text>
+<text x="398" y="533.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">interpret evidence;</text>
+<text x="398" y="545.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">diagnose failures</text>
+<rect x="84" y="562" width="372" height="33" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<path d="M215 566 L221 569 L220 576 L215 580 L210 576 L209 569 Z" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="285" y="577.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Governance</text>
+<text x="270" y="590.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Constraints · Sensors · Gates (apply throughout)</text>
+<path d="M270 608 L270 624" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="142" y="624" width="256" height="41" rx="4" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
+<path d="M151 641 L158 637 L165 641 L158 645 L151 641" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M151 645 L158 649 L165 645" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<path d="M151 649 L158 653 L165 649" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<text x="278" y="641.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Software product</text>
+<text x="278" y="658.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Implementation and runtime behavior</text>
+<path d="M70 504 C39 504 32 484 32 463 L32 256 C32 234 43 220 70 220" fill="none" stroke="black" stroke-width="1" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M0,302 h68 V410 h-68 Z" fill="white" stroke="none"/>
+<path d="M39.0 313.0 L40.87 314.37 L40.47 315.68 L38.16 315.78 L37.54 316.54 L37.89 318.82 L36.68 319.47 L34.98 317.9 L34.0 318.0 L32.63 319.87 L31.32 319.47 L31.22 317.16 L30.46 316.54 L28.18 316.89 L27.53 315.68 L29.1 313.98 L29.0 313.0 L27.13 311.63 L27.53 310.32 L29.84 310.22 L30.46 309.46 L30.11 307.18 L31.32 306.53 L33.02 308.1 L34.0 308.0 L35.37 306.13 L36.68 306.53 L36.78 308.84 L37.54 309.46 L39.82 309.11 L40.47 310.32 L38.9 312.02 L39.0 313.0" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
+<circle cx="34" cy="313" r="2" fill="white" stroke="black" stroke-width=".7"/>
+<text x="34" y="334.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">Environment</text>
+<text x="34" y="347.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">evolution</text>
+<text x="34" y="366.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">Models, tools,</text>
+<text x="34" y="379.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">controls, and</text>
+<text x="34" y="392.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">workflows</text>
+<path d="M398 645 L477 645 C514 645 514 603 514 578 L514 74 C514 27 487 22 452 22" fill="none" stroke="black" stroke-width="1" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M475,304 h65 V392 h-65 Z" fill="white" stroke="none"/>
+<text x="507" y="318.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">Engineering</text>
+<text x="507" y="331.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="700" font-style="normal">experience</text>
+<text x="507" y="350.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">Evidence</text>
+<text x="507" y="363.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">and lessons</text>
+<text x="507" y="376.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">learned</text>
 </svg>
