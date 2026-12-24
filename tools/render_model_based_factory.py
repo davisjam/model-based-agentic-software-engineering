@@ -125,12 +125,12 @@ for x,title,kind,details in [
     (145,'Requirements','document',['(required properties)']),
     (270,'Models','graph',['(structure, behavior,','and decisions)']),
     (395,'Realizations','code',['(implementations','and configurations)'])]:
-    box(x-55,228,110,60,gray=4)
+    box(x-54,228,108,60,gray=4)
     icon(kind,x,240)
     label(x,254,title,True,size=12)
     for i,t in enumerate(details):label(x,268+i*12,t,italic=True,size=11.5)
-line([(200,257),(215,257)],True,True)
-line([(325,257),(340,257)],True,True)
+line([(199,257),(216,257)],True,True)
+line([(324,257),(341,257)],True,True)
 box(180,304,180,29,gray=4)
 icon('check',214,314)
 label(277,314,'Evidence',True,size=12)

@@ -28,7 +28,7 @@
 <text x="270" y="206.125" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12.5" font-weight="700" font-style="normal">Engineering knowledge and intent</text>
 <text x="270" y="226.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">Connected knowledge of the product and its engineering:</text>
 <text x="270" y="239.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">requirements, design decisions, realizations, and evidence</text>
-<rect x="90" y="252" width="110" height="60" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
+<rect x="91" y="252" width="108" height="60" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
 <path d="M140 257 L147 257 L151 261 L151 271 L140 271 Z" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
 <path d="M147 257 L147 261 L151 261" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
 <path d="M143 263 L148 263" fill="none" stroke="black" stroke-width="0.5" stroke-linejoin="round"/>
@@ -36,7 +36,7 @@
 <path d="M143 269 L148 269" fill="none" stroke="black" stroke-width="0.5" stroke-linejoin="round"/>
 <text x="145" y="281.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" font-style="normal">Requirements</text>
 <text x="145" y="295.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">(required properties)</text>
-<rect x="215" y="252" width="110" height="60" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
+<rect x="216" y="252" width="108" height="60" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
 <path d="M270 258 L264 269 L276 269 L270 258" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
 <circle cx="270" cy="258" r="2" fill="white" stroke="black" stroke-width=".7"/>
 <circle cx="264" cy="269" r="2" fill="white" stroke="black" stroke-width=".7"/>
@@ -44,15 +44,15 @@
 <text x="270" y="281.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" font-style="normal">Models</text>
 <text x="270" y="295.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">(structure, behavior,</text>
 <text x="270" y="307.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">and decisions)</text>
-<rect x="340" y="252" width="110" height="60" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
+<rect x="341" y="252" width="108" height="60" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
 <path d="M391 259 L387 264 L391 269" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
 <path d="M399 259 L403 264 L399 269" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
 <path d="M397 258 L393 270" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
 <text x="395" y="281.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" font-style="normal">Realizations</text>
 <text x="395" y="295.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">(implementations</text>
 <text x="395" y="307.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">and configurations)</text>
-<path d="M200 281 L215 281" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
-<path d="M325 281 L340 281" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M199 281 L216 281" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+<path d="M324 281 L341 281" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
 <rect x="180" y="328" width="180" height="29" rx="4" fill="rgb(245,245,245)" stroke="black" stroke-width=".7"/>
 <rect x="208" y="332" width="12" height="12" rx="1" fill="rgb(255,255,255)" stroke="black" stroke-width=".7"/>
 <path d="M211 338 L213 340 L218 335" fill="none" stroke="black" stroke-width="0.7" stroke-linejoin="round"/>
