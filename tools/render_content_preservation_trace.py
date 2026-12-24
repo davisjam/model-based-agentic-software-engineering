@@ -52,7 +52,7 @@ box(12,488,220,70,'Requirements to preserve',['Convey the prose and retain', 'th
 box(268,488,220,70,'Evidence to obtain',['Mixed-content behavioral check;', 'both prompts pass with the', 'current foundation model'])
 line([(232,433),(268,433)],True)
 line([(378,468),(378,488)],True)
-line([(378,468),(378,478),(122,478),(122,488)],True)
+line([(378,468),(378,473),(122,473),(122,488)],True)
 svg.append('</svg>');tex.append(r'\end{tikzpicture}')
 if __name__=='__main__':
  parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--check',action='store_true');args=parser.parse_args()

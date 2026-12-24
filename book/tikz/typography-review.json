@@ -37763,8 +37763,8 @@
       "decision": "refined",
       "reviewed_visually": true,
       "reason": "Native print proof visually inspected: separate production feedback connects observation, decision, requirements to preserve, and behavioral evaluation. Labels fit without collisions; whole-pool geometry audit has zero findings.",
-      "source_sha256": "0ac465b95b3329e0db413a3eced7bafa4beda0820e2527b867fa0f96479615e6",
-      "candidate_sha256": "badb9508d7c6a3767e56c1ef32d53214e489e9779025cb0421d1fbf046e20938",
+      "source_sha256": "892199c50d6542760c3426a32c39d449b7d576c450c7b74380ddf874081f6523",
+      "candidate_sha256": "60e5596ac7b8e066c235ae071090e95981b22652baa9ee6f9641922b7afefc41",
       "checks": [
         {
           "text": "Relationships: declared links",
