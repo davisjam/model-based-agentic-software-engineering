@@ -1,7 +1,7 @@
 {
   "source": "assets/content-preservation-trace.svg",
-  "claim": "Recorded requirement links support investigation; observed tests and staging failures provide additional evidence that can revise the checking machinery.",
-  "topology": "Two upper lanes distinguish declared requirement links from reconstructed staging history. A separate lower sequence shows a production description omission, prompt and check revision, and limited test evidence; no connection implies a shared chronology.",
+  "claim": "Traceability connects requirements to realization and evaluation, and helps engineers reason from operational observations to decisions, requirements to preserve, and evidence to obtain.",
+  "topology": "Two upper lanes distinguish declared requirement links from reconstructed staging history. A separate lower panel traces a production observation to a prompt decision and then to requirements to preserve and behavioral evaluation.",
   "required_terms": [
     "Requirements",
     "Models and realization",
@@ -12,5 +12,5 @@
   ],
   "bw_encoding": "Solid declared links; dashed reconstructed case-history links.",
   "questions": [],
-  "alt": "Declared requirements link to content manifests, transformation records, comparison implementations, tests, and recording checks. A separate reconstructed history shows a staging rejection of legitimate equation conversions, passing local integration tests, and diagnostics added for a still-unresolved staging failure. Dashed feedback returns to the checking implementation. Production content-fidelity checks were advisory at the December 23 checkpoint. A separate production image-description incident led to a prompt revision and behavioral check; local tests passed but did not reproduce the original failure or establish a deployed correction."
+  "alt": "Recorded requirements connect content preservation to models, realization, and verification artifacts. Reconstructed staging history directs further investigation of comparison machinery. A separate production report of omitted prose leads back to the image-description prompt, the requirements a revision must preserve, and a behavioral check of prose and mathematics. Both prompts passed with the current foundation model."
 }

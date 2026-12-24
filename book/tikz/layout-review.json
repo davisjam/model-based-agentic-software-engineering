@@ -12092,9 +12092,9 @@
       "candidate": "book/tikz/figures/content-preservation-trace.tex",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Added a separate production-feedback case without implying a continuous mechanized history. Inspected rendered native figure; labels fit; whole-pool geometry audit has zero findings.",
-      "source_sha256": "b125e02050e5245f2289c7fa9b3f91d11284323998cd523efd1d4a1522930d3e",
-      "candidate_sha256": "1c0378e21babace1763168c70acf4dabebdce5a8fb0b75e2e25af3621a8d451d",
+      "reason": "Native print proof visually inspected: separate production feedback connects observation, decision, requirements to preserve, and behavioral evaluation. Labels fit without collisions; whole-pool geometry audit has zero findings.",
+      "source_sha256": "0ac465b95b3329e0db413a3eced7bafa4beda0820e2527b867fa0f96479615e6",
+      "candidate_sha256": "badb9508d7c6a3767e56c1ef32d53214e489e9779025cb0421d1fbf046e20938",
       "contracts": {},
       "revision_date": "2026-12-24"
     }

@@ -36,8 +36,12 @@ Suppose an agent changes the component responsible for editing PDF structure. Th
 
 The decision is only as reliable as the relationships behind it. If the changed component also affects a shared document abstraction, the selection must cover the affected consumers, whether through a widened declaration or a broader run. An unmapped dependency must not be interpreted as proof that no additional checks are needed. Separately recovered dependency relationships and comparisons with full-suite execution can expose omissions in the selection model. The blueprint therefore governs not only which checks run, but how engineers establish confidence that the selection remains adequate.
 
+\subsection*{Selection Through Requirements}\label{heading:selection-through-requirements}
+
 % Evidence: GT1 | source: book/data/local-evidence/governance-traceability-261223/governance-traceability-and-missing-x-ratchets-261223.md | kind: dated-case-evidence
-A subsequent extension in DocAble selects tests through requirements relationships. It resolves implementation files from the model references associated with requirements, then combines verifier declarations with annotations on tests. An implementation change can thus lead to potentially affected requirements and their associated tests, complementing the component-and-subsystem route described here. The reduced selection is restricted to periodic validation; staging and production deployment retain the full suite. An empty impact set or an affected requirement without a test relationship causes a full-suite fallback. A declared relationship can still be inaccurate even when its target exists, so these fallbacks cover recognized gaps rather than establishing the completeness of the impact model.
+An alternative or complementary arrangement uses requirements as intermediate identities. Rather than mapping changed files directly to validation subsystems, follow implementation relationships to potentially affected requirements, then follow verification relationships to associated tests. This arrangement can support more selective evaluation and make the engineering justification for selecting a test explicit. DocAble employs both arrangements (\autoref{6.2-inside-docables-software-factory:heading:requirements-and-engineering-traceability}).
+
+Define fallback conditions for incomplete impact mappings or missing verification relationships. For example, the selector can request the full suite when it identifies no affected requirements or when an affected requirement has no associated test. Engineers may also retain full-suite evaluation at consequential admission boundaries.
 
 \section{Engineering Models}\label{heading:engineering-models}
 

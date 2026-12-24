@@ -47686,3 +47686,58 @@ The reverse question also remains useful: which existing model families lack a r
 ```latex
 The questions from the Preface are closely connected. We can grant agents useful autonomy by engineering the environment in which they work. We can also use their intelligence to improve that environment: constructing representations through which we reason, machinery through which we realize our decisions, and evidence through which we evaluate the results. Doing so changes what we can undertake and how we can organize the work. The responsibility for establishing and maintaining informed control remains ours.
 ```
+
+
+## Traceability diagnosis and capability-first engineering — 24 December 2026
+
+Approved editorial pass: retain the engineering examples and material observations, focus their interpretation on diagnosis and repair, and distinguish measurements from ratchets. No relocation of the archived prose is proposed.
+
+### Coverage of Engineering Requirements
+
+- Source: `book/latex/sources/part4/4.5-when-guardrails-collide.tex`, lines 100–100.
+- Source revision: `ea75c3d6e206d870a0bc7738c70b283a851d301d`.
+- Reason: Distinguish standing analysis from ratchets on selected metrics; explain the capability-first engineering decision.
+
+```latex
+At that stage, the analysis was a deliberate investigation, not a standing admission check. It subsequently acquired standing measurement machinery and advisory coverage ratchets, as described in \autoref{6.2-inside-docables-software-factory:heading:requirements-and-engineering-traceability}. \magevalue{chapter:one-problem-many-models} follows how this difference between the intended coverage and the implemented check became apparent.
+```
+
+### Engineering Traceability in Practice
+
+- Source: `book/latex/sources/part6/6.2-inside-docables-software-factory.tex`, lines 347–347.
+- Source revision: `ea75c3d6e206d870a0bc7738c70b283a851d301d`.
+- Reason: Make diagnosis and requirements-preserving repair the lesson; retain the negative experimental result without repeated disclaimers.
+
+```latex
+A separate production report showed why preservation checks alone do not establish accessibility. An image containing prose and equations received a description of only the equations. The image remained, but its description failed to convey the surrounding explanation. Investigation identified a prompt that asked the agent to choose one content category. I revised the instructions to compose applicable rules and added a behavioral regression check for mixed prose and mathematics. The check passed with the current foundation model, but attempts with the earlier prompt also retained the prose. These results supported the new check without reproducing the reported production failure or establishing that the deployed system had been corrected.
+```
+
+### Engineering Traceability in Practice
+
+- Source: `book/latex/sources/part6/6.2-inside-docables-software-factory.tex`, lines 349–349.
+- Source revision: `ea75c3d6e206d870a0bc7738c70b283a851d301d`.
+- Reason: Conclude with the operational value of traceability; checker authority and the figure’s relationship key remain in the figure.
+
+```latex
+Recall the engineering activities and traceability relationships in \autoref{engineering-traceability}. We can follow a requirement through its intended realization and verification machinery, then use experience with the results to reconsider our engineering decisions. Some connections are declared and queryable; the sequence of failures and revisions is reconstructed from the engineering record. The checks also had different authority: configured per-pass staging checks blocked progress, while the production content-fidelity check was advisory at this snapshot. The evidence therefore identifies both useful machinery and unfinished work. Assessing whether the resulting documents serve their readers remains a further question, developed in \autoref{chapter:6.3-evaluating-docable}. \autoref{model-based-factory} develops the vision of extending these relationships throughout a Governed Engineering Environment.
+```
+
+### Figure 6.5
+
+- Source: `book/latex/sources/part6/6.2-inside-docables-software-factory.tex`, lines 355–355.
+- Source revision: `ea75c3d6e206d870a0bc7738c70b283a851d301d`.
+- Reason: Coordinate with the revised two-case figure and remove the repeated disclaimer.
+
+```latex
+\caption[Tracing content preservation through engineering evidence]{\emph{Tracing content preservation through engineering evidence.} The equation-conversion trace connects requirements, realization, verification artifacts, and staging observations. A separate production incident motivated revisions to image-description instructions and a behavioral check. Solid arrows denote recorded traceability relationships; dashed arrows reconstruct engineering history. Passing local tests did not establish that either deployed problem was resolved.}
+```
+
+### Conceptual Design
+
+- Source: `book/latex/sources/appendix-handbook/model-based-test-selection.tex`, lines 40–40.
+- Source revision: `ea75c3d6e206d870a0bc7738c70b283a851d301d`.
+- Reason: Present reusable design alternatives and fallback decisions rather than implementation chronology.
+
+```latex
+A subsequent extension in DocAble selects tests through requirements relationships. It resolves implementation files from the model references associated with requirements, then combines verifier declarations with annotations on tests. An implementation change can thus lead to potentially affected requirements and their associated tests, complementing the component-and-subsystem route described here. The reduced selection is restricted to periodic validation; staging and production deployment retain the full suite. An empty impact set or an affected requirement without a test relationship causes a full-suite fallback. A declared relationship can still be inaccurate even when its target exists, so these fallbacks cover recognized gaps rather than establishing the completeness of the impact model.
+```

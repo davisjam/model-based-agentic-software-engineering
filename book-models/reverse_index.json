@@ -1504,7 +1504,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-52",
+          "element": "4.5-when-guardrails-collide::block-53",
           "role": "paragraph-point"
         }
       ]
@@ -2184,7 +2184,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-42",
+          "element": "4.5-when-guardrails-collide::block-43",
           "role": "paragraph-point"
         }
       ]
@@ -3704,7 +3704,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-57",
+          "element": "4.5-when-guardrails-collide::block-58",
           "role": "paragraph-point"
         }
       ]
@@ -4304,7 +4304,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-55",
+          "element": "4.5-when-guardrails-collide::block-56",
           "role": "paragraph-point"
         }
       ]
@@ -4784,7 +4784,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-44",
+          "element": "4.5-when-guardrails-collide::block-45",
           "role": "paragraph-point"
         }
       ]
@@ -5774,6 +5774,16 @@
         }
       ]
     },
+    "section-id:engineering-traceability-in-practice-realization-evidence-and-feedback": {
+      "kind": "section-id",
+      "dependents": [
+        {
+          "view": "outline",
+          "element": "6.2-inside-docables-software-factory::engineering-traceability-in-practice-realization-evidence-and-feedback",
+          "role": "section-anchor"
+        }
+      ]
+    },
     "section-id:entities-relationships-and-graph-analysis": {
       "kind": "section-id",
       "dependents": [
@@ -5840,16 +5850,6 @@
         {
           "view": "outline",
           "element": "6.2-inside-docables-software-factory::factory-development",
-          "role": "section-anchor"
-        }
-      ]
-    },
-    "section-id:following-a-content-preservation-requirement": {
-      "kind": "section-id",
-      "dependents": [
-        {
-          "view": "outline",
-          "element": "6.2-inside-docables-software-factory::following-a-content-preservation-requirement",
           "role": "section-anchor"
         }
       ]
@@ -8269,7 +8269,7 @@
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-51",
+          "element": "4.5-when-guardrails-collide::block-52",
           "role": "section-term[tier-1]"
         }
       ]
@@ -8564,7 +8564,7 @@
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-52",
+          "element": "4.5-when-guardrails-collide::block-53",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8669,12 +8669,12 @@
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-42",
+          "element": "4.5-when-guardrails-collide::block-43",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-44",
+          "element": "4.5-when-guardrails-collide::block-45",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8684,12 +8684,12 @@
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-52",
+          "element": "4.5-when-guardrails-collide::block-53",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-57",
+          "element": "4.5-when-guardrails-collide::block-58",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8714,7 +8714,7 @@
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-51",
+          "element": "4.5-when-guardrails-collide::block-52",
           "role": "section-term[tier-1]"
         }
       ]
@@ -9924,7 +9924,7 @@
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-42",
+          "element": "4.5-when-guardrails-collide::block-43",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10034,12 +10034,12 @@
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-42",
+          "element": "4.5-when-guardrails-collide::block-43",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-44",
+          "element": "4.5-when-guardrails-collide::block-45",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -10194,17 +10194,17 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-55",
+          "element": "4.5-when-guardrails-collide::block-56",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-57",
+          "element": "4.5-when-guardrails-collide::block-58",
           "role": "paragraph-term[tier-2]"
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-51",
+          "element": "4.5-when-guardrails-collide::block-52",
           "role": "section-term[tier-1]"
         }
       ]
@@ -10329,7 +10329,7 @@
         },
         {
           "view": "outline",
-          "element": "4.5-when-guardrails-collide::block-55",
+          "element": "4.5-when-guardrails-collide::block-56",
           "role": "paragraph-term[tier-2]"
         },
         {

@@ -307,8 +307,8 @@
       "source": "book/latex/sources/appendix-handbook/model-based-test-selection.tex",
       "projection": "book/appendix-handbook/model-based-test-selection.md",
       "publication_status": "published",
-      "source_hash": "cb4ef8eb84132a5d92287e081d7a8670d9f02f82c81572a9301387fa53416eb1",
-      "projection_hash": "89c94d61b0ba769b2d18e52cf8b6159551f2bcdfddcca332d438b25a8f26e975"
+      "source_hash": "8af3bde3c47b8d3416c705f8c8d796520096c848db9aa768ede9e190cd26038e",
+      "projection_hash": "ad7975081fb5a94533d97eb9a24173f6b9462b955d3b42fa0505ddd2765e4ccb"
     },
     {
       "source": "book/latex/sources/appendix-handbook/model-coherence.tex",
@@ -767,8 +767,8 @@
     {
       "source": "book/latex/sources/conclusion/9.1-the-part-that-stays-yours.tex",
       "projection": "book/conclusion/9.1-the-part-that-stays-yours.md",
-      "source_hash": "a108ddbbcc95c810c0dd701a88ea84b6295349e26fb45fa39b16ae53599a4c8e",
-      "projection_hash": "55a8e6b40f1516e522cfa1fe532443dc76b3d0e460a5b8696338d36f75414beb"
+      "source_hash": "f90d8b1600b3366927dc384b58cd6e9fb9c4e8839958e401ac696e296b83877d",
+      "projection_hash": "8d7b390a57fea7dad0540b6e56e976757a468fbadbd393169f4c5938f4a3059c"
     },
     {
       "source": "book/latex/sources/frontmatter/0.0-acknowledgments.tex",
@@ -791,8 +791,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.3-authors-note.tex",
       "projection": "book/frontmatter/0.3-authors-note.md",
-      "source_hash": "ed6ad99e1cea5bac85d78c0dd26e1f4421af46086f3c73309591331e0ff5c491",
-      "projection_hash": "19a46167ff969b856c1e8da386de6edd0ecbb9a316389e5bdfec830b811961b8"
+      "source_hash": "686812a30ae40e9e3d94767caf6cbe82ebf0990f5ab83e4de55dd0e71f8a0158",
+      "projection_hash": "89701e8ae5d9074b80f86a08823a641f385d6b5b38e53eed1e9073413705a1b1"
     },
     {
       "source": "book/latex/sources/frontmatter/0.4-the-books-language.tex",
@@ -815,8 +815,8 @@
     {
       "source": "book/latex/sources/part1/1.1-engineering-a-product.tex",
       "projection": "book/part1/1.1-engineering-a-product.md",
-      "source_hash": "dd8c2649e989b7f785e6ba895ac3b9193ff82f33322f947ba73910b26711c247",
-      "projection_hash": "874a5d3a4ddff982dddaf323ef5409adda7a0fc54cc53a277d1e904d4d6b9895"
+      "source_hash": "3c1f150793d150079241eb2d4632d015cff8743096a1cb23fd1eecc18b55bf3d",
+      "projection_hash": "f0db1afc69c73e484fea048dcaa64f13e5312cc29453543d8f7399984901c27a"
     },
     {
       "source": "book/latex/sources/part1/1.2-requirements.tex",
@@ -971,8 +971,8 @@
     {
       "source": "book/latex/sources/part4/4.5-when-guardrails-collide.tex",
       "projection": "book/part4/4.5-when-guardrails-collide.md",
-      "source_hash": "b6f983d9322ae6abda1582e83af2e83c440e06d1d6da75b3ebd2325b2f283604",
-      "projection_hash": "ec3fb33c383a65e0d4806d4cc6a0c3a79d434595492bc75ee2b70b2829f0276f"
+      "source_hash": "0479a9b9210e7485b82be9bab5fff8db40f2e736fec27ef4e5d2b7198c839479",
+      "projection_hash": "f91f6f19d7d41d526c5bb90ddddc31b453b3c11245e3fdec54bb47ab12cd4b13"
     },
     {
       "source": "book/latex/sources/part4/4.6-alignment-summary.tex",
@@ -1031,8 +1031,8 @@
     {
       "source": "book/latex/sources/part6/6.2-inside-docables-software-factory.tex",
       "projection": "book/part6/6.2-inside-docables-software-factory.md",
-      "source_hash": "08f5da87f0ed469a22d5566a8cac5a94e992bfec8f0c5aab4c414709204805d7",
-      "projection_hash": "ac8535250249c192d5696ec0ddcae7b0fd16909bd25aef571184df4972e8ba23"
+      "source_hash": "8a5585e9abb862cae40ff99938bf4dfde103c80b6785bc7d09c9d3c41b81701e",
+      "projection_hash": "2c0a7906c37b91e99be778cd9687995e1b6e5b3d8453aa449db6e1172c39a17e"
     },
     {
       "source": "book/latex/sources/part6/6.3-evaluating-docable.tex",
@@ -1079,8 +1079,8 @@
     {
       "source": "book/latex/sources/part7/7.5-research-agenda.tex",
       "projection": "book/part7/7.5-research-agenda.md",
-      "source_hash": "fbb514c05124ca246ce850b09b32a9b42474883e07af2f7031e3ee4c7f290be7",
-      "projection_hash": "417ca334faff9ddec99eb90cc4aa36b9a578a5c5898a1a2dec10803326bf8672"
+      "source_hash": "a3707214f4eddb59593f4577ddab05194acc766a35caf12e586ba8972682fcf9",
+      "projection_hash": "e01745fb798778a8c378b79049739109277e6fbc63f01b46121b67c342ac23a5"
     },
     {
       "source": "book/latex/sources/part7/7.6-what-the-theory-claims.tex",

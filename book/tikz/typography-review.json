@@ -37762,17 +37762,17 @@
       "candidate": "book/tikz/figures/content-preservation-trace.tex",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Native proof visually reviewed on December 24: readable labels, distinct relationships, no text or connector collisions.",
-      "source_sha256": "b125e02050e5245f2289c7fa9b3f91d11284323998cd523efd1d4a1522930d3e",
-      "candidate_sha256": "1c0378e21babace1763168c70acf4dabebdce5a8fb0b75e2e25af3621a8d451d",
+      "reason": "Native print proof visually inspected: separate production feedback connects observation, decision, requirements to preserve, and behavioral evaluation. Labels fit without collisions; whole-pool geometry audit has zero findings.",
+      "source_sha256": "0ac465b95b3329e0db413a3eced7bafa4beda0820e2527b867fa0f96479615e6",
+      "candidate_sha256": "badb9508d7c6a3767e56c1ef32d53214e489e9779025cb0421d1fbf046e20938",
       "checks": [
         {
-          "text": "Declared relationships",
+          "text": "Relationships: declared links",
           "bold": true,
           "italic": false
         },
         {
-          "text": "Engineering history",
+          "text": "Evidence: staging history",
           "bold": true,
           "italic": false
         },
@@ -37917,87 +37917,77 @@
           "italic": false
         },
         {
-          "text": "Separate production-feedback case",
+          "text": "Operational feedback: image descriptions",
           "bold": true,
           "italic": false
         },
         {
-          "text": "Production report",
+          "text": "Observation",
           "bold": true,
           "italic": false
         },
         {
-          "text": "Image description",
+          "text": "Description retains equations",
           "bold": false,
           "italic": false
         },
         {
-          "text": "omits prose beside",
+          "text": "but omits surrounding prose",
           "bold": false,
           "italic": false
         },
         {
-          "text": "equations",
-          "bold": false,
-          "italic": false
-        },
-        {
-          "text": "Engineering decision",
+          "text": "Decision under investigation",
           "bold": true,
           "italic": false
         },
         {
-          "text": "Compose applicable",
+          "text": "Prompt selects one category;",
           "bold": false,
           "italic": false
         },
         {
-          "text": "prompt rules; add a",
+          "text": "revise it to compose",
           "bold": false,
           "italic": false
         },
         {
-          "text": "behavioral check",
+          "text": "applicable instructions",
           "bold": false,
           "italic": false
         },
         {
-          "text": "Evaluation",
+          "text": "Requirements to preserve",
           "bold": true,
           "italic": false
         },
         {
-          "text": "Check passes; old prompt",
+          "text": "Convey the prose and retain",
           "bold": false,
           "italic": false
         },
         {
-          "text": "also passes with the",
+          "text": "the mathematical description",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "Evidence to obtain",
+          "bold": true,
+          "italic": false
+        },
+        {
+          "text": "Mixed-content behavioral check;",
+          "bold": false,
+          "italic": false
+        },
+        {
+          "text": "both prompts pass with the",
           "bold": false,
           "italic": false
         },
         {
           "text": "current foundation model",
-          "bold": false,
-          "italic": false
-        },
-        {
-          "text": "motivates investigation",
-          "bold": false,
-          "italic": true
-        },
-        {
-          "text": "evaluated through",
-          "bold": false,
-          "italic": true
-        },
-        {
-          "text": "Original production failure not reproduced in these tests.",
-          "bold": false,
-          "italic": false
-        },
-        {
-          "text": "Deployed correction not established by the recorded results.",
           "bold": false,
           "italic": false
         }

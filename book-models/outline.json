@@ -2167,17 +2167,17 @@
           "heading_text": "DocAble: Interacting Governance Mechanisms",
           "topic_sentence": "In DocAble, I wanted to identify governance mechanisms that could interfere with one another.",
           "id_source": "explicit",
-          "block_index": 41,
+          "block_index": 42,
           "points": [
             {
               "slug": "governance-interaction-graph-candidate-conflict-condition",
               "text": "DocAble adapts a classical read/write conflict test to identify potential access conflicts at a shared event; the governance model records resolutions and must also account for incompatible requirements.",
-              "block_index": 42
+              "block_index": 43
             },
             {
               "slug": "three-turn-end-hooks-one-shared-slot",
               "text": "Two turn-end hooks compete for a finite context budget. Their required order is recorded in the governance model, although the read/write conflict test does not discover it.",
-              "block_index": 44
+              "block_index": 45
             }
           ]
         },
@@ -2187,22 +2187,22 @@
           "heading_text": "Maintaining the Control Portfolio",
           "topic_sentence": "At IBM, I worked with a regression-test script to which engineers kept appending tests.",
           "id_source": "explicit",
-          "block_index": 50,
+          "block_index": 51,
           "points": [
             {
               "slug": "conversion-is-reactive-coverage-is-proactive-a-healthy-environment-needs-both",
               "text": "New requirements and system changes motivate adding, revising, or retiring controls.",
-              "block_index": 52
+              "block_index": 53
             },
             {
               "slug": "the-meta-model-stays-connected-where-controls-are-modeled-explicitly",
               "text": "Entries in a control model identify the implementing mechanism, and correspondence checks expose missing or unrecognized targets instead of silently treating them as covered.",
-              "block_index": 55
+              "block_index": 56
             },
             {
               "slug": "stop-the-recursion-unless-experience-earns-more-model-the-estate-that-exists",
               "text": "Extend the control model when an engineering question justifies its construction and maintenance.",
-              "block_index": 57
+              "block_index": 58
             }
           ]
         }
@@ -2879,9 +2879,9 @@
           "points": []
         },
         {
-          "section_id": "following-a-content-preservation-requirement",
+          "section_id": "engineering-traceability-in-practice-realization-evidence-and-feedback",
           "level": 4,
-          "heading_text": "Following a Content-Preservation Requirement",
+          "heading_text": "Engineering Traceability in Practice: Realization, Evidence, and Feedback",
           "topic_sentence": "Content preservation gives these relationships a concrete purpose ([ref:content-preservation-trace]).",
           "id_source": "derived",
           "block_index": 84,

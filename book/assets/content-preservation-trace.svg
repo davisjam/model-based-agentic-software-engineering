@@ -1,71 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 560" role="img" aria-labelledby="title desc"><title id="title">Content preservation: declared relationships and observed engineering history</title><desc id="desc">Declared requirements link to content manifests, transformation records, comparison implementations, tests, and recording checks. A separate reconstructed history shows a staging rejection of legitimate equation conversions, passing local integration tests, and diagnostics added for a still-unresolved staging failure. Dashed feedback returns to the checking implementation. Production content-fidelity checks were advisory at the December 23 checkpoint. A separate production image-description incident led to a prompt revision and behavioral check; local tests passed but did not reproduce the original failure or establish a deployed correction.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 566" role="img" aria-labelledby="title desc"><title id="title">Engineering traceability in practice: realization, evidence, and feedback</title><desc id="desc">Recorded requirements connect content preservation to models, realization, and verification artifacts. Reconstructed staging history directs further investigation of comparison machinery. A separate production report of omitted prose leads back to the image-description prompt, the requirements a revision must preserve, and a behavioral check of prose and mathematics. Both prompts passed with the current foundation model.</desc>
 <!-- semantic-families: neutral; paired native geometry preserves evidence lanes and feedback routing. -->
 <defs><marker id="arrow" viewBox="0 0 6 6" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="black"/></marker></defs>
-<text x="124" y="15.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Declared relationships</text>
-<text x="378" y="15.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Engineering history</text>
+<text x="124" y="15.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Relationships: declared links</text>
+<text x="378" y="15.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Evidence: staging history</text>
 <rect x="30" y="29" width="198" height="62" rx="4" fill="white" stroke="black" stroke-width=".7"/>
 <text x="129.0" y="48.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Requirements</text>
 <text x="129.0" y="66.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Preserve author content;</text>
 <text x="129.0" y="80.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">declare transformations</text>
-<rect x="30" y="121" width="198" height="76" rx="4" fill="white" stroke="black" stroke-width=".7"/>
-<text x="129.0" y="140.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Models and realization</text>
-<text x="129.0" y="158.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Content manifests,</text>
-<text x="129.0" y="172.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">transformation records,</text>
-<text x="129.0" y="186.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">and comparison machinery</text>
-<rect x="30" y="227" width="198" height="76" rx="4" fill="white" stroke="black" stroke-width=".7"/>
-<text x="129.0" y="246.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Verification artifacts</text>
-<text x="129.0" y="264.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Preservation regression tests;</text>
-<text x="129.0" y="278.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">checks on transformation</text>
-<text x="129.0" y="292.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">recording</text>
+<rect x="30" y="111" width="198" height="70" rx="4" fill="white" stroke="black" stroke-width=".7"/>
+<text x="129.0" y="130.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Models and realization</text>
+<text x="129.0" y="148.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Content manifests,</text>
+<text x="129.0" y="162.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">transformation records,</text>
+<text x="129.0" y="176.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">and comparison machinery</text>
+<rect x="30" y="201" width="198" height="70" rx="4" fill="white" stroke="black" stroke-width=".7"/>
+<text x="129.0" y="220.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Verification artifacts</text>
+<text x="129.0" y="238.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Preservation regression tests;</text>
+<text x="129.0" y="252.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">checks on transformation</text>
+<text x="129.0" y="266.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">recording</text>
 <rect x="279" y="29" width="198" height="62" rx="4" fill="white" stroke="black" stroke-width=".7"/>
 <text x="378.0" y="48.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Staging observation</text>
 <text x="378.0" y="66.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Legitimate equation</text>
 <text x="378.0" y="80.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">conversions rejected</text>
-<rect x="279" y="121" width="198" height="76" rx="4" fill="white" stroke="black" stroke-width=".7"/>
-<text x="378.0" y="140.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Local test evidence</text>
-<text x="378.0" y="158.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Three integration tests pass;</text>
-<text x="378.0" y="172.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">includes an uncovered</text>
-<text x="378.0" y="186.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">deletion as a negative control</text>
-<rect x="279" y="227" width="198" height="76" rx="4" fill="white" stroke="black" stroke-width=".7"/>
-<text x="378.0" y="246.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Further investigation</text>
-<text x="378.0" y="264.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Diagnostics distinguish</text>
-<text x="378.0" y="278.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">missing records from</text>
-<text x="378.0" y="292.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">failed preservation checks</text>
-<path d="M129,91 L129,121" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
-<path d="M30,60 L12,60 L12,265 L30,265" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
-<path d="M228,151 L254,151 L254,60 L279,60" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
-<path d="M378,91 L378,121" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
-<path d="M378,197 L378,227" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
-<path d="M477,265 L493,265 L493,325 L260,325 L260,181 L228,181" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
-<text x="182" y="109.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">realized by</text>
-<text x="129" y="323.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">Recorded requirement links</text>
-<text x="378" y="345.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">Staging acceptance still unresolved</text>
-<path d="M30,359 L60,359" fill="none" stroke="black" stroke-width=".7"/>
-<text x="135" y="362.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Declared relationship</text>
-<path d="M265,359 L295,359" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3"/>
-<text x="389" y="362.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Reconstructed case history</text>
-<text x="250" y="381.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Production content-fidelity check: advisory (December 23, 2026).</text>
-<path d="M20,394 L480,394" fill="none" stroke="black" stroke-width=".7"/>
-<text x="250" y="413.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Separate production-feedback case</text>
-<rect x="12" y="436" width="144" height="76" rx="4" fill="white" stroke="black" stroke-width=".7"/>
-<text x="84.0" y="455.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Production report</text>
-<text x="84.0" y="473.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Image description</text>
-<text x="84.0" y="487.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">omits prose beside</text>
-<text x="84.0" y="501.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">equations</text>
-<rect x="178" y="436" width="144" height="76" rx="4" fill="white" stroke="black" stroke-width=".7"/>
-<text x="250.0" y="455.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Engineering decision</text>
-<text x="250.0" y="473.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Compose applicable</text>
-<text x="250.0" y="487.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">prompt rules; add a</text>
-<text x="250.0" y="501.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">behavioral check</text>
-<rect x="344" y="436" width="144" height="76" rx="4" fill="white" stroke="black" stroke-width=".7"/>
-<text x="416.0" y="455.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Evaluation</text>
-<text x="416.0" y="473.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Check passes; old prompt</text>
-<text x="416.0" y="487.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">also passes with the</text>
-<text x="416.0" y="501.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">current foundation model</text>
-<path d="M156,474 L178,474" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
-<path d="M322,474 L344,474" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
-<text x="118" y="430.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">motivates investigation</text>
-<text x="382" y="430.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">evaluated through</text>
-<text x="250" y="535.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Original production failure not reproduced in these tests.</text>
-<text x="250" y="552.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Deployed correction not established by the recorded results.</text>
+<rect x="279" y="111" width="198" height="70" rx="4" fill="white" stroke="black" stroke-width=".7"/>
+<text x="378.0" y="130.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Local test evidence</text>
+<text x="378.0" y="148.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Three integration tests pass;</text>
+<text x="378.0" y="162.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">includes an uncovered</text>
+<text x="378.0" y="176.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">deletion as a negative control</text>
+<rect x="279" y="201" width="198" height="70" rx="4" fill="white" stroke="black" stroke-width=".7"/>
+<text x="378.0" y="220.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Further investigation</text>
+<text x="378.0" y="238.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Diagnostics distinguish</text>
+<text x="378.0" y="252.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">missing records from</text>
+<text x="378.0" y="266.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">failed preservation checks</text>
+<path d="M129,91 L129,111" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M30,60 L12,60 L12,236 L30,236" fill="none" stroke="black" stroke-width=".7" marker-end="url(#arrow)"/>
+<path d="M228,141 L254,141 L254,60 L279,60" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<path d="M378,91 L378,111" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<path d="M378,181 L378,201" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<path d="M477,236 L493,236 L493,287 L260,287 L260,169 L228,169" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<text x="182" y="104.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">realized by</text>
+<text x="129" y="290.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">Recorded requirement links</text>
+<text x="378" y="310.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">Staging acceptance still unresolved</text>
+<path d="M30,327 L60,327" fill="none" stroke="black" stroke-width=".7"/>
+<text x="135" y="330.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Declared relationship</text>
+<path d="M265,327 L295,327" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3"/>
+<text x="389" y="330.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Reconstructed case history</text>
+<text x="250" y="349.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Production content-fidelity check: advisory (December 23, 2026).</text>
+<path d="M20,362 L480,362" fill="none" stroke="black" stroke-width=".7"/>
+<text x="250" y="381.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Operational feedback: image descriptions</text>
+<rect x="12" y="398" width="220" height="70" rx="4" fill="white" stroke="black" stroke-width=".7"/>
+<text x="122.0" y="417.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Observation</text>
+<text x="122.0" y="435.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Description retains equations</text>
+<text x="122.0" y="449.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">but omits surrounding prose</text>
+<rect x="268" y="398" width="220" height="70" rx="4" fill="white" stroke="black" stroke-width=".7"/>
+<text x="378.0" y="417.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Decision under investigation</text>
+<text x="378.0" y="435.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Prompt selects one category;</text>
+<text x="378.0" y="449.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">revise it to compose</text>
+<text x="378.0" y="463.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">applicable instructions</text>
+<rect x="12" y="488" width="220" height="70" rx="4" fill="white" stroke="black" stroke-width=".7"/>
+<text x="122.0" y="507.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Requirements to preserve</text>
+<text x="122.0" y="525.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Convey the prose and retain</text>
+<text x="122.0" y="539.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">the mathematical description</text>
+<rect x="268" y="488" width="220" height="70" rx="4" fill="white" stroke="black" stroke-width=".7"/>
+<text x="378.0" y="507.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Evidence to obtain</text>
+<text x="378.0" y="525.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">Mixed-content behavioral check;</text>
+<text x="378.0" y="539.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">both prompts pass with the</text>
+<text x="378.0" y="553.96" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="400" font-style="normal">current foundation model</text>
+<path d="M232,433 L268,433" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<path d="M378,468 L378,488" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
+<path d="M378,468 L378,478 L122,478 L122,488" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
 </svg>
