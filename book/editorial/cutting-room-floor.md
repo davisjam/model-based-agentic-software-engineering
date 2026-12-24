@@ -47675,3 +47675,14 @@ A separate review check compares each derived requirement sentence and its refer
 The reverse question also remains useful: which existing model families lack a requirements justification? A one-off review found many such gaps within its selected population, including some caused by the scope of that selection. Those findings require engineering triage; an absent link does not establish that the model or control is unnecessary. Standing reverse-coverage checks and broader requirements-query integration remain proposed extensions. The implemented registry and checks make selected gaps visible, while engineers still judge the adequacy of requirements, the meaning of their relationships, and the evidence for the product's intended use.
 
 ```
+
+## Conclusion synthesis — 24 December 2026
+
+- Source: `book/latex/sources/conclusion/9.1-the-part-that-stays-yours.tex`, The Authority and Responsibility of the Engineer, line 98.
+- Source revision: `c00c828d439cc01679acfc66cade5130cd93fba5`.
+- Reason: replaced by the approved synthesis connecting Modeling, Alignment, traceability, and the engineering basis; the responsibility conclusion remains.
+- Status: preserved for author review; no relocation proposed.
+
+```latex
+The questions from the Preface are closely connected. We can grant agents useful autonomy by engineering the environment in which they work. We can also use their intelligence to improve that environment: constructing representations through which we reason, machinery through which we realize our decisions, and evidence through which we evaluate the results. Doing so changes what we can undertake and how we can organize the work. The responsibility for establishing and maintaining informed control remains ours.
+```

@@ -1,7 +1,7 @@
 {
   "source": "assets/content-preservation-trace.svg",
   "claim": "Recorded requirement links support investigation; observed tests and staging failures provide additional evidence that can revise the checking machinery.",
-  "topology": "Declared relationships in the left lane; reconstructed execution and investigation in the right lane. Dashed feedback returns to the implementation.",
+  "topology": "Two upper lanes distinguish declared requirement links from reconstructed staging history. A separate lower sequence shows a production description omission, prompt and check revision, and limited test evidence; no connection implies a shared chronology.",
   "required_terms": [
     "Requirements",
     "Models and realization",
@@ -12,5 +12,5 @@
   ],
   "bw_encoding": "Solid declared links; dashed reconstructed case-history links.",
   "questions": [],
-  "alt": "Declared requirements link to content manifests, transformation records, comparison implementations, tests, and recording checks. A separate reconstructed history shows a staging rejection of legitimate equation conversions, passing local integration tests, and diagnostics added for a still-unresolved staging failure. Dashed feedback returns to the checking implementation. Production content-fidelity checks were advisory at the December 23 checkpoint."
+  "alt": "Declared requirements link to content manifests, transformation records, comparison implementations, tests, and recording checks. A separate reconstructed history shows a staging rejection of legitimate equation conversions, passing local integration tests, and diagnostics added for a still-unresolved staging failure. Dashed feedback returns to the checking implementation. Production content-fidelity checks were advisory at the December 23 checkpoint. A separate production image-description incident led to a prompt revision and behavioral check; local tests passed but did not reproduce the original failure or establish a deployed correction."
 }

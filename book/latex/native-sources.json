@@ -767,8 +767,8 @@
     {
       "source": "book/latex/sources/conclusion/9.1-the-part-that-stays-yours.tex",
       "projection": "book/conclusion/9.1-the-part-that-stays-yours.md",
-      "source_hash": "caa00f489637fd965ab173d07a9511008993e4f37a8994577f2cf3e8f962712e",
-      "projection_hash": "0c37a97e8563ef0a75c80f3ddd0e211c2b59bd7cd97882d13e11f248f94489fc"
+      "source_hash": "a108ddbbcc95c810c0dd701a88ea84b6295349e26fb45fa39b16ae53599a4c8e",
+      "projection_hash": "55a8e6b40f1516e522cfa1fe532443dc76b3d0e460a5b8696338d36f75414beb"
     },
     {
       "source": "book/latex/sources/frontmatter/0.0-acknowledgments.tex",
@@ -929,8 +929,8 @@
     {
       "source": "book/latex/sources/part3/3.6-system-knowledge.tex",
       "projection": "book/part3/3.6-system-knowledge.md",
-      "source_hash": "15234c90eea3b6f6eb857225bd845d0321495f82d4ac3ce27030cbc350018e8e",
-      "projection_hash": "f624ea8f8477cf37c13c8a2828890714db72ebc9d24cc5282fe5431eacbcc5e0"
+      "source_hash": "8893b40ad8ede64d35e5edb5fac008ea08f069acd6cfe105e6e0e19aa60dfa3e",
+      "projection_hash": "8179596c9c8e720a827837a5dbccbcfacc440fb53812e8b61aa763562d30ba15"
     },
     {
       "source": "book/latex/sources/part3/3.7-modeling-summary.tex",
@@ -971,8 +971,8 @@
     {
       "source": "book/latex/sources/part4/4.5-when-guardrails-collide.tex",
       "projection": "book/part4/4.5-when-guardrails-collide.md",
-      "source_hash": "a006bf282491b5ec4d31eeca6b28800ba72fb75ebcd0124dddfe421c11062f31",
-      "projection_hash": "11cbd61ff9659945f39ab551471282cc92b3457ff8b102a169fa6a93e81b3a5c"
+      "source_hash": "b6f983d9322ae6abda1582e83af2e83c440e06d1d6da75b3ebd2325b2f283604",
+      "projection_hash": "ec3fb33c383a65e0d4806d4cc6a0c3a79d434595492bc75ee2b70b2829f0276f"
     },
     {
       "source": "book/latex/sources/part4/4.6-alignment-summary.tex",
@@ -1031,8 +1031,8 @@
     {
       "source": "book/latex/sources/part6/6.2-inside-docables-software-factory.tex",
       "projection": "book/part6/6.2-inside-docables-software-factory.md",
-      "source_hash": "f9309099405d09d2f939b38c724a84edc2317adc4337a239f88d5c155ed60230",
-      "projection_hash": "6251f7753549cf7762d3ecfca726b802dd5cbabc9617d1509f8c11f58b7729db"
+      "source_hash": "08f5da87f0ed469a22d5566a8cac5a94e992bfec8f0c5aab4c414709204805d7",
+      "projection_hash": "ac8535250249c192d5696ec0ddcae7b0fd16909bd25aef571184df4972e8ba23"
     },
     {
       "source": "book/latex/sources/part6/6.3-evaluating-docable.tex",
@@ -1079,8 +1079,8 @@
     {
       "source": "book/latex/sources/part7/7.5-research-agenda.tex",
       "projection": "book/part7/7.5-research-agenda.md",
-      "source_hash": "1383cd6c763725b941d003793f463a8c886b5e847efc5c0e577f95aa59958bb0",
-      "projection_hash": "61a1b3178d958e6a0ade2fb85e69148c409ad65c016c7128952ab486d2bfad20"
+      "source_hash": "fbb514c05124ca246ce850b09b32a9b42474883e07af2f7031e3ee4c7f290be7",
+      "projection_hash": "417ca334faff9ddec99eb90cc4aa36b9a578a5c5898a1a2dec10803326bf8672"
     },
     {
       "source": "book/latex/sources/part7/7.6-what-the-theory-claims.tex",

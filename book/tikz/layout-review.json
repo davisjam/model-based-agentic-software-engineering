@@ -12062,7 +12062,7 @@
       "candidate": "book/tikz/figures/model-based-factory.tex",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Native proof visually reviewed on December 24: readable labels, distinct relationships, no text or connector collisions.",
+      "reason": "Named analysis and test results explicitly; expanded the Evidence node and preserved arrow clearance. Inspected rendered native figure; whole-pool geometry audit has zero findings.",
       "contracts": {
         "peer_groups": [
           {
@@ -12083,8 +12083,8 @@
           }
         ]
       },
-      "source_sha256": "361d16da74ad6d7391fc8de4dc6819f47bc5e1885e1cfcd39f55691f1d54c127",
-      "candidate_sha256": "9f94a186d1efb893d72ac611dd5cbe009eeda3fb7a798ed3b2e38091e3ca6188",
+      "source_sha256": "b6ab86675f736b691f7167134d03cf0312bf4a330f484cac491f343cc7a30b68",
+      "candidate_sha256": "2dfe80ae0e2dfc088cb2ad171e534e7f6f7ef95797292616b9191b3fe6029a25",
       "revision_date": "2026-12-24"
     },
     {
@@ -12092,9 +12092,9 @@
       "candidate": "book/tikz/figures/content-preservation-trace.tex",
       "decision": "refined",
       "reviewed_visually": true,
-      "reason": "Native proof visually reviewed on December 24: readable labels, distinct relationships, no text or connector collisions.",
-      "source_sha256": "ca0adab6a17b25f82159d70a6f8d8301fc31658c524e57c382951e1aba174365",
-      "candidate_sha256": "d3aca4882c72a2667771f2db0812dfcde76e265ea10dcb6d5752a2daca9fa58f",
+      "reason": "Added a separate production-feedback case without implying a continuous mechanized history. Inspected rendered native figure; labels fit; whole-pool geometry audit has zero findings.",
+      "source_sha256": "b125e02050e5245f2289c7fa9b3f91d11284323998cd523efd1d4a1522930d3e",
+      "candidate_sha256": "1c0378e21babace1763168c70acf4dabebdce5a8fb0b75e2e25af3621a8d451d",
       "contracts": {},
       "revision_date": "2026-12-24"
     }

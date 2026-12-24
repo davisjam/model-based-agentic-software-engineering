@@ -2893,27 +2893,27 @@
           "heading_text": "The Joins: Deriving Evidence and Enforcement",
           "topic_sentence": "In [ref:chapter:3.6-system-knowledge], we saw how connections among models help engineers answer questions about a system.",
           "id_source": "derived",
-          "block_index": 91,
+          "block_index": 92,
           "points": [
             {
               "slug": "a-repository-of-documentation-is-not-a-supervisory-environment",
               "text": "Connections among models determine required verification, access-grant plans, and recorded evidence, reducing repeated engineering decisions.",
-              "block_index": 92
+              "block_index": 93
             },
             {
               "slug": "the-invariant-chain-derives-checker-obligations",
               "text": "Modeled property facts determine the required verification artifact; a reusable gate checks its existence without establishing that verification has been performed.",
-              "block_index": 94
+              "block_index": 95
             },
             {
               "slug": "the-iam-join-derives-grants",
               "text": "Service relationships, deployment wiring, and runtime identities determine an access-grant plan; the resulting grants still require evaluation.",
-              "block_index": 95
+              "block_index": 96
             },
             {
               "slug": "the-provenance-join-derives-the-changelog",
               "text": "A common provenance mechanism supports derived changelogs and checks selected mutation paths for required attribution or justified exemptions.",
-              "block_index": 96
+              "block_index": 97
             }
           ]
         },
@@ -2923,12 +2923,12 @@
           "heading_text": "Computation Declarations Shared by Execution and Analysis",
           "topic_sentence": "The computation model introduced in [ref:3.3-structural:heading:what-computations-depend-on-one-another] became reusable infrastructure within DocAble's factory.",
           "id_source": "explicit",
-          "block_index": 98,
+          "block_index": 99,
           "points": [
             {
               "slug": "the-representation-became-authoritative-for-execution",
               "text": "Typed pass declarations determine dependency order and remain connected to analytical views by correspondence checks.",
-              "block_index": 99
+              "block_index": 100
             }
           ]
         },
@@ -2938,32 +2938,32 @@
           "heading_text": "Substituting the Reasoning Engine",
           "topic_sentence": "The factory’s accumulated models, tools, and controls helped preserve a separation within DocAble’s architecture: the reasoning that proposes document repairs is distinct from the machinery that applies and evaluates them.",
           "id_source": "explicit",
-          "block_index": 103,
+          "block_index": 104,
           "points": [
             {
               "slug": "reasoning-substitution-reuses-engineered-operations",
               "text": "Task-level foundation-model selection and experimental agent orchestration change different parts of DocAble's reasoning while reusing supported document operations; the common PDF changeset interface does not cover every remediation pass.",
-              "block_index": 104
+              "block_index": 105
             },
             {
               "slug": "model-selection-was-an-engineering-decision",
               "text": "Selecting a foundation model was itself an engineering decision: frontier foundation models were reserved for judgments where their additional capability earned their additional cost.",
-              "block_index": 107
+              "block_index": 108
             },
             {
               "slug": "engineering-set-the-price-of-the-reasoning",
               "text": "Prepared representations can reduce what a foundation model reconstructs, but the reported scaffold and agent experiments used different fixtures.",
-              "block_index": 112
+              "block_index": 113
             },
             {
               "slug": "reasoning-substitution-cost-depends-on-context-and-quality",
               "text": "A September 2026 single-PDF comparison measured pipeline inference at $0.0419 and estimated agent execution at $2.29; accounting and reference exposure limit the comparison.",
-              "block_index": 114
+              "block_index": 115
             },
             {
               "slug": "a-completed-coached-loop-did-not-improve-the-measured-documents",
               "text": "A November 2026 two-PDF repair-loop evaluation closed no additional findings; the harder document cost $3.57 versus $1.35, so the loop was not promoted.",
-              "block_index": 115
+              "block_index": 116
             }
           ]
         },
@@ -2973,22 +2973,22 @@
           "heading_text": "The Factory in Operation",
           "topic_sentence": "How does one engineer keep several agents working without continually prompting each one?",
           "id_source": "derived",
-          "block_index": 118,
+          "block_index": 119,
           "points": [
             {
               "slug": "the-mature-production-flow",
               "text": "The November 3 workflow turns priorities into reviewed work orders, dependency-ordered phases, isolated implementation and independently audited completion.",
-              "block_index": 120
+              "block_index": 121
             },
             {
               "slug": "task-scoped-context-connects-models-to-dispatch",
               "text": "An agent's refined target files let Query Repo retrieve relevant models, invariants, tests, and analyses before implementation; a separate check requires that discovery occurred.",
-              "block_index": 123
+              "block_index": 124
             },
             {
               "slug": "repair-is-cheap-escalation-is-the-signal",
               "text": "Checks and the completion audit return deficient work for repair; unresolved decisions and defects in the environment reach the engineer.",
-              "block_index": 127
+              "block_index": 128
             }
           ]
         },
@@ -2998,12 +2998,12 @@
           "heading_text": "Improving the Factory",
           "topic_sentence": "The factory’s operating process also exposed failures that required changes to the factory itself.",
           "id_source": "derived",
-          "block_index": 129,
+          "block_index": 130,
           "points": [
             {
               "slug": "governance-conversion-is-an-empirical-claim-about-durable-structure",
               "text": "Three selected episodes show a controlled product interface, evidence-grounding prompt checks, and integration policy becoming durable machinery.",
-              "block_index": 130
+              "block_index": 131
             }
           ]
         },
@@ -3013,12 +3013,12 @@
           "heading_text": "The Supervisor's Job",
           "topic_sentence": "As DocAble’s engineering environment developed, my role changed with it.",
           "id_source": "derived",
-          "block_index": 141,
+          "block_index": 142,
           "points": [
             {
               "slug": "the-preceding-subsections-recorded-substitutions",
               "text": "Three supervisory stages summarize how accumulated GEE capability supported more abstract supervision, not a prescribed maturity model.",
-              "block_index": 143
+              "block_index": 144
             }
           ]
         }
@@ -4674,24 +4674,24 @@
           "section_id": "the-authority-and-responsibility-of-the-engineer",
           "level": 2,
           "heading_text": "The Authority and Responsibility of the Engineer",
-          "topic_sentence": "I would not define the engineer by a permanent collection of tasks that only humans can perform.",
+          "topic_sentence": "How, then, do we safely grant autonomy to commodity intelligence?",
           "id_source": "derived",
           "block_index": 34,
           "points": [
             {
               "slug": "no-stable-set-of-human-only-tasks",
               "text": "The engineer's role need not rest on a fixed collection of human-only tasks; what persists as capabilities change is informed control over consequential work.",
-              "block_index": 35
+              "block_index": 37
             },
             {
               "slug": "responsibility-extends-to-the-structures-that-decide",
               "text": "Responsibility need not mean making every decision personally; MAGE moves suitable decisions and decision-making processes into engineered structures, and the engineer's responsibility extends to designing, governing, and revising them.",
-              "block_index": 37
+              "block_index": 39
             },
             {
               "slug": "not-to-abolish-engineering-but-to-demand-it",
               "text": "The book's last word: commodity intelligence has not come to abolish engineering, but to demand it.",
-              "block_index": 41
+              "block_index": 43
             }
           ]
         }

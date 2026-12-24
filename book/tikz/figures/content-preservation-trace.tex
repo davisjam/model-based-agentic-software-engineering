@@ -1,5 +1,5 @@
 \begin{tikzpicture}[x=1bp,y=-1bp,scale=.88,transform shape,>={Latex[length=3bp,width=3bp]}]
-\path[use as bounding box] (0,0) rectangle (500,390);
+\path[use as bounding box] (0,0) rectangle (500,560);
 \node[inner sep=0pt,font=\magefigurefont\fontsize{13}{14}\selectfont\bfseries] at (124,11) {Declared relationships};
 \node[inner sep=0pt,font=\magefigurefont\fontsize{13}{14}\selectfont\bfseries] at (378,11) {Engineering history};
 \draw[rounded corners=4bp,fill=white,line width=.7bp] (30,29) rectangle (228,91);
@@ -36,6 +36,7 @@
 \draw[->,dashed,line width=.7bp] (378,91) -- (378,121);
 \draw[->,dashed,line width=.7bp] (378,197) -- (378,227);
 \draw[->,dashed,line width=.7bp] (477,265) -- (493,265) -- (493,325) -- (260,325) -- (260,181) -- (228,181);
+\node[inner sep=0pt,font=\magefigurefont\fontsize{11.5}{14}\selectfont\itshape] at (182,106) {realized by};
 \node[inner sep=0pt,font=\magefigurefont\fontsize{11.5}{14}\selectfont\itshape] at (129,320) {Recorded requirement links};
 \node[inner sep=0pt,font=\magefigurefont\fontsize{11.5}{14}\selectfont\itshape] at (378,342) {Staging acceptance still unresolved};
 \draw[line width=.7bp] (30,359) -- (60,359);
@@ -43,4 +44,27 @@
 \draw[dashed,line width=.7bp] (265,359) -- (295,359);
 \node[inner sep=0pt,font=\magefigurefont\fontsize{11.5}{14}\selectfont] at (389,359) {Reconstructed case history};
 \node[inner sep=0pt,font=\magefigurefont\fontsize{11.5}{14}\selectfont] at (250,378) {Production content-fidelity check: advisory (December 23, 2026).};
+\draw[line width=.7bp] (20,394) -- (480,394);
+\node[inner sep=0pt,font=\magefigurefont\fontsize{13}{14}\selectfont\bfseries] at (250,409) {Separate production-feedback case};
+\draw[rounded corners=4bp,fill=white,line width=.7bp] (12,436) rectangle (156,512);
+\node[inner sep=0pt,font=\magefigurefont\fontsize{13}{14}\selectfont\bfseries] at (84.0,451) {Production report};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{12}{14}\selectfont] at (84.0,470) {Image description};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{12}{14}\selectfont] at (84.0,484) {omits prose beside};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{12}{14}\selectfont] at (84.0,498) {equations};
+\draw[rounded corners=4bp,fill=white,line width=.7bp] (178,436) rectangle (322,512);
+\node[inner sep=0pt,font=\magefigurefont\fontsize{13}{14}\selectfont\bfseries] at (250.0,451) {Engineering decision};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{12}{14}\selectfont] at (250.0,470) {Compose applicable};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{12}{14}\selectfont] at (250.0,484) {prompt rules; add a};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{12}{14}\selectfont] at (250.0,498) {behavioral check};
+\draw[rounded corners=4bp,fill=white,line width=.7bp] (344,436) rectangle (488,512);
+\node[inner sep=0pt,font=\magefigurefont\fontsize{13}{14}\selectfont\bfseries] at (416.0,451) {Evaluation};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{12}{14}\selectfont] at (416.0,470) {Check passes; old prompt};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{12}{14}\selectfont] at (416.0,484) {also passes with the};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{12}{14}\selectfont] at (416.0,498) {current foundation model};
+\draw[->,dashed,line width=.7bp] (156,474) -- (178,474);
+\draw[->,dashed,line width=.7bp] (322,474) -- (344,474);
+\node[inner sep=0pt,font=\magefigurefont\fontsize{11.5}{14}\selectfont\itshape] at (118,427) {motivates investigation};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{11.5}{14}\selectfont\itshape] at (382,427) {evaluated through};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{11.5}{14}\selectfont] at (250,532) {Original production failure not reproduced in these tests.};
+\node[inner sep=0pt,font=\magefigurefont\fontsize{11.5}{14}\selectfont] at (250,549) {Deployed correction not established by the recorded results.};
 \end{tikzpicture}

@@ -5,9 +5,9 @@ from html import escape
 import argparse
 ROOT=Path(__file__).resolve().parents[1]
 TITLE='Content preservation: declared relationships and observed engineering history'
-DESC='Declared requirements link to content manifests, transformation records, comparison implementations, tests, and recording checks. A separate reconstructed history shows a staging rejection of legitimate equation conversions, passing local integration tests, and diagnostics added for a still-unresolved staging failure. Dashed feedback returns to the checking implementation. Production content-fidelity checks were advisory at the December 23 checkpoint.'
-svg=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 390" role="img" aria-labelledby="title desc"><title id="title">{TITLE}</title><desc id="desc">{DESC}</desc>','<!-- semantic-families: neutral; paired native geometry preserves evidence lanes and feedback routing. -->','<defs><marker id="arrow" viewBox="0 0 6 6" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="black"/></marker></defs>']
-tex=[r'\begin{tikzpicture}[x=1bp,y=-1bp,scale=.88,transform shape,>={Latex[length=3bp,width=3bp]}]',r'\path[use as bounding box] (0,0) rectangle (500,390);']
+DESC='Declared requirements link to content manifests, transformation records, comparison implementations, tests, and recording checks. A separate reconstructed history shows a staging rejection of legitimate equation conversions, passing local integration tests, and diagnostics added for a still-unresolved staging failure. Dashed feedback returns to the checking implementation. Production content-fidelity checks were advisory at the December 23 checkpoint. A separate production image-description incident led to a prompt revision and behavioral check; local tests passed but did not reproduce the original failure or establish a deployed correction.'
+svg=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 560" role="img" aria-labelledby="title desc"><title id="title">{TITLE}</title><desc id="desc">{DESC}</desc>','<!-- semantic-families: neutral; paired native geometry preserves evidence lanes and feedback routing. -->','<defs><marker id="arrow" viewBox="0 0 6 6" markerWidth="6" markerHeight="6" refX="6" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="black"/></marker></defs>']
+tex=[r'\begin{tikzpicture}[x=1bp,y=-1bp,scale=.88,transform shape,>={Latex[length=3bp,width=3bp]}]',r'\path[use as bounding box] (0,0) rectangle (500,560);']
 labels=[]
 def label(x,y,s,bold=False,italic=False,size=12):
  labels.append({'text':s,'bold':bold,'italic':italic})
@@ -37,11 +37,24 @@ line([(228,151),(254,151),(254,60),(279,60)],True)
 line([(378,91),(378,121)],True)
 line([(378,197),(378,227)],True)
 line([(477,265),(493,265),(493,325),(260,325),(260,181),(228,181)],True)
+label(182,106,'realized by',italic=True,size=11.5)
 label(129,320,'Recorded requirement links',italic=True,size=11.5)
 label(378,342,'Staging acceptance still unresolved',italic=True,size=11.5)
 line([(30,359),(60,359)],False,False);label(135,359,'Declared relationship',size=11.5)
 line([(265,359),(295,359)],True,False);label(389,359,'Reconstructed case history',size=11.5)
 label(250,378,'Production content-fidelity check: advisory (December 23, 2026).',size=11.5)
+# Distinct production incident; no fabricated connection to the staging chronology.
+line([(20,394),(480,394)],False,False)
+label(250,409,'Separate production-feedback case',True,size=13)
+box(12,436,144,76,'Production report',['Image description', 'omits prose beside', 'equations'])
+box(178,436,144,76,'Engineering decision',['Compose applicable', 'prompt rules; add a', 'behavioral check'])
+box(344,436,144,76,'Evaluation',['Check passes; old prompt', 'also passes with the', 'current foundation model'])
+line([(156,474),(178,474)],True)
+line([(322,474),(344,474)],True)
+label(118,427,'motivates investigation',italic=True,size=11.5)
+label(382,427,'evaluated through',italic=True,size=11.5)
+label(250,532,'Original production failure not reproduced in these tests.',size=11.5)
+label(250,549,'Deployed correction not established by the recorded results.',size=11.5)
 svg.append('</svg>');tex.append(r'\end{tikzpicture}')
 if __name__=='__main__':
  parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--check',action='store_true');args=parser.parse_args()

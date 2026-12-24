@@ -2019,13 +2019,13 @@
   {
     "chapter": "6.2-inside-docables-software-factory",
     "source": "assets/content-preservation-trace.svg",
-    "caption": "Tracing content preservation through engineering evidence. Recorded relationships and reconstructed case history have distinct evidential roles.",
+    "caption": "Tracing content preservation through engineering evidence. The equation-conversion trace connects requirements, realization, verification artifacts, and staging observations. A separate production incident motivated revisions to image-description instructions and a behavioral check. Solid arrows denote recorded traceability relationships; dashed arrows reconstruct engineering history. Passing local tests did not establish that either deployed problem was resolved.",
     "native_context": "book/latex/sources/part6/6.2-inside-docables-software-factory.tex",
     "native_source": "book/tikz/figures/content-preservation-trace.tex",
     "generator": "tools/render_content_preservation_trace.py",
     "data": [],
     "conversion": "Paired vector geometry keeps declared traceability and reconstructed feedback in separate evidence lanes.",
     "svg_title": "Content preservation: declared relationships and observed engineering history",
-    "svg_description": "Declared requirements link to content manifests, transformation records, comparison implementations, tests, and recording checks. A separate reconstructed history shows a staging rejection of legitimate equation conversions, passing local integration tests, and diagnostics added for a still-unresolved staging failure. Dashed feedback returns to the checking implementation. Production delivery checks were advisory at the December 23 checkpoint."
+    "svg_description": "Declared requirements link to content manifests, transformation records, comparison implementations, tests, and recording checks. A separate reconstructed history shows a staging rejection of legitimate equation conversions, passing local integration tests, and diagnostics added for a still-unresolved staging failure. Dashed feedback returns to the checking implementation. Production content-fidelity checks were advisory at the December 23 checkpoint. A separate production image-description incident led to a prompt revision and behavioral check; local tests passed but did not reproduce the original failure or establish a deployed correction."
   }
 ]
