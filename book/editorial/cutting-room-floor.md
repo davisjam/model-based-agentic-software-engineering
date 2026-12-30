@@ -47840,3 +47840,13 @@ I began with an exploratory analysis to understand what these relationships coul
 ```latex
 An important feature of this undertaking is that the machinery we establish early can help us establish further machinery. A recovered architectural model can guide the construction of behavioral models. Established requirements and traceability relationships can expose missing verification artifacts and guide their construction. Reusable evaluation machinery can reduce the cost of governing additional requirements. We would thus be bootstrapping a software factory whose growing engineering capital helps us undertake further engineering of both the product and the factory. P4 (\autoref{7.3-what-the-theory-predicts:heading:p4-governance-conversion-and-engineering-capital}) suggests why such a migration could become progressively easier, while P3 (\autoref{7.3-what-the-theory-predicts:heading:p3-economics-of-explicit-engineering}) and P6 (\autoref{7.3-what-the-theory-predicts:heading:p6-migration-of-engineering-bottlenecks}) suggest how we might identify worthwhile investments and reconsider their priority as the environment develops.
 ```
+
+### Content-preservation trace figure labels
+
+- Source: `tools/render_content_preservation_trace.py`, lines 42 and 45; revision `5efe4c9c5`.
+- Removed 2026-12-30: dated capability-status labels replaced with the role of evidence and preservation of requirements, consistent with the surrounding narrative. Geometry and recorded case history retained.
+
+```text
+Staging acceptance still unresolved
+Production content-fidelity check: advisory (December 23, 2026).
+```

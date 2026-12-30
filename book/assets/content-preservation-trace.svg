@@ -39,12 +39,12 @@
 <path d="M477,236 L493,236 L493,287 L260,287 L260,169 L228,169" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3" marker-end="url(#arrow)"/>
 <text x="182" y="104.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">realized by</text>
 <text x="129" y="290.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">Recorded requirement links</text>
-<text x="378" y="310.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">Staging acceptance still unresolved</text>
+<text x="378" y="310.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="italic">Evidence guides investigation</text>
 <path d="M30,327 L60,327" fill="none" stroke="black" stroke-width=".7"/>
 <text x="135" y="330.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Declared relationship</text>
 <path d="M265,327 L295,327" fill="none" stroke="black" stroke-width=".7" stroke-dasharray="4 3"/>
 <text x="389" y="330.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Reconstructed case history</text>
-<text x="250" y="349.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Production content-fidelity check: advisory (December 23, 2026).</text>
+<text x="250" y="349.795" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11.5" font-weight="400" font-style="normal">Requirements remain in force during investigation.</text>
 <path d="M20,362 L480,362" fill="none" stroke="black" stroke-width=".7"/>
 <text x="250" y="381.29" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" font-style="normal">Operational feedback: image descriptions</text>
 <rect x="12" y="398" width="220" height="70" rx="4" fill="white" stroke="black" stroke-width=".7"/>
