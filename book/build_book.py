@@ -1422,6 +1422,10 @@ def inline(s: str) -> str:
         return f"\x00CODE{len(code_spans) - 1}\x00"
 
     s = re.sub(r"`([^`]+)`", _stash, s)
+    # Pandoc escapes literal brackets, including editorial substitutions in
+    # quotations. Shield them from link/note syntax, then restore the characters.
+    # Code spans above retain their literal backslashes.
+    s = re.sub(r"\\([\[\]])", lambda m: f"\x00ESC{ord(m[1])}\x00", s)
     # Abstraction citations (`[[slug|text]]`) → links into the catalogue glossary. After escaping (the
     # brackets survive escaping); before the markdown-link pass so the emitted <a> is left intact.
     s = re.sub(r"\[\[([^\]|]+?)(?:\|([^\]]*))?\]\]", _abbr_cite, s)
@@ -1473,6 +1477,7 @@ def inline(s: str) -> str:
         s = re.sub(r"\x00CODE(\d+)\x00", lambda m: f"<code>{code_spans[int(m.group(1))]}</code>", s)
         s = re.sub(r"\x00EM(\d+)\x00", lambda m: f"<em>{em_spans[int(m.group(1))]}</em>", s)
         s = re.sub(r"\x00MATH(\d+)\x00", lambda m: math_spans[int(m.group(1))], s)
+        s = re.sub(r"\x00ESC(\d+)\x00", lambda m: chr(int(m[1])), s)
     return s
 
 

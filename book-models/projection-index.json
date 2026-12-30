@@ -3,10 +3,10 @@
   "_counts": {
     "tracked_slugs": 31,
     "slugs_rendered": 25,
-    "total_sites": 764,
+    "total_sites": 765,
     "by_projection": {
       "book-pdf": 17,
-      "book-web": 411,
+      "book-web": 412,
       "website-catalogue": 222,
       "website-industry-cases": 51,
       "website-landing": 15,
@@ -25,7 +25,7 @@
           },
           {
             "file": "book/web/docs/0.3-authors-note.md",
-            "occ": 2
+            "occ": 3
           },
           {
             "file": "book/web/docs/0.4-the-books-language.md",
@@ -616,6 +616,10 @@
             "occ": 5
           },
           {
+            "file": "book/web/docs/4.5-when-guardrails-collide.md",
+            "occ": 1
+          },
+          {
             "file": "book/web/docs/appendix-b-operating-a-gee.md",
             "occ": 2
           },
@@ -635,7 +639,7 @@
         "book-pdf": [
           {
             "file": "book/mage-book.pdf",
-            "occ": 6
+            "occ": 7
           }
         ]
       }
@@ -917,7 +921,7 @@
           },
           {
             "file": "book/web/docs/0.3-authors-note.md",
-            "occ": 10
+            "occ": 11
           },
           {
             "file": "book/web/docs/0.4-the-books-language.md",

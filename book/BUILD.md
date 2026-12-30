@@ -8,6 +8,21 @@ proposed way to point index entries at curated concept anchors instead of raw te
 Companion: `book/README.md` is the short author's-eye view; this file is the full format+build reference
 and the design record for the annotation work.
 
+### Fictional provider and agent names
+
+In the author's DocAble narrative, use `\AgentName{}` for the principal coding agent
+and `\ProviderName{}` for its provider. Their definitions in
+`latex/narrative-names.tex` render Bernard in monospace and AICorp in roman type.
+The native-source projection expands these definitions before processing nested
+notes, so HTML, EPUB, and PDF share the convention. Keep the empty braces at use
+sites to delimit the command before spaces or possessives.
+
+The Author's Note explains that only the names are fictional. Use brackets around
+a substituted name in a genuine quotation. Preserve original evidence records,
+experimental configurations, published findings, external case studies, citations,
+and factual institutional acknowledgments. Generic technical discussion still
+refers to agents, harnesses, and foundation models, as appropriate.
+
 ---
 
 ## 1. How to build

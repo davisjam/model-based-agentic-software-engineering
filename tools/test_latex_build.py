@@ -43,6 +43,33 @@ class FreshCompilation(unittest.TestCase):
 
 
 class NativeMathRoundTrip(unittest.TestCase):
+    def test_fictional_names_preserve_typography_in_prose_quotes_and_notes(self):
+        import mage_latex
+        with tempfile.TemporaryDirectory(dir=mage_latex.ROOT) as directory:
+            source, projection, output = [Path(directory, name) for name in
+                                          ('source.tex', 'projection.md', 'print.tex')]
+            source.write_text(
+                r'\chapter{Naming convention}' + '\n\n' +
+                r"\AgentName{}'s harness. ``[\AgentName{}] is fast.''" + '\n\n' +
+                r'Quote\mageaside{``[\AgentName{}] is fast.''}' + '\n\n' +
+                r'Names\magefootnote{names}{\ProviderName{} supplies \AgentName{}.}')
+            source.with_suffix('.assets.json').write_text('[]')
+            mage_latex.compatibility(source, projection)
+            markdown = projection.read_text()
+            html = mage_latex.bb.md_to_html(markdown)
+            mage_latex.migrate(projection, output, driver_enabled=False)
+            latex = output.read_text()
+        self.assertIn('<code>Bernard</code>’s harness', html)
+        self.assertIn('[<code>Bernard</code>] is fast.', html)
+        self.assertIn('AICorp supplies `Bernard`.', markdown)
+        self.assertIn('<code>Bernard</code>', html)
+        self.assertIn(r'\texttt{Bernard}', latex)
+        self.assertNotIn('AgentName', html + latex)
+        self.assertNotIn('ProviderName', html + latex)
+        self.assertEqual(html.count('[<code>Bernard</code>] is fast.'), 2)
+        self.assertEqual(mage_latex.bb.inline(r'\[cite: literal\]'), '[cite: literal]')
+        self.assertEqual(mage_latex.bb.inline(r'`\[literal\]`'), r'<code>\[literal\]</code>')
+
     def test_multiline_native_equation_reaches_web_mathml(self):
         import mage_latex
         import xml.etree.ElementTree as ET

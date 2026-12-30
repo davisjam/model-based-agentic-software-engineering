@@ -28,7 +28,7 @@ When a GenAI operation needed an image, the worker retrieved it from the documen
 \end{figure}
 
 % Evidence: E26 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E26.md | kind: dated-case-evidence
-The resulting architecture worked on ordinary inputs, but larger documents exposed its limitations. Teaching presentations contained more slides, images, and other media than a single worker could comfortably hold in memory. I needed to reduce the amount of document content each worker processed at once. I had specified how DocAble should process documents, but I had forgotten to tell Claude what memory consumption was acceptable.
+The resulting architecture worked on ordinary inputs, but larger documents exposed its limitations. Teaching presentations contained more slides, images, and other media than a single worker could comfortably hold in memory. I needed to reduce the amount of document content each worker processed at once. I had specified how DocAble should process documents, but I had forgotten to tell \AgentName{} what memory consumption was acceptable.
 
 \subsection{Dividing the Document among Workers}\label{heading:pages-as-the-unit-of-scale}
 

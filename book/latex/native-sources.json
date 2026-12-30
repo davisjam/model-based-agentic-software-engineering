@@ -761,8 +761,8 @@
     {
       "source": "book/latex/sources/backmatter/colophon.tex",
       "projection": "book/backmatter/colophon.md",
-      "source_hash": "7f0572dc243c3d09a34ac9a1ee4d78d9e98dc2b5a58a5a6e6f3e414b94fc089e",
-      "projection_hash": "6839ca7a2d44884c339e41e9e03d0abb5bdf25e29524ffb4b8fc315c182415e5"
+      "source_hash": "489549a3e1cfcfc2bded4ec94d5723228dfdbe20dd60972ebf0ec2dc4c30f2b9",
+      "projection_hash": "7441a46fdc0e86affe88ee80fd78b4de5c4affe17bdd16a49e1570ca33c6364e"
     },
     {
       "source": "book/latex/sources/conclusion/9.1-the-part-that-stays-yours.tex",
@@ -791,8 +791,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.3-authors-note.tex",
       "projection": "book/frontmatter/0.3-authors-note.md",
-      "source_hash": "686812a30ae40e9e3d94767caf6cbe82ebf0990f5ab83e4de55dd0e71f8a0158",
-      "projection_hash": "89701e8ae5d9074b80f86a08823a641f385d6b5b38e53eed1e9073413705a1b1"
+      "source_hash": "5c1cfc00085923f2457de43681b20aec2187e5be8f29a5eb843d673a688b4fea",
+      "projection_hash": "5b7ce0c1f9734038879217ede324e458587cf966ddf91cb5b0eeddc3a07fc1c4"
     },
     {
       "source": "book/latex/sources/frontmatter/0.4-the-books-language.tex",
@@ -803,8 +803,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.5-preface.tex",
       "projection": "book/frontmatter/0.5-preface.md",
-      "source_hash": "a829a4f9ff40fcb5d5166a834427f1fae5480d0fa10d2257d6beb2c39973b160",
-      "projection_hash": "d9a47c42b40eba2af543487cd389128e590c5130466aa2273b811347b1b792ba"
+      "source_hash": "5a8b5f36bc1177868db6c92227c81f16d0d862053f29b0d604f38fc6e18d97d6",
+      "projection_hash": "759a0485ce70b972820e9e00788b33376ac05ddcc1d5107d139729c2a2c79abb"
     },
     {
       "source": "book/latex/sources/part1/00-part-intro.tex",
@@ -869,8 +869,8 @@
     {
       "source": "book/latex/sources/part2/2.2-the-engineering-object.tex",
       "projection": "book/part2/2.2-the-engineering-object.md",
-      "source_hash": "feb97ee1ab7ef68d7ed648d14d1c0360f65415f26840271c11db87e54eb6477e",
-      "projection_hash": "3ab05cc95e1c580de2f5da5e910bfe71bb0cbadce1fb09fda98b1306423b3878"
+      "source_hash": "8ee57b0d490feaf98aa8b54e23348a00e02507d21a2c3c7be99778bb4c1a981a",
+      "projection_hash": "8210b05e4f3233309998022477cd12feae0e2db916d05ac212cf43b472cae7f6"
     },
     {
       "source": "book/latex/sources/part2/2.3-mage-by-example.tex",
@@ -971,8 +971,8 @@
     {
       "source": "book/latex/sources/part4/4.5-when-guardrails-collide.tex",
       "projection": "book/part4/4.5-when-guardrails-collide.md",
-      "source_hash": "0479a9b9210e7485b82be9bab5fff8db40f2e736fec27ef4e5d2b7198c839479",
-      "projection_hash": "f91f6f19d7d41d526c5bb90ddddc31b453b3c11245e3fdec54bb47ab12cd4b13"
+      "source_hash": "531573c9de3f4e7ed1ad668f38df05b4884dc1392493ad4900d99b5ebcacd958",
+      "projection_hash": "953a1752d1f7a08907c016b481c0c34b77f7c64633c79c8095e2864d6cff5972"
     },
     {
       "source": "book/latex/sources/part4/4.6-alignment-summary.tex",
@@ -995,8 +995,8 @@
     {
       "source": "book/latex/sources/part5/5.2-one-problem-many-models.tex",
       "projection": "book/part5/5.2-one-problem-many-models.md",
-      "source_hash": "406c251098b3bc9fc20153f8b026123e2c109268e8e6bda756d7f2c4c62df7ad",
-      "projection_hash": "c713aad063516bc4915ea044081bc92730ddd57be7a799701ef68f91d48e92fd"
+      "source_hash": "b2bc484e2cbb84bb5cf152334078e88425615871924d102e023b80dae8dff063",
+      "projection_hash": "e15b575a40407ec94e3f79f9ebb167caf78ba7ec72c1e8e5cbd12f9aea36a8aa"
     },
     {
       "source": "book/latex/sources/part5/5.3-brownfield-engineering.tex",
@@ -1031,14 +1031,14 @@
     {
       "source": "book/latex/sources/part6/6.2-inside-docables-software-factory.tex",
       "projection": "book/part6/6.2-inside-docables-software-factory.md",
-      "source_hash": "8a5585e9abb862cae40ff99938bf4dfde103c80b6785bc7d09c9d3c41b81701e",
-      "projection_hash": "2c0a7906c37b91e99be778cd9687995e1b6e5b3d8453aa449db6e1172c39a17e"
+      "source_hash": "d7728f017588330b1836b46d4732a97244e72b59102feae8bb5925a5ab644576",
+      "projection_hash": "a38b1e4bb422a22008a4ae10ecf9c742bc69aa067168861074da258984f05219"
     },
     {
       "source": "book/latex/sources/part6/6.3-evaluating-docable.tex",
       "projection": "book/part6/6.3-evaluating-docable.md",
-      "source_hash": "8ec1bd71c3371abb04ecd845c7f50d855860eba81afb653c71125f0f853b7213",
-      "projection_hash": "e9d17cd5a85dfc61cc21df8e872ae73196568c0aba9afa836163a510e5e8ba7d"
+      "source_hash": "a4c39f75b06128d42dcdbe8db694c312c7fd23f23e9f8a6c49ccfc00c548d5eb",
+      "projection_hash": "abf3f8d4abc6122330933c7c9320c7ec6d0ac8cd76dc912869090b98b8dd4814"
     },
     {
       "source": "book/latex/sources/part6/6.4-other-agentic-software-factories.tex",
@@ -1181,6 +1181,6 @@
       "projection_hash": "8f73adf713e0ba7ac75f26532b4ec22f2255502aae752fae787af869247cf3d3"
     }
   ],
-  "engine_hash": "036a9418568f9c37a9475b0310ece1411f23ed2f65432be0c910ff3dd627b091",
+  "engine_hash": "be08a4bf4d80f6c1392662f5d06ea3e580838740209175dd7d6028a4524ecd82",
   "renderer_version": "pandoc 3.9.0.2"
 }

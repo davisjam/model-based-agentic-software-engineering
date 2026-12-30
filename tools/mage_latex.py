@@ -281,6 +281,13 @@ def compatibility(source: Path, output: Path):
     """Project native source into legacy Markdown for existing model/web consumers."""
     source = source.resolve()
     text = source.read_text().replace(r'\mbox{}', '')
+    # Resolve the author's fictional names from one editable LaTeX definition
+    # before extracting nested footnotes/insets. All editions inherit the same
+    # names and typography through this projection, including native print.
+    names = (ROOT / 'book/latex/narrative-names.tex').read_text()
+    for name in ('AgentName', 'ProviderName'):
+        value = argument(names, '\\newcommand{\\' + name + '}')
+        text = re.sub(r'\\' + name + r'(?![A-Za-z])(?:\{\})?', lambda m: value, text)
     from latex_build import plain_table_bodies
     text = plain_table_bodies(text, preserve_labels=frozenset({'docable-evaluation-questions', 'theory-perspectives'}))
     # Print heading anchors are chapter-qualified; web/EPUB chapters are separate
