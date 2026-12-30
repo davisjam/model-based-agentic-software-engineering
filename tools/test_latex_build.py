@@ -52,7 +52,7 @@ class NativeMathRoundTrip(unittest.TestCase):
                 r'\chapter{Naming convention}' + '\n\n' +
                 r"\AgentName{}'s harness. ``[\AgentName{}] is fast.''" + '\n\n' +
                 r'Quote\mageaside{``[\AgentName{}] is fast.''}' + '\n\n' +
-                r'Names\magefootnote{names}{\ProviderName{} supplies \AgentName{}.}')
+                r'\AgentName{}\magefootnote{names}{\ProviderName{} supplies \AgentName{}.}')
             source.with_suffix('.assets.json').write_text('[]')
             mage_latex.compatibility(source, projection)
             markdown = projection.read_text()
@@ -64,6 +64,7 @@ class NativeMathRoundTrip(unittest.TestCase):
         self.assertIn('AICorp supplies `Bernard`.', markdown)
         self.assertIn('<code>Bernard</code>', html)
         self.assertIn(r'\texttt{Bernard}', latex)
+        self.assertIn(r'\texttt{Bernard}{\magefootnote{names}', latex)
         self.assertIn(r'\mageaside{', latex)
         self.assertNotIn(r'\textbackslash{}mageaside', latex)
         self.assertNotIn(r'\]', latex)

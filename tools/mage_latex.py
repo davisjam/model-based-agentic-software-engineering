@@ -60,7 +60,9 @@ def prepare(text):
             end += 1
         note = text[start + 6:end - 1].strip()
         text = text[:start] + r'`\mageaside{' + inline(note) + '}`{=latex}' + text[end:]
-    text = bb._FOOTNOTE_REF_RE.sub(lambda m: r'`\magefootnote{' + m[1] + '}{' + inline(FOOTNOTES[m[1]]) + '}`{=latex}', text)
+    # A span keeps this raw inline separate from any preceding code span:
+    # otherwise `name` followed by `\magefootnote...` merges the backtick runs.
+    text = bb._FOOTNOTE_REF_RE.sub(lambda m: r'[`\magefootnote{' + m[1] + '}{' + inline(FOOTNOTES[m[1]]) + '}`{=latex}]{}', text)
     text = re.sub(r'\[cite:\s*([^\]]+)\]', lambda m: r'`\citep{' + m[1].strip().replace(';', ',') + '}`{=latex}', text)
     text = re.sub(r'\[ref:([^\]]+)\]', lambda m: r'`\autoref{' + m[1] + '}`{=latex}', text)
     text = re.sub(r'(?<!\()\{\{([^}]+)\}\}', lambda m: r'`\magevalue{' + m[1] + '}`{=latex}', text)
