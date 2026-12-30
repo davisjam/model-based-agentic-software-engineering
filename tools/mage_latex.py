@@ -44,6 +44,13 @@ def pandoc(text, source='markdown', target='latex', *extra):
 FOOTNOTES = {}
 
 def prepare(text):
+    # Display equations use explicit equation directives in the book IR.
+    # Pandoc's escaped literal brackets must not become display-math delimiters
+    # when the print reader enables single-backslash inline math. Entities retain
+    # the literal brackets without changing code spans or actual \(inline math\).
+    text = re.sub(r'(`+).*?\1|\\([\[\]])',
+                  lambda m: m[0] if m[1] else '&#' + str(ord(m[2])) + ';',
+                  text, flags=re.S)
     while '[note:' in text:
         start = text.index('[note:')
         end, depth = start + 6, 1
