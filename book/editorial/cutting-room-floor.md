@@ -47741,3 +47741,102 @@ Recall the engineering activities and traceability relationships in \autoref{eng
 ```latex
 A subsequent extension in DocAble selects tests through requirements relationships. It resolves implementation files from the model references associated with requirements, then combines verifier declarations with annotations on tests. An implementation change can thus lead to potentially affected requirements and their associated tests, complementing the component-and-subsystem route described here. The reduced selection is restricted to periodic validation; staging and production deployment retain the full suite. An empty impact set or an affected requirement without a test relationship causes a full-suite fallback. A declared relationship can still be inaccurate even when its target exists, so these fallbacks cover recognized gaps rather than establishing the completeness of the impact model.
 ```
+
+
+## 2026-12-30 — Progressive strengthening of traceability and verification
+
+### book/latex/sources/part6/6.2-inside-docables-software-factory.tex:184
+
+- Source revision: `62ded1e4dbacdda763039fd60e35c7442e4daaa6`.
+- Reason: Replace historical capability checkpoints with progressive strengthening and current, verified capabilities; retain longitudinal measurements.
+
+```latex
+As the collection of models and controls grew, I began investigating which originating requirements they served. The requirements-traceability work introduced an independently authored requirements population, tried a small structured encoding, and moved its trace checks from an advisory trial to blocking registration. At the December 6 snapshot, the registry contained 22 active requirements organized through six user stories, with 39 links to engineering models, 25 verifier references, and seven enforcer references. A census of internal models alone could not establish this coverage. The work also corrected an early diagnosis: an apparently missing recovery requirement already had related controls in several model families. The problem included recovering and connecting existing knowledge, not simply adding controls. The subsequent December 23 expansion is reported in \autoref{6.2-inside-docables-software-factory:heading:requirements-and-engineering-traceability}.
+```
+
+### book/latex/sources/part6/6.2-inside-docables-software-factory.tex:304
+
+- Source revision: `62ded1e4dbacdda763039fd60e35c7442e4daaa6`.
+- Reason: Replace historical capability checkpoints with progressive strengthening and current, verified capabilities; retain longitudinal measurements.
+
+```latex
+The requirements registry gives the factory a population against which to examine the support its machinery provides. I initially established this population independently of the existing models and controls, so that the machinery itself would not determine which requirements I considered. Structured EARS fields generate readable requirement sentences while making selected grammatical and relational properties mechanically checkable. Following the December 6 snapshot reported above, I expanded the registry and the machinery operating on it. By December 23, 2026, it contained 110 active requirements. These detailed records complement the principal requirements in \autoref{docable-requirements}; the two lists have different granularity and scope.
+
+The factory connects these requirements to external standards, engineering models, implementation files, tests, and enforcement mechanisms. Some relationships are declared in the requirements registry; others are recorded alongside the artifacts they concern, such as annotations identifying which requirements a test is intended to verify. A common query interface combines these relationships and resolves their references. Starting from a requirement, I can examine its intended realization and verification machinery. Starting from an implementation change, the factory can identify potentially affected requirements and select associated tests.
+
+Making these relationships explicit also made deficiencies in my engineering mechanically discoverable. I could count requirements without associated tests, model families without recorded requirements justifications, invariants without checker references, and references to verification artifacts that no longer existed. These measurements became inputs to subsequent engineering work. I introduced ratchets (\autoref{5.3-brownfield-engineering:heading:audit-drain-promote-move}) to detect regressions in selected measurements while agents addressed the outstanding deficiencies. A blocking registration check required each active requirement to name a verifier or enforcer. The reverse-coverage and model-coverage ratchets remained advisory at this snapshot.
+
+\autoref{docable-traceability-coverage} reports the field note's measurements. Only 32 of 281 named invariant families had recorded requirements links; most families preceded the requirements registry. An absent link calls for investigation: the model may lack a justification, or the justification may exist without having been recorded. These counts measure relationships and reference resolution. An existing test may not execute, exercise the relevant implementation, or evaluate the intended requirement. Establishing those relationships requires further evidence, including observations of test execution and examination of its assertions. \autoref{7.5-research-agenda:heading:constructing-the-engineering-machinery} develops this opportunity.
+
+% Evidence: GT1 | source: book/data/local-evidence/governance-traceability-261223/governance-traceability-and-missing-x-ratchets-261223.md | kind: dated-case-evidence
+{\footnotesize
+\begin{longtable}[]{@{} >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.78}} >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.22}} @{}}
+\caption[Structural coverage of DocAble's engineering knowledge]{\emph{Structural coverage of DocAble's engineering knowledge, December 23, 2026.} Measurements reported in the field note describe recorded relationships and their resolution, not demonstrated requirement satisfaction.}\label{docable-traceability-coverage}\\
+\toprule
+\textbf{Measured property} & \textbf{Observation} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Measured property} & \textbf{Observation} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Active requirements & 110 \\
+Active requirements naming a test or enforcement mechanism & 110/110 \\
+Active requirements referencing at least one existing test & 107/110 \\
+Active requirements referencing at least two existing tests & 89/110 \\
+Distinct linked test units resolving to existing artifacts & 310 \\
+Modeled invariants with checker references & 550/559 \\
+Named invariant families with recorded requirements links & 32/281 \\
+Unresolved verification or enforcement references & 12/348 \\
+\end{longtable}
+}
+
+
+```
+
+### book/latex/sources/part6/6.2-inside-docables-software-factory.tex:318
+
+- Source revision: `62ded1e4dbacdda763039fd60e35c7442e4daaa6`.
+- Reason: Replace historical capability checkpoints with progressive strengthening and current, verified capabilities; retain longitudinal measurements.
+
+```latex
+Execution supplied further evidence about the machinery itself. In December 2026, a staging deployment rejected legitimate equation conversions in a presentation. Subsequent local integration tests exercised transformation records through saved files and an open document, with a negative control for an uncovered deletion. Those tests passed, but the deployed failure had not yet been resolved at the December 23 checkpoint. I added diagnostics to distinguish a missing transformation record from a failed preservation check. The requirement remained in force while observations changed what I needed to investigate about its realization.
+```
+
+### book/latex/sources/part3/3.6-system-knowledge.tex:157
+
+- Source revision: `62ded1e4dbacdda763039fd60e35c7442e4daaa6`.
+- Reason: Replace historical capability checkpoints with progressive strengthening and current, verified capabilities; retain longitudinal measurements.
+
+```latex
+The registry lint resolves selected identifiers and requires evidence references for active requirements. As discussed in \magevalue{chapter:engineering}, structural coverage does not establish semantic adequacy. \magevalue{chapter:alignment} examines which of these relationships DocAble can check and enforce.
+```
+
+### book/latex/sources/part4/4.5-when-guardrails-collide.tex:97
+
+- Source revision: `62ded1e4dbacdda763039fd60e35c7442e4daaa6`.
+- Reason: Replace historical capability checkpoints with progressive strengthening and current, verified capabilities; retain longitudinal measurements.
+
+```latex
+The requirements registry introduced in \cref{3.6-system-knowledge:heading:connecting-requirements-to-engineering-models} supports a related check. DocAble's requirements lint resolves story and checkpoint identifiers and selected references to internal models. It also requires an active requirement to name verification or enforcement evidence. This checks the structure of the record: the evidence references are not themselves resolved or executed by that lint. Whether the cited mechanism addresses the requirement, and whether its results justify acceptance, require further evaluation.
+```
+
+### book/latex/sources/part4/4.5-when-guardrails-collide.tex:104
+
+- Source revision: `62ded1e4dbacdda763039fd60e35c7442e4daaa6`.
+- Reason: Replace historical capability checkpoints with progressive strengthening and current, verified capabilities; retain longitudinal measurements.
+
+```latex
+I began with an exploratory analysis to understand what these relationships could reveal. Having found the analysis useful, I established machinery to repeat it and introduced advisory ratchets for selected traceability metrics (\autoref{6.2-inside-docables-software-factory:heading:requirements-and-engineering-traceability}). This is capability-first engineering (\cref{chapter:1.1-engineering-a-product}) applied to the GEE itself: establish a useful engineering capability, then improve and govern it as warranted.
+```
+
+### book/latex/sources/part7/7.5-research-agenda.tex:179
+
+- Source revision: `62ded1e4dbacdda763039fd60e35c7442e4daaa6`.
+- Reason: Replace historical capability checkpoints with progressive strengthening and current, verified capabilities; retain longitudinal measurements.
+
+```latex
+An important feature of this undertaking is that the machinery we establish early can help us establish further machinery. A recovered architectural model can guide the construction of behavioral models. Established requirements and traceability relationships can expose missing verification artifacts and guide their construction. Reusable evaluation machinery can reduce the cost of governing additional requirements. We would thus be bootstrapping a software factory whose growing engineering capital helps us undertake further engineering of both the product and the factory. P4 (\autoref{7.3-what-the-theory-predicts:heading:p4-governance-conversion-and-engineering-capital}) suggests why such a migration could become progressively easier, while P3 (\autoref{7.3-what-the-theory-predicts:heading:p3-economics-of-explicit-engineering}) and P6 (\autoref{7.3-what-the-theory-predicts:heading:p6-migration-of-engineering-bottlenecks}) suggest how we might identify worthwhile investments and reconsider their priority as the environment develops.
+```

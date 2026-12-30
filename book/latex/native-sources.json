@@ -929,8 +929,8 @@
     {
       "source": "book/latex/sources/part3/3.6-system-knowledge.tex",
       "projection": "book/part3/3.6-system-knowledge.md",
-      "source_hash": "8893b40ad8ede64d35e5edb5fac008ea08f069acd6cfe105e6e0e19aa60dfa3e",
-      "projection_hash": "8179596c9c8e720a827837a5dbccbcfacc440fb53812e8b61aa763562d30ba15"
+      "source_hash": "27384cfcd0190834efa3a78766c60a1f3089a2f8dd37e025c8c003ae87ba116f",
+      "projection_hash": "fc90d2df14a704809d7441bcd118253ca499d113d0fc143c297b26180638d195"
     },
     {
       "source": "book/latex/sources/part3/3.7-modeling-summary.tex",
@@ -953,8 +953,8 @@
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
       "projection": "book/part4/4.2-governance-mechanisms.md",
-      "source_hash": "4158d84d70a6c623a8b201c55f95ae72ba176332c097af77730ffaba1e870e91",
-      "projection_hash": "ab606864257b3b33c42bf68536f4a986def4ac33ef551c1f2825bfdf19058514"
+      "source_hash": "d6eb7a1284eeb8c5105833cf853f93904378a8e84473bdad72b96f84c51512df",
+      "projection_hash": "738716f0e38f6e1b3be46e0135f6b2bd1840435cca2032e2856ef5867b4c5ce9"
     },
     {
       "source": "book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex",
@@ -971,8 +971,8 @@
     {
       "source": "book/latex/sources/part4/4.5-when-guardrails-collide.tex",
       "projection": "book/part4/4.5-when-guardrails-collide.md",
-      "source_hash": "531573c9de3f4e7ed1ad668f38df05b4884dc1392493ad4900d99b5ebcacd958",
-      "projection_hash": "953a1752d1f7a08907c016b481c0c34b77f7c64633c79c8095e2864d6cff5972"
+      "source_hash": "8d9d49c1ea8f43cd7974eae36afbf1925939d7df9ef9046133023708eb2dbb7b",
+      "projection_hash": "f1784b2ccb514ba193272141532471972135f6f29cd08776a92af406a81a73bd"
     },
     {
       "source": "book/latex/sources/part4/4.6-alignment-summary.tex",
@@ -1031,8 +1031,8 @@
     {
       "source": "book/latex/sources/part6/6.2-inside-docables-software-factory.tex",
       "projection": "book/part6/6.2-inside-docables-software-factory.md",
-      "source_hash": "d7728f017588330b1836b46d4732a97244e72b59102feae8bb5925a5ab644576",
-      "projection_hash": "a38b1e4bb422a22008a4ae10ecf9c742bc69aa067168861074da258984f05219"
+      "source_hash": "59db9c9a70709a3a9f2e3d43e2c269a67c444bb0806ea42fb1e2eeec00f4cf7e",
+      "projection_hash": "b436fb99ca2a7d842305183bbb5dc03d94b526f903f4d3bc57b554d682eb4f25"
     },
     {
       "source": "book/latex/sources/part6/6.3-evaluating-docable.tex",
@@ -1079,8 +1079,8 @@
     {
       "source": "book/latex/sources/part7/7.5-research-agenda.tex",
       "projection": "book/part7/7.5-research-agenda.md",
-      "source_hash": "a3707214f4eddb59593f4577ddab05194acc766a35caf12e586ba8972682fcf9",
-      "projection_hash": "e01745fb798778a8c378b79049739109277e6fbc63f01b46121b67c342ac23a5"
+      "source_hash": "6a65020b0f94435bf8311a7441f96b328e58a00ae31349687f4f42e4b52725d3",
+      "projection_hash": "93af1eb1a62abb3aa8914a8a22e57db61b061a6ec5a591b08f3a1840b1739805"
     },
     {
       "source": "book/latex/sources/part7/7.6-what-the-theory-claims.tex",

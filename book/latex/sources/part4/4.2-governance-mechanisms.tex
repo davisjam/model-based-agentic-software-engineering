@@ -131,6 +131,11 @@ These categories describe functions rather than execution stages. A source scann
 \label{constraint-vs-sensor}
 \end{figure}
 
+% Evidence: TS5 | source: book/data/local-evidence/traceability-strengthening-261230/pool-slot-proc-reap-sensor-safety-261229.md | kind: field-note-and-source-audit
+\textbf{DocAble: Keeping Observation Separate from Authority.} DocAble reuses working directories among coding agents. Processes left behind by earlier agents can interfere with subsequent work, so the factory includes machinery for identifying apparently abandoned processes. I introduced a classifier to improve the accuracy of these observations. Should the classifier also authorize terminating a process?
+
+A mistaken classification could destroy an active agent's work. I therefore kept the classifier advisory: authority to terminate processes derives from the working-directory lifecycle model, not from the classifier's estimate of whether a process is abandoned. A structural check restricts use of the classifier to the observation machinery. Subsequent improvements to the classifier must not inadvertently grant it authority to terminate processes.
+
 % <!-- box-family: inset -->
 
 % <!-- inset-domain: SOFTWARE ENGINEERING -->
@@ -305,6 +310,22 @@ Models can make these experiments more systematic. Rather than introducing arbit
 
 A validator, sensor, or gate is itself software whose behavior may be incorrect. If a gate is intended to reject a direct Reporting-to-BillingDB dependency, we can deliberately introduce that dependency and verify that the actual gate refuses the change. If a validation result must distinguish success from incomplete execution, we can inject a checker failure and verify that the consumer does not accept it as success. These experiments test not only whether the check can produce a verdict, but whether the verdict has the required consequence.
 
+% <!-- box-family: inset -->
+% mage-box-prefix: Inset —
+% Evidence: TS4 | source: book/data/local-evidence/traceability-strengthening-261230/landed-but-unreachable-dark-rung-261230.md | kind: field-note-and-source-audit
+\begin{bookbox}{inset}{Establishing What an Agent Actually Did}
+\label{inset-establishing-agent-experiment}
+When I delegate an experiment to an agent, how do I establish that it performed the experiment I intended? The agent may report plausible results, complete with measurements obtained from the implementation. Those measurements may be genuine and yet provide no evidence about the question I asked.
+
+Consider an experimental vision-based refinement of DocAble's reading-order analysis for dense scanned documents. The agents had implemented the feature behind a configuration flag and developed tests for its internal machinery. Before evaluating its effectiveness, however, we discovered that the production pipeline could not invoke it for the very documents it was intended to improve. Passing tests and a change in configuration did not establish that the two experimental conditions would exercise different behavior.
+
+We repaired the connection and added a test that exercised the production caller and checked whether the experimental machinery was invoked. We then conducted the experiment, found no improvement on the selected documents, and left the feature disabled.
+
+I increasingly require evidence of what the agents actually exercised, rather than accepting their accounts of what they tested. Execution traces tied to engineering models can help establish this correspondence. They also give the next agent a means of investigating it without relying on the account supplied by its predecessor.
+
+An agent's report that an experiment found no improvement is useful only if we can establish what was varied, what actually executed, and what was measured.
+\end{bookbox}
+
 % Evidence: E22 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E22.md | kind: dated-case-evidence
 This approach exposed an incorrect interpretation of output from DocAble's accessibility checker. If the underlying validation program timed out or failed to run, the checker could report an informational issue while returning zero failed checks. A caller consulting only that count could mistake an incomplete evaluation for a clean document. The checker had reported the failure, but its consumer treated the absence of reported violations as evidence that validation had succeeded. The missing distinction was between ``no violations found'' and ``validation did not complete.'' Modeling these outcomes separately exposed the error in how the result was interpreted.
 
@@ -312,6 +333,8 @@ This approach exposed an incorrect interpretation of output from DocAble's acces
 The uniqueness-check incident in \autoref{5.4-engineering-the-environment:heading:engineering-capital-depreciates} illustrates how deliberately introducing a violation can help us evaluate a repaired control.
 
 Agentic implementation changes the economics of this work. Agents can help construct mutants, fault-injection harnesses, and regression tests, making systematic challenges to the checking machinery less expensive. The engineer still decides which faults matter and whether the experiments adequately represent them. A mutation score is not a reliability guarantee: it depends on the mutations selected, and some mutants preserve the program's behavior. Fault injection likewise covers only the failure conditions and responses exercised. Both techniques provide something more useful than a larger test count: evidence that selected violations can actually be detected.
+
+\autoref{6.2-inside-docables-software-factory:heading:requirements-and-engineering-traceability} examines how I extended these concerns from individual tests and controls to the verification relationships of DocAble's entire requirements registry.
 
 Constraints, tests, and failure experiments can prevent selected violations or expose them before work is accepted. Choosing among them requires judging the evidence each supplies and the implementation freedom it preserves.
 

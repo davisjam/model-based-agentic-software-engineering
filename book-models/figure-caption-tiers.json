@@ -1483,11 +1483,11 @@
       "location": "part6",
       "rationale": "Connects declared requirements to a reconstructed operational investigation, distinguishing evidence and enforcement."
     },
-    "inside-docables-software-factory::Structural coverage of DocAble’s engineering knowledge": {
+    "inside-docables-software-factory::Progressively strengthening engineering evidence": {
       "tier": "C",
-      "kind": "empirical-table",
+      "kind": "reference-table",
       "location": "part6",
-      "rationale": "Dated structural coverage measurements; caption identifies their evidentiary scope."
+      "rationale": "Summarizes progressively stronger evidence capabilities, their engineering questions, and the basis of analysis."
     }
   },
   "historical_tiers": {

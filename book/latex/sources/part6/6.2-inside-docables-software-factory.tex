@@ -181,7 +181,9 @@ The final snapshot identifies \magevalue{seip_models} model modules, \magevalue{
 In Week 11, I began a deliberate campaign to replace repeated agent audits with deterministic checks. My notes from May 22 and 24 document the accompanying typing, lint-authoring, and repair work. \autoref{realization-over-time}~(b) shows the subsequent growth in static checks.
 
 % Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: author-account
-As the collection of models and controls grew, I began investigating which originating requirements they served. The requirements-traceability work introduced an independently authored requirements population, tried a small structured encoding, and moved its trace checks from an advisory trial to blocking registration. At the December 6 snapshot, the registry contained 22 active requirements organized through six user stories, with 39 links to engineering models, 25 verifier references, and seven enforcer references. A census of internal models alone could not establish this coverage. The work also corrected an early diagnosis: an apparently missing recovery requirement already had related controls in several model families. The problem included recovering and connecting existing knowledge, not simply adding controls. The subsequent December 23 expansion is reported in \autoref{6.2-inside-docables-software-factory:heading:requirements-and-engineering-traceability}.
+As the collection of models and controls grew, I began investigating which originating requirements they served. I established a requirements registry independently of the existing machinery, then connected its requirements to models, implementations, and evidence. Some apparently missing capabilities were already supported by several model families; the problem was recovering and connecting existing engineering knowledge rather than constructing more machinery.
+
+This investment changed the questions I could ask of the factory. Rather than investigate whether an individual control worked, I could investigate whether the collection of controls and tests adequately addressed a population of requirements. \autoref{6.2-inside-docables-software-factory:heading:requirements-and-engineering-traceability} examines how I developed this capability.
 
 \subsection{The Support Ratio}\label{heading:support-ratio-curve}
 
@@ -299,38 +301,10 @@ Which step changed this document element? & Remediation-pass provenance stamps a
 
 % Evidence: RF-01 | source: book/data/local-evidence/requirements-foundations-20261206/records/RF-01.md | kind: implementation
 % Evidence: GT1 | source: book/data/local-evidence/governance-traceability-261223/governance-traceability-and-missing-x-ratchets-261223.md | kind: dated-case-evidence
-The requirements registry gives the factory a population against which to examine the support its machinery provides. I initially established this population independently of the existing models and controls, so that the machinery itself would not determine which requirements I considered. Structured EARS fields generate readable requirement sentences while making selected grammatical and relational properties mechanically checkable. Following the December 6 snapshot reported above, I expanded the registry and the machinery operating on it. By December 23, 2026, it contained 110 active requirements. These detailed records complement the principal requirements in \autoref{docable-requirements}; the two lists have different granularity and scope.
+% Evidence: TS1 | source: book/data/local-evidence/traceability-strengthening-261230/current-state-audit.md | kind: field-note-and-source-audit
+The requirements registry gives the factory a population against which to examine the support its machinery provides. I initially established this population independently of the existing models and controls, so that the machinery itself would not determine which requirements I considered. Structured EARS fields generate readable requirement sentences while making selected grammatical and relational properties mechanically checkable. The registry contains 154 active requirements. These detailed records complement the principal requirements in \autoref{docable-requirements}; the two lists have different granularity and scope.
 
-The factory connects these requirements to external standards, engineering models, implementation files, tests, and enforcement mechanisms. Some relationships are declared in the requirements registry; others are recorded alongside the artifacts they concern, such as annotations identifying which requirements a test is intended to verify. A common query interface combines these relationships and resolves their references. Starting from a requirement, I can examine its intended realization and verification machinery. Starting from an implementation change, the factory can identify potentially affected requirements and select associated tests.
-
-Making these relationships explicit also made deficiencies in my engineering mechanically discoverable. I could count requirements without associated tests, model families without recorded requirements justifications, invariants without checker references, and references to verification artifacts that no longer existed. These measurements became inputs to subsequent engineering work. I introduced ratchets (\autoref{5.3-brownfield-engineering:heading:audit-drain-promote-move}) to detect regressions in selected measurements while agents addressed the outstanding deficiencies. A blocking registration check required each active requirement to name a verifier or enforcer. The reverse-coverage and model-coverage ratchets remained advisory at this snapshot.
-
-\autoref{docable-traceability-coverage} reports the field note's measurements. Only 32 of 281 named invariant families had recorded requirements links; most families preceded the requirements registry. An absent link calls for investigation: the model may lack a justification, or the justification may exist without having been recorded. These counts measure relationships and reference resolution. An existing test may not execute, exercise the relevant implementation, or evaluate the intended requirement. Establishing those relationships requires further evidence, including observations of test execution and examination of its assertions. \autoref{7.5-research-agenda:heading:constructing-the-engineering-machinery} develops this opportunity.
-
-% Evidence: GT1 | source: book/data/local-evidence/governance-traceability-261223/governance-traceability-and-missing-x-ratchets-261223.md | kind: dated-case-evidence
-{\footnotesize
-\begin{longtable}[]{@{} >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.78}} >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.22}} @{}}
-\caption[Structural coverage of DocAble's engineering knowledge]{\emph{Structural coverage of DocAble's engineering knowledge, December 23, 2026.} Measurements reported in the field note describe recorded relationships and their resolution, not demonstrated requirement satisfaction.}\label{docable-traceability-coverage}\\
-\toprule
-\textbf{Measured property} & \textbf{Observation} \\
-\midrule
-\endfirsthead
-\toprule
-\textbf{Measured property} & \textbf{Observation} \\
-\midrule
-\endhead
-\bottomrule
-\endlastfoot
-Active requirements & 110 \\
-Active requirements naming a test or enforcement mechanism & 110/110 \\
-Active requirements referencing at least one existing test & 107/110 \\
-Active requirements referencing at least two existing tests & 89/110 \\
-Distinct linked test units resolving to existing artifacts & 310 \\
-Modeled invariants with checker references & 550/559 \\
-Named invariant families with recorded requirements links & 32/281 \\
-Unresolved verification or enforcement references & 12/348 \\
-\end{longtable}
-}
+Each requirement can carry several kinds of relationship: the external standards from which it derives, the engineering models or implementation structures intended to satisfy it, the verification machinery that supplies evidence about it, and the mechanisms that enforce it. Some relationships are declared in the registry; others are recorded alongside the artifacts they concern, such as annotations identifying which requirements a test is intended to verify. A common query interface combines these relationships and resolves their references. An engineer or agent can enter this connected knowledge through a requirement, a model, or a piece of evaluation machinery and investigate the associated engineering decisions.
 
 \subsubsection*{Engineering Traceability in Practice: Realization, Evidence, and Feedback}
 
@@ -341,7 +315,7 @@ The comparison operates on content manifests extracted from the original and rem
 
 I addressed that second problem by making the transformation part of the evidence available to the checker. The operation records what it changed and the preservation claim to be checked. The checker consults records created during the current remediation and examines the corresponding output before allowing a recognized transformation to explain a difference. It retains the original input rather than accepting the changed document as a new baseline. Regression tests exercise both sides: a declared equation conversion can pass, while an unrelated dropped element must still be reported. The checks differed in precision across content representations; some still compared counts rather than tracking each individual element.
 
-Execution supplied further evidence about the machinery itself. In December 2026, a staging deployment rejected legitimate equation conversions in a presentation. Subsequent local integration tests exercised transformation records through saved files and an open document, with a negative control for an uncovered deletion. Those tests passed, but the deployed failure had not yet been resolved at the December 23 checkpoint. I added diagnostics to distinguish a missing transformation record from a failed preservation check. The requirement remained in force while observations changed what I needed to investigate about its realization.
+Execution supplied further evidence about the machinery itself. A staging deployment rejected legitimate equation conversions in a presentation. Subsequent local integration tests exercised transformation records through saved files and an open document, with a negative control for an uncovered deletion. Those tests passed, leaving a discrepancy between local evidence and the deployed behavior to investigate. I added diagnostics to distinguish a missing transformation record from a failed preservation check. The requirement remained in force while observations changed what I needed to investigate about its realization.
 
 % Evidence: CP2 | source: book/data/local-evidence/governance-traceability-261223/content-preservation/CP2.md | kind: production-incident-and-recorded-evaluation
 Traceability also helps us reason from observations of the deployed product back to the engineering decisions that produced it. A user reported that an image containing prose and equations received a description of only the equations. Investigation identified a prompt that asked the agent to choose one content category. The repair had to preserve the requirements governing mathematical descriptions while also conveying the accompanying prose. I revised the instructions to compose applicable rules and added a behavioral regression check for mixed content. Interestingly, with the current foundation model, both the old and new prompts passed this check.
@@ -356,6 +330,55 @@ Recall the engineering activities and traceability relationships in \autoref{eng
 \caption[Engineering traceability in practice]{\emph{Engineering traceability in practice: realization, evidence, and feedback.} The upper panels connect content-preservation requirements to realization, verification machinery, and staging observations. The lower panel traces a production observation back to a decision, requirements to preserve, and evidence to obtain. Solid arrows denote recorded traceability relationships; dashed arrows reconstruct engineering history.}
 \label{content-preservation-trace}
 \end{figure}
+
+\subsubsection*{Establishing the Adequacy of the Evidence}
+
+% Evidence: TS2 | source: book/data/local-evidence/traceability-strengthening-261230/test-adequacy-traceability-queryability-261229.md | kind: field-note-and-source-audit
+Having connected the requirements to the engineering machinery, I wanted to know whether that machinery was adequate. Every active requirement could be traced to verification machinery, but what did those relationships establish? An examination of 691 verification relationships found that only 381 received the highest adequacy grade. Thirty-seven requirements lacked a verifier judged capable of detecting a corresponding violation. Nine verification references pointed to production files rather than to tests. These grades reflected examination of the tests and their assertions, not measured mutation kills. I had obtained complete structural traceability without obtaining adequate verification.
+
+I progressively strengthened the machinery for evaluating these relationships. First, I made the kind of verification associated with each relationship available for mechanical analysis. I could distinguish, for example, a structural check from a test using a representative document. I then established different expectations for different kinds of requirement. An accessibility-conformance requirement might warrant both an analysis of its implementation and tests using actual documents; a concurrency invariant might warrant exploration of the states and transitions through which it could be violated.
+
+% Evidence: TS1 | source: book/data/local-evidence/traceability-strengthening-261230/current-state-audit.md | kind: field-note-and-source-audit
+Initially, only 50 of 153 active requirements met their prescribed verification-depth criteria. Agents used the findings to construct missing document fixtures, strengthen existing tests, and connect behavioral requirements to appropriate analysis machinery. Subsequent measurement found that all 154 active requirements met their prescribed depth criteria. Meeting these criteria did not establish that every test was adequate. We also needed to examine whether the assertions could detect relevant violations and whether the tests addressed the conditions under which the requirements applied. Those judgments remained distinct from the mechanical depth measurement.
+
+\autoref{docable-traceability-coverage} summarizes the questions supported by these investments. Execution evidence provides another means of investigating verification relationships. A test may name a requirement without exercising the behavior it concerns. Where the relevant behavior can be identified in a trace, the factory connects that observation to the requirement and its associated test. This machinery supplies execution evidence for selected requirements; others remain unmeasured or require non-execution evidence. It does not establish that the test's assertions are sufficient.
+
+{\footnotesize
+\begin{longtable}[]{@{} >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.24}} >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.38}} >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.38}} @{}}
+\caption[Progressively strengthening engineering evidence]{\emph{Progressively strengthening the factory's engineering evidence.} Additional capabilities support questions that recorded links alone cannot settle.}\label{docable-traceability-coverage}\\
+\toprule
+\textbf{Capability} & \textbf{Question the machinery helps answer} & \textbf{Basis of analysis} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Capability} & \textbf{Question the machinery helps answer} & \textbf{Basis of analysis} \\
+\midrule
+\endhead
+\bottomrule
+\endlastfoot
+Structural traceability & What machinery addresses this requirement? & References and relationship traversal \\
+Verification queryability & What kinds of evidence support it? & Classification and aggregation of verification relationships \\
+Verification depth & Are the prescribed kinds of evidence present? & Criteria associated with each requirement kind \\
+Verification adequacy & Could the evidence expose a violation? & Examination of assertions, requirement coverage, and relevant faults \\
+Observed exercise & Does verification exercise the relevant behavior? & Execution traces, where applicable \\
+Change governance & Has a proposed change addressed its verification requirements? & Relationships among changes, requirements, and verification artifacts \\
+\end{longtable}
+}
+
+\subsubsection*{Discovering Missing Capabilities}
+
+% Evidence: TS3 | source: book/data/local-evidence/traceability-strengthening-261230/process-modeling-e2e-traceability-261230.md | kind: field-note-and-source-audit
+% Evidence: TS1 | source: book/data/local-evidence/traceability-strengthening-261230/current-state-audit.md | kind: field-note-and-source-audit
+The investigation also revealed deficiencies in the product itself. DocAble's sensory-characteristics requirement concerns instructions that rely exclusively on characteristics such as shape or position. Its implementation and verification relationships named PDF machinery, and it met the prescribed verification-depth criteria. But DocAble also processes Word, PowerPoint, and Excel documents. What established that the requirement was addressed for those formats?
+
+Examining the requirement and its relationships to the format-specific implementations exposed the absence of corresponding detection machinery. Agents constructed representative documents that demonstrated the omission. These fixtures supplied evidence of a missing product capability, rather than evidence that the requirement had been satisfied. We could have improved the apparent completeness of the verification relationships while leaving this gap untouched. Investigating their meaning and scope identified further product engineering to undertake.
+
+\subsubsection*{Preserving the Engineering Gains}
+
+% Evidence: TS1 | source: book/data/local-evidence/traceability-strengthening-261230/current-state-audit.md | kind: field-note-and-source-audit
+As these analyses became useful, I established machinery to repeat them during subsequent engineering. A blocking check rejects verification references that resolve to production files rather than tests, and a blocking ratchet protects the attained verification-depth criteria. Reference-resolution checks and advisory measurements expose other gaps. Requirement-level execution measurements and change-coupling checks remain advisory while their coverage and reliability are developed. The latter examine whether a production change identifies the requirements it addresses and includes associated verification work or a justified exception.
+
+I had begun by modeling the product to help agents understand and change it. I was now modeling the engineering process and its evidence to help agents investigate and improve the factory itself. Subsequent engineering could inherit both the repairs to the product and the machinery through which we had discovered and evaluated them.
 
 \subsection{The Joins: Deriving Evidence and Enforcement}\label{heading:the-joins-what-the-factory-can-derive-and-enforce}
 
@@ -464,6 +487,9 @@ A planning agent develops an \emph{epic}: a persistent work order recording the 
 % Evidence: E39 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E39.md | kind: dated-case-evidence
 % Evidence: E60 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E60.md | kind: author-practice-and-artifacts
 The phase dependencies determine which agents can work concurrently, as \autoref{docable-work-order-flow} shows. The orchestrator dispatches ready phases into isolated Git worktrees. Each agent first inspects its assigned component and records a refined plan, including target files, in its first commit. Before changing the implementation, it supplies those files to \emph{Query Repo}, which retrieves the associated models, invariants, tests, and static checks. A pre-commit check requires a record that this discovery occurred. Known requirements can therefore inform the agent's implementation choices from the outset.
+
+% Evidence: TS1 | source: book/data/local-evidence/traceability-strengthening-261230/current-state-audit.md | kind: field-note-and-source-audit
+The requirements registry also connects an undertaking to the factory's existing verification machinery. An agent can investigate which requirements a proposed change concerns, locate the associated models and evidence, and identify additional verification work. The advisory change-coupling check described above reports whether production changes identify their requirements and include associated test work or a justified exception. This examines conformance to an engineering-process requirement; it does not establish the adequacy of the verification supplied.
 
 % Evidence: E60 | source: book/data/local-evidence/evidentiary-basis-11202026/integration/records/E60.md | kind: author-practice-and-artifacts
 \begin{figure}[htbp]
