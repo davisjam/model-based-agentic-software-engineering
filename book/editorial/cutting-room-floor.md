@@ -47957,3 +47957,28 @@ Four properties of contemporary foundation models matter to the engineering argu
 ```latex
 \magevalue{chapter:engineering} introduced tolerances as bounds on acceptable variation and degrees of freedom as choices left open to implementation. When we can measure an implementation against a quantitative bound, we can establish more than whether it conforms. We can also determine how close it is to violating the requirement.
 ```
+
+
+## 2026-12-31 — Direct computation and construction of computational artifacts
+
+Source revision: `6fcfd7e71`. Replaced the transcription example with the approved spreadsheet example and consolidated Chapter 7 to distinguish computation from construction of reusable machinery. The system-assurance paragraph and its citation remain unchanged.
+
+### book/latex/sources/part2/2.4-the-agentic-substrate.tex:63–68
+
+```latex
+Consider the transcription of handwritten mathematics into LaTeX. Developing a specialized implementation would ordinarily require substantial knowledge of handwriting recognition and mathematical notation. With a foundation model, we can describe the desired transformation, supply examples, and often obtain a useful implementation of the function directly. The same machinery can classify images, translate documents, and construct software from descriptions of desired behavior.
+
+Recall from \magevalue{chapter:engineering} that engineering tolerances establish the bounds of acceptable variation. A foundation model may approximate a desired function closely, but its training and the examples we supply do not ordinarily establish bounds on the approximation error for our particular application. We must establish which departures from the desired behavior are acceptable and obtain evidence concerning their occurrence.
+
+Four properties of contemporary foundation models matter to the engineering of systems using this capability.
+```
+
+### book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex:41–46
+
+```latex
+In \magevalue{chapter:problem}, we considered foundation models as general-purpose function approximators. Their flexibility allows us to obtain useful computational behavior before we have fully specified that behavior or developed a procedure for realizing it. This capability is particularly valuable when engineers are still discovering requirements and investigating designs.
+
+As engineering knowledge accumulates, we can reconsider which computations to entrust to the approximator. An engineering model may determine a transformation sufficiently precisely that we can construct machinery to perform it mechanically. Other models may establish properties that a result must satisfy without determining how to produce it. We can delegate realization to an agent while establishing machinery to evaluate and enforce those properties.
+
+The division of work can change as we learn. A computation initially entrusted to an agent may subsequently be decomposed into mechanical operations and smaller computations requiring judgment. The resulting machinery preserves engineering knowledge acquired through earlier realizations while retaining the flexibility of commodity intelligence where it remains useful.
+```

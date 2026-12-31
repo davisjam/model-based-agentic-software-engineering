@@ -881,8 +881,8 @@
     {
       "source": "book/latex/sources/part2/2.4-the-agentic-substrate.tex",
       "projection": "book/part2/2.4-the-agentic-substrate.md",
-      "source_hash": "5b5cf774f3a763d539b36e1efdb4658bb1413f9614f54fe0be0236b8eed674f3",
-      "projection_hash": "c6013343acd7816b7e734020adb4c839978cf2dcca139ffe040a25a071e11984"
+      "source_hash": "1c89389a3f85e050a7062b8072cc5a23ffb65538da9e666213408a97901c495e",
+      "projection_hash": "1e8cce3045f5ef08b1b11901aab53612e9356cbc1d86e882a4d29e69f9d4bfbd"
     },
     {
       "source": "book/latex/sources/part2/2.5-the-new-engineering-problem.tex",
@@ -1177,8 +1177,8 @@
       "source": "book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex",
       "projection": "book/part7/7.1-a-vision-for-model-based-software-factories.md",
       "publication_status": "published",
-      "source_hash": "f94f9d7f5b0195a7efe91b0593f64dcb8fc7b25c11e10a8f55af4c954b232fe4",
-      "projection_hash": "f285cdda3edeb876a83fb63422e3b917209786df01387a7ec34bd0ed1461bbb5"
+      "source_hash": "380cc74f15160d22cbd53457c17f12b3ee287315720605bdbd354fc8745ec716",
+      "projection_hash": "6564e7e425a266ae63262c164c13be6f70a92c674732f53e330da02a372a4511"
     }
   ],
   "engine_hash": "be08a4bf4d80f6c1392662f5d06ea3e580838740209175dd7d6028a4524ecd82",

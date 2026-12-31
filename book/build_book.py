@@ -5033,13 +5033,27 @@ def _clean_term(raw: str) -> str:
     return t.strip()
 
 
+@functools.lru_cache(maxsize=1)
+def _index_aliases() -> dict[str, list[str]]:
+    """Authored search forms whose wording differs from the displayed index term."""
+    path = HERE / _INDEX_TERMS_FILE
+    if not path.is_file():
+        return {}
+    aliases: dict[str, list[str]] = {}
+    for display, forms in re.findall(r"<!--\s*index-alias:\s*([^|]+)\|\s*(.*?)\s*-->", path.read_text(encoding="utf-8")):
+        aliases.setdefault(display.strip().lower(), []).extend(
+            form.strip().lower() for form in forms.split("|") if form.strip()
+        )
+    return aliases
+
+
 def _match_keys(term: str) -> list[str]:
     """The lowercase substrings to search the prose for, for one display term. Uses the term head (before a
     parenthetical) and, when a `/` alias-run is present, each alternative — so 'runbook / playbook' matches
     either word. Short/again-noisy fragments are dropped by the caller."""
     head = re.sub(r"\s*\([^)]*\)\s*", " ", term).strip()   # 'skill (soft control)' -> 'skill'
     parts = [p.strip() for p in re.split(r"\s*/\s*", head) if p.strip()]
-    keys = parts or [head]
+    keys = (parts or [head]) + _index_aliases().get(term.lower(), [])
     return [k.lower() for k in keys if len(k) >= _MIN_TERM_LEN]
 
 

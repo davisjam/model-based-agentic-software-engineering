@@ -13,13 +13,13 @@
     },
     "universe": {
       "section_ids": 225,
-      "concepts": 73,
+      "concepts": 72,
       "labels": 96,
       "refs": 97,
       "chapters": 99,
       "parts": 10,
       "points": 448,
-      "terms": 345,
+      "terms": 344,
       "claims": 22
     }
   },
@@ -2714,7 +2714,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-32",
+          "element": "2.4-the-agentic-substrate::block-31",
           "role": "paragraph-point"
         }
       ]
@@ -4424,7 +4424,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-57",
+          "element": "2.4-the-agentic-substrate::block-56",
           "role": "paragraph-point"
         }
       ]
@@ -4514,7 +4514,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-28",
+          "element": "2.4-the-agentic-substrate::block-27",
           "role": "paragraph-point"
         }
       ]
@@ -4774,7 +4774,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-40",
+          "element": "2.4-the-agentic-substrate::block-39",
           "role": "paragraph-point"
         }
       ]
@@ -7514,7 +7514,7 @@
         },
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-40",
+          "element": "2.4-the-agentic-substrate::block-39",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -7534,7 +7534,7 @@
         },
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-39",
+          "element": "2.4-the-agentic-substrate::block-38",
           "role": "section-term[tier-1]"
         },
         {
@@ -7669,7 +7669,7 @@
         },
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-48",
+          "element": "2.4-the-agentic-substrate::block-47",
           "role": "section-term[tier-1]"
         },
         {
@@ -7959,7 +7959,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-28",
+          "element": "2.4-the-agentic-substrate::block-27",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8214,7 +8214,7 @@
         },
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-48",
+          "element": "2.4-the-agentic-substrate::block-47",
           "role": "section-term[tier-1]"
         },
         {
@@ -8229,7 +8229,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-32",
+          "element": "2.4-the-agentic-substrate::block-31",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8239,7 +8239,7 @@
         },
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-39",
+          "element": "2.4-the-agentic-substrate::block-38",
           "role": "section-term[tier-1]"
         },
         {
@@ -8314,7 +8314,7 @@
         },
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-57",
+          "element": "2.4-the-agentic-substrate::block-56",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8339,7 +8339,7 @@
         },
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-48",
+          "element": "2.4-the-agentic-substrate::block-47",
           "role": "section-term[tier-1]"
         },
         {
@@ -8444,7 +8444,7 @@
         },
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-57",
+          "element": "2.4-the-agentic-substrate::block-56",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -8459,7 +8459,7 @@
         },
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-48",
+          "element": "2.4-the-agentic-substrate::block-47",
           "role": "section-term[tier-1]"
         },
         {
@@ -8999,7 +8999,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-40",
+          "element": "2.4-the-agentic-substrate::block-39",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -9009,7 +9009,7 @@
         },
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-39",
+          "element": "2.4-the-agentic-substrate::block-38",
           "role": "section-term[tier-1]"
         }
       ]
@@ -9339,7 +9339,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-32",
+          "element": "2.4-the-agentic-substrate::block-31",
           "role": "paragraph-term[tier-2]"
         },
         {
@@ -9594,7 +9594,7 @@
       "dependents": [
         {
           "view": "outline",
-          "element": "2.4-the-agentic-substrate::block-28",
+          "element": "2.4-the-agentic-substrate::block-27",
           "role": "paragraph-term[tier-2]"
         },
         {
