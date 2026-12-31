@@ -953,8 +953,8 @@
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
       "projection": "book/part4/4.2-governance-mechanisms.md",
-      "source_hash": "cfb6e68b8754b39dfea25cc5a02b9e4549e3fe4c9fb0148fe7232ff4b0a2092e",
-      "projection_hash": "ab874ac9f148b35ee3506f9488a6eec72bee5fff3e5bb31881bb0c92739ed991"
+      "source_hash": "4c6360586a02bdf5586bf83003cd45132a7c87e45f6a74aa22eed22aa25f2ccd",
+      "projection_hash": "42d899a7b5971e4c831e2abfaf816f5aa8c0e7f96ed9efac4ab4e117c0ae57ee"
     },
     {
       "source": "book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex",
@@ -1031,8 +1031,8 @@
     {
       "source": "book/latex/sources/part6/6.2-inside-docables-software-factory.tex",
       "projection": "book/part6/6.2-inside-docables-software-factory.md",
-      "source_hash": "59db9c9a70709a3a9f2e3d43e2c269a67c444bb0806ea42fb1e2eeec00f4cf7e",
-      "projection_hash": "b436fb99ca2a7d842305183bbb5dc03d94b526f903f4d3bc57b554d682eb4f25"
+      "source_hash": "df09da42fc2e7b2b29b81905cc27748fd9679ef1693dca85a09fbbe0cbb6865e",
+      "projection_hash": "b41ba1b272d6f5d63a966f6055f39abe3d2d24e3d667a209f3c692d4fd5afed6"
     },
     {
       "source": "book/latex/sources/part6/6.3-evaluating-docable.tex",
@@ -1079,8 +1079,8 @@
     {
       "source": "book/latex/sources/part7/7.5-research-agenda.tex",
       "projection": "book/part7/7.5-research-agenda.md",
-      "source_hash": "6a65020b0f94435bf8311a7441f96b328e58a00ae31349687f4f42e4b52725d3",
-      "projection_hash": "93af1eb1a62abb3aa8914a8a22e57db61b061a6ec5a591b08f3a1840b1739805"
+      "source_hash": "97133301cde3a14e6ee6aa54a4f991e0e687714534c7d76789e23ac4d2ba546f",
+      "projection_hash": "cd4b0b67c621e1b7edc7c85dedd463fbe18f97bd9eaf81c8dc0c8334133ee1f8"
     },
     {
       "source": "book/latex/sources/part7/7.6-what-the-theory-claims.tex",
@@ -1177,8 +1177,8 @@
       "source": "book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex",
       "projection": "book/part7/7.1-a-vision-for-model-based-software-factories.md",
       "publication_status": "published",
-      "source_hash": "93fd52b5b41785c0724344e20418fc7cccfca7f8b94306ae9e6168d3178d317a",
-      "projection_hash": "8f73adf713e0ba7ac75f26532b4ec22f2255502aae752fae787af869247cf3d3"
+      "source_hash": "ed953101e38059ecfec9ea34f87ba864e8c63cc511e8228555a080d32d9b9187",
+      "projection_hash": "9d73277d577ec5a086038f2f6f56c83be28f406aa60704da665abd8bfbed4eff"
     }
   ],
   "engine_hash": "be08a4bf4d80f6c1392662f5d06ea3e580838740209175dd7d6028a4524ecd82",

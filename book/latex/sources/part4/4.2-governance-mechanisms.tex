@@ -134,7 +134,7 @@ These categories describe functions rather than execution stages. A source scann
 % Evidence: TS5 | source: book/data/local-evidence/traceability-strengthening-261230/pool-slot-proc-reap-sensor-safety-261229.md | kind: field-note-and-source-audit
 \textbf{DocAble: Keeping Observation Separate from Authority.} DocAble reuses working directories among coding agents. Processes left behind by earlier agents can interfere with subsequent work, so the factory includes machinery for identifying apparently abandoned processes. I introduced a classifier to improve the accuracy of these observations. Should the classifier also authorize terminating a process?
 
-A mistaken classification could destroy an active agent's work. I therefore kept the classifier advisory: authority to terminate processes derives from the working-directory lifecycle model, not from the classifier's estimate of whether a process is abandoned. A structural check restricts use of the classifier to the observation machinery. Subsequent improvements to the classifier must not inadvertently grant it authority to terminate processes.
+A mistaken classification could destroy an active agent's work. I therefore kept the classifier advisory. Processes are terminated as part of an authorized reset of the working directory, before its assignment to another agent. The classifier cannot authorize that reset. A structural check restricts use of the classifier to the observation machinery. Subsequent improvements to the classifier must not inadvertently grant it authority to terminate processes.
 
 % <!-- box-family: inset -->
 
@@ -328,7 +328,7 @@ When I delegate an experiment to an agent, how do I establish that it performed 
 
 Consider an experimental vision-based refinement of DocAble's reading-order analysis for dense scanned documents. The agents had implemented the feature behind a configuration flag and developed tests for its internal machinery. Before evaluating its effectiveness, however, we discovered that the production pipeline could not invoke it for the very documents it was intended to improve. Passing tests and a change in configuration did not establish that the two experimental conditions would exercise different behavior.
 
-We repaired the connection and added a test that exercised the production caller and checked whether the experimental machinery was invoked. We then conducted the experiment, found no improvement on the selected documents, and left the feature disabled.
+We repaired the connection and added a test that exercised the production caller and checked whether the experimental machinery was invoked. We then conducted the experiment, found no improvement on the selected documents, and left the feature disabled. I now require such evidence when agents implement experimental capabilities that will be enabled and evaluated later.
 
 I increasingly require evidence of what the agents actually exercised, rather than accepting their accounts of what they tested. Execution traces tied to engineering models can help establish this correspondence. They also give the next agent a means of investigating it without relying on the account supplied by its predecessor.
 

@@ -47850,3 +47850,68 @@ An important feature of this undertaking is that the machinery we establish earl
 Staging acceptance still unresolved
 Production content-fidelity check: advisory (December 23, 2026).
 ```
+
+
+## 2026-12-30 — Traceability follow-up copyedits
+
+Clarify authorization and adequacy, connect the case to WCAG, and distinguish demonstrated capabilities from research opportunities. Replaced text is retained here; source revision `bf95e9083`.
+
+### book/latex/sources/part4/4.2-governance-mechanisms.tex:137
+
+```latex
+A mistaken classification could destroy an active agent's work. I therefore kept the classifier advisory: authority to terminate processes derives from the working-directory lifecycle model, not from the classifier's estimate of whether a process is abandoned. A structural check restricts use of the classifier to the observation machinery. Subsequent improvements to the classifier must not inadvertently grant it authority to terminate processes.
+```
+
+### book/latex/sources/part4/4.2-governance-mechanisms.tex:331
+
+```latex
+We repaired the connection and added a test that exercised the production caller and checked whether the experimental machinery was invoked. We then conducted the experiment, found no improvement on the selected documents, and left the feature disabled.
+```
+
+### book/latex/sources/part6/6.2-inside-docables-software-factory.tex:337
+
+```latex
+Having connected the requirements to the engineering machinery, I wanted to know whether that machinery was adequate. Every active requirement could be traced to verification machinery, but what did those relationships establish? An examination of 691 verification relationships found that only 381 received the highest adequacy grade. Thirty-seven requirements lacked a verifier judged capable of detecting a corresponding violation. Nine verification references pointed to production files rather than to tests. These grades reflected examination of the tests and their assertions, not measured mutation kills. I had obtained complete structural traceability without obtaining adequate verification.
+```
+
+### book/latex/sources/part6/6.2-inside-docables-software-factory.tex:362
+
+```latex
+Verification adequacy & Could the evidence expose a violation? & Examination of assertions, requirement coverage, and relevant faults \\
+```
+
+### book/latex/sources/part6/6.2-inside-docables-software-factory.tex:372
+
+```latex
+The investigation also revealed deficiencies in the product itself. DocAble's sensory-characteristics requirement concerns instructions that rely exclusively on characteristics such as shape or position. Its implementation and verification relationships named PDF machinery, and it met the prescribed verification-depth criteria. But DocAble also processes Word, PowerPoint, and Excel documents. What established that the requirement was addressed for those formats?
+```
+
+### book/latex/sources/part6/6.2-inside-docables-software-factory.tex:379
+
+```latex
+As these analyses became useful, I established machinery to repeat them during subsequent engineering. A blocking check rejects verification references that resolve to production files rather than tests, and a blocking ratchet protects the attained verification-depth criteria. Reference-resolution checks and advisory measurements expose other gaps. Requirement-level execution measurements and change-coupling checks remain advisory while their coverage and reliability are developed. The latter examine whether a production change identifies the requirements it addresses and includes associated verification work or a justified exception.
+```
+
+### book/latex/sources/part6/6.2-inside-docables-software-factory.tex:492
+
+```latex
+The requirements registry also connects an undertaking to the factory's existing verification machinery. An agent can investigate which requirements a proposed change concerns, locate the associated models and evidence, and identify additional verification work. The advisory change-coupling check described above reports whether production changes identify their requirements and include associated test work or a justified exception. This examines conformance to an engineering-process requirement; it does not establish the adequacy of the verification supplied.
+```
+
+### book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex:53
+
+```latex
+We saw this process beginning in DocAble (\autoref{6.2-inside-docables-software-factory:heading:requirements-and-engineering-traceability}), where deficiencies in engineering relationships became measurable targets for further work. Its requirements registry connects requirements to models, implementations, tests, and enforcement mechanisms. Checks identify selected missing or broken relationships, and coverage measurements help direct subsequent work. Some checks are advisory, while others block changes. Ratchets (\autoref{5.3-brownfield-engineering:heading:audit-drain-promote-move}) can protect improvements in these measurements as the system evolves. The same relationships also support the selection of tests following implementation changes. We could thus use the factory to progressively improve our ability to understand, change, and evaluate the product as well as the product itself.
+```
+
+### book/latex/sources/part7/7.5-research-agenda.tex:167
+
+```latex
+Consider the relationship between a requirement and a test intended to verify it. We could check that the test exists, that it executes during the required verification procedure, and that its execution exercises the relevant implementation. Establishing that its assertions adequately evaluate the requirement is a further problem. Research could investigate how static analysis, runtime observations, and agentic reasoning can be combined to establish and maintain these relationships, and what engineering judgments would remain necessary.
+```
+
+### book/references.bib:4538
+
+```latex
+  note = {Success Criterion 1.1.1, Non-text Content}
+```
