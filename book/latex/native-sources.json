@@ -803,8 +803,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.5-preface.tex",
       "projection": "book/frontmatter/0.5-preface.md",
-      "source_hash": "79529b6177e953757d9fb0c236124ce5141c37bf7c45a854c2552f583e8d5587",
-      "projection_hash": "31bfd5b9d9cfe4a2062b28de041ad3e4bd7f1e31eeb823e61ab422043d482fe2"
+      "source_hash": "f8e5f7d9944554c3ec2f3705f32e036c69a982d2061f594b31fe08858f5fddfd",
+      "projection_hash": "0baf5c2389f3d8b8e72acac40b85e64e339dea26014629ce1fb649e04ee9e8ad"
     },
     {
       "source": "book/latex/sources/part1/00-part-intro.tex",
