@@ -30,7 +30,54 @@ Reusable skills can supply procedures, examples, and tools that recur across ass
 
 The companion [epic](https://davisjam.github.io/model-based-agentic-software-engineering/downloads/EPIC-TEMPLATE-starter.md), [design-document](https://davisjam.github.io/model-based-agentic-software-engineering/downloads/design-doc-template-starter.md), and [dispatch-brief](https://davisjam.github.io/model-based-agentic-software-engineering/downloads/agent-brief-starter.md) starters supply field structures for these assignments.
 
-When a requirement changes, review its relationships before reusing an old acceptance result. Identify dependent models and controls, determine which evidence still applies, and record unresolved relationships. A narrowed requirement may allow a control to be retired; a broader one may invalidate evidence that previously sufficed. Put the required revisions and judgments into the assignment so that work does not proceed under silently outdated acceptance conditions.
+### Maintaining Requirements and Their Evidence {#maintaining-requirements-and-their-evidence}
+
+As the product grows, establish a requirements registry that lets engineers and agents investigate which requirements the engineering machinery addresses and what evidence supports them. [ref:6.2-inside-docables-software-factory:heading:requirements-and-engineering-traceability] describes how I progressively developed this capability in DocAble.
+
+Begin with a population of requirements established independently of the available tests and controls. Give each requirement a stable identity, record its origin and scope, and connect it to the models, implementations, verification machinery, and controls associated with it. Distinguish these relationships: a mechanism intended to satisfy a requirement is not necessarily a mechanism that evaluates its satisfaction.
+
+Investigate the relationships in both directions. Starting from the requirements, identify missing realization, evidence, and enforcement. Starting from the engineering machinery, identify mechanisms whose purpose has not been recorded or whose justification may no longer apply. Obtain the two populations independently; examining only the existing relationships cannot reveal what is missing from either end.
+
+#### Establishing a Minimum Standard of Evidence {.unnumbered}
+
+When an agent reports that it has satisfied a requirement, ask what evidence would justify accepting that claim. For requirements evaluated through tests, I would begin with five questions:
+
+1.  Does the referenced test exist?
+
+2.  Did it execute against the relevant revision?
+
+3.  Did it exercise the behavior the requirement concerns?
+
+4.  Would its assertions detect a relevant violation?
+
+5.  Does the collection of tests cover the consequential cases of the requirement?
+
+A test can exist without executing, execute without exercising the relevant behavior, and exercise that behavior without detecting its failure. A test that detects one violation may leave other consequential cases unexamined. For a requirement evaluated through testing, a minimum acceptance condition can be expressed as:
+
+<!-- eq: \begin{aligned} \operatorname{AcceptableEvidence}(r) ={}& \operatorname{Current}(r) \land \operatorname{Passing}(r) \\ &\land \operatorname{Relevant}(r) \land \operatorname{Detecting}(r) \\ &\land \operatorname{SufficientCoverage}(r). \end{aligned} -->
+
+Here the predicates concern the collection of evidence associated with requirement \(r\). Current evidence applies to the revision under consideration; passing evidence records successful execution of the identified tests; relevant evidence exercises the required behavior; detecting evidence can expose relevant violations; and sufficient coverage addresses the consequential cases. This condition concerns accepting a claim of satisfaction, not establishing a requirement or admitting it into the registry.
+
+This is a standard against which to evaluate the evidence, rather than a promise that every predicate can be decided mechanically. Where tests are inappropriate, establish corresponding criteria for the analyses, inspections, proofs, or other evidence the requirement warrants. Record unavailable or inadequate evidence as an unresolved engineering question. An engineer may authorize proceeding despite such a gap, but the authorization does not establish that the requirement has been verified.
+
+#### Progressively Strengthening the Machinery {.unnumbered}
+
+Begin by making the relationships explicit. As the analyses become useful, establish machinery to repeat them and enforce selected properties. [ref:practicing-requirements-evidence] suggests a progression.
+
+<!-- label: practicing-requirements-evidence -->
+<!-- table: *Progressively strengthening requirements traceability and verification.* Establish the analyses that justify their cost, then govern the properties subsequent work must preserve. [short: Progressively strengthening requirements traceability and verification] -->
+| **Capability** | **Practical starting point** |
+|---|---|
+| Structural traceability | Require stable identities and resolving references. |
+| Bidirectional coverage | Compare independently obtained populations of requirements and engineering machinery. |
+| Verification depth | Establish which kinds of evidence different requirements warrant. |
+| Observed exercise | Record which tests ran and which relevant behaviors they exercised. |
+| Verification adequacy | Examine assertions, consequential cases, and detection power; use mutation testing where appropriate. |
+| Change governance | Require affected requirements and verification work to be addressed during subsequent engineering. |
+
+When a requirement changes, investigate its relationships before reusing an earlier acceptance result. Identify affected models and controls, determine which evidence remains applicable, and record the required engineering work. A narrowed requirement may allow a control to be retired; a broader one may invalidate evidence that previously sufficed. Put the required revisions and judgments into the assignment. Similarly, when implementation changes, investigate whether its associated verification still exercises and evaluates the intended behavior.
+
+Periodically revisit the requirements themselves against their originating needs and obligations. Complete verification of an inadequately specified product is not sufficient. The requirements registry, like the other engineering models, must remain subject to engineering judgment.
 
 ### Keep the Checking Process Operational {#keep-the-checking-process-operational}
 

@@ -47915,3 +47915,28 @@ Consider the relationship between a requirement and a test intended to verify it
 ```latex
   note = {Success Criterion 1.1.1, Non-text Content}
 ```
+
+## 2026-12-30 — Requirements evidence procedure and authorial copyedits
+
+Source revision: `b7c903dc854f300bb111e14a2022e53dc7ae8402`. User-approved follow-up: consolidate the repeated inset instruction, correct Preface grammar, and incorporate the requirement-change paragraph into the new Appendix B procedure. Original passages retained here for editorial provenance.
+
+### book/latex/sources/frontmatter/0.5-preface.tex:103
+
+```latex
+disabilities. I built DocAble by myself---just me and \AgentName{}, which
+produces software far faster than I can inspect.
+```
+
+### book/latex/sources/part4/4.2-governance-mechanisms.tex:331
+
+```latex
+We repaired the connection and added a test that exercised the production caller and checked whether the experimental machinery was invoked. We then conducted the experiment, found no improvement on the selected documents, and left the feature disabled. I now require such evidence when agents implement experimental capabilities that will be enabled and evaluated later.
+
+I increasingly require evidence of what the agents actually exercised, rather than accepting their accounts of what they tested. Execution traces tied to engineering models can help establish this correspondence. They also give the next agent a means of investigating it without relying on the account supplied by its predecessor.
+```
+
+### book/latex/sources/appendix-practicing-mage/operating-a-gee.tex:46
+
+```latex
+When a requirement changes, review its relationships before reusing an old acceptance result. Identify dependent models and controls, determine which evidence still applies, and record unresolved relationships. A narrowed requirement may allow a control to be retired; a broader one may invalidate evidence that previously sufficed. Put the required revisions and judgments into the assignment so that work does not proceed under silently outdated acceptance conditions.
+```

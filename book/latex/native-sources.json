@@ -565,8 +565,8 @@
     {
       "source": "book/latex/sources/appendix-practicing-mage/operating-a-gee.tex",
       "projection": "book/appendix-practicing-mage/operating-a-gee.md",
-      "source_hash": "6d677ebbcba0e67f14f616b641d5f6a2a5de1c54634e1d14a0fd6875bdcf80d0",
-      "projection_hash": "e6e46b818115ec4ae748a29c2ae79d8643e9466b2265aa58532aba940a4d5b28"
+      "source_hash": "832fc17aa20cba6ec08b436228905ef8631be5ba7ed0b68ed7eaefb40629703e",
+      "projection_hash": "9faa8460ebdba8a189ba3388162bf491dbc465004853f8d490bd314024311491"
     },
     {
       "source": "book/latex/sources/appendix-product-lifecycle/_opening.tex",
@@ -803,8 +803,8 @@
     {
       "source": "book/latex/sources/frontmatter/0.5-preface.tex",
       "projection": "book/frontmatter/0.5-preface.md",
-      "source_hash": "5a8b5f36bc1177868db6c92227c81f16d0d862053f29b0d604f38fc6e18d97d6",
-      "projection_hash": "759a0485ce70b972820e9e00788b33376ac05ddcc1d5107d139729c2a2c79abb"
+      "source_hash": "79529b6177e953757d9fb0c236124ce5141c37bf7c45a854c2552f583e8d5587",
+      "projection_hash": "31bfd5b9d9cfe4a2062b28de041ad3e4bd7f1e31eeb823e61ab422043d482fe2"
     },
     {
       "source": "book/latex/sources/part1/00-part-intro.tex",
@@ -953,8 +953,8 @@
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
       "projection": "book/part4/4.2-governance-mechanisms.md",
-      "source_hash": "4c6360586a02bdf5586bf83003cd45132a7c87e45f6a74aa22eed22aa25f2ccd",
-      "projection_hash": "42d899a7b5971e4c831e2abfaf816f5aa8c0e7f96ed9efac4ab4e117c0ae57ee"
+      "source_hash": "efb959dc042694cdd87d598413d6e3a6ffa9ce8d37204fdb7d8eae5a067d7a7a",
+      "projection_hash": "7b2130374e630d0f29ec48ac33c6e17cf6a73bdefa8be4495ecb0c7721cf26d2"
     },
     {
       "source": "book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex",
@@ -1031,8 +1031,8 @@
     {
       "source": "book/latex/sources/part6/6.2-inside-docables-software-factory.tex",
       "projection": "book/part6/6.2-inside-docables-software-factory.md",
-      "source_hash": "df09da42fc2e7b2b29b81905cc27748fd9679ef1693dca85a09fbbe0cbb6865e",
-      "projection_hash": "b41ba1b272d6f5d63a966f6055f39abe3d2d24e3d667a209f3c692d4fd5afed6"
+      "source_hash": "178f399027eed319f2e5a67e1c24c3d6176dd54e24df7f4aaa826958f122c0e4",
+      "projection_hash": "aa12e65bde0dee7fb224590535e1e1ca0af10f9abf34e7c44a694351dc57dc5d"
     },
     {
       "source": "book/latex/sources/part6/6.3-evaluating-docable.tex",
