@@ -881,8 +881,8 @@
     {
       "source": "book/latex/sources/part2/2.4-the-agentic-substrate.tex",
       "projection": "book/part2/2.4-the-agentic-substrate.md",
-      "source_hash": "3d401b10de834f54a167f66b8dd1c768af2f713a58fb69a1094ffd7234b0d2bd",
-      "projection_hash": "7b30489bbc29bc8993229c6b79b97270e603e9ae38bbd8ba9b8e8e84b3950aaf"
+      "source_hash": "5b5cf774f3a763d539b36e1efdb4658bb1413f9614f54fe0be0236b8eed674f3",
+      "projection_hash": "c6013343acd7816b7e734020adb4c839978cf2dcca139ffe040a25a071e11984"
     },
     {
       "source": "book/latex/sources/part2/2.5-the-new-engineering-problem.tex",
@@ -953,8 +953,8 @@
     {
       "source": "book/latex/sources/part4/4.2-governance-mechanisms.tex",
       "projection": "book/part4/4.2-governance-mechanisms.md",
-      "source_hash": "efb959dc042694cdd87d598413d6e3a6ffa9ce8d37204fdb7d8eae5a067d7a7a",
-      "projection_hash": "7b2130374e630d0f29ec48ac33c6e17cf6a73bdefa8be4495ecb0c7721cf26d2"
+      "source_hash": "744fa83220dc782b860dad4583bd701bc737ee73a799a0b571d556ebee89cf6e",
+      "projection_hash": "787e4fe1ddb702872a71ad4f1624ac4d1e111a3b5b508294de8fad76b16a4313"
     },
     {
       "source": "book/latex/sources/part4/4.3-where-obligations-can-be-enforced.tex",
@@ -1177,8 +1177,8 @@
       "source": "book/latex/sources/part7/7.1-a-vision-for-model-based-software-factories.tex",
       "projection": "book/part7/7.1-a-vision-for-model-based-software-factories.md",
       "publication_status": "published",
-      "source_hash": "ed953101e38059ecfec9ea34f87ba864e8c63cc511e8228555a080d32d9b9187",
-      "projection_hash": "9d73277d577ec5a086038f2f6f56c83be28f406aa60704da665abd8bfbed4eff"
+      "source_hash": "f94f9d7f5b0195a7efe91b0593f64dcb8fc7b25c11e10a8f55af4c954b232fe4",
+      "projection_hash": "f285cdda3edeb876a83fb63422e3b917209786df01387a7ec34bd0ed1461bbb5"
     }
   ],
   "engine_hash": "be08a4bf4d80f6c1392662f5d06ea3e580838740209175dd7d6028a4524ecd82",

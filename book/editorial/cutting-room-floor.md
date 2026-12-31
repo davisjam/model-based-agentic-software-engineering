@@ -47940,3 +47940,20 @@ I increasingly require evidence of what the agents actually exercised, rather th
 ```latex
 When a requirement changes, review its relationships before reusing an old acceptance result. Identify dependent models and controls, determine which evidence still applies, and record unresolved relationships. A narrowed requirement may allow a control to be retired; a broader one may invalidate evidence that previously sufficed. Put the required revisions and judgments into the assignment so that work does not proceed under silently outdated acceptance conditions.
 ```
+
+
+## 2026-12-31 — Function approximation and engineering tolerances
+
+Source revision: `29b3a2ca280dbad5c066d7406f5148da148ee01f`. Replaced opening passages to introduce the approved cross-chapter function-approximator treatment; existing substantive content is retained in the expanded copy.
+
+### book/latex/sources/part2/2.4-the-agentic-substrate.tex:59
+
+```latex
+Four properties of contemporary foundation models matter to the engineering argument.
+```
+
+### book/latex/sources/part4/4.2-governance-mechanisms.tex:433
+
+```latex
+\magevalue{chapter:engineering} introduced tolerances as bounds on acceptable variation and degrees of freedom as choices left open to implementation. When we can measure an implementation against a quantitative bound, we can establish more than whether it conforms. We can also determine how close it is to violating the requirement.
+```

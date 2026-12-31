@@ -47,6 +47,7 @@ chapter. These hints are editorial metadata; the generator occurrence-scans all 
 - probabilistic reasoning machine @ch02
 - the four-layer agent stack @ch04
 - foundation model / model tier @ch02
+- function approximator @ch02
 - agentic harness @ch02
 - context window / compaction @ch02
 - skill (soft mechanism) @ch04
@@ -220,6 +221,7 @@ display name. A tag whose slug is absent here fails the build. Display names are
 - concept: structured | Structured
 - concept: agent-stack | The agent stack
 - concept: foundation-model | The foundation model
+- concept: function-approximator | Function approximator
 - concept: agentic-harness | The agentic harness
 - concept: engineering-substrate | The engineering substrate
 - concept: context-window | The context window

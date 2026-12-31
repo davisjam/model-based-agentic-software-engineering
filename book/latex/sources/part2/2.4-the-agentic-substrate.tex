@@ -56,7 +56,15 @@ Whether LLMs genuinely reason remains a subject of scientific debate. Bender and
 
 % <!-- point: four-foundation-model-properties | Four properties of contemporary foundation models matter to engineering: broad semantic reasoning supports delegated implementation, probabilistic output calls for independent assurance, bounded working state motivates external representations, and inexpensive repeated reasoning increases the need for scalable governance. | terms: foundation-model -->
 
-Four properties of contemporary foundation models matter to the engineering argument.
+% <!-- index-def: function-approximator -->
+
+Generative AI can be understood as a general-purpose function approximator.\footnote{This notion of a function approximator is itself an approximation. A language model learns a conditional probability distribution over tokens, from which sequences can be generated. Instructions and examples supplied at inference time condition that distribution rather than fit the model anew to the function we wish to approximate.} In conventional machine learning, we train a model to approximate a relationship between inputs and outputs. With a foundation model, we can draw on the capabilities acquired during training and use instructions and examples of desired input--output relationships to elicit particular behaviors. The same foundation model can approximate many functions without additional training.
+
+Consider the transcription of handwritten mathematics into LaTeX. Developing a specialized implementation would ordinarily require substantial knowledge of handwriting recognition and mathematical notation. With a foundation model, we can describe the desired transformation, supply examples, and often obtain a useful implementation of the function directly. The same machinery can classify images, translate documents, and construct software from descriptions of desired behavior.
+
+Recall from \magevalue{chapter:engineering} that engineering tolerances establish the bounds of acceptable variation. A foundation model may approximate a desired function closely, but its training and the examples we supply do not ordinarily establish bounds on the approximation error for our particular application. We must establish which departures from the desired behavior are acceptable and obtain evidence concerning their occurrence.
+
+Four properties of contemporary foundation models matter to the engineering of systems using this capability.
 
 \textbf{Broad semantic reasoning.} A foundation model can interpret instructions, synthesize information, draw inferences, and search for solutions across open-ended domains. Give it an abstraction---a schema, state table, architectural model, or policy---and it can work with that abstraction rather than merely execute a fixed script. This makes it possible to delegate implementation decisions that engineers have not specified in advance. A plausible decision may nevertheless be inappropriate for the system at hand. An agent may select a familiar architecture or design pattern that works well elsewhere but violates a local constraint, introduces unnecessary complexity, or conflicts with an established design decision.
 

@@ -192,6 +192,7 @@
       "delivers": {
         "concepts": [
           "engineering-substrate",
+          "function-approximator",
           "long-horizon-task",
           "reasoning-horizon",
           "agentic-harness",
